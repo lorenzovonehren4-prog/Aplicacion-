@@ -11,3 +11,9 @@ Idea central: no importa cómo se ve el vídeo, importa de qué trata. Los que c
 ## Qué nos dice de nuestros datos (18-dic-2026)
 - Los más vistos eran historias con giro; los menos vistos, temas «de museo» explicados. Coincide.
 - Para la próxima tanda: gancho en la primera frase, giro, respuesta al final y última frase que enlace con la primera.
+
+## Final del vídeo (añadido)
+- **«Cárcel de vistas»:** YouTube enseña un vídeo nuevo a un grupo pequeño y, si gusta, a uno mayor. Hacia las 30 mil vistas muchos se atascan: para pasar hace falta gancho fuerte y que la gente vea hasta el final. En un canal nuevo, 200 vistas no significan que la idea sea mala; solo que aún no la vio suficiente gente. La misma idea hizo 357 mil en un canal y menos de 2 mil en otro.
+- **El mejor profesor es tu propio canal:** ordenar por vistas, comparar los 3 mejores con los 3 peores (primer segundo, tema, título, duración, giro).
+- **Hacerlo propio:** si se publica tal cual lo que genera una herramienta, los vídeos se parecen a los de todos y se arriesga la monetización (YouTube ha desmonetizado canales que hacen todos lo mismo). Poner personaje, ideas, voz y edición propios.
+- **Mitos:** da igual subir desde el móvil o el PC; renderizar en buena calidad, no en el máximo; la hora de publicación no importa; publicar más Shorts no ayuda, la calidad sí; los hashtags importan muy poco; no te castigan por parar; un vídeo flojo no hunde el canal.
