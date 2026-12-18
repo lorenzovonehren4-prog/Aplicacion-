@@ -15,3 +15,4 @@ shorts/*/audio.wav
 shorts/*/timeline.json
 shorts/*/*.mp4
 shorts/*/fotos/
+__pycache__/
