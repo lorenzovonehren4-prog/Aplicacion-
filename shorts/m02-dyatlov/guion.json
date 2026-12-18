@@ -1,0 +1,47 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que nueve excursionistas huyeron de su tienda en plena noche, descalzos, a 30 grados bajo cero?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Fue en febrero de 1959, en los montes Urales, en la Unión Soviética.",
+  "gap": 0.25
+ },
+ {
+  "id": "s2",
+  "t": "Eran estudiantes y exploradores con mucha experiencia.",
+  "gap": 0.25
+ },
+ {
+  "id": "s3",
+  "t": "Cuando los encontraron, la tienda estaba rasgada desde dentro.",
+  "gap": 0.25
+ },
+ {
+  "id": "s4",
+  "t": "Las huellas mostraban que salieron sin zapatos, y se alejaron hacia el bosque.",
+  "gap": 0.25
+ },
+ {
+  "id": "s5",
+  "t": "Murieron por el frío y por heridas graves. Y eso alimentó mil teorías.",
+  "gap": 0.25
+ },
+ {
+  "id": "s6",
+  "t": "En 2019, una nueva investigación rusa concluyó que fue un alud de nieve.",
+  "gap": 0.25
+ },
+ {
+  "id": "s7",
+  "t": "Muchos investigadores aceptan hoy esa explicación, aunque otros la discuten.",
+  "gap": 0.25
+ },
+ {
+  "id": "s8",
+  "t": "¿Tú qué crees que los hizo huir?",
+  "gap": 0.5
+ }
+]

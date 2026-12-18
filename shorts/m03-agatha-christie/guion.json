@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que la reina del misterio, Agatha Christie, desapareció once días y nadie supo dónde estaba?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Fue en diciembre de 1926. Su coche apareció abandonado, con las luces encendidas.",
+  "gap": 0.25
+ },
+ {
+  "id": "s2",
+  "t": "La policía y miles de voluntarios la buscaron por todo el campo.",
+  "gap": 0.25
+ },
+ {
+  "id": "s3",
+  "t": "Hasta Arthur Conan Doyle intentó ayudar con una médium.",
+  "gap": 0.25
+ },
+ {
+  "id": "s4",
+  "t": "Once días después, la encontraron en un hotel de Harrogate.",
+  "gap": 0.25
+ },
+ {
+  "id": "s5",
+  "t": "Se había registrado con el apellido de la amante de su marido.",
+  "gap": 0.25
+ },
+ {
+  "id": "s6",
+  "t": "Ella dijo no recordar nada. Algunos médicos hablaron de amnesia.",
+  "gap": 0.25
+ },
+ {
+  "id": "s7",
+  "t": "Nunca contó la verdad. Y ni siquiera en su autobiografía lo explicó.",
+  "gap": 0.5
+ }
+]

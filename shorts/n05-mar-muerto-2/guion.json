@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que existe un lago donde es imposible hundirse, aunque quieras?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Es el Mar Muerto, entre Israel, Jordania y Palestina.",
+  "gap": 0.25
+ },
+ {
+  "id": "s2",
+  "t": "Su orilla está a unos 430 metros bajo el nivel del mar.",
+  "gap": 0.25
+ },
+ {
+  "id": "s3",
+  "t": "Es el punto de tierra más bajo del planeta.",
+  "gap": 0.25
+ },
+ {
+  "id": "s4",
+  "t": "Y su agua tiene casi diez veces más sal que el mar normal.",
+  "gap": 0.25
+ },
+ {
+  "id": "s5",
+  "t": "Con tanta sal, el agua es más densa y empuja a las personas hacia arriba.",
+  "gap": 0.25
+ },
+ {
+  "id": "s6",
+  "t": "Pero por eso casi no vive nada dentro. De ahí su nombre.",
+  "gap": 0.25
+ },
+ {
+  "id": "s7",
+  "t": "Y hoy se encoge cerca de un metro cada año.",
+  "gap": 0.5
+ }
+]

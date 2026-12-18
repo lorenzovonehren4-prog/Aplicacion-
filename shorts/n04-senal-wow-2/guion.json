@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que un astrónomo escribió 'Wow' en un papel, tras captar una posible señal del espacio?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Fue el 15 de agosto de 1977, con el radiotelescopio Big Ear, en Estados Unidos.",
+  "gap": 0.25
+ },
+ {
+  "id": "s2",
+  "t": "La señal era 30 veces más fuerte que el ruido del fondo.",
+  "gap": 0.25
+ },
+ {
+  "id": "s3",
+  "t": "Duró 72 segundos, el máximo que podía observar el telescopio.",
+  "gap": 0.25
+ },
+ {
+  "id": "s4",
+  "t": "Jerry Ehman rodeó los datos con un bolígrafo rojo y escribió: 'Wow!'.",
+  "gap": 0.25
+ },
+ {
+  "id": "s5",
+  "t": "Venía de la constelación de Sagitario.",
+  "gap": 0.25
+ },
+ {
+  "id": "s6",
+  "t": "Nunca se volvió a detectar, a pesar de muchos intentos.",
+  "gap": 0.25
+ },
+ {
+  "id": "s7",
+  "t": "¿Fue una señal alienígena? Hoy, nadie lo sabe.",
+  "gap": 0.5
+ }
+]

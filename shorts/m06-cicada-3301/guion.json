@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que, en 2012, una imagen en internet reclutó a los mejores descifradores del mundo?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "El 4 de enero apareció un mensaje en un foro: 'Buscamos personas muy inteligentes'.",
+  "gap": 0.25
+ },
+ {
+  "id": "s2",
+  "t": "Dentro de la imagen había un texto oculto, y ese texto llevaba a otra pista.",
+  "gap": 0.25
+ },
+ {
+  "id": "s3",
+  "t": "Siguieron pistas con criptografía, música, poemas y libros antiguos.",
+  "gap": 0.25
+ },
+ {
+  "id": "s4",
+  "t": "Algunas pistas estaban en carteles pegados en ciudades de varios países.",
+  "gap": 0.25
+ },
+ {
+  "id": "s5",
+  "t": "Una llevaba a un número de teléfono de Texas, que respondía con una voz grabada.",
+  "gap": 0.25
+ },
+ {
+  "id": "s6",
+  "t": "Pocos llegaron hasta el final. Nadie sabe qué ocurrió después.",
+  "gap": 0.25
+ },
+ {
+  "id": "s7",
+  "t": "Hasta hoy, nadie sabe quién estaba detrás. ¿Un servicio secreto? ¿Un juego?",
+  "gap": 0.5
+ }
+]

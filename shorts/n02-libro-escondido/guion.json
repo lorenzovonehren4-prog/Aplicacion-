@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que el libro impreso más antiguo del mundo estuvo escondido en una cueva durante casi 900 años?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Es el Sutra del Diamante, impreso en China el 11 de mayo del año 868.",
+  "gap": 0.25
+ },
+ {
+  "id": "s2",
+  "t": "Se hizo con bloques de madera tallados, casi 600 años antes de Gutenberg.",
+  "gap": 0.25
+ },
+ {
+  "id": "s3",
+  "t": "Alguien selló la cueva de Dunhuang, con miles de manuscritos dentro.",
+  "gap": 0.25
+ },
+ {
+  "id": "s4",
+  "t": "Y allí se quedó olvidada hasta que, en 1900, el monje Wang Yuanlu la abrió.",
+  "gap": 0.25
+ },
+ {
+  "id": "s5",
+  "t": "En 1907, el explorador Aurel Stein compró el rollo y se lo llevó a Londres.",
+  "gap": 0.25
+ },
+ {
+  "id": "s6",
+  "t": "Hoy lo guarda la Biblioteca Británica, y se puede ver digitalizado.",
+  "gap": 0.25
+ },
+ {
+  "id": "s7",
+  "t": "Un libro de hace 1.100 años, que sobrevivió escondido bajo la arena.",
+  "gap": 0.5
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que existe un libro tan enorme que dicen que lo escribió el diablo en una sola noche?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Se llama Codex Gigas. Mide casi un metro de alto y pesa unos 75 kilos.",
+  "gap": 0.25
+ },
+ {
+  "id": "s2",
+  "t": "Tiene 624 páginas, hechas con piel de unos 160 animales.",
+  "gap": 0.25
+ },
+ {
+  "id": "s3",
+  "t": "Lo escribió un monje en un monasterio de Bohemia, en el siglo XIII.",
+  "gap": 0.25
+ },
+ {
+  "id": "s4",
+  "t": "La leyenda dice que lo castigaron a morir emparedado vivo.",
+  "gap": 0.25
+ },
+ {
+  "id": "s5",
+  "t": "Y que, para salvarse, pidió ayuda al diablo para terminarlo en una noche.",
+  "gap": 0.25
+ },
+ {
+  "id": "s6",
+  "t": "Por eso, en una página, hay un dibujo gigante del diablo.",
+  "gap": 0.25
+ },
+ {
+  "id": "s7",
+  "t": "En realidad, un solo escriba pudo tardar años. La letra es muy uniforme.",
+  "gap": 0.25
+ },
+ {
+  "id": "s8",
+  "t": "Hoy lo guarda la Biblioteca Nacional de Suecia, en Estocolmo.",
+  "gap": 0.5
+ }
+]
