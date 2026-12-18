@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que los incas levantaron Machu Picchu sin ruedas, sin hierro, y los españoles nunca lo encontraron?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 6.15
  },
  {
   "id": "s1",
   "t": "Se construyó hacia 1450, a más de 2.400 metros de altura.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 5.524
  },
  {
   "id": "s2",
   "t": "Sus muros usan piedras tan bien talladas que no necesitan mortero.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.632
  },
  {
   "id": "s3",
   "t": "Tampoco usaron animales de carga con ruedas, ni herramientas de hierro.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.013
  },
  {
   "id": "s4",
   "t": "Pocos años después de su apogeo, fue abandonada.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.77
  },
  {
   "id": "s5",
   "t": "Y durante la conquista, los españoles nunca la hallaron ni la saquearon.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.977
  },
  {
   "id": "s6",
   "t": "En 1911, Hiram Bingham la dio a conocer al mundo.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.623
  },
  {
   "id": "s7",
   "t": "Hoy es una de las siete nuevas maravillas del mundo.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 2.564
  }
 ]

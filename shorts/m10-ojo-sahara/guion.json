@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que, desde el espacio, hay un enorme ojo en medio del desierto del Sahara?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.1
  },
  {
   "id": "s1",
   "t": "Se llama Estructura de Richat y está en Mauritania.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.202
  },
  {
   "id": "s2",
   "t": "Mide unos 40 kilómetros de ancho, y parece una diana gigante.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.301
  },
  {
   "id": "s3",
   "t": "Los primeros astronautas lo usaron como punto de referencia.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.896
  },
  {
   "id": "s4",
   "t": "Por su forma, internet dice que es la Atlántida.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.445
  },
  {
   "id": "s5",
   "t": "Pero los geólogos lo estudiaron: no hay ruinas ni restos de ciudad.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.115
  },
  {
   "id": "s6",
   "t": "Es una cúpula de rocas que subió, y que la erosión fue desgastando.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.28
  },
  {
   "id": "s7",
   "t": "Tiene cientos de millones de años. Mucho antes de cualquier ciudad.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 3.886
  }
 ]

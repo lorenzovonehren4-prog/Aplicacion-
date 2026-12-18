@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que, antes del Día D, los aliados engañaron a Hitler con un ejército de tanques inflables?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.868
  },
  {
   "id": "s1",
   "t": "Se llamó Operación Fortitude, y era un plan de engaño.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.766
  },
  {
   "id": "s2",
   "t": "En Inglaterra pusieron tanques y camiones hechos de goma y madera.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.025
  },
  {
   "id": "s3",
   "t": "Los llamaron 'First US Army Group', un ejército que no existía.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.507
  },
  {
   "id": "s4",
   "t": "Y fingieron radiomensajes falsos, para que los alemanes los escucharan.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.486
  },
  {
   "id": "s5",
   "t": "Los alemanes creyeron que el ataque llegaría a Calais, y no a Normandía.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.545
  },
  {
   "id": "s6",
   "t": "Cuando llegaron los aliados a Normandía, Hitler aún esperaba otro ataque.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.575
  },
  {
   "id": "s7",
   "t": "Y retuvo tropas valiosas lejos de la playa. Un engaño que salvó muchas vidas.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.694
  }
 ]

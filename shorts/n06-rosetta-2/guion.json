@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que un soldado encontró, por casualidad, la piedra que abrió los secretos de Egipto?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.437
  },
  {
   "id": "s1",
   "t": "Fue en 1799, durante la campaña de Napoleón en Egipto.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.744
  },
  {
   "id": "s2",
   "t": "Una piedra de granito mostraba el mismo texto en tres escrituras distintas.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.509
  },
  {
   "id": "s3",
   "t": "Jeroglíficos, demótico y griego antiguo.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.303
  },
  {
   "id": "s4",
   "t": "Casi nadie sabía leer los jeroglíficos. Pero sí sabían leer el griego.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.331
  },
  {
   "id": "s5",
   "t": "En 1822, el francés Jean-François Champollion los descifró.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.759
  },
  {
   "id": "s6",
   "t": "Gracias a eso, por fin pudimos leer 3.000 años de historia egipcia.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.435
  },
  {
   "id": "s7",
   "t": "Hoy la piedra está en el Museo Británico, en Londres.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 2.682
  }
 ]

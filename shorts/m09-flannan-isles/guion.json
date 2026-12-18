@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que tres fareros desaparecieron de un faro en una isla, y dejaron la mesa puesta?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.973
  },
  {
   "id": "s1",
   "t": "Fue en diciembre de 1900, en las islas Flannan, en Escocia.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.028
  },
  {
   "id": "s2",
   "t": "El barco de relevo llegó días después, y nadie salió a recibirlo.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.853
  },
  {
   "id": "s3",
   "t": "Dentro, la comida estaba en la mesa, y una silla, caída.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.835
  },
  {
   "id": "s4",
   "t": "Los tres hombres no estaban en ninguna parte.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.362
  },
  {
   "id": "s5",
   "t": "El libro del faro hablaba de tormentas... pero sin más detalles.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.515
  },
  {
   "id": "s6",
   "t": "La explicación más aceptada es que una ola enorme los arrastró al mar.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.918
  },
  {
   "id": "s7",
   "t": "Pero nunca se encontraron sus cuerpos. Y el misterio sigue vivo.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.326
  }
 ]

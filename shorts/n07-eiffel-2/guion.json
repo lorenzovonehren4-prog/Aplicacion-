@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que la Torre Eiffel se construyó para ser derribada a los 20 años?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.056
  },
  {
   "id": "s1",
   "t": "Se levantó en 1889 para la Exposición Universal de París.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.466
  },
  {
   "id": "s2",
   "t": "Muchos artistas la odiaban, y firmaron una carta de protesta.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.601
  },
  {
   "id": "s3",
   "t": "Su permiso era solo de veinte años. En 1909 podían desmontarla.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 5.438
  },
  {
   "id": "s4",
   "t": "Gustave Eiffel buscó una salvación en la ciencia.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.583
  },
  {
   "id": "s5",
   "t": "Hizo experimentos de meteorología, y la ofreció como antena de radio.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.987
  },
  {
   "id": "s6",
   "t": "Los militares recibieron mensajes a cientos de kilómetros. Ya era demasiado útil.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 5.645
  },
  {
   "id": "s7",
   "t": "Y así, una antena salvó al monumento más famoso de París.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 3.62
  }
 ]

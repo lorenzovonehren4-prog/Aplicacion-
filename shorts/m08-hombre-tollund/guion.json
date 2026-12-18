@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que hace 2.400 años murió un hombre en Dinamarca, y su cara sigue intacta?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.453
  },
  {
   "id": "s1",
   "t": "Lo encontraron en 1950 dos campesinos que cortaban turba en un pantano.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.197
  },
  {
   "id": "s2",
   "t": "Pensaron que era un crimen reciente, porque parecía dormido.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.886
  },
  {
   "id": "s3",
   "t": "Pero tenía unos 2.400 años, de la Edad de Hierro.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.911
  },
  {
   "id": "s4",
   "t": "Llevaba una soga al cuello. Y su estómago aún tenía su última comida: unas gachas.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 5.149
  },
  {
   "id": "s5",
   "t": "El pantano, sin oxígeno y con mucho ácido, conservó su piel y su pelo.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.87
  },
  {
   "id": "s6",
   "t": "Muchos expertos creen que fue un sacrificio ritual.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 2.442
  },
  {
   "id": "s7",
   "t": "Hoy se exhibe en un museo de Dinamarca. Y su cara serena sigue mirándonos.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.572
  }
 ]
