@@ -17,3 +17,9 @@ Idea central: no importa cómo se ve el vídeo, importa de qué trata. Los que c
 - **El mejor profesor es tu propio canal:** ordenar por vistas, comparar los 3 mejores con los 3 peores (primer segundo, tema, título, duración, giro).
 - **Hacerlo propio:** si se publica tal cual lo que genera una herramienta, los vídeos se parecen a los de todos y se arriesga la monetización (YouTube ha desmonetizado canales que hacen todos lo mismo). Poner personaje, ideas, voz y edición propios.
 - **Mitos:** da igual subir desde el móvil o el PC; renderizar en buena calidad, no en el máximo; la hora de publicación no importa; publicar más Shorts no ayuda, la calidad sí; los hashtags importan muy poco; no te castigan por parar; un vídeo flojo no hunde el canal.
+
+## Cómo se ve el vídeo (visto con Gemini, modelo ligero, 18-dic-2026)
+- Gráficos de movimiento 2D sobre fondo blanco roto, con transiciones suaves, números que crecen y tarjetas flotantes.
+- Palabras clave resaltadas en negro o con caja amarilla (p. ej. «POSSIBLE» a los 0:10). Cambio de imagen cada pocos segundos, al ritmo de la frase.
+- Los ejemplos van dentro de maquetas de móvil vertical: avatares tipo Roblox, personajes de dibujos sencillos, escenarios 3D con planos de seguimiento y primeros planos.
+- Cierre (13:50): cinco móviles con Shorts animados y las casillas Nicho, Tema, Guion, Estructuras, Estadísticas, Tuyo.
