@@ -35,9 +35,31 @@ export default {
       return env.SALAS.get(env.SALAS.idFromName(code)).fetch(req);
     }
     if (url.pathname.startsWith('/api/')) return json({ error: 'No existe' }, 404);
-    return env.ASSETS.fetch(req);
+    if (env.ASSETS) return env.ASSETS.fetch(req);
+    return archivoKV(env, url.pathname);
   },
 };
+
+// En la nube los archivos de app/ pueden vivir en Workers KV (los sube scripts/subir-kv.mjs);
+// en la compu, wrangler dev usa [assets]. La clave es la ruta ("index.html", "src/juego.js"...).
+const TIPOS = {
+  html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', mjs: 'text/javascript; charset=utf-8',
+  css: 'text/css; charset=utf-8', json: 'application/json', webmanifest: 'application/manifest+json',
+  svg: 'image/svg+xml', woff2: 'font/woff2', png: 'image/png', wasm: 'application/wasm', task: 'application/octet-stream',
+};
+async function archivoKV(env, ruta) {
+  let clave = decodeURIComponent(ruta).replace(/^\/+/, '');
+  if (clave === '' || clave.endsWith('/')) clave += 'index.html';
+  if (clave.includes('..')) return new Response('No existe', { status: 404 });
+  const datos = await env.ARCHIVOS.get(clave, 'arrayBuffer');
+  if (!datos) return new Response('No existe', { status: 404 });
+  const ext = clave.split('.').pop().toLowerCase();
+  const larga = /^(models|vendor|modelos)\//.test(clave);
+  return new Response(datos, { headers: {
+    'content-type': TIPOS[ext] || 'application/octet-stream',
+    'cache-control': larga ? 'public, max-age=604800' : 'public, max-age=60',
+  } });
+}
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const limpio = (s, n) => String(s || '').replace(/[<>&"'`]/g, '').trim().slice(0, n);
 

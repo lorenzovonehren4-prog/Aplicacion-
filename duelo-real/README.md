@@ -45,3 +45,11 @@ Hace falta HTTPS para la cámara, el GPS y la brújula: Cloudflare ya lo da. No 
 
 ## App Store (después)
 Se envuelve con Capacitor. Hace falta una cuenta de Apple Developer (99 USD al año; si eres menor de edad, a nombre de un adulto) y una Mac con Xcode o un servicio de compilación en la nube. Apple revisa con cuidado los juegos de apuntar a personas, y más con armas realistas: puede pedir cambios o rechazarlo (en Google Play es más fácil). Conviene enviarlo con clasificación por edad 12+ o 17+ y dejar clara la pantalla de seguridad.
+
+## Publicado en la nube
+
+- Dirección: **https://duelo-real.duelo-real.workers.dev**
+- Desde una sesión de Claude en la nube se publica con `npm run nube` (con `CLOUDFLARE_API_TOKEN` y
+  `CLOUDFLARE_ACCOUNT_ID`): los archivos de `app/` se suben a Workers KV (`scripts/subir-kv.mjs`) y el
+  Worker los sirve desde ahí (`wrangler.nube.toml`), porque allí la subida de `[assets]` de wrangler no funciona.
+- Desde tu compu sirve el `npm run deploy` normal (usa `[assets]`).

@@ -1,0 +1,19 @@
+# Configuración para publicar en Cloudflare desde una sesión en la nube: los archivos de app/ van en
+# Workers KV (los sube scripts/subir-kv.mjs) en vez de [assets]. Para la compu se usa wrangler.toml.
+# Publicar: npm run nube
+name = "duelo-real"
+main = "server/worker.js"
+compatibility_date = "2026-06-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "ARCHIVOS"
+id = "b11ef2b7d8af4413b918cbe1fde4416d"
+
+[[durable_objects.bindings]]
+name = "SALAS"
+class_name = "Sala"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Sala"]
