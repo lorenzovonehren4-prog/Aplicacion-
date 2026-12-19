@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duelo en la Chacra</title>
+<meta name="claude:search" content="Shooter en primera persona en 3D que se juega en el navegador. Recorres una chacra al atardecer con dos casas, autos viejos, un huerto de maíz y un corral con tanque de agua, recoges armas y balas de cajas, te curas con vendas y botiquines y derribas dianas. Estilo de juego de disparos tipo Call of Duty, sencillo de jugar.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="in-menu">
+<canvas id="c"></canvas>
+
+<div id="loading">Cargando la chacra…</div>
+
+<!-- HUD -->
+<div id="hud" hidden>
+  <div id="xhair"><i class="t"></i><i class="b"></i><i class="l"></i><i class="r"></i><b></b></div>
+  <div id="hitm"><i></i><i></i><i></i><i></i></div>
+  <div id="dmg"></div>
+  <div id="dmgdir"></div>
+  <div id="scope" hidden><div class="ring"></div><i class="h"></i><i class="v"></i><i class="m1"></i><i class="m2"></i><i class="m3"></i></div>
+  <div id="breath" hidden><span>Shift: aguantar la respiración</span><div class="bar"><i id="breath-fill"></i></div></div>
+
+  <div id="stats"><div><small>DIANAS</small><b id="s-targets">0</b></div><div><small>PRECISIÓN</small><b id="s-acc">—</b></div></div>
+  <div id="fps" hidden></div>
+  <div id="feed"></div>
+  <div id="hint" hidden></div>
+  <div id="prompt" hidden><kbd>E</kbd> Recoger <b id="prompt-txt"></b></div>
+  <div id="healbar" hidden><span id="heal-txt"></span><div class="bar"><i id="heal-fill"></i></div></div>
+
+  <div id="vida">
+    <div class="row"><span class="cross">✚</span><b id="hp-n">100</b><div class="bar"><i id="hp-fill"></i></div></div>
+    <div class="inv">
+      <span id="i-venda" class="off"><kbd>Q</kbd> Vendas <b id="n-venda">×0</b></span>
+      <span id="i-botiquin" class="off"><kbd>H</kbd> Botiquín <b id="n-botiquin">×0</b></span>
+    </div>
+  </div>
+  <div id="arma">
+    <div id="w-name">Pistola 9 mm</div>
+    <div class="ammo"><b id="w-mag">12</b><span>/</span><em id="w-res">24</em></div>
+    <div id="w-state"></div>
+    <div id="slots">
+      <span class="sl own cur"><kbd>1</kbd>Pistola</span><span class="sl"><kbd>2</kbd>Rifle</span><span class="sl"><kbd>3</kbd>Escopeta</span><span class="sl"><kbd>4</kbd>Franco</span>
+    </div>
+  </div>
+  <div id="dead" hidden><h2>Fuera de combate</h2><p id="dead-why"></p><p>Reapareces en <b id="dead-t">3</b></p></div>
+</div>
+
+<!-- Menús -->
+<div id="menu">
+  <section class="panel" id="p-main">
+    <h1>DUELO<br><span>EN LA CHACRA</span></h1>
+    <p class="tag">Modo práctica · recorre el mapa, prueba las armas y derriba las dianas</p>
+    <div class="btns">
+      <button data-act="play" class="big">Jugar</button>
+      <button data-act="controls">Controles</button>
+      <button data-act="options">Opciones</button>
+    </div>
+    <p id="best" class="small"></p>
+    <p class="soon">Próximamente: 1 contra 1 con bot y en línea con un amigo</p>
+  </section>
+
+  <section class="panel" id="p-pause" hidden>
+    <h2>Pausa</h2>
+    <p id="pause-stats" class="small"></p>
+    <div class="btns">
+      <button data-act="resume" class="big">Seguir</button>
+      <button data-act="restart">Reiniciar</button>
+      <button data-act="controls">Controles</button>
+      <button data-act="options">Opciones</button>
+      <button data-act="quit">Salir al menú</button>
+    </div>
+  </section>
+
+  <section class="panel" id="p-controls" hidden>
+    <h2>Controles</h2>
+    <table class="keys">
+      <tr><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></td><td>Moverte</td></tr>
+      <tr><td>Mouse</td><td>Mirar y apuntar</td></tr>
+      <tr><td>Clic izquierdo</td><td>Disparar</td></tr>
+      <tr><td>Clic derecho</td><td>Apuntar con la mira</td></tr>
+      <tr><td><kbd>R</kbd></td><td>Recargar (también recarga sola si vacías el cargador)</td></tr>
+      <tr><td><kbd>1</kbd>–<kbd>4</kbd> / rueda</td><td>Cambiar de arma</td></tr>
+      <tr><td><kbd>E</kbd></td><td>Recoger armas, balas, vendas y botiquines</td></tr>
+      <tr><td><kbd>Q</kbd> / <kbd>H</kbd></td><td>Usar vendas (+20) / botiquín (+60)</td></tr>
+      <tr><td><kbd>Shift</kbd></td><td>Correr · con la mira telescópica: aguantar la respiración</td></tr>
+      <tr><td><kbd>C</kbd></td><td>Agacharte (más precisión)</td></tr>
+      <tr><td><kbd>Espacio</kbd></td><td>Saltar</td></tr>
+      <tr><td><kbd>Esc</kbd></td><td>Pausa</td></tr>
+    </table>
+    <p class="small">El tanque de agua del corral se sube por su escalera (W). Arriba está el francotirador.<br>Los barriles rojos explotan: no te quedes cerca.</p>
+    <div class="btns"><button data-act="back">Volver</button></div>
+  </section>
+
+  <section class="panel" id="p-options" hidden>
+    <h2>Opciones</h2>
+    <label>Calidad gráfica
+      <select id="opt-quality"><option value="baja">Baja (Chromebook)</option><option value="media">Media</option><option value="alta">Alta</option></select>
+    </label>
+    <label>Sensibilidad del mouse <b id="sens-v">1.0</b><input id="opt-sens" type="range" min="0.3" max="3" step="0.1"></label>
+    <label>Volumen<input id="opt-vol" type="range" min="0" max="1" step="0.05"></label>
+    <label class="chk"><input id="opt-sound" type="checkbox"> Sonido</label>
+    <label class="chk"><input id="opt-fps" type="checkbox"> Mostrar FPS</label>
+    <p id="opt-note" class="small"></p>
+    <div class="btns"><button data-act="back">Volver</button></div>
+  </section>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="src/tex.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/world.js"></script>
+<script src="src/map.js"></script>
+<script src="src/fx.js"></script>
+<script src="src/weapons.js"></script>
+<script src="src/items.js"></script>
+<script src="src/player.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
