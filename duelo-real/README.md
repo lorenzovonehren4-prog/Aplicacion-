@@ -46,6 +46,21 @@ Hace falta HTTPS para la cámara, el GPS y la brújula: Cloudflare ya lo da. No 
 ## App Store (después)
 Se envuelve con Capacitor. Hace falta una cuenta de Apple Developer (99 USD al año; si eres menor de edad, a nombre de un adulto) y una Mac con Xcode o un servicio de compilación en la nube. Apple revisa con cuidado los juegos de apuntar a personas, y más con armas realistas: puede pedir cambios o rechazarlo (en Google Play es más fácil). Conviene enviarlo con clasificación por edad 12+ o 17+ y dejar clara la pantalla de seguridad.
 
+## Fotos de las armas (menús)
+
+Las fotos de estudio de `app/img/arma-*.webp` salen de los mismos modelos de Blender, renderizadas con Cycles y sin manos:
+
+```bash
+venv/bin/python tools/fotos_armas.py            # las 5
+venv/bin/python tools/fotos_armas.py -- rifle   # una sola
+```
+
+## Controles en la partida
+
+- **Izquierda: Mira.** Un toque entra y otro sale; si lo mantienes, apuntas mientras lo aprietas (en Ajustes se puede dejar solo "Mantener").
+- **Derecha: Disparar.** Las automáticas disparan mientras lo mantienes. Al lado, ↻ recarga (con anillo de progreso).
+- Al zurdo (Ajustes → Mano izquierda) se cambian de lado.
+
 ## Publicado en la nube
 
 - Dirección: **https://duelo-real.duelo-real.workers.dev**

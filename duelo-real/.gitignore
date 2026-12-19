@@ -4,3 +4,4 @@ app/models/
 .wrangler/
 tests/capturas/
 app/__vista.html
+__pycache__/

@@ -45,7 +45,7 @@ export default {
 const TIPOS = {
   html: 'text/html; charset=utf-8', js: 'text/javascript; charset=utf-8', mjs: 'text/javascript; charset=utf-8',
   css: 'text/css; charset=utf-8', json: 'application/json', webmanifest: 'application/manifest+json',
-  svg: 'image/svg+xml', woff2: 'font/woff2', png: 'image/png', wasm: 'application/wasm', task: 'application/octet-stream',
+  svg: 'image/svg+xml', woff2: 'font/woff2', webp: 'image/webp', png: 'image/png', wasm: 'application/wasm', task: 'application/octet-stream',
 };
 async function archivoKV(env, ruta) {
   let clave = decodeURIComponent(ruta).replace(/^\/+/, '');

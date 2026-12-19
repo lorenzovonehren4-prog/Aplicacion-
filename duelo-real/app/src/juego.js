@@ -12,19 +12,25 @@
     rifle: { nombre: 'Rifle', cargador: 25, recarga: 2.0, cadencia: 0.125, auto: true, zoom: 1.8, mira: 'punto', fuerza: 0.7 },
     francotirador: { nombre: 'Sniper', cargador: 4, recarga: 2.6, cadencia: 1.3, auto: false, zoom: 4, mira: 'tele', fuerza: 1.8 },
   };
+  // valores de 0 a 100 para las barras del menú y del arsenal
+  const FICHAS = {
+    pistola: { dano: 45, cadencia: 50, alcance: 45, modos: ['Cerrado', 'Abierto'], txt: 'Confiable y rápida de sacar. Está en los dos terrenos.' },
+    escopeta: { dano: 95, cadencia: 18, alcance: 20, modos: ['Cerrado'], txt: 'Devastadora de cerca: 9 perdigones por tiro.' },
+    subfusil: { dano: 30, cadencia: 95, alcance: 35, modos: ['Cerrado'], txt: 'Automático y ligero. Ideal para pasillos y cuartos.' },
+    rifle: { dano: 50, cadencia: 80, alcance: 75, modos: ['Abierto'], txt: 'Automático con mira de punto rojo. El todoterreno.' },
+    francotirador: { dano: 100, cadencia: 10, alcance: 100, modos: ['Abierto'], txt: 'Mira telescópica de 4×. Un tiro a la cabeza basta.' },
+  };
+  const MODO_ARMA = { pistola: 'Los dos terrenos', escopeta: 'Espacio cerrado', subfusil: 'Espacio cerrado', rifle: 'Espacio abierto', francotirador: 'Espacio abierto' };
+  const barras = f => `<div class="stat">Daño<i style="--v:${f.dano}%"></i></div><div class="stat">Cadencia<i style="--v:${f.cadencia}%"></i></div><div class="stat">Alcance<i style="--v:${f.alcance}%"></i></div>`;
   const JUEGOS = { cerrado: ['pistola', 'escopeta', 'subfusil'], abierto: ['pistola', 'rifle', 'francotirador'] };
-  const ICONOS = { // siluetas simples
-    pistola: '<path d="M4 6h26v6H16l-2 10H8l2-10H4z"/><rect x="30" y="7" width="4" height="4" fill="#ff7a00"/>',
-    escopeta: '<path d="M2 9h34v4H22v2h-6l-4 7H6l3-7H2z"/><rect x="36" y="9" width="4" height="4" fill="#ff7a00"/>',
-    subfusil: '<path d="M6 4h22v3H6zM4 8h28v7H22v3h-5v4h-5v-4H8l-2 4H2l2-6z"/><rect x="32" y="9" width="4" height="4" fill="#ff7a00"/>',
-    rifle: '<path d="M12 3h8v4h-8zM2 8h36v5H24l-1 8h-5l1-8h-6l-2 6H4l2-6H2z"/><rect x="38" y="9" width="4" height="3" fill="#ff7a00"/>',
-    francotirador: '<path d="M10 2h14v5H10zM1 9h40v4H26v2h-8l-3 6H8l3-6H1z"/><rect x="41" y="9" width="3" height="4" fill="#ff7a00"/>',
+  const ICONOS = {
     pocion: '<path d="M17 2h10v5l6 7v8a3 3 0 0 1-3 3H14a3 3 0 0 1-3-3v-8l6-7z" fill="#34d399"/><path d="M20 12h4v3h3v4h-3v3h-4v-3h-3v-4h3z" fill="#fff"/>',
   };
 
   // ---------- Guardado ----------
   const CLAVE = 'duelo_real_v1';
   const G = Object.assign({ nombre: '', pid: '', cfg: { precision: 'normal', sonido: 'si', vibrar: 'si', mano: 'der' }, victorias: 0, partidas: 0 }, leer());
+  G.cfg = Object.assign({ precision: 'normal', sonido: 'si', vibrar: 'si', mano: 'der', mira: 'toque' }, G.cfg);
   if (!G.pid) G.pid = Math.random().toString(36).slice(2, 12);
   function leer() { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } }
   function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(G)); } catch (e) { /* sin espacio */ } }
@@ -64,7 +70,7 @@
     b.addEventListener('click', () => {
       AUDIO.iniciar();
       const sala = new URLSearchParams(location.search).get('sala');
-      if (sala && /^\d{4}$/.test(sala)) { $('#codigo').value = sala; mostrar('s-unirse'); }
+      if (sala && /^\d{4}$/.test(sala)) { $('#codigo').value = sala; pintarCodigo(); mostrar('s-unirse'); }
       else mostrar('s-menu');
     });
   })();
@@ -84,6 +90,35 @@
   }));
   pintarAjustes();
   const nombre = () => G.nombre || 'Jugador';
+  function pintarPerfil() { $('#p-victorias').textContent = G.victorias; $('#p-partidas').textContent = G.partidas; }
+  pintarPerfil();
+  // vitrina del menú: las armas van rotando con sus barras
+  (function () {
+    const orden = ['rifle', 'escopeta', 'francotirador', 'subfusil', 'pistola'];
+    let i = 0;
+    const pintar = () => {
+      const a = orden[i], img = $('#vitrina-img');
+      img.classList.add('sale');
+      setTimeout(() => {
+        img.src = `img/arma-${a}.webp`; img.alt = ARMAS[a].nombre;
+        $('#vitrina-nombre').textContent = a === 'francotirador' ? 'Francotirador' : ARMAS[a].nombre;
+        $('#vitrina-modo').textContent = MODO_ARMA[a];
+        $('#vitrina-stats').innerHTML = barras(FICHAS[a]);
+        img.classList.remove('sale');
+      }, 300);
+    };
+    $('#vitrina-stats').innerHTML = barras(FICHAS.rifle);
+    setInterval(() => { if (document.body.dataset.pantalla === 's-menu' && !document.hidden) { i = (i + 1) % orden.length; pintar(); } }, 4500);
+    $('#vitrina').addEventListener('click', () => { AUDIO.iniciar(); AUDIO.toque(); mostrar('s-arsenal'); });
+    // arsenal
+    $('#arsenal').innerHTML = ['pistola', 'escopeta', 'subfusil', 'rifle', 'francotirador'].map(a => `
+      <article class="carta">
+        <img src="img/arma-${a}.webp" alt="${ARMAS[a].nombre}" loading="lazy">
+        <div class="carta-cab"><b>${a === 'francotirador' ? 'Francotirador' : ARMAS[a].nombre}</b><span class="chips">${FICHAS[a].modos.map(m => `<span class="chip">${m}</span>`).join('')}</span></div>
+        <p>${FICHAS[a].txt} Cargador de ${ARMAS[a].cargador}.</p>
+        <div class="stats">${barras(FICHAS[a])}</div>
+      </article>`).join('');
+  })();
 
   // ---------- 3/4. Crear o unirse ----------
   $$('[data-modo]').forEach(b => b.addEventListener('click', async () => {
@@ -95,7 +130,11 @@
     } catch (e) { toast('No se pudo crear la sala. Revisa tu internet.'); }
     b.disabled = false;
   }));
-  $('#codigo').addEventListener('input', e => { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 4); });
+  function pintarCodigo() {
+    const v = $('#codigo').value;
+    $$('.digito').forEach((d, i) => { d.textContent = v[i] || ''; d.classList.toggle('lleno', !!v[i]); d.classList.toggle('cursor', i === Math.min(v.length, 3) && v.length < 4); });
+  }
+  $('#codigo').addEventListener('input', e => { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 4); pintarCodigo(); });
   $('#codigo').addEventListener('keydown', e => { if (e.key === 'Enter') $('#unirse-ok').click(); });
   $('#unirse-ok').addEventListener('click', () => {
     const c = $('#codigo').value;
@@ -155,17 +194,17 @@
     if (S.fase === 'juego') pintarRanuras();
   });
   function pintarSala(m) {
-    $('#sala-modo').textContent = m.modo === 'abierto' ? '🌳 Espacio abierto · Pistola, Rifle, Sniper' : '🏠 Espacio cerrado · Pistola, Escopeta, Subfusil';
+    $('#sala-modo').textContent = m.modo === 'abierto' ? 'Espacio abierto · Pistola, Rifle, Sniper' : 'Espacio cerrado · Pistola, Escopeta, Subfusil';
     $('#jugadores').innerHTML = m.jugadores.map(j => `
       <li class="${j.id === G.pid ? 'yo' : ''}">
         <span class="swatch">${swatch(j.polo && j.polo.colores)}</span>
-        <b>${esc(j.nombre)}${j.id === G.pid ? ' (tú)' : ''}</b>
+        <b>${esc(j.nombre)}</b><span class="rol">${j.id === G.pid ? 'Tú' : 'Rival'}</span>
         <span class="estado ${j.listo ? 'listo' : ''}">${!j.on ? 'Desconectado' : j.listo ? 'Listo' : j.polo ? 'Con polo' : 'Sin foto'}</span>
       </li>`).join('') + (m.jugadores.length < 2 ? '<li class="vacio"><span class="swatch"></span><span>Esperando rival…</span></li>' : '');
     const yo = m.jugadores.find(j => j.id === G.pid);
     S.listo = !!(yo && yo.listo);
     $('#listo-btn').classList.toggle('on', S.listo);
-    $('#listo-btn').textContent = S.listo ? 'Listo ✓ (tocar para cancelar)' : '¡Listo!';
+    $('#listo-btn').textContent = S.listo ? 'Listo ✓ · tocar para cancelar' : '¡Listo!';
     const el = m.jugadores.find(j => j.id !== G.pid);
     $('#sala-nota').textContent = !el ? 'Comparte el código con tu rival.'
       : !el.polo ? `${el.nombre} todavía no saca la foto de su polo: sin foto, el juego cuenta a cualquier persona.`
@@ -272,7 +311,7 @@
 
   function armarRanuras() {
     const r = $('#ranuras');
-    r.innerHTML = S.armas.map((a, i) => `<button class="ranura" data-slot="${i}" aria-label="${ARMAS[a].nombre}"><span class="tecla">${i + 1}</span><svg viewBox="0 0 44 26" fill="#e9edf5">${ICONOS[a]}</svg><small></small></button>`).join('')
+    r.innerHTML = S.armas.map((a, i) => `<button class="ranura" data-slot="${i}" aria-label="${ARMAS[a].nombre}"><span class="tecla">${i + 1}</span><img src="img/arma-${a}.webp" alt=""><small></small></button>`).join('')
       + `<button class="ranura pocion" id="b-pocion" aria-label="Poción de curación"><span class="tecla">4</span><svg viewBox="0 0 44 26">${ICONOS.pocion}</svg><small>+50</small></button>`;
     r.querySelectorAll('[data-slot]').forEach(b => b.addEventListener('click', () => ponerArma(+b.dataset.slot)));
     $('#b-pocion').addEventListener('click', usarPocion);
@@ -286,6 +325,14 @@
       b.classList.toggle('recargando', !!rec);
       b.querySelector('small').textContent = rec ? 'Recargando' : `${S.balas[a]}/${ARMAS[a].cargador}`;
     });
+    const a = armaActual();
+    if (a) {
+      const rec = S.recargando && S.recargando.arma === a, d = ARMAS[a];
+      $('#mun-actual').textContent = rec ? '··' : S.balas[a]; $('#mun-total').textContent = '/ ' + d.cargador;
+      $('#mun-arma').textContent = rec ? 'Recargando' : d.nombre;
+      $('#municion').classList.toggle('poca', !rec && S.balas[a] <= Math.max(1, Math.floor(d.cargador / 4)));
+      $('#s-juego').classList.toggle('recargando-ya', !!rec);
+    }
     const p = $('#b-pocion'); if (p) { p.disabled = !S.cura || !S.vivo; p.querySelector('small').textContent = S.cura ? '+50' : 'Usada'; }
   }
   function ponerArma(i, forzar) {
@@ -317,6 +364,7 @@
     if (S.apuntando === v) return;
     S.apuntando = v;
     $('#b-mira').classList.toggle('on', v);
+    $('#s-juego').classList.toggle('apuntando', v && a.mira !== 'tele');
     const tele = v && a.mira === 'tele';
     $('#mira-tele').classList.toggle('on', tele);
     $('#mira').classList.toggle('tele', tele);
@@ -326,7 +374,7 @@
     // zoom real de la cámara si se puede; si no, zoom digital
     const hw = v ? await VISION.zoom(a.zoom) : await VISION.zoom(1);
     const css = v ? a.zoom / Math.max(1, hw) : 1;
-    $('#vista').style.transform = css > 1.01 ? `scale(${css})` : '';
+    $('#vista').style.setProperty('--zoom', css > 1.01 ? css.toFixed(3) : 1);
   }
 
   // ---------- Disparar ----------
@@ -337,7 +385,7 @@
     if (now - S.ultimo < d.cadencia * 1000) return;
     if (S.balas[a] <= 0) { AUDIO.vacio(); recargar(); return; }
     S.balas[a]--; S.ultimo = now; S.stats.tiros++;
-    AUDIO.disparo(a); vibrar(d.fuerza > 1 ? 35 : 15); ARMA3D.retroceso(d.fuerza);
+    AUDIO.disparo(a); vibrar(d.fuerza > 1 ? 35 : 15); ARMA3D.retroceso(d.fuerza); golpe(d.fuerza);
     NET.enviar({ t: 'disparo', w: a });
     // detección fresca justo al disparar: lo más exacto posible
     if (performance.now() - VISION.detT > 45) { const ds = VISION.detectar(); if (ds) VISION.marcarRival(ds, S.rivalPolo); }
@@ -349,6 +397,12 @@
     }
     if (S.balas[a] === 0) setTimeout(recargar, 180); // recarga automática
     pintarRanuras();
+  }
+  let tGolpe = null;
+  function golpe(f) {
+    const m = $('#mira'), v = $('#vista');
+    m.style.setProperty('--abre', (1.25 + f * 0.35).toFixed(2)); v.style.setProperty('--kick', (-3 - f * 5).toFixed(1) + 'px');
+    clearTimeout(tGolpe); tGolpe = setTimeout(() => { m.style.setProperty('--abre', 1); v.style.setProperty('--kick', '0px'); }, 70);
   }
   function calcularImpacto(arma) {
     const ds = VISION.dets;
@@ -394,9 +448,21 @@
     btn.addEventListener('pointerdown', on);
     ['pointerup', 'pointercancel', 'pointerleave'].forEach(t => btn.addEventListener(t, off));
   }
-  gatillo($('#b-fuego')); gatillo($('#b-fuego2'));
+  gatillo($('#b-fuego'));
   $('#b-recargar').addEventListener('click', recargar);
-  $('#b-mira').addEventListener('click', () => apuntar(!S.apuntando));
+  (function () {
+    const b = $('#b-mira'); let t0 = 0, entro = false;
+    b.addEventListener('pointerdown', e => {
+      e.preventDefault(); AUDIO.iniciar(); t0 = performance.now();
+      entro = !S.apuntando; if (entro) { apuntar(true); vibrar(8); }
+    });
+    const suelta = e => {
+      if (!t0) return; e.preventDefault();
+      const largo = performance.now() - t0 > 320; t0 = 0;
+      if (G.cfg.mira === 'mantener' || !entro || largo) apuntar(false);
+    };
+    b.addEventListener('pointerup', suelta); b.addEventListener('pointercancel', suelta);
+  })();
   $('#j-salir').addEventListener('click', () => {
     if (Date.now() - salirArmado < 2500) { terminarJuegoLocal(); salirSala(); return; }
     salirArmado = Date.now(); toast('Toca otra vez ✕ para salir');
@@ -462,6 +528,7 @@
     G.partidas++; if (gane) G.victorias++; guardar();
     if (gane) AUDIO.gana(); else AUDIO.pierde();
     const h = $('#fin-t'); h.textContent = gane ? '¡Ganaste!' : 'Perdiste'; h.className = gane ? 'gana' : 'pierde';
+    $('#fin-tag').textContent = gane ? 'Victoria' : 'Derrota'; pintarPerfil();
     $('#fin-s').textContent = `${S.puntos[0]} – ${S.puntos[1]} contra ${S.el ? S.el.nombre : 'tu rival'}`;
     const prec = S.stats.tiros ? Math.round(S.stats.aciertos / S.stats.tiros * 100) : 0;
     $('#fin-stats').innerHTML = `<li><b>${S.stats.dano}</b>Daño hecho</li><li><b>${prec}%</b>Puntería</li><li><b>${S.stats.cabeza}</b>A la cabeza</li><li><b>${G.victorias}/${G.partidas}</b>Victorias</li>`;
@@ -496,6 +563,7 @@
     requestAnimationFrame(bucle);
     if (document.hidden) return;
     // fin de recarga
+    if (S.recargando) { const d = ARMAS[S.recargando.arma]; $('#b-recargar').style.setProperty('--p', Math.min(1, 1 - (S.recargando.fin - now) / (d.recarga * 1000)).toFixed(3)); }
     if (S.recargando && now >= S.recargando.fin) { S.balas[S.recargando.arma] = ARMAS[S.recargando.arma].cargador; S.recargando = null; pintarRanuras(); }
     // automáticas
     if (S.gatillo && ARMAS[armaActual()].auto) disparar();
