@@ -29,7 +29,7 @@ if (!(await servidorArriba())) {
 ok(await servidorArriba(), 'servidor local arriba');
 
 const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] });
-const telefono = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, permissions: ['camera', 'geolocation'], geolocation: { latitude: -12.1211, longitude: -77.0297 } };
+const telefono = { viewport: { width: 844, height: 390 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, permissions: ['camera', 'geolocation'], geolocation: { latitude: -12.1211, longitude: -77.0297 } };
 const ctxA = await browser.newContext(telefono), ctxB = await browser.newContext({ ...telefono, geolocation: { latitude: -12.1213, longitude: -77.0295 } });
 const A = await ctxA.newPage(), B = await ctxB.newPage();
 const errores = [];
@@ -109,6 +109,8 @@ ok(await hasta(B, () => DR.S.faseSrv === 'cuenta'), 'cuenta regresiva');
 await espera(400); await shot(A, '05-cuenta');
 ok(await hasta(A, () => DR.S.faseSrv === 'juego', null, 8000), '¡YA! (ronda en juego)');
 ok(await ev(A, () => document.querySelectorAll('#ranuras .ranura').length) === 4, 'barra con 3 armas + poción');
+ok(await hasta(A, () => ['pistola', 'escopeta', 'subfusil'].every(n => ARMA3D.cargadas[n] && ARMA3D.cargadas[n].g.children.length >= 2), null, 10000), 'modelos de Blender cargados (pistola, escopeta, subfusil)');
+ok(await ev(A, () => getComputedStyle(document.querySelector('#girar')).display) === 'none', 'en horizontal no sale el aviso de girar');
 
 // --- Reconocimiento del rival por el polo ---
 // A ve dos personas: una roja (no es el rival) a la izquierda y una azul (B) al centro, con el torso en la mira.
@@ -199,12 +201,24 @@ await ev(A, l => DR.personas(l), [{ dx: 0, dy: 1.3 * 0.15 / 8, alto: 0.15, color
 await A.click('#b-mira');
 await espera(400);
 ok(await ev(A, () => document.querySelector('#mira-tele').classList.contains('on')), 'mira telescópica del sniper');
+ok(await ev(A, () => ARMA3D.cargadas.francotirador && ARMA3D.cargadas.rifle) , 'modelos de rifle y sniper cargados');
 await shot(A, '09-sniper');
 await ev(A, () => { DR.S.ultimo = 0; DR.disparar(); });
 ok(await hasta(B, h => DR.S.hp < h, hp3), `sniper a lo lejos hace daño (${hp3} → ${await ev(B, () => DR.S.hp)})`);
 await A.click('#b-mira');
 ok(await hasta(A, () => /Rival a \d+ m/.test(document.querySelector('#radar-txt').textContent), null, 8000), `radar GPS: "${await A.textContent('#radar-txt')}"`);
 await espera(300); await shot(A, '10-radar');
+// apuntar con el rifle: se usa el punto rojo del arma
+await ev(A, () => document.querySelector('[data-slot="1"]').click());
+await espera(500); await A.click('#b-mira'); await espera(700);
+ok(await ev(A, () => document.querySelector('#mira').classList.contains('ads')), 'apuntar con el rifle usa la mira del arma');
+await shot(A, '11-rifle-mira');
+await A.click('#b-mira'); await espera(400); await shot(A, '12-rifle');
+// en vertical sale "Gira tu celular"
+await A.setViewportSize({ width: 390, height: 844 }); await espera(300);
+ok(await ev(A, () => getComputedStyle(document.querySelector('#girar')).display) === 'flex', 'en vertical pide girar el celular');
+await shot(A, '13-girar');
+await A.setViewportSize({ width: 844, height: 390 });
 
 ok(errores.length === 0, 'sin errores en la consola' + (errores.length ? ':\n  ' + errores.join('\n  ') : ''));
 await browser.close();

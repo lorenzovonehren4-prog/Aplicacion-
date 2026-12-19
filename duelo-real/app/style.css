@@ -11,8 +11,10 @@ html, body { margin: 0; height: 100%; background: #000; color: var(--texto); fon
 button { font: inherit; color: inherit; cursor: pointer; }
 .oculto { display: none !important; }
 
-.pantalla { position: fixed; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
-  padding: calc(20px + var(--seg-arriba)) 20px calc(20px + var(--seg-abajo)); background: var(--fondo); }
+.pantalla { position: fixed; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: flex-start; gap: 14px; overflow-y: auto;
+  padding: calc(16px + var(--seg-arriba)) max(20px, env(safe-area-inset-right)) calc(16px + var(--seg-abajo)) max(20px, env(safe-area-inset-left)); background: var(--fondo); }
+/* centrado que no corta arriba cuando no entra (pantallas bajas en horizontal) */
+.pantalla:not(.negra):not(#s-menu)::before, .pantalla:not(.negra):not(#s-menu)::after { content: ''; flex: 1 0 0; }
 .pantalla.activa { display: flex; }
 .pantalla.scroll { justify-content: flex-start; overflow-y: auto; padding-top: calc(64px + var(--seg-arriba)); }
 .pantalla.negra { background: #000; padding: 0; }
@@ -31,7 +33,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .volver { position: absolute; top: calc(10px + var(--seg-arriba)); left: 10px; width: 48px; height: 48px; border: 0; border-radius: 50%; background: var(--panel); font-size: 30px; line-height: 1; }
 
 /* Seguridad: fondo negro, letras blancas */
-#s-seguridad { background: #000; color: #fff; justify-content: center; overflow-y: auto; }
+#s-seguridad { background: #000; color: #fff; }
 .seg-caja { max-width: 520px; width: 100%; }
 #s-seguridad h1 { font: 700 30px Rubik, sans-serif; margin: 0 0 8px; letter-spacing: .5px; }
 .seg-intro { margin: 0 0 12px; color: #fff; }
@@ -148,7 +150,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 #mira.escopeta i:nth-child(1) { transform: translateY(-14px); } #mira.escopeta i:nth-child(2) { transform: translateY(14px); }
 #mira.escopeta i:nth-child(3) { transform: translateX(-14px); } #mira.escopeta i:nth-child(4) { transform: translateX(14px); }
 #mira.punto i { display: none; } #mira.punto b { width: 7px; height: 7px; left: -3.5px; top: -3.5px; background: #ff2020; box-shadow: 0 0 6px #ff2020; }
-#mira.tele { display: none; }
+#mira.tele, #mira.ads { display: none; }
+#girar { position: absolute; inset: 0; z-index: 40; background: #000; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 20px; }
+#girar b { font: 700 26px Fredoka, Rubik, sans-serif; } #girar small { color: var(--suave); font-size: 16px; }
+.girar-ico { font-size: 64px; animation: girar 1.6s ease-in-out infinite; }
+@keyframes girar { 0%, 30% { transform: rotate(0); } 60%, 100% { transform: rotate(-90deg); } }
+@media (orientation: portrait) { #s-juego #girar { display: flex; } }
 #etiqueta { position: absolute; left: 50%; top: calc(50% + 32px); transform: translateX(-50%); margin: 0; font-size: 13px; font-weight: 700; padding: 3px 9px; border-radius: 8px; background: rgba(0,0,0,.5); white-space: nowrap; pointer-events: none; }
 #etiqueta:empty { display: none; }
 #etiqueta.rival { color: #ffb4ae; }
@@ -206,5 +213,35 @@ button { font: inherit; color: inherit; cursor: pointer; }
 #toast.on { opacity: 1; transform: translate(-50%, 0); }
 
 @media (max-width: 360px) { .ranura { width: 54px; height: 56px; } .ctl.fuego { width: 84px; height: 84px; } .rival-vida { width: 96px; } }
-@media (orientation: landscape) and (max-height: 500px) { .menu-cab { margin-top: 0; } .logo { font-size: 44px; } .pantalla { gap: 8px; } }
+/* ---------- Horizontal (así se juega) ---------- */
+@media (orientation: landscape) and (max-height: 620px) {
+  .pantalla { gap: 10px; }
+  .pantalla h2 { font-size: 22px; }
+  .btn.grande { min-height: 50px; font-size: 17px; }
+  .seg-lista { columns: 2; column-gap: 28px; display: block; } .seg-lista li { break-inside: avoid; margin-bottom: 10px; }
+  .seg-caja { max-width: 900px; } #s-seguridad h1 { font-size: 22px; margin-bottom: 4px; } .seg-intro { margin-bottom: 8px; font-size: 14px; } .seg-lista { font-size: 13.5px; margin-bottom: 12px; } .seg-lista li { margin-bottom: 7px; } .seg-btn { min-height: 46px; }
+  .seg-btn { max-width: 420px; display: block; margin: 0 auto; }
+  #s-menu.activa { flex-direction: row; justify-content: center; align-items: center; gap: 6vw; }
+  .menu-cab { margin: 0; text-align: left; } .logo { font-size: clamp(44px, 11vh, 72px); }
+  .menu-cuerpo { width: min(380px, 46vw); gap: 9px; }
+  #s-menu .credito { position: absolute; left: 0; right: 0; bottom: calc(10px + var(--seg-abajo)); }
+  #s-modo.activa { flex-direction: row; flex-wrap: wrap; justify-content: center; align-content: center; }
+  #s-modo h2, #s-modo .nota { width: 100%; }
+  #s-modo::before, #s-modo::after { display: none; }
+  .modo { width: min(360px, 44vw); align-self: stretch; }
+  #s-sala.activa { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 400px); grid-template-areas: "modo modo" "codigo jug" "codigo polo" "codigo listo" "nota nota"; justify-content: center; align-content: center; column-gap: 22px; row-gap: 10px; padding-top: calc(12px + var(--seg-arriba)); }
+  #s-sala::before, #s-sala::after { display: none; }
+  .sala-modo { grid-area: modo; text-align: center; } .sala-codigo { grid-area: codigo; align-self: stretch; justify-content: center; padding: 12px; }
+  .sala-codigo strong { font-size: 54px; }
+  .jugadores { grid-area: jug; width: 100%; } .polo-caja { grid-area: polo; width: 100%; }
+  #listo-btn { grid-area: listo; width: 100%; } #sala-nota { grid-area: nota; justify-self: center; }
+  #s-ajustes.activa { flex-direction: row; flex-wrap: wrap; justify-content: center; align-content: center; }
+  #s-ajustes h2 { width: 100%; } #s-ajustes::before, #s-ajustes::after { display: none; }
+  .ajuste { width: min(340px, 44vw); }
+  .pasos { columns: 2; column-gap: 28px; display: block; max-width: 860px; } .pasos li { break-inside: avoid; margin-bottom: 8px; }
+  .ctl.fuego2 { bottom: auto; top: 46%; }
+  #fin.activa, #fin:not(.oculto) { flex-direction: row; flex-wrap: wrap; align-content: center; column-gap: 24px; }
+  #fin h2, #fin p { width: 100%; text-align: center; } #fin ul { width: min(340px, 44vw); margin: 0; }
+  #fin .btn.grande { width: min(260px, 30vw); }
+}
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

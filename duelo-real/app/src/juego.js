@@ -6,9 +6,9 @@
 
   // ---------- Armas (lo que ve el celular; el daño lo decide el servidor) ----------
   const ARMAS = {
-    pistola: { nombre: 'Pistola', cargador: 12, recarga: 1.2, cadencia: 0.25, auto: false, zoom: 1, mira: 'cruz', fuerza: 0.8 },
-    escopeta: { nombre: 'Escopeta', cargador: 6, recarga: 2.2, cadencia: 0.8, auto: false, zoom: 1, mira: 'escopeta', fuerza: 1.6, perdigones: 9 },
-    subfusil: { nombre: 'Subfusil', cargador: 30, recarga: 1.8, cadencia: 0.085, auto: true, zoom: 1, mira: 'cruz', fuerza: 0.5 },
+    pistola: { nombre: 'Pistola', cargador: 12, recarga: 1.2, cadencia: 0.25, auto: false, zoom: 1.25, mira: 'cruz', fuerza: 0.8 },
+    escopeta: { nombre: 'Escopeta', cargador: 6, recarga: 2.2, cadencia: 0.8, auto: false, zoom: 1.15, mira: 'escopeta', fuerza: 1.6, perdigones: 9 },
+    subfusil: { nombre: 'Subfusil', cargador: 30, recarga: 1.8, cadencia: 0.085, auto: true, zoom: 1.3, mira: 'cruz', fuerza: 0.5 },
     rifle: { nombre: 'Rifle', cargador: 25, recarga: 2.0, cadencia: 0.125, auto: true, zoom: 1.8, mira: 'punto', fuerza: 0.7 },
     francotirador: { nombre: 'Sniper', cargador: 4, recarga: 2.6, cadencia: 1.3, auto: false, zoom: 4, mira: 'tele', fuerza: 1.8 },
   };
@@ -116,6 +116,7 @@
     VISION.cargar(G.cfg.precision).catch(() => {});
   }
   function salirSala() {
+    if (typeof soltarHorizontal === 'function') soltarHorizontal();
     NET.cerrar(); VISION.parar(); GEO.parar(); soltarPantalla();
     S.sala = null; S.fase = 'menu'; S.listo = false;
     mostrar('s-menu');
@@ -216,7 +217,16 @@
     if (!ok) { b.textContent = '¡Listo!'; return; }
     NET.enviar({ t: 'listo', v: true });
   });
+  async function horizontal() {
+    if (PRUEBA) return;
+    try {
+      const d = document.documentElement;
+      if (!document.fullscreenElement && d.requestFullscreen) await d.requestFullscreen({ navigationUI: 'hide' });
+      if (screen.orientation && screen.orientation.lock) await screen.orientation.lock('landscape');
+    } catch (e) { /* iPhone no deja: se muestra el aviso de girar */ }
+  }
   async function prepararPermisos() {
+    horizontal();
     try { await VISION.camara($('#cam'), 'environment'); }
     catch (e) {
       if (!PRUEBA) { toast('Sin cámara no se puede jugar. Permite la cámara en el navegador.', 5000); return false; }
@@ -244,6 +254,7 @@
     $('#s-juego').classList.toggle('abierto', S.modo === 'abierto');
     $('#fin').classList.add('oculto');
     if (!ARMA3D.listo) ARMA3D.iniciar($('#arma')); else ARMA3D.ajustar();
+    ARMA3D.activo(true); ARMA3D.precargar(S.armas);
     armarRanuras(); ponerArma(0, true);
     if (!VISION.stream && !PRUEBA) VISION.camara($('#cam'), 'environment').catch(() => toast('No hay cámara', 4000));
     if (S.modo === 'abierto') GEO.iniciar(p => NET.enviar({ t: 'pos', lat: p.lat, lon: p.lon, acc: p.acc }));
@@ -252,6 +263,7 @@
     if (!bucleActivo) { bucleActivo = true; requestAnimationFrame(bucle); }
   }
   function terminarJuegoLocal() {
+    if (ARMA3D.listo) ARMA3D.activo(false);
     S.fase = 'menu'; S.gatillo = false; apuntar(false); GEO.parar();
     $('#fin').classList.add('oculto');
   }
@@ -284,7 +296,6 @@
     apuntar(false);
     ARMA3D.poner(armaActual());
     $('#mira').className = a.mira === 'cruz' ? '' : a.mira;
-    $('#s-juego').classList.toggle('sin-mira', a.zoom <= 1);
     if (!forzar) { AUDIO.cambio(); vibrar(10); }
     pintarRanuras();
   }
@@ -309,7 +320,9 @@
     const tele = v && a.mira === 'tele';
     $('#mira-tele').classList.toggle('on', tele);
     $('#mira').classList.toggle('tele', tele);
-    ARMA3D.visible(!tele);
+    $('#mira').classList.toggle('ads', v && !tele); // apuntando: se usa la mira del arma
+    ARMA3D.apuntar(v);
+    if (tele) setTimeout(() => { if (S.apuntando) ARMA3D.visible(false); }, 140); else ARMA3D.visible(true);
     // zoom real de la cámara si se puede; si no, zoom digital
     const hw = v ? await VISION.zoom(a.zoom) : await VISION.zoom(1);
     const css = v ? a.zoom / Math.max(1, hw) : 1;
@@ -457,6 +470,7 @@
   }
   $('#fin-revancha').addEventListener('click', () => { NET.enviar({ t: 'listo', v: true }); $('#fin-revancha').textContent = 'Esperando al rival…'; });
   $('#fin-salir').addEventListener('click', () => { terminarJuegoLocal(); salirSala(); });
+  function soltarHorizontal() { try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); if (document.fullscreenElement) document.exitFullscreen(); } catch (e) { /* nada */ } }
 
   function pintarVida() {
     $('#mv-barra').style.width = S.hp + '%'; $('#mv-num').textContent = S.hp;
@@ -492,6 +506,7 @@
       tDet = now;
       const ds = VISION.detectar();
       if (ds) { const r = VISION.marcarRival(ds, S.rivalPolo); dibujarMarcas(ds); etiqueta(r); }
+      if (VISION.luz != null) ARMA3D.luz(VISION.luz / 0.42);
     }
     if (S.modo === 'abierto' && now - tRadar > 500) {
       tRadar = now; const r = GEO.dibujar($('#radar'));
@@ -549,6 +564,7 @@
   };
   // personas falsas delante de la cámara: [{dx, dy, alto, color:[r,g,b]}] en fracción de la imagen
   DR.personas = function (lista) {
-    VISION.falsas = lista ? () => lista.map(p => VISION.personaSintetica(480, 640, 240 + (p.dx || 0) * 480, 320 + (p.dy || 0) * 640, (p.alto || 0.6) * 640, p.color ? VISION.histDeColor(...p.color) : null)) : null;
+    const [W, H] = innerWidth > innerHeight ? [640, 480] : [480, 640];
+    VISION.falsas = lista ? () => lista.map(p => VISION.personaSintetica(W, H, W / 2 + (p.dx || 0) * W, H / 2 + (p.dy || 0) * H, (p.alto || 0.6) * H, p.color ? VISION.histDeColor(...p.color) : null)) : null;
   };
 })();

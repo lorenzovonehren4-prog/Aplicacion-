@@ -171,6 +171,9 @@
     muestra.width = Math.round(W * s); muestra.height = Math.round(H * s);
     mctx.drawImage(v, 0, 0, muestra.width, muestra.height);
     const img = mctx.getImageData(0, 0, muestra.width, muestra.height);
+    let sl = 0, nl = 0;
+    for (let i = 0; i < img.data.length; i += 32) { sl += img.data[i] * 0.3 + img.data[i + 1] * 0.59 + img.data[i + 2] * 0.11; nl++; }
+    V.luz = nl ? sl / nl / 255 : 0.5;
     V.dets = (r.landmarks || []).map(lm => persona(lm, W, H, img)).filter(Boolean);
     V.detT = performance.now();
     return V.dets;

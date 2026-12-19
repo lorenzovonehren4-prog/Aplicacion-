@@ -3,3 +3,4 @@ app/vendor/mediapipe/
 app/models/
 .wrangler/
 tests/capturas/
+app/__vista.html

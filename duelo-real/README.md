@@ -7,6 +7,17 @@
 - 1 poción de +50 por partida. Gana quien gane 3 rondas.
 - Pantalla de seguridad (fondo negro, letras blancas) cada vez que se abre.
 
+## Armas (hechas en Blender)
+`tools/armas_blender.py` modela las 5 armas con código en Blender: tamaño real, biseles, estrías, rieles, ranuras, miras, manos con guante y piezas que se mueven (corredera, cargador, corredera de la escopeta, cerrojo). Son diseños propios, sin marcas. Las exporta a `app/modelos/*.json` (formato compacto, ~15–25 mil triángulos cada una). En el juego llevan metal, polímero y goma con reflejos, luz que sigue a la de la cámara, balanceo al mover el celular, apuntar por la mira, casquillos y fogonazo.
+
+```bash
+python3 -m venv venv && venv/bin/pip install bpy==5.3.1
+venv/bin/python tools/armas_blender.py            # todas
+venv/bin/python tools/armas_blender.py -- rifle   # una
+```
+
+Se juega con el celular **en horizontal** (en Android se pone en pantalla completa y se bloquea el giro; en iPhone sale un aviso para girarlo).
+
 ## Cómo reconoce al rival
 - **MediaPipe Pose** detecta hasta 3 personas en el mismo celular (la cámara no se graba ni se envía).
 - **Foto del polo:** cada jugador guarda los colores de su polo y el juego solo cuenta como rival a quien lleve un polo parecido. A los demás les sale "No es tu rival".
@@ -33,4 +44,4 @@ Hace falta HTTPS para la cámara, el GPS y la brújula: Cloudflare ya lo da. No 
 - `scripts/preparar.mjs`: copia MediaPipe y baja los modelos (no van en git, pesan ~35 MB).
 
 ## App Store (después)
-Se envuelve con Capacitor. Hace falta una cuenta de Apple Developer (99 USD al año; si eres menor de edad, a nombre de un adulto) y una Mac con Xcode o un servicio de compilación en la nube. Apple revisa con cuidado los juegos de apuntar a personas: por eso las armas son de estilo juguete, con punta naranja.
+Se envuelve con Capacitor. Hace falta una cuenta de Apple Developer (99 USD al año; si eres menor de edad, a nombre de un adulto) y una Mac con Xcode o un servicio de compilación en la nube. Apple revisa con cuidado los juegos de apuntar a personas, y más con armas realistas: puede pedir cambios o rechazarlo (en Google Play es más fácil). Conviene enviarlo con clasificación por edad 12+ o 17+ y dejar clara la pantalla de seguridad.
