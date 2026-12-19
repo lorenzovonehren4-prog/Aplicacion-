@@ -11,7 +11,8 @@ const require = createRequire(import.meta.url);
 let chromium;
 try { ({ chromium } = require('playwright')); } catch { ({ chromium } = createRequire(join(process.execPath, '../../lib/node_modules/'))('playwright')); }
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
-const URL0 = 'http://127.0.0.1:8787';
+// DUELO_URL=https://... prueba contra la versión publicada en vez de la local.
+const URL0 = process.env.DUELO_URL || 'http://127.0.0.1:8787';
 const SHOTS = process.argv.includes('--shots');
 const capturas = join(raiz, 'tests/capturas');
 if (SHOTS) mkdirSync(capturas, { recursive: true });
@@ -22,11 +23,11 @@ const espera = ms => new Promise(r => setTimeout(r, ms));
 
 async function servidorArriba() { try { return (await fetch(URL0 + '/')).ok; } catch { return false; } }
 let wr = null;
-if (!(await servidorArriba())) {
+if (!process.env.DUELO_URL && !(await servidorArriba())) {
   wr = spawn('npx', ['wrangler', 'dev', '--ip', '127.0.0.1', '--port', '8787'], { cwd: raiz, stdio: 'ignore', detached: true });
   for (let i = 0; i < 60 && !(await servidorArriba()); i++) await espera(500);
 }
-ok(await servidorArriba(), 'servidor local arriba');
+ok(await servidorArriba(), 'servidor arriba');
 
 const browser = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] });
 const telefono = { viewport: { width: 844, height: 390 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, permissions: ['camera', 'geolocation'], geolocation: { latitude: -12.1211, longitude: -77.0297 } };
