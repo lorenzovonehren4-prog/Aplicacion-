@@ -1,0 +1,44 @@
+[
+ {
+  "id": "s0",
+  "t": "En 1914, un chófer se equivocó de calle... y empezó una guerra mundial.",
+  "gap": 0.25,
+  "dur": 5.41
+ },
+ {
+  "id": "s1",
+  "t": "Fue el 28 de junio, en Sarajevo. En el coche iba el heredero de Austria, Francisco Fernando.",
+  "gap": 0.25,
+  "dur": 6.944
+ },
+ {
+  "id": "s2",
+  "t": "Esa mañana ya le habían lanzado una bomba, pero rebotó y no lo alcanzó.",
+  "gap": 0.25,
+  "dur": 4.423
+ },
+ {
+  "id": "s3",
+  "t": "Horas después, el chófer giró por una calle equivocada, y frenó para dar marcha atrás.",
+  "gap": 0.25,
+  "dur": 5.471
+ },
+ {
+  "id": "s4",
+  "t": "Justo ahí estaba Gavrilo Princip, uno de los conspiradores, que creía que el plan había fracasado.",
+  "gap": 0.25,
+  "dur": 6.014
+ },
+ {
+  "id": "s5",
+  "t": "Disparó dos veces. El archiduque y su esposa, Sofía, murieron.",
+  "gap": 0.25,
+  "dur": 5.246
+ },
+ {
+  "id": "s6",
+  "t": "Un mes después empezó la Primera Guerra Mundial. Todo, por un giro equivocado.",
+  "gap": 0.5,
+  "dur": 5.333
+ }
+]
