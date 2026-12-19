@@ -1,0 +1,18 @@
+# Duelo Real: un solo Worker de Cloudflare sirve la página (app/) y las salas en línea (Durable Objects).
+# Publicar: npx wrangler deploy   ·   Probar en la compu: npx wrangler dev
+name = "duelo-real"
+main = "server/worker.js"
+compatibility_date = "2026-06-01"
+
+[assets]
+directory = "./app"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/ws"]
+
+[[durable_objects.bindings]]
+name = "SALAS"
+class_name = "Sala"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Sala"]

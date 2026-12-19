@@ -11,6 +11,8 @@ Portal que junta los juegos del repositorio. Todo el texto en español. Sin comp
 - Nada de `alert()`/`confirm()`: avisos con `toast()`, confirmaciones con doble toque.
 - No tocar los juegos para integrarlos: el portal sólo los enmarca y lee su guardado.
 
+- Fuera del portal: `duelo-chacra/` (shooter 3D contra bot; prueba en `duelo-chacra/tests/smoke.mjs`) y `duelo-real/` (1 contra 1 en la vida real con la cámara del celular, en línea; Cloudflare Worker + Durable Objects, MediaPipe; necesita HTTPS, no va en el portal; ver su README, prueba `npm test`).
+
 Se publica como Artifact de Claude (no GitHub Pages): `node portal/tools/artifact.mjs <carpeta>` arma la página y el mapa de archivos.
 
 - Mientras se juega, `body.playing` apaga el fondo animado y el desenfoque de la cabecera para dejarle la máquina al juego.

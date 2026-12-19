@@ -1,0 +1,282 @@
+// Visión: cámara del celular, detección de personas con MediaPipe Pose (en el mismo celular, sin
+// mandar video a ningún lado), firma de color del polo y prueba de impacto contra el esqueleto.
+(function () {
+  'use strict';
+  const MODELOS = { normal: 'models/pose_landmarker_lite.task', maxima: 'models/pose_landmarker_full.task' };
+  const V = window.VISION = { stream: null, video: null, lm: null, modelo: null, cargando: null, dets: [], detT: 0, ultTs: 0, zoomHW: 1, cara: 'environment' };
+
+  // ---------- Modelo ----------
+  V.cargar = function (precision) {
+    precision = MODELOS[precision] ? precision : 'normal';
+    if (V.lm && V.modelo === precision) return Promise.resolve(V.lm);
+    if (V.cargando && V.cargandoP === precision) return V.cargando;
+    V.cargandoP = precision;
+    V.cargando = (async () => {
+      const base = new URL('vendor/mediapipe/', document.baseURI).href;
+      const vision = await import(base + 'vision_bundle.mjs');
+      const files = await vision.FilesetResolver.forVisionTasks(base.replace(/\/$/, ''));
+      const opciones = delegate => ({
+        baseOptions: { modelAssetPath: new URL(MODELOS[precision], document.baseURI).href, delegate },
+        runningMode: 'VIDEO', numPoses: 3,
+        minPoseDetectionConfidence: 0.5, minPosePresenceConfidence: 0.5, minTrackingConfidence: 0.5,
+      });
+      let lm;
+      try { lm = await vision.PoseLandmarker.createFromOptions(files, opciones('GPU')); V.delegado = 'GPU'; }
+      catch (e) { lm = await vision.PoseLandmarker.createFromOptions(files, opciones('CPU')); V.delegado = 'CPU'; }
+      if (V.lm) try { V.lm.close(); } catch (e) { /* ya cerrado */ }
+      V.lm = lm; V.modelo = precision; V.ultTs = 0;
+      return lm;
+    })();
+    V.cargando.catch(() => { V.cargando = null; });
+    return V.cargando;
+  };
+
+  // ---------- Cámara ----------
+  V.camara = async function (video, cara) {
+    V.parar();
+    V.stream = await navigator.mediaDevices.getUserMedia({
+      audio: false,
+      video: { facingMode: { ideal: cara }, width: { ideal: 640 }, height: { ideal: 480 }, frameRate: { ideal: 30, max: 30 } },
+    });
+    video.muted = true; video.playsInline = true; video.setAttribute('playsinline', '');
+    video.srcObject = V.stream;
+    await video.play().catch(() => {});
+    V.video = video; V.cara = cara; V.zoomHW = 1;
+    return V.stream;
+  };
+  V.parar = function () {
+    if (V.stream) { V.stream.getTracks().forEach(t => t.stop()); V.stream = null; }
+    if (V.video) V.video.srcObject = null;
+  };
+  // Zoom real de la cámara si el celular lo permite (se ve más nítido que el digital).
+  V.zoom = async function (z) {
+    const t = V.stream && V.stream.getVideoTracks()[0];
+    const cap = t && t.getCapabilities && t.getCapabilities();
+    if (!cap || !cap.zoom) { V.zoomHW = 1; return 1; }
+    const val = Math.max(cap.zoom.min, Math.min(cap.zoom.max, z * cap.zoom.min));
+    try { await t.applyConstraints({ advanced: [{ zoom: val }] }); V.zoomHW = val / cap.zoom.min; }
+    catch (e) { V.zoomHW = 1; }
+    return V.zoomHW;
+  };
+
+  // ---------- Color ----------
+  const muestra = document.createElement('canvas');
+  const mctx = muestra.getContext('2d', { willReadFrequently: true });
+  const NB = 27; // 12 tonos × 2 saturaciones + negro, gris, blanco
+  function hsv(r, g, b) {
+    const mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn;
+    let h = 0;
+    if (d) {
+      if (mx === r) h = ((g - b) / d) % 6; else if (mx === g) h = (b - r) / d + 2; else h = (r - g) / d + 4;
+      h /= 6; if (h < 0) h += 1;
+    }
+    return [h, mx ? d / mx : 0, mx / 255];
+  }
+  function histograma(img, x0, y0, x1, y1) {
+    const h = new Float32Array(NB), d = img.data, w = img.width;
+    x0 = Math.max(0, Math.floor(x0)); y0 = Math.max(0, Math.floor(y0));
+    x1 = Math.min(img.width, Math.ceil(x1)); y1 = Math.min(img.height, Math.ceil(y1));
+    let n = 0;
+    for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) {
+      const i = (y * w + x) * 4;
+      const [hh, s, v] = hsv(d[i], d[i + 1], d[i + 2]);
+      if (v < 0.17) h[24] += 1;
+      else if (s < 0.22) h[v > 0.72 ? 26 : 25] += 1;
+      else {
+        // reparto suave entre los dos tonos más cercanos: aguanta cambios de luz
+        const f = hh * 12 - 0.5, a = Math.floor(f), t = f - a, sb = s < 0.5 ? 0 : 1;
+        h[(((a % 12) + 12) % 12) * 2 + sb] += 1 - t;
+        h[((((a + 1) % 12) + 12) % 12) * 2 + sb] += t;
+      }
+      n++;
+    }
+    if (n) for (let k = 0; k < NB; k++) h[k] /= n;
+    return n > 12 ? Array.from(h) : null;
+  }
+  // Parecido entre dos polos: 1 = mismo color, 0 = nada que ver (coeficiente de Bhattacharyya).
+  V.parecido = function (a, b) {
+    if (!a || !b) return 0;
+    let s = 0;
+    for (let k = 0; k < NB; k++) s += Math.sqrt((a[k] || 0) * (b[k] || 0));
+    return s;
+  };
+  V.colores = function (h) {
+    if (!h) return [];
+    return h.map((v, k) => [v, k]).sort((p, q) => q[0] - p[0]).filter(p => p[0] > 0.08).slice(0, 3).map(([, k]) => {
+      if (k === 24) return '#141414';
+      if (k === 25) return '#8a8a8a';
+      if (k === 26) return '#f2f2f2';
+      const hue = Math.round(((k >> 1) + 0.5) * 30), sat = k & 1 ? 80 : 45;
+      return `hsl(${hue} ${sat}% 50%)`;
+    });
+  };
+
+  // ---------- Personas ----------
+  const vis = p => p && p.v > 0.45;
+  const dd = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+  // Distancia de la cámara (en px) del lado largo del video: celulares ≈ 66° de campo de visión.
+  const focal = (W, H) => (Math.max(W, H) / 2) / Math.tan((66 * Math.PI / 180) / 2) * V.zoomHW;
+
+  function persona(lm, W, H, img) {
+    const p = lm.map(q => ({ x: q.x * W, y: q.y * H, v: q.visibility == null ? 1 : q.visibility }));
+    const vistos = p.filter(vis);
+    if (vistos.length < 5) return null;
+    const hombros = vis(p[11]) && vis(p[12]);
+    let sw = hombros ? dd(p[11], p[12]) : 0;
+    if (!sw && vis(p[7]) && vis(p[8])) sw = dd(p[7], p[8]) * 2.4;
+    if (!sw) return null;
+    sw = Math.max(sw, 8);
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const q of vistos) { x0 = Math.min(x0, q.x); y0 = Math.min(y0, q.y); x1 = Math.max(x1, q.x); y1 = Math.max(y1, q.y); }
+    // cabeza: centro en la nariz (o entre orejas), radio según la cara
+    const cab = vis(p[0]) ? p[0] : (vis(p[7]) && vis(p[8])) ? { x: (p[7].x + p[8].x) / 2, y: (p[7].y + p[8].y) / 2 } : null;
+    const rc = vis(p[7]) && vis(p[8]) ? Math.max(dd(p[7], p[8]) * 0.75, sw * 0.32) : sw * 0.4;
+    y0 = Math.min(y0, cab ? cab.y - rc * 1.2 : y0);
+    const caderas = vis(p[23]) && vis(p[24]);
+    // zona del polo: entre hombros y caderas, sin los bordes (brazos)
+    let tor = null;
+    if (hombros) {
+      const xs = [p[11].x, p[12].x], ys = [p[11].y, p[12].y];
+      if (caderas) { xs.push(p[23].x, p[24].x); ys.push(p[23].y, p[24].y); }
+      let a = Math.min(...xs), b = Math.max(...xs), c = Math.min(...ys), e = caderas ? Math.max(...ys) : c + sw * 1.2;
+      const iw = (b - a) * 0.18, ih = (e - c);
+      tor = { x0: a + iw, x1: b - iw, y0: c + ih * 0.12, y1: e - ih * 0.12 };
+    }
+    let hist = null;
+    if (tor && img) {
+      const s = img.width / W;
+      hist = histograma(img, tor.x0 * s, tor.y0 * s, tor.x1 * s, tor.y1 * s);
+    }
+    // distancia: largo del torso ≈ 0,50 m; si no se ven las caderas, ancho de hombros ≈ 0,38 m
+    const f = focal(W, H);
+    let dist;
+    if (hombros && caderas) {
+      const t = dd({ x: (p[11].x + p[12].x) / 2, y: (p[11].y + p[12].y) / 2 }, { x: (p[23].x + p[24].x) / 2, y: (p[23].y + p[24].y) / 2 });
+      dist = Math.max(0.50 * f / Math.max(t, 1), 0.38 * f / Math.max(sw, 1) * 0.85);
+    } else dist = 0.38 * f / sw;
+    return { p, sw, cab, rc, caja: { x0, y0, x1, y1 }, tor, hist, dist: Math.max(0.5, Math.min(250, dist)), W, H };
+  }
+
+  // Corre la detección sobre el cuadro actual de la cámara.
+  V.detectar = function () {
+    const v = V.video;
+    if (V.falsas) { V.dets = V.falsas(); V.detT = performance.now(); return V.dets; }
+    if (!V.lm || !v || v.readyState < 2 || !v.videoWidth) return null;
+    let now = performance.now();
+    if (now <= V.ultTs) now = V.ultTs + 1;
+    V.ultTs = now;
+    let r;
+    try { r = V.lm.detectForVideo(v, now); } catch (e) { return null; }
+    const W = v.videoWidth, H = v.videoHeight, s = 160 / Math.max(W, H);
+    muestra.width = Math.round(W * s); muestra.height = Math.round(H * s);
+    mctx.drawImage(v, 0, 0, muestra.width, muestra.height);
+    const img = mctx.getImageData(0, 0, muestra.width, muestra.height);
+    V.dets = (r.landmarks || []).map(lm => persona(lm, W, H, img)).filter(Boolean);
+    V.detT = performance.now();
+    return V.dets;
+  };
+
+  // ¿Quién es el rival? El que lleva un polo parecido al de la foto. Sin foto, cualquiera.
+  let previo = null;
+  V.UMBRAL = 0.62;
+  V.marcarRival = function (dets, poloRival) {
+    let mejor = null, mejorS = -1;
+    for (const d of dets) {
+      let s = poloRival ? V.parecido(d.hist, poloRival) : 0.5 + Math.min(0.4, (d.caja.y1 - d.caja.y0) / d.H * 0.4);
+      // seguimiento: si está donde estaba el rival hace un momento, le damos un empujón
+      if (previo && solape(previo, d.caja) > 0.3) s += 0.08;
+      d.parecido = s;
+      if (s > mejorS) { mejorS = s; mejor = d; }
+    }
+    for (const d of dets) d.rival = d === mejor && (!poloRival || mejorS >= V.UMBRAL);
+    previo = mejor && mejor.rival ? mejor.caja : null;
+    return dets.find(d => d.rival) || null;
+  };
+  function solape(a, b) {
+    const ix = Math.max(0, Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0)), iy = Math.max(0, Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0));
+    const i = ix * iy, u = (a.x1 - a.x0) * (a.y1 - a.y0) + (b.x1 - b.x0) * (b.y1 - b.y0) - i;
+    return u > 0 ? i / u : 0;
+  }
+
+  // ---------- Impacto ----------
+  function segDist(q, a, b) {
+    const vx = b.x - a.x, vy = b.y - a.y, l2 = vx * vx + vy * vy;
+    let t = l2 ? ((q.x - a.x) * vx + (q.y - a.y) * vy) / l2 : 0;
+    t = Math.max(0, Math.min(1, t));
+    return Math.hypot(q.x - (a.x + t * vx), q.y - (a.y + t * vy));
+  }
+  function enPoligono(q, pts) {
+    let dentro = false;
+    for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+      const a = pts[i], b = pts[j];
+      if ((a.y > q.y) !== (b.y > q.y) && q.x < (b.x - a.x) * (q.y - a.y) / (b.y - a.y) + a.x) dentro = !dentro;
+    }
+    return dentro;
+  }
+  const BRAZOS = [[11, 13], [13, 15], [12, 14], [14, 16]], PIERNAS = [[23, 25], [25, 27], [24, 26], [26, 28]];
+  // q: punto en píxeles del video. tol: margen extra en píxeles (ayuda de puntería pequeña).
+  V.zona = function (d, q, tol) {
+    const p = d.p, sw = d.sw;
+    if (d.cab && Math.hypot(q.x - d.cab.x, q.y - d.cab.y) <= d.rc + tol) return 'cabeza';
+    if (vis(p[11]) && vis(p[12])) {
+      const abajo = vis(p[23]) && vis(p[24]) ? [p[24], p[23]] : [{ x: p[12].x, y: p[12].y + sw * 1.3 }, { x: p[11].x, y: p[11].y + sw * 1.3 }];
+      const quad = [p[11], p[12], abajo[0], abajo[1]];
+      if (enPoligono(q, quad)) return 'cuerpo';
+      for (let i = 0; i < 4; i++) if (segDist(q, quad[i], quad[(i + 1) % 4]) <= tol + sw * 0.06) return 'cuerpo';
+      // cuello
+      const cuello = { x: (p[11].x + p[12].x) / 2, y: (p[11].y + p[12].y) / 2 };
+      if (d.cab && segDist(q, cuello, d.cab) <= sw * 0.16 + tol) return 'cuerpo';
+    }
+    for (const [a, b] of BRAZOS) if (vis(p[a]) && vis(p[b]) && segDist(q, p[a], p[b]) <= sw * 0.15 + tol) return 'extremidad';
+    for (const [a, b] of PIERNAS) if (vis(p[a]) && vis(p[b]) && segDist(q, p[a], p[b]) <= sw * 0.2 + tol) return 'extremidad';
+    return null;
+  };
+
+  // Persona falsa para las pruebas automáticas: de pie, de frente, centrada en (cx, cy) y de alto h (px).
+  V.personaSintetica = function (W, H, cx, cy, h, hist) {
+    const u = h / 8; // proporciones de 8 cabezas
+    const L = (x, y) => ({ x: (cx + x * u) / W, y: (cy + y * u) / H, visibility: 0.99 });
+    const lm = [];
+    for (let i = 0; i < 33; i++) lm.push(L(0, -3.5));
+    lm[0] = L(0, -3.4); lm[7] = L(-0.45, -3.45); lm[8] = L(0.45, -3.45);
+    lm[11] = L(-1, -2.6); lm[12] = L(1, -2.6); lm[13] = L(-1.3, -1.2); lm[14] = L(1.3, -1.2); lm[15] = L(-1.4, 0); lm[16] = L(1.4, 0);
+    lm[23] = L(-0.6, 0); lm[24] = L(0.6, 0); lm[25] = L(-0.65, 2); lm[26] = L(0.65, 2); lm[27] = L(-0.7, 4); lm[28] = L(0.7, 4);
+    const d = persona(lm, W, H, null);
+    d.hist = hist || null;
+    return d;
+  };
+
+  // Foto del polo: promedia varios cuadros del torso. Si no ve a nadie, usa el centro de la imagen.
+  V.firmaPolo = async function (cuadros) {
+    const v = V.video, hs = [];
+    let conPersona = 0;
+    for (let k = 0; k < (cuadros || 8); k++) {
+      if (!v || !v.videoWidth) break;
+      const W = v.videoWidth, H = v.videoHeight;
+      let h = null;
+      if (V.lm) {
+        const ds = V.detectar();
+        const d = ds && ds.filter(x => x.hist).sort((a, b) => (b.caja.y1 - b.caja.y0) - (a.caja.y1 - a.caja.y0))[0];
+        if (d) { h = d.hist; conPersona++; }
+      }
+      if (!h) {
+        const s = 160 / Math.max(W, H);
+        muestra.width = Math.round(W * s); muestra.height = Math.round(H * s);
+        mctx.drawImage(v, 0, 0, muestra.width, muestra.height);
+        const img = mctx.getImageData(0, 0, muestra.width, muestra.height);
+        h = histograma(img, muestra.width * 0.3, muestra.height * 0.42, muestra.width * 0.7, muestra.height * 0.85);
+      }
+      if (h) hs.push(h);
+      await new Promise(r => setTimeout(r, 110));
+    }
+    if (!hs.length) return null;
+    const prom = new Array(NB).fill(0);
+    for (const h of hs) for (let k = 0; k < NB; k++) prom[k] += h[k] / hs.length;
+    return { hist: prom.map(x => Math.round(x * 1000) / 1000), colores: V.colores(prom), conPersona: conPersona > 0 };
+  };
+  V.histDeColor = function (r, g, b) { // para pruebas: polo de un solo color
+    const img = { width: 4, height: 4, data: new Uint8ClampedArray(64) };
+    for (let i = 0; i < 16; i++) img.data.set([r, g, b, 255], i * 4);
+    return histograma(img, 0, 0, 4, 4) || (() => { throw new Error('hist'); })();
+  };
+})();

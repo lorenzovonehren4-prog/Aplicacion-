@@ -1,0 +1,15 @@
+{
+  "name": "duelo-real",
+  "private": true,
+  "description": "Duelo Real: 1 contra 1 en la vida real con la cámara del celular, en línea",
+  "scripts": {
+    "preparar": "node scripts/preparar.mjs",
+    "dev": "npm run preparar && wrangler dev --ip 127.0.0.1 --port 8787",
+    "deploy": "npm run preparar && wrangler deploy",
+    "test": "node tests/sala.mjs"
+  },
+  "devDependencies": {
+    "@mediapipe/tasks-vision": "0.10.21",
+    "wrangler": "^4"
+  }
+}

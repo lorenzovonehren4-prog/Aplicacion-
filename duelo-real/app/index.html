@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="description" content="Duelo Real: 1 contra 1 en la vida real con la cámara del celular. Creado por Von Ehren.">
+<title>Duelo Real</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. Seguridad: siempre al entrar -->
+<section id="s-seguridad" class="pantalla activa" aria-labelledby="seg-t">
+  <div class="seg-caja">
+    <h1 id="seg-t">Antes de jugar</h1>
+    <p class="seg-intro">Duelo Real se juega en el mundo real. Te recomendamos:</p>
+    <ol class="seg-lista">
+      <li><b>Juega solo en lugares seguros y privados:</b> tu casa, un patio o una cancha vacía con permiso. Nunca en la calle, con tráfico ni entre desconocidos.</li>
+      <li><b>No apuntes a nadie que no esté jugando.</b> Alguien que te vea apuntando con el celular no sabe que es un juego.</li>
+      <li><b>Mira por dónde caminas.</b> No corras mirando la pantalla. Cuidado con escaleras, piscinas, muebles, vidrios y autos.</li>
+      <li><b>Juega con permiso</b> de tus papás o de un adulto responsable.</li>
+      <li><b>Descansa cada 15 minutos.</b> Si el celular se calienta o te mareas, para.</li>
+      <li><b>Tu ubicación</b> solo se comparte con tu rival durante la partida y no se guarda. La cámara se analiza en tu celular: no se graba ni se envía.</li>
+    </ol>
+    <button id="seg-ok" class="btn seg-btn" disabled>Espera 3…</button>
+  </div>
+</section>
+
+<!-- 2. Menú -->
+<section id="s-menu" class="pantalla" aria-labelledby="logo">
+  <div class="menu-fondo" aria-hidden="true"></div>
+  <header class="menu-cab">
+    <h1 id="logo" class="logo">DUELO<span>REAL</span></h1>
+    <p class="sub">1 contra 1 con la cámara del celular</p>
+  </header>
+  <div class="menu-cuerpo">
+    <label class="campo"><span>Tu nombre</span><input id="nombre" maxlength="16" autocomplete="nickname" placeholder="Jugador"></label>
+    <button class="btn grande primario" data-ir="s-modo">Crear sala</button>
+    <button class="btn grande" data-ir="s-unirse">Unirme con código</button>
+    <div class="fila">
+      <button class="btn" data-ir="s-como">Cómo se juega</button>
+      <button class="btn" data-ir="s-ajustes">Ajustes</button>
+    </div>
+  </div>
+  <footer class="credito">Creado por <b>Von Ehren</b></footer>
+</section>
+
+<!-- 3. Elegir espacio -->
+<section id="s-modo" class="pantalla">
+  <button class="volver" data-ir="s-menu" aria-label="Volver">‹</button>
+  <h2>¿Dónde van a jugar?</h2>
+  <button class="modo" data-modo="cerrado">
+    <span class="modo-ico" aria-hidden="true">🏠</span>
+    <span class="modo-t">Espacio cerrado</span>
+    <span class="modo-d">Casa, patio o cuarto. Peleas de cerca.</span>
+    <span class="modo-armas">Pistola · Escopeta · Subfusil</span>
+  </button>
+  <button class="modo" data-modo="abierto">
+    <span class="modo-ico" aria-hidden="true">🌳</span>
+    <span class="modo-t">Espacio abierto</span>
+    <span class="modo-d">Parque o cancha. Radar con GPS para encontrar a tu rival.</span>
+    <span class="modo-armas">Pistola · Rifle con mira · Francotirador</span>
+  </button>
+  <p class="nota">Las dos llevan 1 poción de curación por partida. Gana quien gane 3 rondas.</p>
+</section>
+
+<!-- 4. Unirse -->
+<section id="s-unirse" class="pantalla">
+  <button class="volver" data-ir="s-menu" aria-label="Volver">‹</button>
+  <h2>Unirme a una sala</h2>
+  <p class="nota">Pídele el código de 4 números a tu amigo.</p>
+  <input id="codigo" class="codigo-in" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="0000" aria-label="Código de sala">
+  <button id="unirse-ok" class="btn grande primario">Entrar</button>
+</section>
+
+<!-- 5. Cómo se juega -->
+<section id="s-como" class="pantalla scroll">
+  <button class="volver" data-ir="s-menu" aria-label="Volver">‹</button>
+  <h2>Cómo se juega</h2>
+  <ol class="pasos">
+    <li><b>Uno crea la sala</b> y elige el espacio. El otro entra con el código.</li>
+    <li><b>Cada uno se saca la foto del polo.</b> Así el juego sabe quién es tu rival y no le da a otras personas.</li>
+    <li><b>Tocan "Listo"</b> y se separan. Hay 5 segundos para esconderse.</li>
+    <li><b>Apunta con la mira</b> al cuerpo de tu rival y dispara. A la cabeza hace más daño. A los brazos y piernas, menos.</li>
+    <li><b>Cambia de arma</b> con los botones de abajo. Recarga solo cuando se acaban las balas, o toca ↻.</li>
+    <li><b>La poción</b> cura 50 de vida. Solo hay una por partida: úsala bien.</li>
+    <li><b>Gana quien gane 3 rondas.</b></li>
+  </ol>
+  <h3>Consejos</h3>
+  <ul class="pasos">
+    <li>Funciona mejor con buena luz y con el rival de cuerpo entero o de la cintura para arriba.</li>
+    <li>Usen polos de colores distintos y que no se parezcan a la ropa de otras personas.</li>
+    <li>El GPS falla dentro de casas. En "Espacio abierto" el radar es aproximado (unos metros).</li>
+  </ul>
+</section>
+
+<!-- 6. Ajustes -->
+<section id="s-ajustes" class="pantalla">
+  <button class="volver" data-ir="s-menu" aria-label="Volver">‹</button>
+  <h2>Ajustes</h2>
+  <div class="ajuste">
+    <span>Precisión al reconocer personas</span>
+    <div class="seg" data-ajuste="precision">
+      <button data-v="normal">Normal</button><button data-v="maxima">Máxima</button>
+    </div>
+    <small>Máxima reconoce mejor de lejos y de lado, pero gasta más batería y calienta más.</small>
+  </div>
+  <div class="ajuste">
+    <span>Sonido</span>
+    <div class="seg" data-ajuste="sonido"><button data-v="si">Sí</button><button data-v="no">No</button></div>
+  </div>
+  <div class="ajuste">
+    <span>Vibración</span>
+    <div class="seg" data-ajuste="vibrar"><button data-v="si">Sí</button><button data-v="no">No</button></div>
+  </div>
+  <div class="ajuste">
+    <span>Mano para disparar</span>
+    <div class="seg" data-ajuste="mano"><button data-v="der">Derecha</button><button data-v="izq">Izquierda</button></div>
+  </div>
+</section>
+
+<!-- 7. Sala de espera -->
+<section id="s-sala" class="pantalla scroll">
+  <button class="volver" id="sala-salir" aria-label="Salir de la sala">‹</button>
+  <p class="sala-modo" id="sala-modo"></p>
+  <div class="sala-codigo">
+    <small>Código de sala</small>
+    <strong id="sala-codigo">----</strong>
+    <button class="btn chico" id="sala-compartir">Compartir</button>
+  </div>
+  <ul class="jugadores" id="jugadores"></ul>
+  <div class="polo-caja">
+    <div class="polo-muestra" id="polo-mio" aria-hidden="true"></div>
+    <div>
+      <b id="polo-estado">Falta la foto de tu polo</b>
+      <small>Así solo cuentan los tiros a tu rival.</small>
+    </div>
+    <button class="btn" id="polo-btn">Foto del polo</button>
+  </div>
+  <button class="btn grande primario" id="listo-btn">¡Listo!</button>
+  <p class="nota" id="sala-nota">Esperando a tu rival…</p>
+</section>
+
+<!-- 8. Foto del polo -->
+<section id="s-polo" class="pantalla negra">
+  <video id="polo-video" playsinline muted></video>
+  <div class="polo-guia" aria-hidden="true"><div class="polo-marco"></div></div>
+  <div class="polo-panel">
+    <p id="polo-ayuda">Pon tu polo dentro del recuadro, con buena luz. Puedes pedirle a alguien que te saque la foto.</p>
+    <div class="fila">
+      <button class="btn" id="polo-girar">Girar cámara</button>
+      <button class="btn primario" id="polo-sacar">Sacar foto</button>
+    </div>
+    <button class="btn chico" id="polo-cancelar">Cancelar</button>
+  </div>
+</section>
+
+<!-- 9. Juego -->
+<section id="s-juego" class="pantalla negra">
+  <div id="vista"><video id="cam" playsinline muted></video><canvas id="marcas"></canvas></div>
+  <canvas id="arma"></canvas>
+  <div id="mira-tele" aria-hidden="true"></div>
+  <div id="dolor" aria-hidden="true"></div>
+
+  <div class="hud-arriba">
+    <button class="hud-btn" id="j-salir" aria-label="Salir">✕</button>
+    <div class="marcador"><span id="m-yo">0</span><small id="m-ronda">Ronda 1</small><span id="m-el">0</span></div>
+    <div class="rival-vida"><small id="rv-nombre">Rival</small><div class="barra"><i id="rv-barra"></i></div></div>
+  </div>
+  <canvas id="radar" width="240" height="240"></canvas>
+  <p id="radar-txt"></p>
+
+  <div id="mira" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+  <p id="etiqueta"></p>
+  <div id="acierto" aria-hidden="true"></div>
+  <div id="danos" aria-hidden="true"></div>
+
+  <div id="aviso" class="oculto"><strong id="aviso-t"></strong><small id="aviso-s"></small></div>
+
+  <div class="hud-abajo">
+    <div class="mi-vida"><div class="barra grande"><i id="mv-barra"></i></div><b id="mv-num">100</b></div>
+    <div class="ranuras" id="ranuras"></div>
+  </div>
+  <div class="controles" id="controles">
+    <button class="ctl" id="b-recargar" aria-label="Recargar">↻</button>
+    <button class="ctl" id="b-mira" aria-label="Apuntar con la mira">◎</button>
+    <button class="ctl fuego" id="b-fuego" aria-label="Disparar">🎯</button>
+  </div>
+  <button class="ctl fuego2" id="b-fuego2" aria-label="Disparar">🎯</button>
+
+  <div id="fin" class="oculto">
+    <h2 id="fin-t"></h2>
+    <p id="fin-s"></p>
+    <ul id="fin-stats"></ul>
+    <button class="btn grande primario" id="fin-revancha">Revancha</button>
+    <button class="btn grande" id="fin-salir">Volver al menú</button>
+    <p class="credito">Creado por <b>Von Ehren</b></p>
+  </div>
+</section>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/three.min.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/net.js"></script>
+<script src="src/geo.js"></script>
+<script src="src/vision.js"></script>
+<script src="src/arma3d.js"></script>
+<script src="src/juego.js"></script>
+</body>
+</html>

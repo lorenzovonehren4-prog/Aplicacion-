@@ -1,0 +1,5 @@
+# Se arman con "npm run preparar"
+app/vendor/mediapipe/
+app/models/
+.wrangler/
+tests/capturas/
