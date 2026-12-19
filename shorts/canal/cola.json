@@ -9,7 +9,8 @@
   {
    "carpeta": "e02-machu-picchu",
    "publicar": "2026-11-15T00:30:00Z",
-   "id": "Eq0Dt9pS7ZA"
+   "id": "Eq0Dt9pS7ZA",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "e04-tierra-redonda",
@@ -89,12 +90,14 @@
   {
    "carpeta": "f05-fortitude",
    "publicar": "2026-11-22T17:30:00Z",
-   "id": "eVcixu9s97A"
+   "id": "eVcixu9s97A",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "sinodo-cadaver",
    "publicar": "2026-11-23T00:30:00Z",
-   "id": "e2iV1EtrEcI"
+   "id": "e2iV1EtrEcI",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "e11-mar-muerto",
@@ -179,7 +182,8 @@
   {
    "carpeta": "wojtek",
    "publicar": "2026-12-01T17:30:00Z",
-   "id": "9Vhm4QqmpnY"
+   "id": "9Vhm4QqmpnY",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "e18-katherine-johnson",
@@ -274,12 +278,14 @@
   {
    "carpeta": "h29-hessdalen",
    "publicar": "2026-12-11T00:30:00Z",
-   "id": "yGGqcw2esiY"
+   "id": "yGGqcw2esiY",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "h30-somerton",
    "publicar": "2026-12-11T17:30:00Z",
-   "id": "AUQ-wSLhgvc"
+   "id": "AUQ-wSLhgvc",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "h31-avion-quieto",
