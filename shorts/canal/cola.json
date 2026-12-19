@@ -55,7 +55,8 @@
   {
    "carpeta": "e08-gripe-espanola",
    "publicar": "2026-11-19T00:30:00Z",
-   "id": "ua-cQq7XHtk"
+   "id": "ua-cQq7XHtk",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "f03-zanzibar",
@@ -65,12 +66,14 @@
   {
    "carpeta": "juicios-animales",
    "publicar": "2026-11-20T00:30:00Z",
-   "id": "PzkKcXujHTM"
+   "id": "PzkKcXujHTM",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "e09-torre-salvada",
    "publicar": "2026-11-20T17:30:00Z",
-   "id": "X8nbRRPBRug"
+   "id": "X8nbRRPBRug",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "f04-yamaguchi",
@@ -80,12 +83,14 @@
   {
    "carpeta": "plaga-baile",
    "publicar": "2026-11-21T17:30:00Z",
-   "id": "9rI0AUy_63g"
+   "id": "9rI0AUy_63g",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "e10-sutra-diamante",
    "publicar": "2026-11-22T00:30:00Z",
-   "id": "wVgHl7iNwL4"
+   "id": "wVgHl7iNwL4",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "f05-fortitude",
@@ -102,12 +107,14 @@
   {
    "carpeta": "e11-mar-muerto",
    "publicar": "2026-11-23T17:30:00Z",
-   "id": "P_NKDUEczbw"
+   "id": "P_NKDUEczbw",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "f06-senal-wow",
    "publicar": "2026-11-24T00:30:00Z",
-   "id": "X6TGchY8ukM"
+   "id": "X6TGchY8ukM",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "leonardo-paracaidas",
@@ -117,12 +124,14 @@
   {
    "carpeta": "e12-lascaux",
    "publicar": "2026-11-25T00:30:00Z",
-   "id": "ywpbWcglgxY"
+   "id": "ywpbWcglgxY",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "f07-demara",
    "publicar": "2026-11-25T17:30:00Z",
-   "id": "vbiZcBZLawM"
+   "id": "vbiZcBZLawM",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "ketchup",
@@ -132,7 +141,8 @@
   {
    "carpeta": "e13-rosetta",
    "publicar": "2026-11-26T17:30:00Z",
-   "id": "R1HV4IZfi_M"
+   "id": "R1HV4IZfi_M",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "f08-emus",
@@ -188,7 +198,8 @@
   {
    "carpeta": "e18-katherine-johnson",
    "publicar": "2026-12-02T00:30:00Z",
-   "id": "S_jXhdVwo-o"
+   "id": "S_jXhdVwo-o",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "twain-halley",
@@ -198,12 +209,14 @@
   {
    "carpeta": "e19-mincemeat",
    "publicar": "2026-12-03T00:30:00Z",
-   "id": "Zy1mMdZ8Ci4"
+   "id": "Zy1mMdZ8Ci4",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "oxford-aztecas",
    "publicar": "2026-12-03T17:30:00Z",
-   "id": "87k9FoOpaIo"
+   "id": "87k9FoOpaIo",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "e20-cable-atlantico",
@@ -213,7 +226,8 @@
   {
    "carpeta": "vikingos",
    "publicar": "2026-12-04T17:30:00Z",
-   "id": "1D3roo3cpJ0"
+   "id": "1D3roo3cpJ0",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "e03-cascos-vikingos",
@@ -228,7 +242,8 @@
   {
    "carpeta": "g01-bohemian-grove",
    "publicar": "2026-12-06T00:30:00Z",
-   "id": "qMlOBs8hVZU"
+   "id": "qMlOBs8hVZU",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "h20-vuelo-739",
@@ -238,7 +253,8 @@
   {
    "carpeta": "h21-isla-munecas",
    "publicar": "2026-12-07T00:30:00Z",
-   "id": "xi-R8lkbDc8"
+   "id": "xi-R8lkbDc8",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "h22-anjikuni",
@@ -253,7 +269,8 @@
   {
    "carpeta": "h24-ruedas-luz",
    "publicar": "2026-12-08T17:30:00Z",
-   "id": "DwKWSPLF6oA"
+   "id": "DwKWSPLF6oA",
+   "borrado": "2026-12-19"
   },
   {
    "carpeta": "h25-mina-holandes",
