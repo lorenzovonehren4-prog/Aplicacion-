@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que uno de los inventos más usados del mundo nació de un pegamento que falló?",
+  "gap": 0.25,
+  "dur": 4.288
+ },
+ {
+  "id": "s1",
+  "t": "En 1968, el químico Spencer Silver, de 3M, buscaba un pegamento muy fuerte.",
+  "gap": 0.25,
+  "dur": 6.532
+ },
+ {
+  "id": "s2",
+  "t": "Pero creó uno muy flojo: pegaba, pero se despegaba sin dejar marca.",
+  "gap": 0.25,
+  "dur": 4.266
+ },
+ {
+  "id": "s3",
+  "t": "Nadie sabía para qué servía. Durante años, estuvo guardado.",
+  "gap": 0.25,
+  "dur": 4.609
+ },
+ {
+  "id": "s4",
+  "t": "Hasta que Art Fry, que cantaba en un coro, tuvo un problema.",
+  "gap": 0.25,
+  "dur": 3.468
+ },
+ {
+  "id": "s5",
+  "t": "Los marcadores de papel se le caían del himnario en plena misa.",
+  "gap": 0.25,
+  "dur": 3.349
+ },
+ {
+  "id": "s6",
+  "t": "Entonces recordó el pegamento flojo, y pegó un papelito.",
+  "gap": 0.25,
+  "dur": 3.379
+ },
+ {
+  "id": "s7",
+  "t": "Así nacieron las notas Post-it, que salieron a la venta en 1980.",
+  "gap": 0.25,
+  "dur": 4.595
+ },
+ {
+  "id": "s8",
+  "t": "Hoy están en todas partes, gracias a un pegamento que falló.",
+  "gap": 0.5,
+  "dur": 3.429
+ }
+]

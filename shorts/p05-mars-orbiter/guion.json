@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que la NASA perdió una sonda de 125 millones de dólares por un error de unidades?",
+  "gap": 0.25,
+  "dur": 5.439
+ },
+ {
+  "id": "s1",
+  "t": "Fue la Mars Climate Orbiter, en septiembre de 1999.",
+  "gap": 0.25,
+  "dur": 3.96
+ },
+ {
+  "id": "s2",
+  "t": "Viajó casi 10 meses hacia Marte, sin problemas.",
+  "gap": 0.25,
+  "dur": 3.054
+ },
+ {
+  "id": "s3",
+  "t": "Pero dos equipos calculaban su rumbo con medidas distintas.",
+  "gap": 0.25,
+  "dur": 3.162
+ },
+ {
+  "id": "s4",
+  "t": "Uno usaba libras-fuerza. El otro, newtons.",
+  "gap": 0.25,
+  "dur": 3.769
+ },
+ {
+  "id": "s5",
+  "t": "Nadie lo notó. Los números parecían correctos.",
+  "gap": 0.25,
+  "dur": 3.606
+ },
+ {
+  "id": "s6",
+  "t": "La sonda entró a Marte mucho más baja de lo previsto.",
+  "gap": 0.25,
+  "dur": 2.808
+ },
+ {
+  "id": "s7",
+  "t": "Se quemó en la atmósfera, y se perdió.",
+  "gap": 0.25,
+  "dur": 2.17
+ },
+ {
+  "id": "s8",
+  "t": "Un error de unidades, y 125 millones de dólares perdidos.",
+  "gap": 0.5,
+  "dur": 4.176
+ }
+]

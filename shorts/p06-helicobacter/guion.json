@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que un médico se bebió un vaso de bacterias para demostrar que tenía razón?",
+  "gap": 0.25,
+  "dur": 3.609
+ },
+ {
+  "id": "s1",
+  "t": "Australia, años 80. Todos creían que las úlceras de estómago venían del estrés.",
+  "gap": 0.25,
+  "dur": 5.232
+ },
+ {
+  "id": "s2",
+  "t": "Barry Marshall y Robin Warren dijeron que la causa era una bacteria.",
+  "gap": 0.25,
+  "dur": 3.178
+ },
+ {
+  "id": "s3",
+  "t": "Los demás médicos se rieron. Una bacteria no vive en el ácido del estómago.",
+  "gap": 0.25,
+  "dur": 4.396
+ },
+ {
+  "id": "s4",
+  "t": "Marshall no tenía cómo probarlo con pacientes, así que lo probó con él.",
+  "gap": 0.25,
+  "dur": 3.271
+ },
+ {
+  "id": "s5",
+  "t": "En 1984 se bebió un cultivo de la bacteria.",
+  "gap": 0.25,
+  "dur": 3.057
+ },
+ {
+  "id": "s6",
+  "t": "A los pocos días enfermó del estómago. Se curó con antibióticos.",
+  "gap": 0.25,
+  "dur": 4.172
+ },
+ {
+  "id": "s7",
+  "t": "En 2005, los dos ganaron el Premio Nobel de Medicina.",
+  "gap": 0.25,
+  "dur": 2.962
+ },
+ {
+  "id": "s8",
+  "t": "Un médico que se rieron, y que se bebió la prueba.",
+  "gap": 0.5,
+  "dur": 2.295
+ }
+]

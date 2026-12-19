@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que Walt Disney creó a Mickey Mouse porque le robaron a su personaje anterior?",
+  "gap": 0.25,
+  "dur": 3.697
+ },
+ {
+  "id": "s1",
+  "t": "En 1928, Walt tenía un éxito: Oswald, el conejo afortunado.",
+  "gap": 0.25,
+  "dur": 4.333
+ },
+ {
+  "id": "s2",
+  "t": "Fue a Nueva York a pedir más dinero a su distribuidor.",
+  "gap": 0.25,
+  "dur": 2.348
+ },
+ {
+  "id": "s3",
+  "t": "Pero el distribuidor le dijo que el personaje no era suyo, sino de la compañía.",
+  "gap": 0.25,
+  "dur": 3.806
+ },
+ {
+  "id": "s4",
+  "t": "Y además, se había llevado a casi todos sus animadores.",
+  "gap": 0.25,
+  "dur": 2.768
+ },
+ {
+  "id": "s5",
+  "t": "Walt volvió a casa en tren, sin personaje y sin equipo.",
+  "gap": 0.25,
+  "dur": 2.83
+ },
+ {
+  "id": "s6",
+  "t": "Y durante el viaje, dibujó un ratón.",
+  "gap": 0.25,
+  "dur": 2.056
+ },
+ {
+  "id": "s7",
+  "t": "Meses después, nació Steamboat Willie, con Mickey Mouse.",
+  "gap": 0.25,
+  "dur": 3.036
+ },
+ {
+  "id": "s8",
+  "t": "Y en 2006, Disney recuperó a Oswald. El conejo, al fin, volvió a casa.",
+  "gap": 0.5,
+  "dur": 5.328
+ }
+]

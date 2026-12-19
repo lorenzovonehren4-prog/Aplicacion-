@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que un médico dijo que lavarse las manos salvaba vidas, y todos se rieron de él?",
+  "gap": 0.25,
+  "dur": 4.076
+ },
+ {
+  "id": "s1",
+  "t": "Viena, 1847. En un hospital, muchas madres morían tras dar a luz.",
+  "gap": 0.25,
+  "dur": 5.63
+ },
+ {
+  "id": "s2",
+  "t": "En la sala de los médicos morían hasta una de cada diez. En la de las parteras, muchas menos.",
+  "gap": 0.25,
+  "dur": 5.326
+ },
+ {
+  "id": "s3",
+  "t": "Ignaz Semmelweis descubrió por qué: los médicos venían de hacer autopsias.",
+  "gap": 0.25,
+  "dur": 3.84
+ },
+ {
+  "id": "s4",
+  "t": "Y entonces ordenó lavarse las manos con una solución de cal clorada.",
+  "gap": 0.25,
+  "dur": 3.16
+ },
+ {
+  "id": "s5",
+  "t": "Las muertes bajaron muchísimo, hasta uno o dos de cada cien.",
+  "gap": 0.25,
+  "dur": 3.011
+ },
+ {
+  "id": "s6",
+  "t": "Pero sus colegas se ofendieron. Nadie quería oír que sus manos mataban.",
+  "gap": 0.25,
+  "dur": 4.395
+ },
+ {
+  "id": "s7",
+  "t": "Nadie le hizo caso, y murió en 1865, sin que lo reconocieran.",
+  "gap": 0.25,
+  "dur": 4.482
+ },
+ {
+  "id": "s8",
+  "t": "Años después, Pasteur demostró que tenía razón. Un médico que se rieron, y que salvó vidas.",
+  "gap": 0.5,
+  "dur": 5.577
+ }
+]
