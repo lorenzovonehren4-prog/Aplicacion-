@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que un barco hundido en 1915 apareció en 2022... casi intacto?",
+  "gap": 0.25,
+  "dur": 6.101
+ },
+ {
+  "id": "s1",
+  "t": "Era el Endurance, el barco del explorador Ernest Shackleton.",
+  "gap": 0.25,
+  "dur": 3.344
+ },
+ {
+  "id": "s2",
+  "t": "En la Antártida, el hielo lo atrapó y lo aplastó poco a poco.",
+  "gap": 0.25,
+  "dur": 3.505
+ },
+ {
+  "id": "s3",
+  "t": "Se hundió en 1915. Los 28 hombres quedaron solos sobre el hielo.",
+  "gap": 0.25,
+  "dur": 5.388
+ },
+ {
+  "id": "s4",
+  "t": "Y, contra todo, todos sobrevivieron.",
+  "gap": 0.25,
+  "dur": 2.446
+ },
+ {
+  "id": "s5",
+  "t": "Más de cien años después, un robot buscó en el fondo del mar.",
+  "gap": 0.25,
+  "dur": 3.667
+ },
+ {
+  "id": "s6",
+  "t": "Lo encontró a 3.000 metros de profundidad.",
+  "gap": 0.25,
+  "dur": 3.386
+ },
+ {
+  "id": "s7",
+  "t": "Con su nombre aún escrito en la popa.",
+  "gap": 0.5,
+  "dur": 1.874
+ }
+]

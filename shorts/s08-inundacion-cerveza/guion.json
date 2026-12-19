@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que en 1814 una ola de cerveza inundó las calles de Londres?",
+  "gap": 0.25,
+  "dur": 3.853
+ },
+ {
+  "id": "s1",
+  "t": "Una cervecería tenía un tanque enorme, de más de seis metros de alto.",
+  "gap": 0.25,
+  "dur": 3.297
+ },
+ {
+  "id": "s2",
+  "t": "Un día, un aro de hierro se rompió... y el tanque reventó.",
+  "gap": 0.25,
+  "dur": 2.997
+ },
+ {
+  "id": "s3",
+  "t": "Rompió otros tanques, y más de un millón de litros salieron de golpe.",
+  "gap": 0.25,
+  "dur": 3.24
+ },
+ {
+  "id": "s4",
+  "t": "Una ola de cerveza tiró muros y entró en las casas del barrio.",
+  "gap": 0.25,
+  "dur": 2.833
+ },
+ {
+  "id": "s5",
+  "t": "Murieron ocho personas.",
+  "gap": 0.25,
+  "dur": 1.277
+ },
+ {
+  "id": "s6",
+  "t": "El juez lo declaró un accidente. Nadie fue culpable.",
+  "gap": 0.25,
+  "dur": 3.545
+ },
+ {
+  "id": "s7",
+  "t": "Una de las inundaciones más raras de la historia.",
+  "gap": 0.5,
+  "dur": 2.122
+ }
+]

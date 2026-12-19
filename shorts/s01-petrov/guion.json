@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que en 1983 un hombre evitó una guerra nuclear... por no hacer nada?",
+  "gap": 0.25,
+  "dur": 5.225
+ },
+ {
+  "id": "s1",
+  "t": "Stanislav Petrov vigilaba los satélites de alerta de la Unión Soviética.",
+  "gap": 0.25,
+  "dur": 4.005
+ },
+ {
+  "id": "s2",
+  "t": "De repente, el ordenador avisó: cinco misiles de Estados Unidos venían en camino.",
+  "gap": 0.25,
+  "dur": 5.193
+ },
+ {
+  "id": "s3",
+  "t": "Su deber era avisar a sus jefes, que podían responder con un ataque.",
+  "gap": 0.25,
+  "dur": 3.85
+ },
+ {
+  "id": "s4",
+  "t": "Pero algo no cuadraba: un ataque real tendría cientos de misiles, no cinco.",
+  "gap": 0.25,
+  "dur": 4.701
+ },
+ {
+  "id": "s5",
+  "t": "Así que lo informó como una falsa alarma. Y esperó.",
+  "gap": 0.25,
+  "dur": 3.775
+ },
+ {
+  "id": "s6",
+  "t": "No llegó ningún misil. El satélite había confundido el reflejo del sol en las nubes.",
+  "gap": 0.25,
+  "dur": 5.397
+ },
+ {
+  "id": "s7",
+  "t": "Su decisión estuvo en secreto durante años.",
+  "gap": 0.25,
+  "dur": 2.477
+ },
+ {
+  "id": "s8",
+  "t": "Un hombre, cinco minutos, y una alarma que no pulsó.",
+  "gap": 0.5,
+  "dur": 3.426
+ }
+]

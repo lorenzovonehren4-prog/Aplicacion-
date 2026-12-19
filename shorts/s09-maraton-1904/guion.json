@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que la maratón olímpica de 1904 la 'ganó' un corredor que fue en coche?",
+  "gap": 0.25,
+  "dur": 5.546
+ },
+ {
+  "id": "s1",
+  "t": "San Luis, 1904. Hacía un calor terrible, y la carretera era de polvo.",
+  "gap": 0.25,
+  "dur": 6.259
+ },
+ {
+  "id": "s2",
+  "t": "Solo había agua en un punto del recorrido, a propósito.",
+  "gap": 0.25,
+  "dur": 3.193
+ },
+ {
+  "id": "s3",
+  "t": "Fred Lorz se cansó, y subió a un coche durante kilómetros.",
+  "gap": 0.25,
+  "dur": 3.603
+ },
+ {
+  "id": "s4",
+  "t": "Bajó cerca del final... y cruzó la meta primero.",
+  "gap": 0.25,
+  "dur": 2.837
+ },
+ {
+  "id": "s5",
+  "t": "Lo descubrieron enseguida, y lo descalificaron.",
+  "gap": 0.25,
+  "dur": 2.717
+ },
+ {
+  "id": "s6",
+  "t": "El ganador real, Thomas Hicks, corrió con ayuda de sus entrenadores: le dieron veneno de ratas mezclado con brandy.",
+  "gap": 0.25,
+  "dur": 6.881
+ },
+ {
+  "id": "s7",
+  "t": "En esa época se creía que daba energía. Casi lo mata.",
+  "gap": 0.5,
+  "dur": 4.073
+ }
+]
