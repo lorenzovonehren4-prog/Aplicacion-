@@ -193,7 +193,7 @@ ok(await hasta(A, () => DR.S.faseSrv === 'juego', null, 12000), 'partida abierta
 ok(JSON.stringify(await ev(A, () => DR.S.armas)) === '["pistola","rifle","francotirador"]', 'armas de espacio abierto');
 // arma que no es de este modo: el servidor la ignora
 const hp3 = await ev(B, () => DR.S.hp);
-await ev(A, () => NET.enviar({ t: 'impacto', w: 'escopeta', zona: 'cuerpo', frac: 1, dist: 3 }));
+await ev(A, () => NET.enviar({ t: 'impacto', obj: DR.S.el.id, w: 'escopeta', zona: 'cuerpo', frac: 1, dist: 3 }));
 await espera(500);
 ok(await ev(B, () => DR.S.hp) === hp3, 'el servidor rechaza armas de otro modo (escopeta en abierto)');
 // francotirador con mira

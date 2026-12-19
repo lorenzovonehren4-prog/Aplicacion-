@@ -190,19 +190,47 @@ body[data-pantalla="s-seguridad"] #fondo, body[data-pantalla="s-juego"] #fondo, 
 .sala-codigo small { color: var(--suave); font: 600 11px var(--boton); text-transform: uppercase; letter-spacing: 2px; }
 .sala-codigo strong { font: 600 76px/.85 var(--titulo); letter-spacing: 12px; padding-left: 12px; color: #fff; text-shadow: 0 0 26px rgba(255, 106, 26, .45); }
 .sala-der { flex: 1; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-.jugadores { list-style: none; margin: 0; padding: 0; display: flex; align-items: stretch; gap: 0; }
-.jugadores li { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; background: var(--panel); border: 1px solid var(--linea); clip-path: var(--corte); padding: 12px 10px; position: relative; }
-.jugadores li b { font: 700 16px var(--boton); text-transform: uppercase; letter-spacing: 1px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.jugadores li:first-child { border-left: 3px solid var(--verde); }
-.jugadores li:nth-child(2) { border-right: 3px solid var(--rojo); }
-.jugadores li + li { margin-left: 34px; }
-.jugadores { position: relative; }
-.jugadores::after { content: 'VS'; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font: 700 30px/1 var(--titulo); color: var(--acento); text-shadow: 0 0 16px rgba(255, 106, 26, .6); pointer-events: none; }
-.jugadores li.vacio { color: var(--suave); border-style: dashed; animation: espera 1.6s ease-in-out infinite; font: 600 13px var(--boton); text-transform: uppercase; letter-spacing: 1px; }
+/* equipos: dos columnas con un VS en el medio */
+.equipos { display: flex; align-items: stretch; gap: 0; position: relative; }
+.equipos .vs { flex: none; align-self: center; width: 46px; text-align: center; font: 700 30px/1 var(--titulo); color: var(--acento); text-shadow: 0 0 16px rgba(255, 106, 26, .6); }
+.equipo { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.equipo h3 { margin: 0; display: flex; align-items: center; justify-content: space-between; font: 600 14px var(--boton); text-transform: uppercase; letter-spacing: 2px; padding: 3px 10px; color: #160700; clip-path: var(--corte-chico); }
+.equipo h3 small { font: 600 20px/1 var(--titulo); }
+.equipo.mio h3 { background: linear-gradient(90deg, var(--verde), #a7f3d0); color: #032015; }
+.equipo:not(.mio) h3 { background: linear-gradient(90deg, var(--rojo), #ff8a80); color: #2a0402; }
+.equipo ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+.equipo li { display: flex; align-items: center; gap: 10px; background: var(--panel); border: 1px solid var(--linea); clip-path: var(--corte-chico); padding: 6px 10px; min-height: 52px; position: relative; }
+.equipo.mio li { border-left: 3px solid var(--verde); } .equipo:not(.mio) li { border-left: 3px solid var(--rojo); }
+.equipo li.yo { background: linear-gradient(90deg, rgba(52, 211, 153, .16), var(--panel)); }
+.j-txt { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.j-txt b { font: 700 15px/1.1 var(--boton); text-transform: uppercase; letter-spacing: 1px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.equipo li.vacio { color: var(--suave); border-style: dashed; animation: espera 1.6s ease-in-out infinite; font: 600 12px var(--boton); text-transform: uppercase; letter-spacing: 1.5px; }
+.equipos.uno .equipo li { min-height: 76px; }
 @keyframes espera { 50% { opacity: .55; } }
-.jugadores .estado { font: 600 11px var(--boton); color: var(--suave); text-transform: uppercase; letter-spacing: 1px; }
-.jugadores .estado.listo { color: var(--verde); }
-.jugadores .rol { font: 600 10px var(--boton); color: var(--acento-claro); text-transform: uppercase; letter-spacing: 2px; margin-top: -4px; }
+.estado { font: 600 10.5px var(--boton); color: var(--suave); text-transform: uppercase; letter-spacing: 1px; }
+.estado.listo { color: var(--verde); }
+.rol { font: 600 10px var(--boton); color: var(--acento-claro); text-transform: uppercase; letter-spacing: 2px; }
+.mini-figura { width: 26px; height: 42px; flex: none; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .6)); }
+.polo-caja .mini-figura { width: 30px; height: 46px; justify-self: center; }
+.sala-acciones { width: 100%; } .sala-acciones #listo-btn { flex: 2; } #equipo-btn { white-space: nowrap; font-size: 13px; padding: 0 12px; } #equipo-btn[hidden] { display: none; }
+/* selector de jugadores */
+.formatos { display: flex; margin-left: auto; background: rgba(0, 0, 0, .4); padding: 4px; gap: 4px; clip-path: var(--corte-chico); border: 1px solid var(--linea); }
+.formatos button { border: 0; background: transparent; padding: 8px 14px; font: 600 18px/1 var(--titulo); letter-spacing: 1px; color: var(--suave); clip-path: var(--corte-chico); min-width: 64px; }
+.formatos button i { font: 600 11px var(--boton); font-style: normal; opacity: .75; }
+.formatos button.on { background: var(--acento); color: #160700; }
+/* mi ropa */
+.ropa-cuerpo { display: flex; gap: 16px; width: 100%; max-width: 920px; align-items: stretch; }
+.ropa-vista { flex: none; width: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: radial-gradient(circle at 50% 40%, rgba(255, 106, 26, .18), transparent 70%), var(--panel); border: 1px solid var(--linea); clip-path: var(--corte); padding: 12px; }
+.figura { width: 110px; height: 176px; filter: drop-shadow(0 10px 14px rgba(0, 0, 0, .7)); }
+.figura use, .mini-figura use { transition: fill .2s; }
+#ropa-nombre { margin: 0; font: 600 13px var(--boton); text-transform: uppercase; letter-spacing: 1px; color: var(--oro); text-align: center; }
+.ropa-der { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.paleta-cab { display: flex; align-items: baseline; gap: 10px; } .paleta-cab b { font: 600 15px var(--boton); text-transform: uppercase; letter-spacing: 1.5px; } .paleta-cab small { color: var(--suave); font-size: 12px; }
+.paleta { display: grid; grid-template-columns: repeat(16, 1fr); gap: 5px; }
+.paleta button { aspect-ratio: 1; border: 2px solid rgba(255, 255, 255, .18); background: var(--c); clip-path: var(--corte-chico); padding: 0; position: relative; transition: transform .12s; }
+.paleta button.on { border-color: #fff; transform: scale(1.12); box-shadow: 0 0 0 2px var(--acento) inset; }
+.paleta button.on::after { content: '✓'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font: 700 14px var(--boton); color: #fff; text-shadow: 0 0 3px #000, 0 0 2px #000; }
+#ropa-ok { margin-top: 4px; }
 .swatch { width: 40px; height: 40px; background: var(--panel2); display: flex; overflow: hidden; flex: none; border: 2px solid rgba(255, 255, 255, .15); clip-path: var(--corte-chico); }
 .swatch i { flex: 1; }
 .polo-caja { display: grid; grid-template-columns: 46px 1fr auto; align-items: center; gap: 12px; background: var(--panel); border: 1px solid var(--linea); clip-path: var(--corte); padding: 10px 12px; }
@@ -249,14 +277,22 @@ body[data-pantalla="s-seguridad"] #fondo, body[data-pantalla="s-juego"] #fondo, 
 #m-yo { color: var(--verde); background: linear-gradient(180deg, rgba(52, 211, 153, .18), transparent); }
 #m-el { color: var(--rojo); background: linear-gradient(180deg, rgba(255, 59, 48, .18), transparent); }
 .marcador small { display: flex; align-items: center; font: 600 11px var(--boton); color: var(--suave); text-transform: uppercase; letter-spacing: 1.5px; padding: 0 10px; }
-.rival-vida { margin-left: auto; width: 150px; background: rgba(6, 8, 12, .72); clip-path: var(--corte-chico); padding: 6px 10px; flex: none; border-right: 2px solid var(--rojo); }
+.lado-der { margin-left: auto; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; pointer-events: none !important; }
+.enemigos { display: flex; flex-direction: column; gap: 4px; flex: none; pointer-events: none; }
+.rival-vida { width: 150px; background: rgba(6, 8, 12, .72); clip-path: var(--corte-chico); padding: 5px 10px; border-right: 2px solid var(--rojo); }
+.rival-vida.caido, .amigo-vida.caido { opacity: .4; } .caido small { text-decoration: line-through; }
+.mi-lado { display: flex; flex-direction: column; gap: 4px; }
+.amigos { display: flex; flex-direction: column; gap: 3px; }
+.amigo-vida { width: 120px; background: rgba(6, 8, 12, .6); clip-path: var(--corte-chico); padding: 3px 8px; border-left: 2px solid #22d3ee; }
+.amigo-vida small { display: block; font: 600 10px var(--boton); color: #a5f3fc; text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.amigo-vida .barra { height: 5px; } .amigo-vida .barra i { background: #22d3ee; }
 .rival-vida small { display: block; font: 600 11px var(--boton); color: #ffb4ae; text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .barra { height: 8px; background: rgba(255, 255, 255, .14); overflow: hidden; transform: skewX(-18deg); }
 .barra i { display: block; height: 100%; width: 100%; background: var(--rojo); transition: width .2s; }
 .barra.grande { height: 12px; width: clamp(90px, 16vw, 170px); }
 .barra.grande i { background: linear-gradient(90deg, #22c55e, #86efac); }
-#radar { position: absolute; top: calc(62px + var(--seg-arriba)); right: max(10px, var(--seg-der)); width: 112px; height: 112px; display: none; pointer-events: none; }
-#radar-txt { position: absolute; top: calc(176px + var(--seg-arriba)); right: max(10px, var(--seg-der)); width: 112px; text-align: center; margin: 0; font: 600 12px var(--boton); text-transform: uppercase; text-shadow: 0 1px 3px #000; display: none; }
+#radar { position: absolute; bottom: calc(150px + var(--seg-abajo)); left: max(10px, var(--seg-izq)); right: max(10px, var(--seg-der)); width: 112px; height: 112px; display: none; pointer-events: none; }
+#radar-txt { position: absolute; bottom: calc(130px + var(--seg-abajo)); left: max(10px, var(--seg-izq)); width: 112px; text-align: center; margin: 0; font: 600 12px var(--boton); text-transform: uppercase; text-shadow: 0 1px 3px #000; display: none; }
 .abierto #radar, .abierto #radar-txt { display: block; }
 
 #mira { position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; transform: scale(var(--abre, 1)); transition: transform .2s ease-out; }
@@ -279,7 +315,20 @@ body[data-pantalla="s-seguridad"] #fondo, body[data-pantalla="s-juego"] #fondo, 
 @media (orientation: portrait) { #s-juego #girar { display: flex; } }
 #etiqueta { position: absolute; left: 50%; top: calc(50% + 32px); transform: translateX(-50%); margin: 0; font: 700 12px var(--boton); text-transform: uppercase; letter-spacing: 1px; padding: 3px 9px; background: rgba(0, 0, 0, .55); clip-path: var(--corte-chico); white-space: nowrap; pointer-events: none; }
 #etiqueta:empty { display: none; }
-#etiqueta.rival { color: #ffb4ae; }
+#etiqueta.rival { color: #ffb4ae; } #etiqueta.amigo { color: #a5f3fc; } #etiqueta.duda { color: #fcd34d; }
+#etiqueta .rango { display: block; font-style: normal; font-size: 10px; letter-spacing: 1.2px; text-align: center; }
+.rango.bueno { color: #4ade80; } .rango.medio { color: #fcd34d; } .rango.malo { color: #f87171; }
+#mira.amigo i, #mira.amigo b { background: #22d3ee; }
+/* quién eliminó a quién */
+#feed { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; pointer-events: none; }
+#feed li { display: flex; align-items: center; gap: 8px; background: rgba(6, 8, 12, .7); padding: 3px 10px; clip-path: var(--corte-chico); font: 600 12px var(--boton); text-transform: uppercase; letter-spacing: .6px; animation: entra .25s ease-out; transition: opacity .5s; }
+#feed li.sale { opacity: 0; }
+#feed .arma { color: var(--oro); font-size: 10.5px; } #feed .yo { color: #fff; } #feed .amigo { color: #67e8f9; } #feed .enemigo { color: #ff8a80; }
+@keyframes entra { from { transform: translateX(30px); opacity: 0; } }
+#eliminado { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; background: radial-gradient(ellipse at center, rgba(0, 0, 0, .25), rgba(60, 0, 0, .6)); filter: none; pointer-events: none; }
+#eliminado b { font: 700 clamp(48px, 15vh, 96px)/.9 var(--titulo); text-transform: uppercase; letter-spacing: 4px; color: var(--rojo); text-shadow: 0 0 30px rgba(255, 59, 48, .5); }
+#eliminado small { font: 600 14px var(--boton); text-transform: uppercase; letter-spacing: 1.5px; background: rgba(0, 0, 0, .55); padding: 4px 14px; clip-path: var(--corte-chico); }
+.carta .mejor { margin: 0; font: 600 12px var(--boton); text-transform: uppercase; letter-spacing: 1px; color: var(--suave); } .carta .mejor b { color: var(--oro); }
 #acierto { position: absolute; left: 50%; top: 50%; width: 38px; height: 38px; margin: -19px; pointer-events: none; opacity: 0;
   background: linear-gradient(45deg, transparent 46%, #fff 46% 54%, transparent 54%), linear-gradient(-45deg, transparent 46%, #fff 46% 54%, transparent 54%);
   -webkit-mask: radial-gradient(circle, transparent 8px, #000 9px); mask: radial-gradient(circle, transparent 8px, #000 9px); }
@@ -343,7 +392,7 @@ body[data-pantalla="s-seguridad"] #fondo, body[data-pantalla="s-juego"] #fondo, 
 #fin h2.gana { color: var(--oro); text-shadow: 0 0 40px rgba(255, 194, 26, .5); }
 #fin h2.pierde { color: var(--rojo); text-shadow: 0 0 40px rgba(255, 59, 48, .45); }
 #fin p { margin: 0; color: #c3cad6; font: 600 14px var(--boton); text-transform: uppercase; letter-spacing: 1.5px; }
-#fin ul { list-style: none; padding: 0; margin: 4px 0 8px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(560px, 100%); }
+#fin ul { list-style: none; padding: 0; margin: 4px 0 8px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; width: min(680px, 100%); }
 #fin li { background: var(--panel); border: 1px solid var(--linea); clip-path: var(--corte-chico); padding: 8px 10px; font: 600 10px var(--boton); color: var(--suave); text-transform: uppercase; letter-spacing: 1px; text-align: center; }
 #fin li b { display: block; font: 600 32px/1 var(--titulo); color: var(--texto); }
 #fin .btn.grande { width: min(270px, 40vw); }
@@ -359,7 +408,7 @@ body[data-pantalla="s-seguridad"] #fondo, body[data-pantalla="s-juego"] #fondo, 
   .menu-der { order: -1; }
   .vitrina { height: 30vh; }
   .modos { flex-direction: column; align-items: center; } .modo { width: 100%; }
-  .sala-cuerpo { flex-direction: column; }
+  .sala-cuerpo, .ropa-cuerpo { flex-direction: column; } .ropa-vista { width: 100%; }
   #fin ul { grid-template-columns: 1fr 1fr; }
 }
 /* ---------- Horizontal bajo (celulares) ---------- */
@@ -379,7 +428,10 @@ body[data-pantalla="s-seguridad"] #fondo, body[data-pantalla="s-juego"] #fondo, 
   .modo { min-height: 170px; }
   .pasos { columns: 2; column-gap: 28px; display: block; } .pasos li { break-inside: avoid; margin-bottom: 8px; }
   .sala-codigo strong { font-size: 62px; }
-  .jugadores li { padding: 8px; } .swatch { width: 32px; height: 32px; }
+  .equipo li { padding: 4px 8px; min-height: 44px; } .equipos.uno .equipo li { min-height: 60px; } .swatch { width: 32px; height: 32px; }
+  .sala-codigo { min-width: 190px; padding: 12px 18px; }
+  .ropa-vista { width: 150px; } .figura { width: 80px; height: 128px; } .paleta { gap: 4px; }
+  .formatos button { padding: 6px 10px; min-width: 54px; font-size: 16px; }
   .ctl-fuego { width: 100px; height: 100px; } .ctl-mira { width: 90px; height: 90px; }
   .municion { bottom: calc(132px + var(--seg-abajo)); }
   .ranura { width: 76px; height: 50px; } .ranura img { height: 26px; }

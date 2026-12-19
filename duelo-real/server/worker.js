@@ -2,17 +2,27 @@
 // celulares por WebSocket, lleva la vida, las rondas y el marcador, y decide el daño (así nadie
 // puede inventarse tiros). La ubicación solo se reenvía al rival de la sala y nunca se guarda.
 
-// Daño por arma: base, multiplicador a la cabeza, distancia hasta donde pega completo y donde ya
-// casi no hace daño, y el tiempo mínimo entre tiros (para frenar trampas).
+// Daño por arma, como en Fortnite: cada una pega más en su distancia ideal. `rango` son puntos
+// [metros, multiplicador] (entre puntos se interpola): la escopeta y el subfusil ("la cuadradita")
+// mandan de cerca, la pistola a media distancia, el rifle de media a lejos y la sniper de lejos.
+// `min` es el tiempo mínimo entre tiros (frena trampas).
 const ARMAS = {
-  pistola: { dmg: 24, cabeza: 1.8, cerca: 12, lejos: 35, min: 0.22, modos: ['cerrado', 'abierto'] },
-  escopeta: { dmg: 75, cabeza: 1.25, cerca: 4, lejos: 16, min: 0.75, modos: ['cerrado'] },
-  subfusil: { dmg: 11, cabeza: 1.6, cerca: 8, lejos: 25, min: 0.07, modos: ['cerrado'] },
-  rifle: { dmg: 19, cabeza: 1.7, cerca: 25, lejos: 70, min: 0.11, modos: ['abierto'] },
-  francotirador: { dmg: 80, cabeza: 2.0, cerca: 60, lejos: 200, min: 1.2, modos: ['abierto'] },
+  pistola: { dmg: 24, cabeza: 1.8, min: 0.22, modos: ['cerrado', 'abierto'], rango: [[0, 0.9], [5, 1], [10, 1.2], [20, 1.2], [30, 0.9], [45, 0.55], [70, 0.3]] },
+  escopeta: { dmg: 75, cabeza: 1.25, min: 0.75, modos: ['cerrado'], rango: [[0, 1.2], [3, 1], [6, 0.75], [10, 0.45], [16, 0.2], [25, 0.1]] },
+  subfusil: { dmg: 14, cabeza: 1.6, min: 0.07, modos: ['cerrado'], rango: [[0, 1.35], [4, 1.3], [8, 1], [15, 0.7], [25, 0.4], [40, 0.25]] },
+  rifle: { dmg: 19, cabeza: 1.7, min: 0.11, modos: ['abierto'], rango: [[0, 0.9], [8, 1], [25, 1.1], [45, 1], [70, 0.7], [100, 0.45]] },
+  francotirador: { dmg: 80, cabeza: 2.0, min: 1.2, modos: ['abierto'], rango: [[0, 0.75], [10, 0.85], [25, 1], [50, 1.2], [100, 1.3], [200, 1.1]] },
 };
+function multRango(w, d) {
+  const r = w.rango;
+  if (d <= r[0][0]) return r[0][1];
+  for (let i = 1; i < r.length; i++) if (d <= r[i][0]) { const [d0, m0] = r[i - 1], [d1, m1] = r[i]; return m0 + (m1 - m0) * (d - d0) / (d1 - d0); }
+  return r[r.length - 1][1];
+}
 const META = 3;          // gana quien llega primero a 3 rondas
 const CURA = 50;         // la poción cura 50 (una por partida)
+const COLOR = /^#[0-9a-f]{6}$/i;
+const otro = e => (e === 'A' ? 'B' : 'A');
 
 export default {
   async fetch(req, env) {
@@ -67,8 +77,10 @@ export class Sala {
   constructor(state, env) {
     this.state = state;
     this.jug = new Map();      // id → jugador
-    this.modo = null; this.host = null; this.fase = 'sala'; this.ronda = 0; this.timer = null; this.creada = 0;
+    this.modo = null; this.formato = 1; this.host = null; this.fase = 'sala'; this.ronda = 0; this.timer = null; this.creada = 0;
+    this.puntos = { A: 0, B: 0 };
   }
+  get max() { return this.formato * 2; }
   async fetch(req) {
     const url = new URL(req.url);
     if (url.pathname === '/estado') return json({ ocupada: this.jug.size > 0 });
@@ -79,14 +91,21 @@ export class Sala {
     const nombre = limpio(url.searchParams.get('nombre'), 16) || 'Jugador';
     const modo = url.searchParams.get('modo');
     const crear = url.searchParams.get('crear') === '1';
+    const cerrar = (msg, code) => { srv.send(JSON.stringify({ t: 'error', msg })); srv.close(code, 'no'); return new Response(null, { status: 101, webSocket: cli }); };
     let j = this.jug.get(pid);
     if (j) { try { j.ws.close(4000, 'Te conectaste desde otro lado'); } catch (e) { /* ya cerrado */ } j.ws = srv; j.on = true; j.nombre = nombre; }
     else {
-      if (!crear && this.jug.size === 0) { srv.send(JSON.stringify({ t: 'error', msg: 'Esa sala no existe. Revisa el código.' })); srv.close(4004, 'no existe'); return new Response(null, { status: 101, webSocket: cli }); }
-      if (crear && this.jug.size > 0) { srv.send(JSON.stringify({ t: 'error', msg: 'Ese código ya está en uso.' })); srv.close(4009, 'ocupada'); return new Response(null, { status: 101, webSocket: cli }); }
-      if (this.jug.size >= 2) { srv.send(JSON.stringify({ t: 'error', msg: 'La sala ya está llena (son 2 jugadores).' })); srv.close(4003, 'llena'); return new Response(null, { status: 101, webSocket: cli }); }
-      if (crear) { this.modo = modo === 'abierto' ? 'abierto' : 'cerrado'; this.host = pid; this.creada = Date.now(); this.fase = 'sala'; this.ronda = 0; }
-      j = { id: pid, ws: srv, on: true, nombre, listo: false, polo: null, hp: 100, vivo: true, cura: true, ultimo: {}, puntos: 0, pos: null };
+      if (!crear && this.jug.size === 0) return cerrar('Esa sala no existe. Revisa el código.', 4004);
+      if (crear && this.jug.size > 0) return cerrar('Ese código ya está en uso.', 4009);
+      if (crear) {
+        this.modo = modo === 'abierto' ? 'abierto' : 'cerrado';
+        this.formato = Math.max(1, Math.min(3, parseInt(url.searchParams.get('formato'), 10) || 1));
+        this.host = pid; this.creada = Date.now(); this.fase = 'sala'; this.ronda = 0; this.puntos = { A: 0, B: 0 };
+      }
+      if (this.jug.size >= this.max) return cerrar(`La sala ya está llena (${this.formato} contra ${this.formato}).`, 4003);
+      if (this.fase !== 'sala' && this.fase !== 'fin') return cerrar('La partida ya empezó. Espera a que termine.', 4005);
+      const enA = this.equipo('A').length, enB = this.equipo('B').length;
+      j = { id: pid, ws: srv, on: true, nombre, equipo: enA <= enB ? 'A' : 'B', listo: false, polo: null, ropa: null, hp: 100, vivo: true, cura: true, ultimo: {}, bajas: 0 };
       this.jug.set(pid, j);
     }
     srv.addEventListener('message', ev => { try { this.mensaje(j, JSON.parse(ev.data)); } catch (e) { /* mensaje dañado */ } });
@@ -96,82 +115,103 @@ export class Sala {
     this.enviarSala();
     return new Response(null, { status: 101, webSocket: cli });
   }
-  rival(j) { for (const o of this.jug.values()) if (o !== j) return o; return null; }
+  equipo(e) { return [...this.jug.values()].filter(x => x.equipo === e); }
   a(j, o) { if (j && j.on) try { j.ws.send(JSON.stringify(o)); } catch (e) { /* desconectado */ } }
-  todos(o) { for (const j of this.jug.values()) this.a(j, o); }
+  todos(o, menos) { for (const j of this.jug.values()) if (j !== menos) this.a(j, o); }
   enviarSala() {
-    this.todos({ t: 'sala', modo: this.modo, host: this.host, fase: this.fase, ronda: this.ronda, meta: META,
-      jugadores: [...this.jug.values()].map(j => ({ id: j.id, nombre: j.nombre, listo: j.listo, on: j.on, polo: j.polo, hp: j.hp, vivo: j.vivo, cura: j.cura, puntos: j.puntos })) });
+    this.todos({ t: 'sala', modo: this.modo, formato: this.formato, host: this.host, fase: this.fase, ronda: this.ronda, meta: META, puntos: this.puntos,
+      jugadores: [...this.jug.values()].map(j => ({ id: j.id, nombre: j.nombre, equipo: j.equipo, listo: j.listo, on: j.on, polo: j.polo, ropa: j.ropa, hp: j.hp, vivo: j.vivo, cura: j.cura, bajas: j.bajas })) });
   }
   salio(j) {
     if (this.fase === 'sala' || this.fase === 'fin') {
       this.jug.delete(j.id);
-      if (this.host === j.id) { const o = this.rival(j); this.host = o ? o.id : null; }
+      if (this.host === j.id) { const o = [...this.jug.values()][0]; this.host = o ? o.id : null; }
     }
     if (![...this.jug.values()].some(x => x.on)) { clearTimeout(this.timer); this.jug.clear(); this.fase = 'sala'; this.modo = null; return; }
     this.todos({ t: 'aviso', msg: j.nombre + ' se desconectó' });
+    // en plena ronda, el que se va cuenta como fuera de combate
+    if (this.fase === 'juego' && j.vivo) { j.vivo = false; j.hp = 0; this.todos({ t: 'baja', id: j.id, por: null, desconecto: true, ...this.revisarRonda(otro(j.equipo)) }); }
     this.enviarSala();
   }
   mensaje(j, m) {
-    const r = this.rival(j);
     switch (m.t) {
       case 'polo':
         if (Array.isArray(m.hist) && m.hist.length <= 40) { j.polo = { hist: m.hist.map(v => Math.max(0, Math.min(1, +v || 0))), colores: (Array.isArray(m.colores) ? m.colores : []).slice(0, 3).map(c => String(c)).filter(c => /^(#[0-9a-f]{3,8}|hsl\(\d{1,3} \d{1,3}% \d{1,3}%\))$/i.test(c)) }; this.enviarSala(); }
         break;
+      case 'ropa': {
+        const ok = c => (COLOR.test(String(c || '')) ? String(c).toLowerCase() : null);
+        const r = { arriba: ok(m.arriba), abajo: ok(m.abajo) };
+        j.ropa = r.arriba || r.abajo ? r : null; this.enviarSala();
+        break;
+      }
+      case 'equipo':
+        if (this.fase !== 'sala' && this.fase !== 'fin') return;
+        if (this.equipo(otro(j.equipo)).length >= this.formato) { this.a(j, { t: 'aviso', msg: 'El otro equipo está lleno' }); return; }
+        j.equipo = otro(j.equipo); j.listo = false; this.enviarSala();
+        break;
       case 'listo':
         if (this.fase !== 'sala' && this.fase !== 'fin') return;
         j.listo = !!m.v; this.enviarSala();
-        if (this.jug.size === 2 && [...this.jug.values()].every(x => x.listo && x.on)) this.empezarPartida();
+        if (this.jug.size === this.max && this.equipo('A').length === this.formato && [...this.jug.values()].every(x => x.listo && x.on)) this.empezarPartida();
         break;
       case 'disparo':
-        if (this.fase === 'juego' && r) this.a(r, { t: 'disparo', w: ARMAS[m.w] ? m.w : 'pistola' });
+        if (this.fase === 'juego') this.todos({ t: 'disparo', id: j.id, w: ARMAS[m.w] ? m.w : 'pistola' }, j);
         break;
-      case 'impacto': this.impacto(j, r, m); break;
+      case 'impacto': this.impacto(j, m); break;
       case 'cura':
         if (this.fase !== 'juego' || !j.vivo || !j.cura) return;
         j.cura = false; j.hp = Math.min(100, j.hp + CURA);
         this.todos({ t: 'vida', id: j.id, hp: j.hp, cura: true }); this.enviarSala();
         break;
       case 'pos':
-        if (this.modo !== 'abierto' || this.fase !== 'juego' || !r) return;
-        if (Math.abs(m.lat) <= 90 && Math.abs(m.lon) <= 180) this.a(r, { t: 'pos', lat: +m.lat, lon: +m.lon, acc: Math.min(999, +m.acc || 50) });
+        if (this.modo !== 'abierto' || this.fase !== 'juego') return;
+        if (Math.abs(m.lat) <= 90 && Math.abs(m.lon) <= 180) this.todos({ t: 'pos', id: j.id, lat: +m.lat, lon: +m.lon, acc: Math.min(999, +m.acc || 50) }, j);
         break;
       case 'ping': this.a(j, { t: 'pong', c: m.c }); break;
     }
   }
   empezarPartida() {
-    for (const x of this.jug.values()) { x.puntos = 0; x.cura = true; x.listo = false; }
+    for (const x of this.jug.values()) { x.cura = true; x.listo = false; x.bajas = 0; }
+    this.puntos = { A: 0, B: 0 };
     this.ronda = 0; this.empezarRonda();
   }
   empezarRonda() {
     this.ronda++;
-    for (const x of this.jug.values()) { x.hp = 100; x.vivo = true; x.ultimo = {}; }
+    for (const x of this.jug.values()) { x.hp = 100; x.vivo = x.on; x.ultimo = {}; }
     this.fase = 'cuenta'; this.enviarSala();
     this.todos({ t: 'cuenta', ronda: this.ronda, s: 5 });
     clearTimeout(this.timer);
     this.timer = setTimeout(() => { this.fase = 'juego'; this.inicio = Date.now(); this.enviarSala(); this.todos({ t: 'ya', ronda: this.ronda }); }, 5000);
   }
-  impacto(j, r, m) {
-    if (this.fase !== 'juego' || !r || !j.vivo || !r.vivo) return;
+  // ¿Quedó un equipo sin nadie en pie? Entonces la ronda es del otro.
+  revisarRonda(ganador) {
+    const perdedor = otro(ganador);
+    if (this.equipo(perdedor).some(x => x.vivo)) return { ronda: false };
+    this.puntos[ganador]++;
+    const fin = this.puntos[ganador] >= META;
+    this.fase = fin ? 'fin' : 'pausa';
+    clearTimeout(this.timer);
+    if (!fin) this.timer = setTimeout(() => this.empezarRonda(), 4000);
+    return { ronda: true, gana: ganador, fin };
+  }
+  impacto(j, m) {
+    if (this.fase !== 'juego' || !j.vivo) return;
+    const r = this.jug.get(String(m.obj || ''));
+    if (!r || !r.vivo || r.equipo === j.equipo) return;      // sin fuego amigo
     const w = ARMAS[m.w]; if (!w || !w.modos.includes(this.modo)) return;
     const now = Date.now();
     if (now - (j.ultimo[m.w] || 0) < w.min * 1000 * 0.8) return;
     j.ultimo[m.w] = now;
     const d = Math.max(0.5, Math.min(300, +m.dist || 10));
-    const caida = d <= w.cerca ? 1 : d >= w.lejos ? 0.15 : 1 - 0.85 * (d - w.cerca) / (w.lejos - w.cerca);
     const frac = Math.max(0.1, Math.min(1, m.frac == null ? 1 : +m.frac));
     const cabeza = m.zona === 'cabeza';
-    const dmg = Math.round(w.dmg * caida * frac * (cabeza ? w.cabeza : 1));
+    const dmg = Math.max(1, Math.round(w.dmg * multRango(w, d) * frac * (cabeza ? w.cabeza : 1)));
     r.hp = Math.max(0, r.hp - dmg);
-    this.todos({ t: 'vida', id: r.id, hp: r.hp, por: j.id, dmg, cabeza, w: m.w });
+    this.todos({ t: 'vida', id: r.id, hp: r.hp, por: j.id, dmg, cabeza, w: m.w, dist: Math.round(d) });
     if (r.hp <= 0) {
-      r.vivo = false; j.puntos++;
-      const fin = j.puntos >= META;
-      this.fase = fin ? 'fin' : 'pausa';
-      this.todos({ t: 'baja', id: r.id, por: j.id, w: m.w, cabeza, fin });
+      r.vivo = false; j.bajas++;
+      this.todos({ t: 'baja', id: r.id, por: j.id, w: m.w, cabeza, ...this.revisarRonda(j.equipo) });
       this.enviarSala();
-      clearTimeout(this.timer);
-      if (!fin) this.timer = setTimeout(() => this.empezarRonda(), 4000);
     }
   }
 }

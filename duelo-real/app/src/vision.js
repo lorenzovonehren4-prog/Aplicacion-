@@ -142,10 +142,16 @@
       const iw = (b - a) * 0.18, ih = (e - c);
       tor = { x0: a + iw, x1: b - iw, y0: c + ih * 0.12, y1: e - ih * 0.12 };
     }
-    let hist = null;
+    let hist = null, histAbajo = null;
     if (tor && img) {
       const s = img.width / W;
       hist = histograma(img, tor.x0 * s, tor.y0 * s, tor.x1 * s, tor.y1 * s);
+      // pantalón: de las caderas a las rodillas, sin los bordes
+      if (caderas && vis(p[25]) && vis(p[26])) {
+        const xs = [p[23].x, p[24].x, p[25].x, p[26].x], a = Math.min(...xs), b = Math.max(...xs);
+        const c = Math.min(p[23].y, p[24].y), e = Math.max(p[25].y, p[26].y), iw = (b - a) * 0.15, ih = (e - c);
+        if (ih > 4) histAbajo = histograma(img, (a + iw) * s, (c + ih * 0.15) * s, (b - iw) * s, (e - ih * 0.1) * s);
+      }
     }
     // distancia: largo del torso ≈ 0,50 m; si no se ven las caderas, ancho de hombros ≈ 0,38 m
     const f = focal(W, H);
@@ -154,7 +160,7 @@
       const t = dd({ x: (p[11].x + p[12].x) / 2, y: (p[11].y + p[12].y) / 2 }, { x: (p[23].x + p[24].x) / 2, y: (p[23].y + p[24].y) / 2 });
       dist = Math.max(0.50 * f / Math.max(t, 1), 0.38 * f / Math.max(sw, 1) * 0.85);
     } else dist = 0.38 * f / sw;
-    return { p, sw, cab, rc, caja: { x0, y0, x1, y1 }, tor, hist, dist: Math.max(0.5, Math.min(250, dist)), W, H };
+    return { p, sw, cab, rc, caja: { x0, y0, x1, y1 }, tor, hist, histAbajo, dist: Math.max(0.5, Math.min(250, dist)), W, H };
   }
 
   // Corre la detección sobre el cuadro actual de la cámara.
@@ -179,21 +185,55 @@
     return V.dets;
   };
 
-  // ¿Quién es el rival? El que lleva un polo parecido al de la foto. Sin foto, cualquiera.
-  let previo = null;
-  V.UMBRAL = 0.62;
-  V.marcarRival = function (dets, poloRival) {
-    let mejor = null, mejorS = -1;
-    for (const d of dets) {
-      let s = poloRival ? V.parecido(d.hist, poloRival) : 0.5 + Math.min(0.4, (d.caja.y1 - d.caja.y0) / d.H * 0.4);
-      // seguimiento: si está donde estaba el rival hace un momento, le damos un empujón
-      if (previo && solape(previo, d.caja) > 0.3) s += 0.08;
-      d.parecido = s;
-      if (s > mejorS) { mejorS = s; mejor = d; }
+  // ¿Quién es quién? Cada persona de la cámara se compara con la ropa de TODOS los jugadores (foto
+  // del polo, color de arriba y color del pantalón). Se reparte de la mejor pareja a la peor, sin
+  // repetir, y solo se nombra a alguien si el parecido es alto y no se confunde con alguien del
+  // otro equipo: así el tiro siempre le cae a la persona correcta (y nunca a un desconocido).
+  V.UMBRAL = 0.62; V.MARGEN = 0.06;
+  const previos = new Map(); // id → última caja (seguimiento entre cuadros)
+  V.puntaje = function (d, pf) {
+    if (!d.hist) return 0;
+    let arriba = 0;
+    if (pf.polo) arriba = V.parecido(d.hist, pf.polo);
+    if (pf.arriba) arriba = Math.max(arriba, V.parecido(d.hist, pf.arriba) * 0.97);
+    if (pf.abajo && d.histAbajo) {
+      const abajo = V.parecido(d.histAbajo, pf.abajo);
+      return pf.polo || pf.arriba ? arriba * 0.65 + abajo * 0.35 : abajo * 0.9;
     }
-    for (const d of dets) d.rival = d === mejor && (!poloRival || mejorS >= V.UMBRAL);
-    previo = mejor && mejor.rival ? mejor.caja : null;
-    return dets.find(d => d.rival) || null;
+    return arriba;
+  };
+  V.identificar = function (dets, perfiles, miEquipo) {
+    for (const d of dets) { d.quien = null; d.equipo = null; d.rival = false; d.duda = false; d.parecido = 0; }
+    const conRopa = perfiles.filter(pf => pf.polo || pf.arriba || pf.abajo);
+    if (!conRopa.length) { // nadie dio su ropa (solo 1 contra 1): la persona más grande es el rival
+      const enemigo = perfiles.find(pf => pf.equipo !== miEquipo);
+      const d = dets.slice().sort((a, b) => (b.caja.y1 - b.caja.y0) - (a.caja.y1 - a.caja.y0))[0];
+      if (d && enemigo && perfiles.length === 1) { d.quien = enemigo.id; d.equipo = enemigo.equipo; d.rival = true; d.parecido = 1; }
+      return dets;
+    }
+    const pares = [];
+    for (const d of dets) {
+      d.puntajes = {};
+      for (const pf of conRopa) {
+        let sc = V.puntaje(d, pf);
+        const prev = previos.get(pf.id);
+        if (prev && solape(prev, d.caja) > 0.3) sc += 0.08;
+        d.puntajes[pf.id] = sc;
+        pares.push({ d, pf, sc });
+      }
+    }
+    pares.sort((a, b) => b.sc - a.sc);
+    const usados = new Set();
+    for (const { d, pf, sc } of pares) {
+      if (sc < V.UMBRAL || d.quien || usados.has(pf.id)) continue;
+      // ¿se parece casi igual a alguien del otro bando? Entonces no estamos seguros: no cuenta
+      const confuso = conRopa.some(o => o.id !== pf.id && o.equipo !== pf.equipo && d.puntajes[o.id] > sc - V.MARGEN);
+      if (confuso) { d.duda = true; continue; }
+      d.quien = pf.id; d.equipo = pf.equipo; d.rival = pf.equipo !== miEquipo; d.parecido = sc; usados.add(pf.id);
+    }
+    previos.clear();
+    for (const d of dets) if (d.quien) previos.set(d.quien, d.caja);
+    return dets;
   };
   function solape(a, b) {
     const ix = Math.max(0, Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0)), iy = Math.max(0, Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0));
@@ -236,7 +276,7 @@
   };
 
   // Persona falsa para las pruebas automáticas: de pie, de frente, centrada en (cx, cy) y de alto h (px).
-  V.personaSintetica = function (W, H, cx, cy, h, hist) {
+  V.personaSintetica = function (W, H, cx, cy, h, hist, histAbajo) {
     const u = h / 8; // proporciones de 8 cabezas
     const L = (x, y) => ({ x: (cx + x * u) / W, y: (cy + y * u) / H, visibility: 0.99 });
     const lm = [];
@@ -245,7 +285,7 @@
     lm[11] = L(-1, -2.6); lm[12] = L(1, -2.6); lm[13] = L(-1.3, -1.2); lm[14] = L(1.3, -1.2); lm[15] = L(-1.4, 0); lm[16] = L(1.4, 0);
     lm[23] = L(-0.6, 0); lm[24] = L(0.6, 0); lm[25] = L(-0.65, 2); lm[26] = L(0.65, 2); lm[27] = L(-0.7, 4); lm[28] = L(0.7, 4);
     const d = persona(lm, W, H, null);
-    d.hist = hist || null;
+    d.hist = hist || null; d.histAbajo = histAbajo || null;
     return d;
   };
 
@@ -276,6 +316,20 @@
     const prom = new Array(NB).fill(0);
     for (const h of hs) for (let k = 0; k < NB; k++) prom[k] += h[k] / hs.length;
     return { hist: prom.map(x => Math.round(x * 1000) / 1000), colores: V.colores(prom), conPersona: conPersona > 0 };
+  };
+  V.histDeRopa = function (hex) {
+    const n = parseInt(String(hex).slice(1), 16); if (isNaN(n)) return null;
+    const r = n >> 16 & 255, g = n >> 8 & 255, b = n & 255;
+    const [hh, sat, v] = hsv(r, g, b), h = new Array(NB).fill(0);
+    if (v < 0.2) { h[24] = 0.75; h[25] = 0.25; }                       // negro (con algo de gris en la luz)
+    else if (sat < 0.22) { if (v > 0.72) { h[26] = 0.7; h[25] = 0.3; } else { h[25] = 0.6; h[24] = 0.2; h[26] = 0.2; } }
+    else {
+      const k = Math.round(hh * 12 - 0.5), t = ((k % 12) + 12) % 12, alta = sat >= 0.5 ? 1 : 0;
+      h[t * 2 + alta] = 0.42; h[t * 2 + 1 - alta] = 0.2;                 // el tono en las dos saturaciones
+      h[((t + 1) % 12) * 2 + alta] = 0.1; h[((t + 11) % 12) * 2 + alta] = 0.1; // tonos vecinos
+      h[24] = 0.1; h[25] = 0.08;                                         // sombras
+    }
+    return h;
   };
   V.histDeColor = function (r, g, b) { // para pruebas: polo de un solo color
     const img = { width: 4, height: 4, data: new Uint8ClampedArray(64) };

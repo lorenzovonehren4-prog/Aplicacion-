@@ -7,7 +7,7 @@
   function abrir() {
     const proto = location.protocol === 'https:' ? 'wss' : 'ws';
     const q = new URLSearchParams({ sala: datos.sala, pid: datos.pid, nombre: datos.nombre });
-    if (datos.crear) { q.set('crear', '1'); q.set('modo', datos.modo); }
+    if (datos.crear) { q.set('crear', '1'); q.set('modo', datos.modo); q.set('formato', String(datos.formato || 1)); }
     const ws = new WebSocket(`${proto}://${location.host}/ws?${q}`);
     N.ws = ws;
     ws.onopen = () => {

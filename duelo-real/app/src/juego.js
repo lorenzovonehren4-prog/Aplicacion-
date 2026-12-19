@@ -14,12 +14,35 @@
   };
   // valores de 0 a 100 para las barras del menú y del arsenal
   const FICHAS = {
-    pistola: { dano: 45, cadencia: 50, alcance: 45, modos: ['Cerrado', 'Abierto'], txt: 'Confiable y rápida de sacar. Está en los dos terrenos.' },
-    escopeta: { dano: 95, cadencia: 18, alcance: 20, modos: ['Cerrado'], txt: 'Devastadora de cerca: 9 perdigones por tiro.' },
-    subfusil: { dano: 30, cadencia: 95, alcance: 35, modos: ['Cerrado'], txt: 'Automático y ligero. Ideal para pasillos y cuartos.' },
-    rifle: { dano: 50, cadencia: 80, alcance: 75, modos: ['Abierto'], txt: 'Automático con mira de punto rojo. El todoterreno.' },
-    francotirador: { dano: 100, cadencia: 10, alcance: 100, modos: ['Abierto'], txt: 'Mira telescópica de 4×. Un tiro a la cabeza basta.' },
+    pistola: { dano: 45, cadencia: 50, alcance: 55, modos: ['Cerrado', 'Abierto'], mejor: 'Media · 5 a 25 m', txt: 'Confiable y rápida de sacar. Pega más fuerte a media distancia.' },
+    escopeta: { dano: 95, cadencia: 18, alcance: 20, modos: ['Cerrado'], mejor: 'Muy corta · 0 a 4 m', txt: 'Devastadora de cerca: 9 perdigones por tiro. De lejos casi no hace nada.' },
+    subfusil: { dano: 30, cadencia: 95, alcance: 30, modos: ['Cerrado'], mejor: 'Corta · 0 a 8 m', txt: 'Automático y ligero. Pega más de cerca, ideal para pasillos y cuartos.' },
+    rifle: { dano: 50, cadencia: 80, alcance: 75, modos: ['Abierto'], mejor: 'Media y larga · 10 a 45 m', txt: 'Automático con mira de punto rojo. El todoterreno.' },
+    francotirador: { dano: 100, cadencia: 10, alcance: 100, modos: ['Abierto'], mejor: 'Larga · más de 40 m', txt: 'Mira telescópica de 4×. Cuanto más lejos, más daño: de cerca pierde fuerza.' },
   };
+  // multiplicador de daño según la distancia (misma tabla que el servidor, solo para mostrarlo)
+  const RANGO = {
+    pistola: [[0, 0.9], [5, 1], [10, 1.2], [20, 1.2], [30, 0.9], [45, 0.55], [70, 0.3]],
+    escopeta: [[0, 1.2], [3, 1], [6, 0.75], [10, 0.45], [16, 0.2], [25, 0.1]],
+    subfusil: [[0, 1.35], [4, 1.3], [8, 1], [15, 0.7], [25, 0.4], [40, 0.25]],
+    rifle: [[0, 0.9], [8, 1], [25, 1.1], [45, 1], [70, 0.7], [100, 0.45]],
+    francotirador: [[0, 0.75], [10, 0.85], [25, 1], [50, 1.2], [100, 1.3], [200, 1.1]],
+  };
+  function multRango(a, d) {
+    const t = RANGO[a]; if (!t) return 1;
+    if (d <= t[0][0]) return t[0][1];
+    for (let i = 1; i < t.length; i++) if (d <= t[i][0]) { const [x0, y0] = t[i - 1], [x1, y1] = t[i]; return y0 + (y1 - y0) * (d - x0) / (x1 - x0); }
+    return t[t.length - 1][1];
+  }
+  // colores para elegir la ropa
+  const COLORES = [
+    ['#111111', 'Negro'], ['#f4f4f4', 'Blanco'], ['#8a8f98', 'Gris'], ['#d62828', 'Rojo'], ['#f77f00', 'Naranja'],
+    ['#fcbf49', 'Amarillo'], ['#2a9d4b', 'Verde'], ['#1f4d2b', 'Verde oscuro'], ['#4cc9f0', 'Celeste'], ['#1d4ed8', 'Azul'],
+    ['#14213d', 'Azul marino'], ['#3b5b8a', 'Jean'], ['#7b2cbf', 'Morado'], ['#ff70a6', 'Rosado'], ['#6f4518', 'Marrón'], ['#d8c3a0', 'Beige'],
+  ];
+  const nombreColor = c => (COLORES.find(x => x[0] === c) || [0, ''])[1];
+  const EQ = { A: 'Alfa', B: 'Bravo' };
+  const otroEq = e => (e === 'A' ? 'B' : 'A');
   const MODO_ARMA = { pistola: 'Los dos terrenos', escopeta: 'Espacio cerrado', subfusil: 'Espacio cerrado', rifle: 'Espacio abierto', francotirador: 'Espacio abierto' };
   const barras = f => `<div class="stat">Daño<i style="--v:${f.dano}%"></i></div><div class="stat">Cadencia<i style="--v:${f.cadencia}%"></i></div><div class="stat">Alcance<i style="--v:${f.alcance}%"></i></div>`;
   const JUEGOS = { cerrado: ['pistola', 'escopeta', 'subfusil'], abierto: ['pistola', 'rifle', 'francotirador'] };
@@ -29,7 +52,7 @@
 
   // ---------- Guardado ----------
   const CLAVE = 'duelo_real_v1';
-  const G = Object.assign({ nombre: '', pid: '', cfg: { precision: 'normal', sonido: 'si', vibrar: 'si', mano: 'der' }, victorias: 0, partidas: 0 }, leer());
+  const G = Object.assign({ nombre: '', pid: '', cfg: { precision: 'normal', sonido: 'si', vibrar: 'si', mano: 'der' }, victorias: 0, partidas: 0, ropa: { arriba: null, abajo: null }, formato: 1 }, leer());
   G.cfg = Object.assign({ precision: 'normal', sonido: 'si', vibrar: 'si', mano: 'der', mira: 'toque' }, G.cfg);
   if (!G.pid) G.pid = Math.random().toString(36).slice(2, 12);
   function leer() { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } }
@@ -38,12 +61,12 @@
 
   // ---------- Estado de la partida ----------
   const S = {
-    sala: null, modo: null, host: null, fase: 'menu', jugadores: [], yo: null, el: null, miPolo: null,
+    sala: null, modo: null, formato: 1, host: null, fase: 'menu', jugadores: [], yo: null, el: null, miPolo: null, miEquipo: 'A', perfiles: [],
     armas: [], slot: 0, balas: {}, recargando: null, ultimo: 0, gatillo: false, apuntando: false,
     hp: 100, vivo: true, cura: true, puntos: [0, 0], ronda: 0, listo: false,
     stats: { tiros: 0, aciertos: 0, cabeza: 0, dano: 0 }, rival: null, rivalPolo: null,
   };
-  window.DR = { S, G, ARMAS, NET, VISION, disparar: () => disparar() }; // para pruebas
+  window.DR = { S, G, ARMAS, NET, VISION, multRango, disparar: () => disparar() }; // para pruebas
 
   // ---------- Utilidades ----------
   let tToast = null;
@@ -116,17 +139,21 @@
         <img src="img/arma-${a}.webp" alt="${ARMAS[a].nombre}" loading="lazy">
         <div class="carta-cab"><b>${a === 'francotirador' ? 'Francotirador' : ARMAS[a].nombre}</b><span class="chips">${FICHAS[a].modos.map(m => `<span class="chip">${m}</span>`).join('')}</span></div>
         <p>${FICHAS[a].txt} Cargador de ${ARMAS[a].cargador}.</p>
+        <p class="mejor">Mejor a: <b>${FICHAS[a].mejor}</b></p>
         <div class="stats">${barras(FICHAS[a])}</div>
       </article>`).join('');
   })();
 
   // ---------- 3/4. Crear o unirse ----------
+  function pintarFormato() { $$('[data-formato]').forEach(b => { const on = +b.dataset.formato === G.formato; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); }); }
+  $$('[data-formato]').forEach(b => b.addEventListener('click', () => { G.formato = +b.dataset.formato; guardar(); pintarFormato(); AUDIO.toque(); }));
+  pintarFormato();
   $$('[data-modo]').forEach(b => b.addEventListener('click', async () => {
     AUDIO.toque();
     b.disabled = true;
     try {
       const code = await NET.nuevaSala();
-      entrarSala(code, { crear: true, modo: b.dataset.modo });
+      entrarSala(code, { crear: true, modo: b.dataset.modo, formato: G.formato });
     } catch (e) { toast('No se pudo crear la sala. Revisa tu internet.'); }
     b.disabled = false;
   }));
@@ -148,8 +175,9 @@
     $('#sala-modo').textContent = '';
     $('#jugadores').innerHTML = '<li>Conectando…</li>';
     mostrar('s-sala');
-    NET.conectar({ sala: code, pid: G.pid, nombre: nombre(), crear: !!o.crear, modo: o.modo });
+    NET.conectar({ sala: code, pid: G.pid, nombre: nombre(), crear: !!o.crear, modo: o.modo, formato: o.formato });
     if (S.miPolo) NET.enviar({ t: 'polo', hist: S.miPolo.hist, colores: S.miPolo.colores });
+    enviarRopa();
     pintarPolo();
     // el modelo de detección se baja mientras esperan
     VISION.cargar(G.cfg.precision).catch(() => {});
@@ -181,42 +209,99 @@
   });
   NET.escuchar('reconectando', () => { if (S.fase === 'juego') toast('Reconectando…', 1500); });
   NET.escuchar('aviso', m => toast(m.msg));
+  const cacheRopa = {};
+  const histRopa = c => (c ? (cacheRopa[c] = cacheRopa[c] || VISION.histDeRopa(c)) : null);
+  const tieneRopa = j => !!(j && ((j.ropa && (j.ropa.arriba || j.ropa.abajo)) || j.polo));
+  const nombreDe = id => { const j = S.jugadores.find(x => x.id === id); return j ? j.nombre : '—'; };
   NET.escuchar('sala', m => {
     S.faseSrv = m.fase;
-    S.modo = m.modo; S.host = m.host; S.jugadores = m.jugadores; S.ronda = m.ronda;
+    S.modo = m.modo; S.formato = m.formato || 1; S.host = m.host; S.jugadores = m.jugadores; S.ronda = m.ronda;
     S.yo = m.jugadores.find(j => j.id === G.pid) || null;
-    S.el = m.jugadores.find(j => j.id !== G.pid) || null;
+    S.miEquipo = S.yo ? S.yo.equipo : 'A';
+    const enemigos = m.jugadores.filter(j => j.id !== G.pid && j.equipo !== S.miEquipo);
+    S.el = enemigos[0] || null;
     S.rivalPolo = S.el && S.el.polo ? S.el.polo.hist : null;
-    if (S.yo) { S.cura = S.yo.cura; S.puntos[0] = S.yo.puntos; }
-    if (S.el) S.puntos[1] = S.el.puntos;
+    // lo que se sabe de la ropa de cada uno de los otros jugadores
+    S.perfiles = m.jugadores.filter(j => j.id !== G.pid).map(j => ({
+      id: j.id, equipo: j.equipo, nombre: j.nombre,
+      polo: j.polo ? j.polo.hist : null, arriba: histRopa(j.ropa && j.ropa.arriba), abajo: histRopa(j.ropa && j.ropa.abajo),
+    }));
+    const p = m.puntos || { A: 0, B: 0 };
+    S.puntos = [p[S.miEquipo] || 0, p[otroEq(S.miEquipo)] || 0];
+    if (S.yo) { S.cura = S.yo.cura; if (S.fase === 'juego' && S.faseSrv === 'juego') S.vivo = S.yo.vivo; }
     pintarSala(m);
     pintarMarcador();
     if (S.fase === 'juego') pintarRanuras();
   });
+  const figura = (r, cls) => `<svg class="${cls || 'mini-figura'}" viewBox="0 0 40 64" style="--arriba:${r && r.arriba ? r.arriba : '#3a4152'};--abajo:${r && r.abajo ? r.abajo : '#2a3040'}" aria-hidden="true"><use href="#figura"/></svg>`;
   function pintarSala(m) {
-    $('#sala-modo').textContent = m.modo === 'abierto' ? 'Espacio abierto · Pistola, Rifle, Sniper' : 'Espacio cerrado · Pistola, Escopeta, Subfusil';
-    $('#jugadores').innerHTML = m.jugadores.map(j => `
-      <li class="${j.id === G.pid ? 'yo' : ''}">
-        <span class="swatch">${swatch(j.polo && j.polo.colores)}</span>
-        <b>${esc(j.nombre)}</b><span class="rol">${j.id === G.pid ? 'Tú' : 'Rival'}</span>
-        <span class="estado ${j.listo ? 'listo' : ''}">${!j.on ? 'Desconectado' : j.listo ? 'Listo' : j.polo ? 'Con polo' : 'Sin foto'}</span>
-      </li>`).join('') + (m.jugadores.length < 2 ? '<li class="vacio"><span class="swatch"></span><span>Esperando rival…</span></li>' : '');
+    const f = S.formato;
+    $('#sala-modo').textContent = `${f} contra ${f} · ` + (m.modo === 'abierto' ? 'Espacio abierto · Pistola, Rifle, Sniper' : 'Espacio cerrado · Pistola, Escopeta, Subfusil');
+    const col = e => {
+      const js = m.jugadores.filter(j => j.equipo === e);
+      const filas = js.map(j => `
+        <li class="${j.id === G.pid ? 'yo' : ''}">
+          ${j.ropa ? figura(j.ropa) : `<span class="swatch">${swatch(j.polo && j.polo.colores)}</span>`}
+          <span class="j-txt"><b>${esc(j.nombre)}</b><span class="estado ${j.listo ? 'listo' : ''}">${!j.on ? 'Desconectado' : j.listo ? 'Listo' : tieneRopa(j) ? 'Con ropa' : 'Sin ropa'}</span></span>
+          ${j.id === G.pid ? '<span class="rol">Tú</span>' : ''}
+        </li>`);
+      for (let i = js.length; i < f; i++) filas.push('<li class="vacio"><span class="swatch"></span><span>Libre</span></li>');
+      const mio = e === S.miEquipo;
+      return `<div class="equipo ${e === 'A' ? 'alfa' : 'bravo'} ${mio ? 'mio' : ''}"><h3>${f > 1 ? 'Equipo ' + EQ[e] : mio ? 'Tú' : 'Rival'}<small>${m.puntos ? m.puntos[e] : 0}</small></h3><ul>${filas.join('')}</ul></div>`;
+    };
+    $('#jugadores').innerHTML = col(S.miEquipo) + '<span class="vs">VS</span>' + col(otroEq(S.miEquipo));
+    $('#jugadores').classList.toggle('uno', f === 1);
     const yo = m.jugadores.find(j => j.id === G.pid);
     S.listo = !!(yo && yo.listo);
     $('#listo-btn').classList.toggle('on', S.listo);
     $('#listo-btn').textContent = S.listo ? 'Listo ✓ · tocar para cancelar' : '¡Listo!';
-    const el = m.jugadores.find(j => j.id !== G.pid);
-    $('#sala-nota').textContent = !el ? 'Comparte el código con tu rival.'
-      : !el.polo ? `${el.nombre} todavía no saca la foto de su polo: sin foto, el juego cuenta a cualquier persona.`
-      : S.listo && !el.listo ? `Esperando a que ${el.nombre} toque Listo…` : 'Cuando los dos estén listos empieza la cuenta.';
+    $('#equipo-btn').hidden = f === 1;
+    const faltan = f * 2 - m.jugadores.length;
+    const sinRopa = m.jugadores.filter(j => j.id !== G.pid && !tieneRopa(j));
+    const aA = m.jugadores.filter(j => j.equipo === 'A').length;
+    $('#sala-nota').textContent = faltan > 0 ? (faltan === 1 ? 'Falta 1 jugador. Comparte el código.' : `Faltan ${faltan} jugadores. Comparte el código.`)
+      : aA !== f ? 'Los equipos tienen que quedar parejos: alguien tiene que cambiar de equipo.'
+      : sinRopa.length ? `${sinRopa.map(j => j.nombre).join(', ')} todavía no elige su ropa.` + (f === 1 ? ' Sin ropa, el juego cuenta a cualquier persona.' : '')
+      : S.listo ? 'Esperando a que todos toquen Listo…' : 'Cuando todos estén listos empieza la cuenta.';
     if ((m.fase === 'cuenta' || m.fase === 'juego' || m.fase === 'pausa') && S.fase !== 'juego') empezarJuego();
   }
   function pintarPolo() {
-    const p = S.miPolo, mu = $('#polo-mio');
+    const p = S.miPolo, r = G.ropa, mu = $('#polo-mio');
     mu.innerHTML = p ? swatch(p.colores) : ''; mu.classList.toggle('ok', !!p);
-    $('#polo-estado').textContent = p ? 'Polo listo' : 'Falta la foto de tu polo';
+    $('#foto-estado').textContent = p ? 'Foto del polo lista' : 'Foto del polo (opcional)';
     $('#polo-btn').textContent = p ? 'Repetir' : 'Foto del polo';
+    const ok = r.arriba || r.abajo || p;
+    $('#polo-estado').textContent = ok ? [r.arriba && nombreColor(r.arriba), r.abajo && nombreColor(r.abajo)].filter(Boolean).join(' + ') + (p ? (r.arriba || r.abajo ? ' · con foto' : 'Polo con foto') : '') : 'Elige tu ropa';
+    $('#polo-sub').textContent = ok ? 'Así te reconocen los demás.' : 'Así cada tiro le cae a la persona correcta.';
+    $('#ropa-mini').style.setProperty('--arriba', r.arriba || (p && p.colores[0]) || '#3a4152');
+    $('#ropa-mini').style.setProperty('--abajo', r.abajo || '#2a3040');
+    $('#ropa-btn').classList.toggle('primario', !ok);
   }
+
+  // ---------- Mi ropa ----------
+  function enviarRopa() { if (G.ropa.arriba || G.ropa.abajo) NET.enviar({ t: 'ropa', arriba: G.ropa.arriba, abajo: G.ropa.abajo }); }
+  function pintarRopa() {
+    for (const k of ['arriba', 'abajo']) {
+      $(`#paleta-${k}`).querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.c === G.ropa[k]));
+      $('#ropa-figura').style.setProperty('--' + k, G.ropa[k] || (k === 'arriba' ? '#3a4152' : '#2a3040'));
+    }
+    $('#ropa-nombre').textContent = G.ropa.arriba || G.ropa.abajo ? [G.ropa.arriba ? nombreColor(G.ropa.arriba) : '¿?', G.ropa.abajo ? nombreColor(G.ropa.abajo) : '¿?'].join(' · ') : 'Toca los colores de tu ropa';
+    pintarPolo();
+  }
+  for (const k of ['arriba', 'abajo']) {
+    $(`#paleta-${k}`).innerHTML = COLORES.map(([c, n]) => `<button style="--c:${c}" data-c="${c}" aria-label="${n}" title="${n}"></button>`).join('');
+    $(`#paleta-${k}`).querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      G.ropa[k] = G.ropa[k] === b.dataset.c ? null : b.dataset.c; guardar(); pintarRopa(); AUDIO.toque();
+    }));
+  }
+  $('#ropa-btn').addEventListener('click', () => { AUDIO.toque(); pintarRopa(); mostrar('s-ropa'); });
+  $('#ropa-volver').addEventListener('click', () => mostrar('s-sala'));
+  $('#ropa-ok').addEventListener('click', () => {
+    if (!G.ropa.arriba && !S.miPolo) { toast('Elige al menos el color de arriba o saca la foto del polo'); return; }
+    enviarRopa(); AUDIO.toque(); mostrar('s-sala'); toast('Ropa guardada');
+  });
+  $('#equipo-btn').addEventListener('click', () => { AUDIO.toque(); NET.enviar({ t: 'equipo' }); });
+  pintarRopa();
 
   // ---------- Foto del polo ----------
   let caraPolo = 'user';
@@ -228,12 +313,12 @@
       $('#polo-video').classList.toggle('espejo', caraPolo === 'user');
     } catch (e) {
       toast('Necesito la cámara para la foto del polo. Revisa los permisos del navegador.', 4500);
-      mostrar('s-sala');
+      mostrar('s-ropa');
     }
   }
   $('#polo-btn').addEventListener('click', abrirPolo);
   $('#polo-girar').addEventListener('click', () => { caraPolo = caraPolo === 'user' ? 'environment' : 'user'; abrirPolo(); });
-  $('#polo-cancelar').addEventListener('click', () => { VISION.parar(); mostrar('s-sala'); });
+  $('#polo-cancelar').addEventListener('click', () => { VISION.parar(); mostrar('s-ropa'); });
   $('#polo-sacar').addEventListener('click', async () => {
     const b = $('#polo-sacar'); b.disabled = true; b.textContent = 'Mirando…';
     try { await Promise.race([VISION.cargar(G.cfg.precision), new Promise(r => setTimeout(r, 4000))]); } catch (e) { /* sin modelo: usa el recuadro */ }
@@ -242,7 +327,7 @@
     if (!f) { toast('No se vio bien. Prueba con más luz.'); return; }
     S.miPolo = f; VISION.parar(); AUDIO.cura(); vibrar(30);
     NET.enviar({ t: 'polo', hist: f.hist, colores: f.colores });
-    pintarPolo(); mostrar('s-sala');
+    pintarRopa(); mostrar('s-ropa');
     toast(f.conPersona ? '¡Listo! Se reconoció tu polo.' : 'Listo. Para que sea más exacto, que se vea tu cuerpo en la foto.');
   });
 
@@ -250,6 +335,7 @@
   $('#listo-btn').addEventListener('click', async () => {
     AUDIO.iniciar();
     if (S.listo) { NET.enviar({ t: 'listo', v: false }); return; }
+    if (S.formato > 1 && !G.ropa.arriba && !G.ropa.abajo && !S.miPolo) { toast('En equipos, primero elige tu ropa: así no le disparas a tu compañero.', 4000); pintarRopa(); mostrar('s-ropa'); return; }
     const b = $('#listo-btn'); b.disabled = true; b.textContent = 'Preparando cámara…';
     const ok = await prepararPermisos();
     b.disabled = false;
@@ -291,12 +377,13 @@
     S.slot = 0; recargarTodo();
     mostrar('s-juego');
     $('#s-juego').classList.toggle('abierto', S.modo === 'abierto');
-    $('#fin').classList.add('oculto');
+    $('#fin').classList.add('oculto'); $('#eliminado').classList.add('oculto'); $('#feed').innerHTML = '';
     if (!ARMA3D.listo) ARMA3D.iniciar($('#arma')); else ARMA3D.ajustar();
     ARMA3D.activo(true); ARMA3D.precargar(S.armas);
     armarRanuras(); ponerArma(0, true);
     if (!VISION.stream && !PRUEBA) VISION.camara($('#cam'), 'environment').catch(() => toast('No hay cámara', 4000));
     if (S.modo === 'abierto') GEO.iniciar(p => NET.enviar({ t: 'pos', lat: p.lat, lon: p.lon, acc: p.acc }));
+    pintarEquipos();
     pedirPantalla();
     ajustarMarcas();
     if (!bucleActivo) { bucleActivo = true; requestAnimationFrame(bucle); }
@@ -388,12 +475,16 @@
     AUDIO.disparo(a); vibrar(d.fuerza > 1 ? 35 : 15); ARMA3D.retroceso(d.fuerza); golpe(d.fuerza);
     NET.enviar({ t: 'disparo', w: a });
     // detección fresca justo al disparar: lo más exacto posible
-    if (performance.now() - VISION.detT > 45) { const ds = VISION.detectar(); if (ds) VISION.marcarRival(ds, S.rivalPolo); }
+    if (performance.now() - VISION.detT > 45) { const ds = VISION.detectar(); if (ds) identificar(ds); }
     const res = calcularImpacto(a);
-    if (res) {
+    if (res && res.d.rival) {
       S.stats.aciertos++; if (res.zona === 'cabeza') S.stats.cabeza++;
-      NET.enviar({ t: 'impacto', w: a, zona: res.zona === 'cabeza' ? 'cabeza' : 'cuerpo', frac: res.frac, dist: Math.round(res.dist * 10) / 10 });
+      NET.enviar({ t: 'impacto', obj: res.d.quien, w: a, zona: res.zona === 'cabeza' ? 'cabeza' : 'cuerpo', frac: res.frac, dist: Math.round(res.dist * 10) / 10 });
       mostrarAcierto(res.zona === 'cabeza');
+    } else if (res) {
+      // le diste a alguien que no es enemigo: el tiro no cuenta
+      const t = performance.now();
+      if (t - (S.tNoCuenta || 0) > 1500) { S.tNoCuenta = t; toast(res.d.quien ? '¡Es tu compañero! El tiro no cuenta' : res.d.duda ? 'No se sabe bien quién es: acércate o apunta mejor' : 'No es un jugador: el tiro no cuenta', 1600); }
     }
     if (S.balas[a] === 0) setTimeout(recargar, 180); // recarga automática
     pintarRanuras();
@@ -404,32 +495,39 @@
     m.style.setProperty('--abre', (1.25 + f * 0.35).toFixed(2)); v.style.setProperty('--kick', (-3 - f * 5).toFixed(1) + 'px');
     clearTimeout(tGolpe); tGolpe = setTimeout(() => { m.style.setProperty('--abre', 1); v.style.setProperty('--kick', '0px'); }, 70);
   }
+  // ¿A quién le cae el tiro? Se prueba contra TODAS las personas de la cámara; si se tapan, gana la
+  // más cercana (la que está delante). Después se decide si cuenta: solo si es un enemigo seguro.
   function calcularImpacto(arma) {
     const ds = VISION.dets;
     if (!ds || !ds.length || performance.now() - VISION.detT > 400) return null;
-    const objetivo = ds.find(x => x.rival);
-    if (!objetivo) return null;
-    const v = VISION.video, W = objetivo.W, H = objetivo.H;
+    const W = ds[0].W, H = ds[0].H;
     const zoom = S.apuntando ? ARMAS[arma].zoom : 1;
     // el centro de la pantalla siempre cae en el centro del video (la imagen se recorta parejo)
     const c = { x: W / 2, y: H / 2 };
     const escala = Math.max(innerWidth / W, innerHeight / H) * zoom; // px de pantalla por px de video
     const tol = 9 / escala; // pequeña ayuda de puntería: ~9 px de pantalla
     const d = ARMAS[arma];
+    const delante = (p, q) => (p.d.dist || 99) - (q.d.dist || 99);
     if (d.perdigones) {
-      const R = Math.min(W, H) * 0.075; let n = 0, cab = false;
+      const R = Math.min(W, H) * 0.075, golpes = new Map();
       for (let i = 0; i < d.perdigones; i++) {
         const ang = i / d.perdigones * Math.PI * 2, rr = i === 0 ? 0 : R * (i % 2 ? 0.5 : 1);
-        const z = VISION.zona(objetivo, { x: c.x + Math.cos(ang) * rr, y: c.y + Math.sin(ang) * rr }, tol);
-        if (z) { n++; if (i === 0 && z === 'cabeza') cab = true; }
+        const pto = { x: c.x + Math.cos(ang) * rr, y: c.y + Math.sin(ang) * rr };
+        const hit = ds.map(x => ({ d: x, z: VISION.zona(x, pto, tol) })).filter(h => h.z).sort(delante)[0];
+        if (!hit) continue;
+        const g = golpes.get(hit.d) || { n: 0, cab: false }; g.n++; if (i === 0 && hit.z === 'cabeza') g.cab = true; golpes.set(hit.d, g);
       }
-      if (!n) return null;
-      return { zona: cab ? 'cabeza' : 'cuerpo', frac: n / d.perdigones, dist: objetivo.dist };
+      if (!golpes.size) return null;
+      // si hay varios, cuenta el enemigo con más perdigones (o la persona con más, para avisar)
+      const lista = [...golpes].map(([x, g]) => ({ d: x, ...g })).sort((p, q) => (q.d.rival - p.d.rival) || (q.n - p.n));
+      const o = lista[0];
+      return { d: o.d, zona: o.cab ? 'cabeza' : 'cuerpo', frac: o.n / d.perdigones, dist: o.d.dist };
     }
-    const z = VISION.zona(objetivo, c, tol);
-    if (!z) return null;
-    return { zona: z, frac: z === 'extremidad' ? 0.75 : 1, dist: objetivo.dist };
+    const hit = ds.map(x => ({ d: x, z: VISION.zona(x, c, tol) })).filter(h => h.z).sort(delante)[0];
+    if (!hit) return null;
+    return { d: hit.d, zona: hit.z, frac: hit.z === 'extremidad' ? 0.75 : 1, dist: hit.d.dist };
   }
+  function identificar(ds) { return VISION.identificar(ds, S.perfiles, S.miEquipo); }
   function mostrarAcierto(cabeza) {
     const e = $('#acierto'); e.className = ''; void e.offsetWidth; e.className = 'on' + (cabeza ? ' cabeza' : '');
     AUDIO.acierto(cabeza); vibrar(cabeza ? [10, 30, 10] : 10);
@@ -488,7 +586,9 @@
   NET.escuchar('cuenta', m => {
     if (S.fase !== 'juego') empezarJuego();
     S.hp = 100; S.vivo = true; recargarTodo(); pintarVida(); pintarRanuras();
-    $('#fin').classList.add('oculto');
+    for (const j of S.jugadores) { j.hp = 100; j.vivo = true; }
+    pintarEquipos();
+    $('#fin').classList.add('oculto'); $('#eliminado').classList.add('oculto');
     let n = m.s;
     const tic = () => {
       if (S.faseSrv !== 'cuenta') return;
@@ -499,43 +599,65 @@
   });
   NET.escuchar('ya', () => { aviso('¡YA!', '', 900); AUDIO.bip(true); vibrar(60); });
   NET.escuchar('vida', m => {
+    const j = S.jugadores.find(x => x.id === m.id); if (j) j.hp = m.hp;
     if (m.id === G.pid) {
       const antes = S.hp; S.hp = m.hp; pintarVida();
       if (m.cura) { S.cura = false; AUDIO.cura(); toast('+50 de vida'); }
       else if (m.hp < antes) { AUDIO.dolor(); vibrar(m.cabeza ? [80, 40, 80] : 70); const d = $('#dolor'); d.classList.add('on'); setTimeout(() => d.classList.remove('on'), 60); }
-    } else {
-      if (m.por === G.pid && m.dmg) { numeroDano(m.dmg, m.cabeza); S.stats.dano += m.dmg; }
-      $('#rv-barra').style.width = m.hp + '%';
-    }
-    pintarRanuras();
+    } else if (m.por === G.pid && m.dmg) { numeroDano(m.dmg, m.cabeza); S.stats.dano += m.dmg; }
+    pintarEquipos(); pintarRanuras();
   });
+  const NOMBRE_ARMA = { pistola: 'Pistola', escopeta: 'Escopeta', subfusil: 'Subfusil', rifle: 'Rifle', francotirador: 'Sniper' };
+  function alFeed(m) {
+    const li = document.createElement('li');
+    const cls = id => (id === G.pid ? 'yo' : (S.jugadores.find(x => x.id === id) || {}).equipo === S.miEquipo ? 'amigo' : 'enemigo');
+    li.innerHTML = m.por ? `<b class="${cls(m.por)}">${esc(nombreDe(m.por))}</b><span class="arma">${NOMBRE_ARMA[m.w] || ''}${m.cabeza ? ' ✛' : ''}</span><b class="${cls(m.id)}">${esc(nombreDe(m.id))}</b>`
+      : `<b class="${cls(m.id)}">${esc(nombreDe(m.id))}</b><span class="arma">${m.desconecto ? 'se desconectó' : 'cayó'}</span>`;
+    const f = $('#feed'); f.prepend(li); while (f.children.length > 4) f.lastChild.remove();
+    setTimeout(() => li.classList.add('sale'), 5000); setTimeout(() => li.remove(), 5600);
+  }
   NET.escuchar('baja', m => {
-    const yoGane = m.por === G.pid;
-    if (m.id === G.pid) S.vivo = false;
+    const j = S.jugadores.find(x => x.id === m.id); if (j) { j.vivo = false; j.hp = 0; }
+    alFeed(m);
+    const yoLo = m.por === G.pid;
+    if (m.id === G.pid) { S.vivo = false; S.gatillo = false; apuntar(false); }
+    pintarRanuras(); pintarEquipos();
+    if (!m.ronda) { // la ronda sigue: todavía queda gente en pie
+      if (m.id === G.pid) { $('#eliminado').classList.remove('oculto'); aviso('Te eliminaron', m.cabeza ? 'Tiro a la cabeza' : '', 1600); AUDIO.pierde(); }
+      else if (yoLo) { aviso('¡Eliminado!', `${nombreDe(m.id)}${m.cabeza ? ' · a la cabeza' : ''}`, 1300); AUDIO.gana(); }
+      return;
+    }
+    const gano = m.gana === S.miEquipo, equipos = S.formato > 1;
     S.gatillo = false; apuntar(false);
-    pintarRanuras();
+    $('#eliminado').classList.add('oculto');
     if (m.fin) {
-      setTimeout(() => finPartida(yoGane), 1300);
-      aviso(yoGane ? '¡Bien!' : 'Te dieron', m.cabeza ? 'Tiro a la cabeza' : '', 1300);
+      setTimeout(() => finPartida(gano), 1300);
+      aviso(gano ? '¡Bien!' : m.id === G.pid ? 'Te dieron' : 'Perdieron', m.cabeza ? 'Tiro a la cabeza' : '', 1300);
     } else {
-      aviso(yoGane ? '¡Ronda tuya!' : 'Te dieron', (m.cabeza ? '¡A la cabeza! · ' : '') + 'Siguiente ronda en 4 s', 3500);
-      if (yoGane) AUDIO.gana(); else AUDIO.pierde();
+      const t = gano ? (equipos ? '¡Ronda de tu equipo!' : '¡Ronda tuya!') : (m.id === G.pid ? 'Te dieron' : equipos ? 'Ronda perdida' : 'Te dieron');
+      aviso(t, (m.cabeza ? '¡A la cabeza! · ' : '') + 'Siguiente ronda en 4 s', 3500);
+      if (gano) AUDIO.gana(); else AUDIO.pierde();
     }
   });
   NET.escuchar('disparo', m => { if (S.fase === 'juego') AUDIO.disparo(m.w, true); });
-  NET.escuchar('pos', m => { GEO.rival = { lat: m.lat, lon: m.lon, acc: m.acc, t: Date.now() }; });
+  NET.escuchar('pos', m => {
+    const j = S.jugadores.find(x => x.id === m.id);
+    GEO.otros[m.id] = { lat: m.lat, lon: m.lon, acc: m.acc, t: Date.now(), amigo: !!j && j.equipo === S.miEquipo };
+  });
   function finPartida(gane) {
     G.partidas++; if (gane) G.victorias++; guardar();
     if (gane) AUDIO.gana(); else AUDIO.pierde();
     const h = $('#fin-t'); h.textContent = gane ? '¡Ganaste!' : 'Perdiste'; h.className = gane ? 'gana' : 'pierde';
-    $('#fin-tag').textContent = gane ? 'Victoria' : 'Derrota'; pintarPerfil();
-    $('#fin-s').textContent = `${S.puntos[0]} – ${S.puntos[1]} contra ${S.el ? S.el.nombre : 'tu rival'}`;
+    $('#fin-tag').textContent = (gane ? 'Victoria' : 'Derrota') + (S.formato > 1 ? ` · Equipo ${EQ[S.miEquipo]}` : ''); pintarPerfil();
+    const rivales = S.jugadores.filter(j => j.equipo !== S.miEquipo).map(j => j.nombre);
+    $('#fin-s').textContent = `${S.puntos[0]} – ${S.puntos[1]} contra ${rivales.length ? rivales.join(' y ') : 'tu rival'}`;
     const prec = S.stats.tiros ? Math.round(S.stats.aciertos / S.stats.tiros * 100) : 0;
-    $('#fin-stats').innerHTML = `<li><b>${S.stats.dano}</b>Daño hecho</li><li><b>${prec}%</b>Puntería</li><li><b>${S.stats.cabeza}</b>A la cabeza</li><li><b>${G.victorias}/${G.partidas}</b>Victorias</li>`;
-    $('#fin').classList.remove('oculto'); $('#aviso').classList.add('oculto');
+    const bajas = S.yo ? S.yo.bajas || 0 : 0;
+    $('#fin-stats').innerHTML = `<li><b>${bajas}</b>Bajas</li><li><b>${S.stats.dano}</b>Daño hecho</li><li><b>${prec}%</b>Puntería</li><li><b>${S.stats.cabeza}</b>A la cabeza</li><li><b>${G.victorias}/${G.partidas}</b>Victorias</li>`;
+    $('#fin').classList.remove('oculto'); $('#aviso').classList.add('oculto'); $('#eliminado').classList.add('oculto');
     $('#fin-revancha').textContent = 'Revancha';
   }
-  $('#fin-revancha').addEventListener('click', () => { NET.enviar({ t: 'listo', v: true }); $('#fin-revancha').textContent = 'Esperando al rival…'; });
+  $('#fin-revancha').addEventListener('click', () => { NET.enviar({ t: 'listo', v: true }); $('#fin-revancha').textContent = S.formato > 1 ? 'Esperando a los demás…' : 'Esperando al rival…'; });
   $('#fin-salir').addEventListener('click', () => { terminarJuegoLocal(); salirSala(); });
   function soltarHorizontal() { try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); if (document.fullscreenElement) document.exitFullscreen(); } catch (e) { /* nada */ } }
 
@@ -546,8 +668,13 @@
   function pintarMarcador() {
     $('#m-yo').textContent = S.puntos[0]; $('#m-el').textContent = S.puntos[1];
     $('#m-ronda').textContent = `Ronda ${Math.max(1, S.ronda)}`;
-    $('#rv-nombre').textContent = S.el ? S.el.nombre : 'Rival';
-    if (S.el) $('#rv-barra').style.width = S.el.hp + '%';
+    pintarEquipos();
+  }
+  // barras de vida: enemigos arriba a la derecha, compañeros chiquitos bajo tu vida
+  function pintarEquipos() {
+    const fila = (j, cls) => `<div class="${cls}${j.vivo === false || j.hp <= 0 ? ' caido' : ''}"><small>${esc(j.nombre)}</small><div class="barra"><i style="width:${Math.max(0, j.hp)}%"></i></div></div>`;
+    $('#enemigos').innerHTML = S.jugadores.filter(j => j.equipo !== S.miEquipo).map(j => fila(j, 'rival-vida')).join('');
+    $('#amigos').innerHTML = S.jugadores.filter(j => j.equipo === S.miEquipo && j.id !== G.pid).map(j => fila(j, 'amigo-vida')).join('');
   }
 
   // ---------- Bucle: detección, marcas y radar ----------
@@ -573,7 +700,7 @@
     if (activa && now - tDet > (S.faseSrv === 'juego' ? intervalo : 250)) {
       tDet = now;
       const ds = VISION.detectar();
-      if (ds) { const r = VISION.marcarRival(ds, S.rivalPolo); dibujarMarcas(ds); etiqueta(r); }
+      if (ds) { identificar(ds); dibujarMarcas(ds); etiqueta(ds); }
       if (VISION.luz != null) ARMA3D.luz(VISION.luz / 0.42);
     }
     if (S.modo === 'abierto' && now - tRadar > 500) {
@@ -581,36 +708,54 @@
       $('#radar-txt').textContent = r.txt + (r.acc ? ` · GPS ±${r.acc} m` : '');
     }
   }
-  function etiqueta(r) {
+  // lo que está en la mira: nombre, distancia y si estás a buena distancia para tu arma
+  function etiqueta(ds) {
     const e = $('#etiqueta'), m = $('#mira');
-    let enMira = false;
-    if (r) {
-      const z = VISION.zona(r, { x: r.W / 2, y: r.H / 2 }, 0);
-      enMira = !!z;
-      e.textContent = `${S.el ? S.el.nombre : 'Rival'} · ${Math.round(r.dist)} m`;
-    } else e.textContent = '';
-    e.classList.toggle('rival', !!r);
-    m.classList.toggle('rival', enMira);
+    if (!ds.length) { e.textContent = ''; e.className = ''; m.classList.remove('rival', 'amigo'); return; }
+    const c = { x: ds[0].W / 2, y: ds[0].H / 2 };
+    const enMira = ds.filter(d => VISION.zona(d, c, 0)).sort((p, q) => p.dist - q.dist)[0];
+    const r = enMira || ds.filter(d => d.rival).sort((p, q) => Math.abs(p.caja.x0 + p.caja.x1 - 2 * c.x) - Math.abs(q.caja.x0 + q.caja.x1 - 2 * c.x))[0];
+    let cls = '';
+    if (r && r.quien) {
+      const dist = Math.round(r.dist), k = multRango(armaActual(), r.dist);
+      const rango = k >= 1 ? 'bueno' : k >= 0.7 ? 'medio' : 'malo';
+      e.innerHTML = `${esc(nombreDe(r.quien))} · ${dist} m` + (r.rival ? `<i class="rango ${rango}">${rango === 'bueno' ? 'Buena distancia' : rango === 'medio' ? 'Distancia regular' : k < 1 && dist < 10 ? 'Muy cerca para esta arma' : 'Muy lejos para esta arma'}</i>` : ' · compañero');
+      cls = r.rival ? 'rival' : 'amigo';
+    } else if (enMira && enMira.duda) { e.textContent = 'No se sabe quién es'; cls = 'duda'; }
+    else e.textContent = '';
+    e.className = cls;
+    m.classList.toggle('rival', !!enMira && enMira.rival);
+    m.classList.toggle('amigo', !!enMira && !!enMira.quien && !enMira.rival);
   }
   function dibujarMarcas(ds) {
     const c = mctx, w = marcas.width, h = marcas.height;
     c.clearRect(0, 0, w, h);
     if (!ds.length) return;
     const W = ds[0].W, H = ds[0].H, k = Math.max(w / W, h / H), ox = (w - W * k) / 2, oy = (h - H * k) / 2;
-    const X = x => ox + x * k, Y = y => oy + y * k;
+    const X = x => ox + x * k, Y = y => oy + y * k, px = devicePixelRatio > 1 ? 1.6 : 1;
+    const conRopa = S.perfiles.some(p => p.polo || p.arriba || p.abajo);
     for (const d of ds) {
       const b = d.caja, x0 = X(b.x0) - 8, y0 = Y(b.y0) - 8, x1 = X(b.x1) + 8, y1 = Y(b.y1) + 8;
       const L = Math.min(28, (x1 - x0) / 3);
-      c.lineWidth = d.rival ? 4 : 2.5; c.strokeStyle = d.rival ? '#ff3b30' : 'rgba(255,255,255,.55)';
+      const amigo = d.quien && !d.rival;
+      const color = d.rival ? '#ff3b30' : amigo ? '#22d3ee' : d.duda ? '#fcd34d' : 'rgba(255,255,255,.55)';
+      c.lineWidth = d.quien ? 4 : 2.5; c.strokeStyle = color;
       c.beginPath();
       c.moveTo(x0, y0 + L); c.lineTo(x0, y0); c.lineTo(x0 + L, y0);
       c.moveTo(x1 - L, y0); c.lineTo(x1, y0); c.lineTo(x1, y0 + L);
       c.moveTo(x1, y1 - L); c.lineTo(x1, y1); c.lineTo(x1 - L, y1);
       c.moveTo(x0 + L, y1); c.lineTo(x0, y1); c.lineTo(x0, y1 - L);
       c.stroke();
-      if (!d.rival && S.rivalPolo) {
-        c.fillStyle = 'rgba(0,0,0,.5)'; c.fillRect(x0, y1 + 4, 118, 22);
-        c.fillStyle = '#fff'; c.font = `600 ${13 * (devicePixelRatio > 1 ? 1.6 : 1)}px Rubik, sans-serif`; c.fillText('No es tu rival', x0 + 6, y1 + 20);
+      // nombre arriba de cada jugador reconocido
+      let txt = null;
+      if (d.quien) txt = nombreDe(d.quien) + (amigo ? ' ✓' : '');
+      else if (d.duda) txt = 'No seguro';
+      else if (conRopa) txt = 'No es jugador';
+      if (txt) {
+        c.font = `700 ${13 * px}px "Chakra Petch", Rubik, sans-serif`;
+        const tw = c.measureText(txt).width + 12 * px, ty = d.quien ? Math.max(70 * px, y0 - 26 * px) : Math.min(h - 26 * px, y1 + 4);
+        c.fillStyle = d.quien ? color : 'rgba(0,0,0,.55)'; c.fillRect(x0, ty, tw, 22 * px);
+        c.fillStyle = d.quien && !amigo ? '#fff' : d.quien ? '#04222a' : '#fff'; c.fillText(txt, x0 + 6 * px, ty + 16 * px);
       }
     }
   }
@@ -633,6 +778,8 @@
   // personas falsas delante de la cámara: [{dx, dy, alto, color:[r,g,b]}] en fracción de la imagen
   DR.personas = function (lista) {
     const [W, H] = innerWidth > innerHeight ? [640, 480] : [480, 640];
-    VISION.falsas = lista ? () => lista.map(p => VISION.personaSintetica(W, H, W / 2 + (p.dx || 0) * W, H / 2 + (p.dy || 0) * H, (p.alto || 0.6) * H, p.color ? VISION.histDeColor(...p.color) : null)) : null;
+    const hc = c => (!c ? null : typeof c === 'string' ? VISION.histDeRopa(c) : VISION.histDeColor(...c));
+    VISION.falsas = lista ? () => lista.map(p => VISION.personaSintetica(W, H, W / 2 + (p.dx || 0) * W, H / 2 + (p.dy || 0) * H, (p.alto || 0.6) * H, hc(p.color), hc(p.abajo))) : null;
   };
+  DR.ponerRopa = function (arriba, abajo) { G.ropa = { arriba, abajo }; guardar(); enviarRopa(); pintarRopa(); };
 })();

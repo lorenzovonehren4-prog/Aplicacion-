@@ -1,10 +1,11 @@
 # Duelo Real
 
-1 contra 1 en la vida real con la cámara del celular, en línea. Creado por Von Ehren.
+1 contra 1, 2 contra 2 o 3 contra 3 en la vida real con la cámara del celular, en línea. Creado por Von Ehren.
 
 - **Espacio cerrado:** pistola, escopeta, subfusil.
 - **Espacio abierto:** pistola, rifle con punto rojo, francotirador con mira, y radar GPS para ubicar al rival.
-- 1 poción de +50 por partida. Gana quien gane 3 rondas.
+- 1 poción de +50 por partida. Gana el equipo que gane 3 rondas (una ronda se gana cuando no queda nadie en pie del otro equipo). Sin fuego amigo.
+- **Daño según la distancia:** la pistola pega más a media distancia (5–25 m), el subfusil y la escopeta de cerca, el rifle a media y larga, y el sniper cuanto más lejos. La tabla está en `ARMAS` de `server/worker.js` (y una copia para mostrarla en `RANGO` de `app/src/juego.js`).
 - Pantalla de seguridad (fondo negro, letras blancas) cada vez que se abre.
 
 ## Armas (hechas en Blender)
@@ -18,17 +19,18 @@ venv/bin/python tools/armas_blender.py -- rifle   # una
 
 Se juega con el celular **en horizontal** (en Android se pone en pantalla completa y se bloquea el giro; en iPhone sale un aviso para girarlo).
 
-## Cómo reconoce al rival
+## Cómo sabe a quién le diste
 - **MediaPipe Pose** detecta hasta 3 personas en el mismo celular (la cámara no se graba ni se envía).
-- **Foto del polo:** cada jugador guarda los colores de su polo y el juego solo cuenta como rival a quien lleve un polo parecido. A los demás les sale "No es tu rival".
-- **El impacto** se calcula contra el esqueleto: cabeza (más daño), torso, brazos y piernas (menos daño). La distancia se estima por el tamaño del torso.
-- **El servidor** decide el daño y frena los tiros más rápidos que el arma, o con armas que no son del modo.
+- **Mi ropa:** cada jugador elige el color de arriba y de abajo (16 colores) y, si quiere, saca la foto del polo, que da el color exacto con la luz del lugar. En equipos es obligatorio antes de Listo.
+- **Quién es quién** (`VISION.identificar`): cada persona de la cámara se compara con la ropa de todos los jugadores (torso y pantalón). Se reparte de la mejor pareja a la peor sin repetir, con seguimiento entre cuadros. Si el parecido es bajo, o si se parece casi igual a alguien del otro equipo, no se nombra a nadie ("No seguro"): el tiro no cuenta antes que darle a la persona equivocada.
+- **El impacto** se calcula contra el esqueleto de todas las personas: cabeza (más daño), torso, brazos y piernas (menos daño). Si dos se tapan, cuenta la de adelante. Solo se manda al servidor si es un enemigo seguro; a un compañero le sale "¡Es tu compañero!".
+- **El servidor** decide el daño (arma, distancia, zona) y frena el fuego amigo, los tiros más rápidos que el arma, los de un eliminado y las armas que no son del modo.
 
 ## Probar en la compu
 ```bash
 npm install
 npm run dev        # http://127.0.0.1:8787
-npm test           # dos "celulares" juegan una partida completa (tests/sala.mjs)
+npm test           # 1 contra 1 completo (tests/sala.mjs) y 2 contra 2 con 4 celulares (tests/equipos.mjs)
 ```
 
 ## Ponerlo en internet (Cloudflare, gratis)

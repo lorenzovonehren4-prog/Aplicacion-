@@ -1,8 +1,8 @@
 // Ubicación y brújula para el radar del modo "Espacio abierto". La ubicación solo se manda a tu
-// rival mientras dura la partida.
+// los demás jugadores de la sala mientras dura la partida.
 (function () {
   'use strict';
-  const G = window.GEO = { yo: null, rival: null, rumbo: null, watch: null, tEnvio: 0 };
+  const G = window.GEO = { yo: null, otros: {}, rumbo: null, watch: null, tEnvio: 0 };
   G.permiso = function () {
     return new Promise(res => {
       if (!navigator.geolocation) return res(false);
@@ -20,7 +20,7 @@
     // el GPS solo avisa cuando te mueves: si estás quieto igual mandamos la última posición
     G.tic = setInterval(() => { if (G.yo && Date.now() - G.tEnvio > 1800) { G.tEnvio = Date.now(); enviar(G.yo); } }, 2000);
   };
-  G.parar = function () { if (G.watch != null) navigator.geolocation.clearWatch(G.watch); G.watch = null; clearInterval(G.tic); G.rival = null; };
+  G.parar = function () { if (G.watch != null) navigator.geolocation.clearWatch(G.watch); G.watch = null; clearInterval(G.tic); G.otros = {}; };
   // brújula
   async function permisoBrujula() {
     const D = window.DeviceOrientationEvent;
@@ -64,12 +64,17 @@
     c.fillStyle = '#ff5a4e'; c.font = `bold ${Math.round(w * 0.11)}px Rubik, sans-serif`; c.textAlign = 'center'; c.textBaseline = 'middle';
     c.fillText('N', 0, -r + w * 0.08);
     let txt = 'Buscando GPS…';
-    if (G.yo && G.rival && Date.now() - G.rival.t < 12000) {
-      const m = G.medir(G.yo, G.rival);
-      const esc = m.dist < 25 ? 25 : m.dist < 60 ? 60 : m.dist < 150 ? 150 : 400;
-      const a = m.rumbo * Math.PI / 180, k = Math.min(1, m.dist / esc) * (r - 8);
-      c.fillStyle = '#ff3b30'; c.beginPath(); c.arc(Math.sin(a) * k, -Math.cos(a) * k, w * 0.05, 0, 7); c.fill();
-      txt = `Rival a ${Math.round(m.dist)} m`;
+    const vivos = G.yo ? Object.values(G.otros).filter(o => Date.now() - o.t < 12000).map(o => ({ o, m: G.medir(G.yo, o) })) : [];
+    if (vivos.length) {
+      // la escala del radar se ajusta al jugador más lejano; rojo = enemigo, celeste = compañero
+      const lejos = Math.max(...vivos.map(v => v.m.dist));
+      const esc = lejos < 25 ? 25 : lejos < 60 ? 60 : lejos < 150 ? 150 : 400;
+      for (const { o, m } of vivos) {
+        const a = m.rumbo * Math.PI / 180, k = Math.min(1, m.dist / esc) * (r - 8);
+        c.fillStyle = o.amigo ? '#22d3ee' : '#ff3b30'; c.beginPath(); c.arc(Math.sin(a) * k, -Math.cos(a) * k, w * (o.amigo ? 0.04 : 0.05), 0, 7); c.fill();
+      }
+      const cerca = vivos.filter(v => !v.o.amigo).sort((p, q) => p.m.dist - q.m.dist)[0];
+      txt = cerca ? `Rival a ${Math.round(cerca.m.dist)} m` : 'Rivales sin señal';
     } else if (G.yo) txt = 'Esperando al rival';
     c.restore();
     c.fillStyle = '#fff'; c.beginPath(); c.moveTo(w / 2, w / 2 - 7); c.lineTo(w / 2 + 5, w / 2 + 5); c.lineTo(w / 2 - 5, w / 2 + 5); c.fill();
