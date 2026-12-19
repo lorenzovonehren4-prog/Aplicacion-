@@ -1,0 +1,62 @@
+[
+ {
+  "id": "s0",
+  "t": "En 1859, el cielo se encendió en plena noche, y los telégrafos funcionaron sin pilas.",
+  "gap": 0.25,
+  "dur": 5.785
+ },
+ {
+  "id": "s1",
+  "t": "El 1 de septiembre, el astrónomo Richard Carrington dibujaba las manchas del Sol.",
+  "gap": 0.25,
+  "dur": 3.931
+ },
+ {
+  "id": "s2",
+  "t": "De repente vio dos destellos blancos, enormes, que duraron unos cinco minutos.",
+  "gap": 0.25,
+  "dur": 4.213
+ },
+ {
+  "id": "s3",
+  "t": "Era una erupción solar gigante. Y una nube de energía salió disparada hacia la Tierra.",
+  "gap": 0.25,
+  "dur": 5.148
+ },
+ {
+  "id": "s4",
+  "t": "Unas diecisiete horas después, llegó la tormenta.",
+  "gap": 0.25,
+  "dur": 2.634
+ },
+ {
+  "id": "s5",
+  "t": "Hubo auroras donde nunca se veían, hasta en Cuba y en Hawái.",
+  "gap": 0.25,
+  "dur": 3.022
+ },
+ {
+  "id": "s6",
+  "t": "En las Montañas Rocosas, unos mineros se levantaron a preparar el desayuno: creían que ya amanecía.",
+  "gap": 0.25,
+  "dur": 5.152
+ },
+ {
+  "id": "s7",
+  "t": "Las líneas de telégrafo echaban chispas, y algunos operadores recibieron descargas.",
+  "gap": 0.25,
+  "dur": 4.184
+ },
+ {
+  "id": "s8",
+  "t": "Otros desconectaron las pilas... y siguieron enviando mensajes solo con la corriente del cielo.",
+  "gap": 0.25,
+  "dur": 4.41
+ },
+ {
+  "id": "s9",
+  "t": "Si hoy pasara algo así, podría apagar redes eléctricas y satélites. Y los científicos dicen que volverá a pasar.",
+  "gap": 0.5,
+  "dur": 6.785
+ }
+]
