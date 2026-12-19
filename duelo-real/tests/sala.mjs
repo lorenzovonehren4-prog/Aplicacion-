@@ -146,6 +146,13 @@ await espera(300);
 await ev(A, () => { DR.S.ultimo = 0; DR.disparar(); });
 await espera(600);
 ok(await ev(B, () => DR.S.hp) === hpB, 'tiro que no toca el cuerpo no cuenta');
+ok((await A.textContent('#tiro-info')).includes('derecha'), `al fallar te dice hacia dónde corregir: "${await A.textContent('#tiro-info')}"`);
+await ev(A, () => DR.personas([]));
+await espera(300);
+await ev(A, () => { DR.S.ultimo = 0; DR.disparar(); });
+ok((await A.textContent('#tiro-info')).includes('No veo a nadie'), 'sin nadie en la mira lo avisa');
+ok((await A.textContent('#estado-vision')).includes('Buscando'), 'el estado dice "Buscando rival"');
+ok(await ev(A, () => { const m = getComputedStyle(document.querySelector('#mira i')); return m.backgroundColor === 'rgb(182, 255, 0)' && m.boxShadow.includes('rgba(0, 0, 0'); }), 'mira color lima con borde negro (se ve con sol)');
 
 // --- Poción ---
 await ev(B, () => DR.S.cura && document.querySelector('#b-pocion').click());
@@ -191,6 +198,11 @@ ok(await hasta(A, () => DR.S.jugadores.length === 2), 'B entra a la sala abierta
 await A.click('#listo-btn'); await B.click('#listo-btn');
 ok(await hasta(A, () => DR.S.faseSrv === 'juego', null, 12000), 'partida abierta en juego');
 ok(JSON.stringify(await ev(A, () => DR.S.armas)) === '["pistola","rifle","francotirador"]', 'armas de espacio abierto');
+ok(await ev(A, () => VISION.lejos === true), 'al aire libre se activa el detector de lejos (zoom al centro)');
+await ev(A, () => document.querySelector('[data-slot="2"]').click());
+await espera(200);
+ok(await ev(A, () => getComputedStyle(document.querySelector('#mira')).display !== 'none' && !document.querySelector('#mira').classList.contains('tele')), 'el sniper sin apuntar también tiene mira');
+await ev(A, () => document.querySelector('[data-slot="0"]').click());
 // arma que no es de este modo: el servidor la ignora
 const hp3 = await ev(B, () => DR.S.hp);
 await ev(A, () => NET.enviar({ t: 'impacto', obj: DR.S.el.id, w: 'escopeta', zona: 'cuerpo', frac: 1, dist: 3 }));
@@ -205,6 +217,7 @@ ok(await ev(A, () => document.querySelector('#mira-tele').classList.contains('on
 ok(await ev(A, () => ARMA3D.cargadas.francotirador && ARMA3D.cargadas.rifle) , 'modelos de rifle y sniper cargados');
 await shot(A, '09-sniper');
 await ev(A, () => { DR.S.ultimo = 0; DR.disparar(); });
+ok(await hasta(A, () => document.querySelector('#estado-vision').textContent.includes('a la vista')), `estado: "${await A.textContent('#estado-vision')}"`);
 ok(await hasta(B, h => DR.S.hp < h, hp3), `sniper a lo lejos hace daño (${hp3} → ${await ev(B, () => DR.S.hp)})`);
 await A.click('#b-mira');
 ok(await hasta(A, () => /Rival a \d+ m/.test(document.querySelector('#radar-txt').textContent), null, 8000), `radar GPS: "${await A.textContent('#radar-txt')}"`);
@@ -215,6 +228,16 @@ await espera(500); await A.click('#b-mira'); await espera(700);
 ok(await ev(A, () => document.querySelector('#mira').classList.contains('ads')), 'apuntar con el rifle usa la mira del arma');
 await shot(A, '11-rifle-mira');
 await A.click('#b-mira'); await espera(400); await shot(A, '12-rifle');
+// el detector de lejos corre de verdad sobre la cámara (sin personas falsas)
+const lejos = await A.evaluate(async () => {
+  DR.personas(null);
+  await VISION.camara(document.querySelector('#cam'), 'environment', true);
+  for (let i = 0; i < 40 && !VISION.lmZ; i++) await new Promise(r => setTimeout(r, 150));
+  await new Promise(r => setTimeout(r, 500));
+  let n = 0; for (let i = 0; i < 6; i++) { if (VISION.detectar()) n++; await new Promise(r => setTimeout(r, 60)); }
+  return { lmZ: !!VISION.lmZ, n, alto: VISION.video.videoHeight };
+});
+ok(lejos.lmZ && lejos.n === 6, `el detector de lejos corre sobre la cámara en HD ${JSON.stringify(lejos)}`);
 // en vertical sale "Gira tu celular"
 await A.setViewportSize({ width: 390, height: 844 }); await espera(300);
 ok(await ev(A, () => getComputedStyle(document.querySelector('#girar')).display) === 'flex', 'en vertical pide girar el celular');

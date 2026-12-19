@@ -120,7 +120,7 @@ const marcaCaro = await ev(ana, () => VISION.dets.map(d => ({ quien: d.quien, ri
 ok(marcaCaro.length === 1 && marcaCaro[0].quien === ids.Caro && !marcaCaro[0].rival, `reconoce a Caro como compañera ${JSON.stringify(marcaCaro)}`);
 await shot(ana, 'e04-companera');
 await tiro(ana); await espera(600);
-ok(await hpDe('Caro') === 100 && (await ana.textContent('#toast')).includes('compañero'), 'disparar a tu compañera no le hace daño y avisa');
+ok(await hpDe('Caro') === 100 && (await ana.textContent('#tiro-info')).includes('compañero'), 'disparar a tu compañera no le hace daño y avisa');
 
 // 2) Beto en la mira y Dani al lado: solo Beto recibe el daño
 await ev(ana, l => DR.personas(l), [{ dx: 0, dy: torso, alto, color: '#1d4ed8', abajo: '#3b5b8a' }, { dx: -0.3, dy: 0, alto, color: '#2a9d4b', abajo: '#111111' }]);

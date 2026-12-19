@@ -21,6 +21,8 @@ Se juega con el celular **en horizontal** (en Android se pone en pantalla comple
 
 ## Cómo sabe a quién le diste
 - **MediaPipe Pose** detecta hasta 3 personas en el mismo celular (la cámara no se graba ni se envía).
+- **De lejos (aire libre):** la cámara graba en 1280×720 y se alternan dos detectores: uno mira toda la imagen y otro solo el centro con zoom (2,5× o el zoom de la mira), que es donde apuntas. Así se ve a alguien a 20–30 m que en la imagen completa mide pocos píxeles.
+- **Luz de afuera:** los colores se comparan también solo por tono (el sol baja la saturación) y, durante la partida, el juego aprende cómo se ve la ropa de cada uno con la luz real. En 1 contra 1, si hay una sola persona a la vista se exige menos parecido.
 - **Mi ropa:** cada jugador elige el color de arriba y de abajo (16 colores) y, si quiere, saca la foto del polo, que da el color exacto con la luz del lugar. En equipos es obligatorio antes de Listo.
 - **Quién es quién** (`VISION.identificar`): cada persona de la cámara se compara con la ropa de todos los jugadores (torso y pantalón). Se reparte de la mejor pareja a la peor sin repetir, con seguimiento entre cuadros. Si el parecido es bajo, o si se parece casi igual a alguien del otro equipo, no se nombra a nadie ("No seguro"): el tiro no cuenta antes que darle a la persona equivocada.
 - **El impacto** se calcula contra el esqueleto de todas las personas: cabeza (más daño), torso, brazos y piernas (menos daño). Si dos se tapan, cuenta la de adelante. Solo se manda al servidor si es un enemigo seguro; a un compañero le sale "¡Es tu compañero!".
@@ -58,6 +60,8 @@ venv/bin/python tools/fotos_armas.py -- rifle   # una sola
 ```
 
 ## Controles en la partida
+- La mira (color lima por defecto, se cambia en Ajustes) tiene borde negro para verse con sol y se pone roja con un rival en la mira. Cada tiro dice qué pasó: "¡Le diste!", "Fallaste · más a la derecha", "No veo a nadie", o quién te dio a ti. Arriba, un indicador dice si el juego te ve a tu rival.
+
 
 - **Izquierda: Mira.** Un toque entra y otro sale; si lo mantienes, apuntas mientras lo aprietas (en Ajustes se puede dejar solo "Mantener").
 - **Derecha: Disparar.** Las automáticas disparan mientras lo mantienes. Al lado, ↻ recarga (con anillo de progreso).

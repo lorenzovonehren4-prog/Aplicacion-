@@ -53,7 +53,8 @@
   // ---------- Guardado ----------
   const CLAVE = 'duelo_real_v1';
   const G = Object.assign({ nombre: '', pid: '', cfg: { precision: 'normal', sonido: 'si', vibrar: 'si', mano: 'der' }, victorias: 0, partidas: 0, ropa: { arriba: null, abajo: null }, formato: 1 }, leer());
-  G.cfg = Object.assign({ precision: 'normal', sonido: 'si', vibrar: 'si', mano: 'der', mira: 'toque' }, G.cfg);
+  G.cfg = Object.assign({ precision: 'normal', sonido: 'si', vibrar: 'si', mano: 'der', mira: 'toque', colorMira: 'lima' }, G.cfg);
+  const COLOR_MIRA = { lima: '#b6ff00', amarillo: '#ffe600', cian: '#00e5ff', blanco: '#ffffff' };
   if (!G.pid) G.pid = Math.random().toString(36).slice(2, 12);
   function leer() { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } }
   function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(G)); } catch (e) { /* sin espacio */ } }
@@ -64,7 +65,7 @@
     sala: null, modo: null, formato: 1, host: null, fase: 'menu', jugadores: [], yo: null, el: null, miPolo: null, miEquipo: 'A', perfiles: [],
     armas: [], slot: 0, balas: {}, recargando: null, ultimo: 0, gatillo: false, apuntando: false,
     hp: 100, vivo: true, cura: true, puntos: [0, 0], ronda: 0, listo: false,
-    stats: { tiros: 0, aciertos: 0, cabeza: 0, dano: 0 }, rival: null, rivalPolo: null,
+    stats: { tiros: 0, aciertos: 0, cabeza: 0, dano: 0, fallos: 0, nadie: 0, otro: 0 }, rival: null, rivalPolo: null,
   };
   window.DR = { S, G, ARMAS, NET, VISION, multRango, disparar: () => disparar() }; // para pruebas
 
@@ -106,6 +107,7 @@
     $$('[data-ajuste]').forEach(s => s.querySelectorAll('button').forEach(b => b.classList.toggle('on', G.cfg[s.dataset.ajuste] === b.dataset.v)));
     AUDIO.activo = G.cfg.sonido === 'si';
     document.body.classList.toggle('zurdo', G.cfg.mano === 'izq');
+    $('#mira').style.setProperty('--mc', COLOR_MIRA[G.cfg.colorMira] || COLOR_MIRA.lima);
   }
   $$('[data-ajuste] button').forEach(b => b.addEventListener('click', () => {
     G.cfg[b.parentElement.dataset.ajuste] = b.dataset.v; guardar(); pintarAjustes(); AUDIO.toque();
@@ -352,7 +354,7 @@
   }
   async function prepararPermisos() {
     horizontal();
-    try { await VISION.camara($('#cam'), 'environment'); }
+    try { await VISION.camara($('#cam'), 'environment', S.modo === 'abierto'); }
     catch (e) {
       if (!PRUEBA) { toast('Sin cámara no se puede jugar. Permite la cámara en el navegador.', 5000); return false; }
     }
@@ -372,7 +374,9 @@
   // ---------- Juego ----------
   function empezarJuego() {
     S.fase = 'juego';
-    S.stats = { tiros: 0, aciertos: 0, cabeza: 0, dano: 0 };
+    S.stats = { tiros: 0, aciertos: 0, cabeza: 0, dano: 0, fallos: 0, nadie: 0, otro: 0 };
+    VISION.lejos = S.modo === 'abierto'; VISION.kRecorte = 2.5; if (VISION.olvidar) VISION.olvidar();
+    if (VISION.lejos && VISION.crearLejos) VISION.crearLejos();
     S.armas = JUEGOS[S.modo] || JUEGOS.cerrado;
     S.slot = 0; recargarTodo();
     mostrar('s-juego');
@@ -381,7 +385,7 @@
     if (!ARMA3D.listo) ARMA3D.iniciar($('#arma')); else ARMA3D.ajustar();
     ARMA3D.activo(true); ARMA3D.precargar(S.armas);
     armarRanuras(); ponerArma(0, true);
-    if (!VISION.stream && !PRUEBA) VISION.camara($('#cam'), 'environment').catch(() => toast('No hay cámara', 4000));
+    if (!VISION.stream && !PRUEBA) VISION.camara($('#cam'), 'environment', S.modo === 'abierto').catch(() => toast('No hay cámara', 4000));
     if (S.modo === 'abierto') GEO.iniciar(p => NET.enviar({ t: 'pos', lat: p.lat, lon: p.lon, acc: p.acc }));
     pintarEquipos();
     pedirPantalla();
@@ -429,7 +433,7 @@
     const a = ARMAS[armaActual()];
     apuntar(false);
     ARMA3D.poner(armaActual());
-    $('#mira').className = a.mira === 'cruz' ? '' : a.mira;
+    $('#mira').className = a.mira === 'cruz' || a.mira === 'tele' ? '' : a.mira;
     if (!forzar) { AUDIO.cambio(); vibrar(10); }
     pintarRanuras();
   }
@@ -462,6 +466,8 @@
     const hw = v ? await VISION.zoom(a.zoom) : await VISION.zoom(1);
     const css = v ? a.zoom / Math.max(1, hw) : 1;
     $('#vista').style.setProperty('--zoom', css > 1.01 ? css.toFixed(3) : 1);
+    // el detector del centro hace el mismo zoom que ves (o más), para encontrar al que está lejos
+    VISION.kRecorte = v ? Math.max(2.5, css * 1.15) : 2.5;
   }
 
   // ---------- Disparar ----------
@@ -481,13 +487,33 @@
       S.stats.aciertos++; if (res.zona === 'cabeza') S.stats.cabeza++;
       NET.enviar({ t: 'impacto', obj: res.d.quien, w: a, zona: res.zona === 'cabeza' ? 'cabeza' : 'cuerpo', frac: res.frac, dist: Math.round(res.dist * 10) / 10 });
       mostrarAcierto(res.zona === 'cabeza');
+      infoTiro(res.zona === 'cabeza' ? '¡A la cabeza!' : res.zona === 'extremidad' ? 'Le diste (brazo o pierna)' : '¡Le diste!', 'acierto');
     } else if (res) {
       // le diste a alguien que no es enemigo: el tiro no cuenta
-      const t = performance.now();
-      if (t - (S.tNoCuenta || 0) > 1500) { S.tNoCuenta = t; toast(res.d.quien ? '¡Es tu compañero! El tiro no cuenta' : res.d.duda ? 'No se sabe bien quién es: acércate o apunta mejor' : 'No es un jugador: el tiro no cuenta', 1600); }
+      S.stats.otro++;
+      infoTiro(res.d.quien ? '¡Es tu compañero! No cuenta' : res.d.duda ? 'No se sabe quién es · no cuenta' : 'No es un jugador · no cuenta', 'no');
+    } else {
+      // fallaste: te decimos por qué y hacia dónde corregir
+      const ds = performance.now() - VISION.detT < 400 ? (VISION.dets || []) : [];
+      const obj = ds.filter(d => d.rival).concat(ds.filter(d => !d.rival))[0];
+      if (!obj) {
+        S.stats.nadie++;
+        infoTiro(!VISION.lm && !PRUEBA ? 'Reconocimiento sin cargar' : S.apuntando || a === 'escopeta' || a === 'subfusil' ? 'No veo a nadie en la mira' : 'No veo a nadie · usa la mira (◎)', 'nada');
+      } else {
+        S.stats.fallos++;
+        const c = { x: obj.W / 2, y: obj.H / 2 }, b = obj.caja;
+        const tx = (obj.tor ? (obj.tor.x0 + obj.tor.x1) / 2 : (b.x0 + b.x1) / 2) - c.x, ty = (obj.tor ? (obj.tor.y0 + obj.tor.y1) / 2 : (b.y0 + b.y1) / 2) - c.y;
+        const dir = Math.abs(tx) > Math.abs(ty) ? (tx > 0 ? 'más a la derecha →' : '← más a la izquierda') : (ty > 0 ? 'más abajo ↓' : 'más arriba ↑');
+        infoTiro(`Fallaste · ${dir}`, 'fallo');
+      }
     }
     if (S.balas[a] === 0) setTimeout(recargar, 180); // recarga automática
     pintarRanuras();
+  }
+  let tInfo = null;
+  function infoTiro(txt, cls) {
+    const e = $('#tiro-info'); e.textContent = txt; e.className = 'on ' + cls;
+    clearTimeout(tInfo); tInfo = setTimeout(() => { e.className = cls; }, 900);
   }
   let tGolpe = null;
   function golpe(f) {
@@ -523,7 +549,8 @@
       const o = lista[0];
       return { d: o.d, zona: o.cab ? 'cabeza' : 'cuerpo', frac: o.n / d.perdigones, dist: o.d.dist };
     }
-    const hit = ds.map(x => ({ d: x, z: VISION.zona(x, c, tol) })).filter(h => h.z).sort(delante)[0];
+    const tolD = x => (x.dist > 15 ? tol * 1.6 : tol); // ayuda un poco más con los que están lejos (se ven chiquitos)
+    const hit = ds.map(x => ({ d: x, z: VISION.zona(x, c, tolD(x)) })).filter(h => h.z).sort(delante)[0];
     if (!hit) return null;
     return { d: hit.d, zona: hit.z, frac: hit.z === 'extremidad' ? 0.75 : 1, dist: hit.d.dist };
   }
@@ -603,7 +630,11 @@
     if (m.id === G.pid) {
       const antes = S.hp; S.hp = m.hp; pintarVida();
       if (m.cura) { S.cura = false; AUDIO.cura(); toast('+50 de vida'); }
-      else if (m.hp < antes) { AUDIO.dolor(); vibrar(m.cabeza ? [80, 40, 80] : 70); const d = $('#dolor'); d.classList.add('on'); setTimeout(() => d.classList.remove('on'), 60); }
+      else if (m.hp < antes) {
+        AUDIO.dolor(); vibrar(m.cabeza ? [80, 40, 80] : 70); const d = $('#dolor'); d.classList.add('on'); setTimeout(() => d.classList.remove('on'), 60);
+        const g = $('#golpe-dir'); g.classList.remove('on'); void g.offsetWidth; g.classList.add('on');
+        if (m.por) infoTiro(`${nombreDe(m.por)} te dio · −${m.dmg}${m.cabeza ? ' (cabeza)' : ''}`, 'fallo');
+      }
     } else if (m.por === G.pid && m.dmg) { numeroDano(m.dmg, m.cabeza); S.stats.dano += m.dmg; }
     pintarEquipos(); pintarRanuras();
   });
@@ -654,6 +685,8 @@
     const prec = S.stats.tiros ? Math.round(S.stats.aciertos / S.stats.tiros * 100) : 0;
     const bajas = S.yo ? S.yo.bajas || 0 : 0;
     $('#fin-stats').innerHTML = `<li><b>${bajas}</b>Bajas</li><li><b>${S.stats.dano}</b>Daño hecho</li><li><b>${prec}%</b>Puntería</li><li><b>${S.stats.cabeza}</b>A la cabeza</li><li><b>${G.victorias}/${G.partidas}</b>Victorias</li>`;
+    const st = S.stats;
+    $('#fin-tiros').textContent = `${st.tiros} tiros · ${st.aciertos} acertados · ${st.fallos} fallados cerca · ${st.nadie} sin nadie en la mira` + (st.otro ? ` · ${st.otro} a otra persona` : '');
     $('#fin').classList.remove('oculto'); $('#aviso').classList.add('oculto'); $('#eliminado').classList.add('oculto');
     $('#fin-revancha').textContent = 'Revancha';
   }
@@ -701,12 +734,24 @@
       tDet = now;
       const ds = VISION.detectar();
       if (ds) { identificar(ds); dibujarMarcas(ds); etiqueta(ds); }
+      pintarEstado(ds);
       if (VISION.luz != null) ARMA3D.luz(VISION.luz / 0.42);
     }
     if (S.modo === 'abierto' && now - tRadar > 500) {
       tRadar = now; const r = GEO.dibujar($('#radar'));
       $('#radar-txt').textContent = r.txt + (r.acc ? ` · GPS ±${r.acc} m` : '');
     }
+  }
+  let estadoAnt = '';
+  function pintarEstado(ds) {
+    let cls, txt;
+    if (VISION.estado === 'sin-modelo' && !PRUEBA) { cls = 'error'; txt = VISION.cargando ? 'Cargando reconocimiento…' : 'Sin reconocimiento · revisa internet'; }
+    else if (VISION.estado === 'sin-camara' && !PRUEBA) { cls = 'error'; txt = 'Sin cámara'; }
+    else if (ds && ds.some(d => d.rival)) { const r = ds.filter(d => d.rival).sort((p, q) => p.dist - q.dist)[0]; cls = 'rival'; txt = `${nombreDe(r.quien)} a la vista · ${Math.round(r.dist)} m`; }
+    else if (ds && ds.length) { cls = 'persona'; txt = ds.some(d => d.duda) ? 'Persona · no se sabe quién es' : ds.some(d => d.quien) ? 'Solo tu equipo a la vista' : 'Persona que no es rival'; }
+    else { cls = 'buscando'; txt = S.modo === 'abierto' ? 'Buscando rival · de lejos usa la mira' : 'Buscando rival…'; }
+    const k = cls + txt; if (k === estadoAnt) return; estadoAnt = k;
+    const e = $('#estado-vision'); e.className = cls; e.querySelector('span').textContent = txt;
   }
   // lo que está en la mira: nombre, distancia y si estás a buena distancia para tu arma
   function etiqueta(ds) {

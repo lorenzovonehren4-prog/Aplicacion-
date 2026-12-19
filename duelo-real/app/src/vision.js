@@ -3,7 +3,8 @@
 (function () {
   'use strict';
   const MODELOS = { normal: 'models/pose_landmarker_lite.task', maxima: 'models/pose_landmarker_full.task' };
-  const V = window.VISION = { stream: null, video: null, lm: null, modelo: null, cargando: null, dets: [], detT: 0, ultTs: 0, zoomHW: 1, cara: 'environment' };
+  const V = window.VISION = { stream: null, video: null, lm: null, lmZ: null, modelo: null, cargando: null, dets: [], detT: 0, ultTs: 0, ultTsZ: 0, zoomHW: 1, cara: 'environment',
+    lejos: false, kRecorte: 2.5, estado: 'sin-modelo' };
 
   // ---------- Modelo ----------
   V.cargar = function (precision) {
@@ -25,6 +26,16 @@
       catch (e) { lm = await vision.PoseLandmarker.createFromOptions(files, opciones('CPU')); V.delegado = 'CPU'; }
       if (V.lm) try { V.lm.close(); } catch (e) { /* ya cerrado */ }
       V.lm = lm; V.modelo = precision; V.ultTs = 0;
+      // segundo detector solo para el centro de la imagen con zoom: ve a la gente lejana (aire libre)
+      V.crearLejos = async () => {
+        if (V.lmZ && V.lmZ.precision === precision) return;
+        try {
+          const z = await vision.PoseLandmarker.createFromOptions(files, { ...opciones(V.delegado), numPoses: 2 });
+          if (V.lmZ) try { V.lmZ.close(); } catch (e) { /* ya cerrado */ }
+          z.precision = precision; V.lmZ = z; V.ultTsZ = 0;
+        } catch (e) { V.lmZ = null; }
+      };
+      if (V.lejos) V.crearLejos();
       return lm;
     })();
     V.cargando.catch(() => { V.cargando = null; });
@@ -32,12 +43,15 @@
   };
 
   // ---------- Cámara ----------
-  V.camara = async function (video, cara) {
+  // alta: 1280×720 para el aire libre (la gente lejos se ve con más píxeles)
+  V.camara = async function (video, cara, alta) {
     V.parar();
+    const tam = alta ? { width: { ideal: 1280 }, height: { ideal: 720 } } : { width: { ideal: 640 }, height: { ideal: 480 } };
     V.stream = await navigator.mediaDevices.getUserMedia({
       audio: false,
-      video: { facingMode: { ideal: cara }, width: { ideal: 640 }, height: { ideal: 480 }, frameRate: { ideal: 30, max: 30 } },
+      video: { facingMode: { ideal: cara }, ...tam, frameRate: { ideal: 30, max: 30 } },
     });
+    V.alta = !!alta;
     video.muted = true; video.playsInline = true; video.setAttribute('playsinline', '');
     video.srcObject = V.stream;
     await video.play().catch(() => {});
@@ -98,6 +112,14 @@
     if (!a || !b) return 0;
     let s = 0;
     for (let k = 0; k < NB; k++) s += Math.sqrt((a[k] || 0) * (b[k] || 0));
+    return Math.max(s, V.parecidoLuz(a, b) * 0.93);
+  };
+  // Con sol fuerte o sombra el color pierde o gana saturación: se compara solo el tono (12) y
+  // oscuro / claro (2), sin separar saturaciones.
+  V.parecidoLuz = function (a, b) {
+    const f = h => { const o = new Array(14).fill(0); for (let t = 0; t < 12; t++) o[t] = (h[t * 2] || 0) + (h[t * 2 + 1] || 0); o[12] = (h[24] || 0) + (h[25] || 0) * 0.5; o[13] = (h[26] || 0) + (h[25] || 0) * 0.5; return o; };
+    const x = f(a), y = f(b); let s = 0;
+    for (let k = 0; k < 14; k++) s += Math.sqrt(x[k] * y[k]);
     return s;
   };
   V.colores = function (h) {
@@ -117,8 +139,10 @@
   // Distancia de la cámara (en px) del lado largo del video: celulares ≈ 66° de campo de visión.
   const focal = (W, H) => (Math.max(W, H) / 2) / Math.tan((66 * Math.PI / 180) / 2) * V.zoomHW;
 
-  function persona(lm, W, H, img) {
-    const p = lm.map(q => ({ x: q.x * W, y: q.y * H, v: q.visibility == null ? 1 : q.visibility }));
+  // rec: si la detección se hizo sobre un recorte del centro, dónde está ese recorte en el cuadro
+  function persona(lm, W, H, img, rec) {
+    const r0 = rec || { ox: 0, oy: 0, cw: W, ch: H };
+    const p = lm.map(q => ({ x: r0.ox + q.x * r0.cw, y: r0.oy + q.y * r0.ch, v: q.visibility == null ? 1 : q.visibility }));
     const vistos = p.filter(vis);
     if (vistos.length < 5) return null;
     const hombros = vis(p[11]) && vis(p[12]);
@@ -144,13 +168,13 @@
     }
     let hist = null, histAbajo = null;
     if (tor && img) {
-      const s = img.width / W;
-      hist = histograma(img, tor.x0 * s, tor.y0 * s, tor.x1 * s, tor.y1 * s);
+      const s = img.width / r0.cw, hz = (a, b, c, e) => histograma(img, (a - r0.ox) * s, (b - r0.oy) * s, (c - r0.ox) * s, (e - r0.oy) * s);
+      hist = hz(tor.x0, tor.y0, tor.x1, tor.y1);
       // pantalón: de las caderas a las rodillas, sin los bordes
       if (caderas && vis(p[25]) && vis(p[26])) {
         const xs = [p[23].x, p[24].x, p[25].x, p[26].x], a = Math.min(...xs), b = Math.max(...xs);
         const c = Math.min(p[23].y, p[24].y), e = Math.max(p[25].y, p[26].y), iw = (b - a) * 0.15, ih = (e - c);
-        if (ih > 4) histAbajo = histograma(img, (a + iw) * s, (c + ih * 0.15) * s, (b - iw) * s, (e - ih * 0.1) * s);
+        if (ih > 4) histAbajo = hz(a + iw, c + ih * 0.15, b - iw, e - ih * 0.1);
       }
     }
     // distancia: largo del torso ≈ 0,50 m; si no se ven las caderas, ancho de hombros ≈ 0,38 m
@@ -160,60 +184,98 @@
       const t = dd({ x: (p[11].x + p[12].x) / 2, y: (p[11].y + p[12].y) / 2 }, { x: (p[23].x + p[24].x) / 2, y: (p[23].y + p[24].y) / 2 });
       dist = Math.max(0.50 * f / Math.max(t, 1), 0.38 * f / Math.max(sw, 1) * 0.85);
     } else dist = 0.38 * f / sw;
-    return { p, sw, cab, rc, caja: { x0, y0, x1, y1 }, tor, hist, histAbajo, dist: Math.max(0.5, Math.min(250, dist)), W, H };
+    return { p, sw, cab, rc, caja: { x0, y0, x1, y1 }, tor, hist, histAbajo, dist: Math.max(0.5, Math.min(250, dist)), W, H, cerca: !!rec };
   }
 
-  // Corre la detección sobre el cuadro actual de la cámara.
+  // Corre la detección sobre el cuadro actual de la cámara. Al aire libre se alterna: un cuadro
+  // completo (para ver a todos) y uno del centro con zoom (para ver a quien está lejos en la mira).
+  const recorte = document.createElement('canvas'), rctx = recorte.getContext('2d', { willReadFrequently: true });
+  const muestraZ = document.createElement('canvas'), zctx = muestraZ.getContext('2d', { willReadFrequently: true });
+  let turno = 0, detsTodo = [], tTodo = 0, detsZ = [], tZ = 0;
   V.detectar = function () {
     const v = V.video;
-    if (V.falsas) { V.dets = V.falsas(); V.detT = performance.now(); return V.dets; }
-    if (!V.lm || !v || v.readyState < 2 || !v.videoWidth) return null;
-    let now = performance.now();
-    if (now <= V.ultTs) now = V.ultTs + 1;
-    V.ultTs = now;
-    let r;
-    try { r = V.lm.detectForVideo(v, now); } catch (e) { return null; }
-    const W = v.videoWidth, H = v.videoHeight, s = 160 / Math.max(W, H);
-    muestra.width = Math.round(W * s); muestra.height = Math.round(H * s);
-    mctx.drawImage(v, 0, 0, muestra.width, muestra.height);
-    const img = mctx.getImageData(0, 0, muestra.width, muestra.height);
-    let sl = 0, nl = 0;
-    for (let i = 0; i < img.data.length; i += 32) { sl += img.data[i] * 0.3 + img.data[i + 1] * 0.59 + img.data[i + 2] * 0.11; nl++; }
-    V.luz = nl ? sl / nl / 255 : 0.5;
-    V.dets = (r.landmarks || []).map(lm => persona(lm, W, H, img)).filter(Boolean);
-    V.detT = performance.now();
+    if (V.falsas) { V.dets = V.falsas(); V.detT = performance.now(); V.estado = V.dets.length ? 'ok' : 'nadie'; return V.dets; }
+    if (!V.lm) { V.estado = 'sin-modelo'; return null; }
+    if (!v || v.readyState < 2 || !v.videoWidth) { V.estado = 'sin-camara'; return null; }
+    const W = v.videoWidth, H = v.videoHeight;
+    turno++;
+    const zoom = V.lejos && V.lmZ && turno % 2 === 0;
+    const ahora = performance.now();
+    if (!zoom) {
+      let now = ahora; if (now <= V.ultTs) now = V.ultTs + 1; V.ultTs = now;
+      let r;
+      try { r = V.lm.detectForVideo(v, now); } catch (e) { return null; }
+      const s = 160 / Math.max(W, H);
+      muestra.width = Math.round(W * s); muestra.height = Math.round(H * s);
+      mctx.drawImage(v, 0, 0, muestra.width, muestra.height);
+      const img = mctx.getImageData(0, 0, muestra.width, muestra.height);
+      let sl = 0, nl = 0;
+      for (let i = 0; i < img.data.length; i += 32) { sl += img.data[i] * 0.3 + img.data[i + 1] * 0.59 + img.data[i + 2] * 0.11; nl++; }
+      V.luz = nl ? sl / nl / 255 : 0.5;
+      detsTodo = (r.landmarks || []).map(lm => persona(lm, W, H, img)).filter(Boolean); tTodo = ahora;
+    } else {
+      const k = Math.max(1.5, V.kRecorte), cw = Math.round(W / k), ch = Math.round(H / k), ox = Math.round((W - cw) / 2), oy = Math.round((H - ch) / 2);
+      recorte.width = cw; recorte.height = ch;
+      rctx.drawImage(v, ox, oy, cw, ch, 0, 0, cw, ch);
+      let now = ahora; if (now <= V.ultTsZ) now = V.ultTsZ + 1; V.ultTsZ = now;
+      let r;
+      try { r = V.lmZ.detectForVideo(recorte, now); } catch (e) { r = null; }
+      if (r) {
+        const s = Math.min(1, 240 / cw);
+        muestraZ.width = Math.round(cw * s); muestraZ.height = Math.round(ch * s);
+        zctx.drawImage(recorte, 0, 0, muestraZ.width, muestraZ.height);
+        const img = zctx.getImageData(0, 0, muestraZ.width, muestraZ.height);
+        detsZ = (r.landmarks || []).map(lm => persona(lm, W, H, img, { ox, oy, cw, ch })).filter(Boolean); tZ = ahora;
+      }
+    }
+    // se juntan las dos: si alguien sale en las dos, vale la del zoom (más nítida)
+    const z = ahora - tZ < 350 ? detsZ : [], t = ahora - tTodo < 350 ? detsTodo : [];
+    V.dets = z.concat(t.filter(d => !z.some(e => solape(d.caja, e.caja) > 0.25 || dentro(e.caja, d.caja))));
+    V.detT = ahora;
+    V.estado = V.dets.length ? 'ok' : 'nadie';
     return V.dets;
   };
+  const dentro = (a, b) => { const cx = (a.x0 + a.x1) / 2, cy = (a.y0 + a.y1) / 2; return cx > b.x0 && cx < b.x1 && cy > b.y0 && cy < b.y1; };
 
   // ¿Quién es quién? Cada persona de la cámara se compara con la ropa de TODOS los jugadores (foto
   // del polo, color de arriba y color del pantalón). Se reparte de la mejor pareja a la peor, sin
   // repetir, y solo se nombra a alguien si el parecido es alto y no se confunde con alguien del
   // otro equipo: así el tiro siempre le cae a la persona correcta (y nunca a un desconocido).
-  V.UMBRAL = 0.62; V.MARGEN = 0.06;
+  V.UMBRAL = 0.58; V.MARGEN = 0.06;
   const previos = new Map(); // id → última caja (seguimiento entre cuadros)
+  const vivos = new Map();   // id → cómo se ve AHORA su ropa (se aprende en la partida: luz real)
+  V.olvidar = () => { vivos.clear(); previos.clear(); };
   V.puntaje = function (d, pf) {
     if (!d.hist) return 0;
     let arriba = 0;
     if (pf.polo) arriba = V.parecido(d.hist, pf.polo);
     if (pf.arriba) arriba = Math.max(arriba, V.parecido(d.hist, pf.arriba) * 0.97);
+    let sc = arriba;
     if (pf.abajo && d.histAbajo) {
       const abajo = V.parecido(d.histAbajo, pf.abajo);
-      return pf.polo || pf.arriba ? arriba * 0.65 + abajo * 0.35 : abajo * 0.9;
+      sc = pf.polo || pf.arriba ? arriba * 0.65 + abajo * 0.35 : abajo * 0.9;
     }
-    return arriba;
+    const vv = vivos.get(pf.id);
+    if (vv) sc = Math.max(sc, V.parecido(d.hist, vv) * 0.95);
+    return sc;
   };
+  function aprender(id, h, sc) {
+    if (!h || sc < 0.6) return;
+    const v = vivos.get(id);
+    vivos.set(id, v ? v.map((x, k) => x * 0.85 + h[k] * 0.15) : h.slice());
+  }
+  function nombrar(d, pf, sc, miEquipo) { d.quien = pf.id; d.equipo = pf.equipo; d.rival = pf.equipo !== miEquipo; d.parecido = sc; }
   V.identificar = function (dets, perfiles, miEquipo) {
-    for (const d of dets) { d.quien = null; d.equipo = null; d.rival = false; d.duda = false; d.parecido = 0; }
+    for (const d of dets) { d.quien = null; d.equipo = null; d.rival = false; d.duda = false; d.parecido = 0; d.puntajes = {}; }
     const conRopa = perfiles.filter(pf => pf.polo || pf.arriba || pf.abajo);
+    const uno = perfiles.length === 1 && perfiles[0].equipo !== miEquipo; // 1 contra 1
     if (!conRopa.length) { // nadie dio su ropa (solo 1 contra 1): la persona más grande es el rival
-      const enemigo = perfiles.find(pf => pf.equipo !== miEquipo);
       const d = dets.slice().sort((a, b) => (b.caja.y1 - b.caja.y0) - (a.caja.y1 - a.caja.y0))[0];
-      if (d && enemigo && perfiles.length === 1) { d.quien = enemigo.id; d.equipo = enemigo.equipo; d.rival = true; d.parecido = 1; }
+      if (d && uno) nombrar(d, perfiles[0], 1, miEquipo);
       return dets;
     }
     const pares = [];
     for (const d of dets) {
-      d.puntajes = {};
       for (const pf of conRopa) {
         let sc = V.puntaje(d, pf);
         const prev = previos.get(pf.id);
@@ -223,16 +285,20 @@
       }
     }
     pares.sort((a, b) => b.sc - a.sc);
+    // con una sola persona a la vista se puede ser menos exigente (la luz de afuera cambia los colores)
+    const umbral = dets.length === 1 ? (uno ? 0.3 : 0.48) : uno ? 0.5 : V.UMBRAL;
     const usados = new Set();
     for (const { d, pf, sc } of pares) {
-      if (sc < V.UMBRAL || d.quien || usados.has(pf.id)) continue;
+      if (sc < umbral || d.quien || usados.has(pf.id)) continue;
       // ¿se parece casi igual a alguien del otro bando? Entonces no estamos seguros: no cuenta
       const confuso = conRopa.some(o => o.id !== pf.id && o.equipo !== pf.equipo && d.puntajes[o.id] > sc - V.MARGEN);
-      if (confuso) { d.duda = true; continue; }
-      d.quien = pf.id; d.equipo = pf.equipo; d.rival = pf.equipo !== miEquipo; d.parecido = sc; usados.add(pf.id);
+      // en 1 contra 1 con varias personas: tiene que ganarle claro a las demás
+      const otraIgual = uno && dets.length > 1 && dets.some(e => e !== d && (e.puntajes[pf.id] || 0) > sc - 0.08);
+      if (confuso || otraIgual) { d.duda = true; continue; }
+      nombrar(d, pf, sc, miEquipo); usados.add(pf.id);
     }
     previos.clear();
-    for (const d of dets) if (d.quien) previos.set(d.quien, d.caja);
+    for (const d of dets) if (d.quien) { previos.set(d.quien, d.caja); aprender(d.quien, d.hist, d.parecido); }
     return dets;
   };
   function solape(a, b) {

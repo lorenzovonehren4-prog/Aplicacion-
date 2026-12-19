@@ -272,7 +272,8 @@ body[data-pantalla="s-seguridad"] #fondo, body[data-pantalla="s-juego"] #fondo, 
 .hud-arriba { position: absolute; top: calc(8px + var(--seg-arriba)); left: max(10px, var(--seg-izq)); right: max(10px, var(--seg-der)); display: flex; align-items: flex-start; gap: 10px; pointer-events: none; }
 .hud-arriba > * { pointer-events: auto; }
 .hud-btn { width: 42px; height: 42px; border: 1px solid rgba(255, 255, 255, .2); background: rgba(0, 0, 0, .5); font-size: 16px; flex: none; display: flex; align-items: center; justify-content: center; clip-path: var(--corte-chico); }
-.marcador { position: absolute; left: 50%; transform: translateX(-50%); display: flex; align-items: stretch; background: rgba(6, 8, 12, .72); clip-path: var(--corte); border-top: 2px solid var(--acento); }
+.centro-arriba { position: absolute; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none !important; }
+.marcador { display: flex; align-items: stretch; background: rgba(6, 8, 12, .72); clip-path: var(--corte); border-top: 2px solid var(--acento); }
 .marcador > span { min-width: 46px; text-align: center; font: 600 34px/1.05 var(--titulo); padding: 4px 10px 0; }
 #m-yo { color: var(--verde); background: linear-gradient(180deg, rgba(52, 211, 153, .18), transparent); }
 #m-el { color: var(--rojo); background: linear-gradient(180deg, rgba(255, 59, 48, .18), transparent); }
@@ -295,19 +296,26 @@ body[data-pantalla="s-seguridad"] #fondo, body[data-pantalla="s-juego"] #fondo, 
 #radar-txt { position: absolute; bottom: calc(130px + var(--seg-abajo)); left: max(10px, var(--seg-izq)); width: 112px; text-align: center; margin: 0; font: 600 12px var(--boton); text-transform: uppercase; text-shadow: 0 1px 3px #000; display: none; }
 .abierto #radar, .abierto #radar-txt { display: block; }
 
-#mira { position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; transform: scale(var(--abre, 1)); transition: transform .2s ease-out; }
-#mira.dispara { transition: transform .03s; }
-#mira i { position: absolute; background: #fff; box-shadow: 0 0 3px #000; transition: transform .1s; }
-#mira i:nth-child(1) { width: 2px; height: 12px; left: -1px; top: -22px; }
-#mira i:nth-child(2) { width: 2px; height: 12px; left: -1px; top: 10px; }
-#mira i:nth-child(3) { width: 12px; height: 2px; left: -22px; top: -1px; }
-#mira i:nth-child(4) { width: 12px; height: 2px; left: 10px; top: -1px; }
-#mira b { position: absolute; width: 4px; height: 4px; left: -2px; top: -2px; border-radius: 50%; background: #fff; box-shadow: 0 0 3px #000; }
-#mira.rival i, #mira.rival b { background: var(--rojo); }
+/* mira: color elegido con borde negro para que se vea con sol; roja si hay un rival en la mira */
+#mira { --mc: #b6ff00; --borde: 0 0 0 1.5px rgba(0, 0, 0, .85), 0 0 6px rgba(0, 0, 0, .6); position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; transform: scale(var(--abre, 1)); transition: transform .2s ease-out; }
+#mira i { position: absolute; background: var(--mc); box-shadow: var(--borde); transition: transform .1s, background .1s; border-radius: 1px; }
+#mira i:nth-child(1) { width: 3px; height: 14px; left: -1.5px; top: -24px; }
+#mira i:nth-child(2) { width: 3px; height: 14px; left: -1.5px; top: 10px; }
+#mira i:nth-child(3) { width: 14px; height: 3px; left: -24px; top: -1.5px; }
+#mira i:nth-child(4) { width: 14px; height: 3px; left: 10px; top: -1.5px; }
+#mira b { position: absolute; width: 5px; height: 5px; left: -2.5px; top: -2.5px; border-radius: 50%; background: var(--mc); box-shadow: var(--borde); }
+#mira.rival { --mc: #ff2a1f; } #mira.amigo { --mc: #22d3ee; }
+#mira.rival i:nth-child(1) { transform: translateY(4px); } #mira.rival i:nth-child(2) { transform: translateY(-4px); }
+#mira.rival i:nth-child(3) { transform: translateX(4px); } #mira.rival i:nth-child(4) { transform: translateX(-4px); }
 #mira.escopeta i:nth-child(1) { transform: translateY(-14px); } #mira.escopeta i:nth-child(2) { transform: translateY(14px); }
 #mira.escopeta i:nth-child(3) { transform: translateX(-14px); } #mira.escopeta i:nth-child(4) { transform: translateX(14px); }
-#mira.punto i { display: none; } #mira.punto b { width: 7px; height: 7px; left: -3.5px; top: -3.5px; background: #ff2020; box-shadow: 0 0 6px #ff2020; }
-#mira.tele, #mira.ads { display: none; }
+#mira.punto i { width: 3px; height: 9px; } #mira.punto i:nth-child(1) { top: -21px; } #mira.punto i:nth-child(2) { top: 12px; }
+#mira.punto i:nth-child(3) { width: 9px; height: 3px; left: -21px; } #mira.punto i:nth-child(4) { width: 9px; height: 3px; left: 12px; }
+#mira.punto b { width: 7px; height: 7px; left: -3.5px; top: -3.5px; }
+#mira.punto::before { content: ''; position: absolute; width: 24px; height: 24px; left: -12px; top: -12px; border-radius: 50%; border: 2px solid var(--mc); box-shadow: var(--borde), inset 0 0 0 1px rgba(0, 0, 0, .7); }
+/* apuntando: queda solo el punto del centro (la mira del arma hace el resto); el sniper usa su mira */
+#mira.ads i, #mira.ads::before { display: none; } #mira.ads b { width: 6px; height: 6px; left: -3px; top: -3px; }
+#mira.tele { display: none; }
 #girar { position: absolute; inset: 0; z-index: 40; background: #000; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; padding: 20px; }
 #girar b { font: 600 34px var(--titulo); text-transform: uppercase; letter-spacing: 1px; } #girar small { color: var(--suave); font-size: 16px; }
 .girar-ico { font-size: 64px; animation: girar 1.6s ease-in-out infinite; }
@@ -318,7 +326,6 @@ body[data-pantalla="s-seguridad"] #fondo, body[data-pantalla="s-juego"] #fondo, 
 #etiqueta.rival { color: #ffb4ae; } #etiqueta.amigo { color: #a5f3fc; } #etiqueta.duda { color: #fcd34d; }
 #etiqueta .rango { display: block; font-style: normal; font-size: 10px; letter-spacing: 1.2px; text-align: center; }
 .rango.bueno { color: #4ade80; } .rango.medio { color: #fcd34d; } .rango.malo { color: #f87171; }
-#mira.amigo i, #mira.amigo b { background: #22d3ee; }
 /* quién eliminó a quién */
 #feed { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; pointer-events: none; }
 #feed li { display: flex; align-items: center; gap: 8px; background: rgba(6, 8, 12, .7); padding: 3px 10px; clip-path: var(--corte-chico); font: 600 12px var(--boton); text-transform: uppercase; letter-spacing: .6px; animation: entra .25s ease-out; transition: opacity .5s; }
@@ -457,3 +464,23 @@ body[data-pantalla="s-seguridad"] #fondo, body[data-pantalla="s-juego"] #fondo, 
   .stat { grid-template-columns: 54px 1fr; }
 }
 .apuntando .hud-abajo, .apuntando .municion { opacity: .4; transition: opacity .2s; }
+
+/* estado del reconocimiento, debajo del marcador */
+#estado-vision { margin: 0; display: flex; align-items: center; gap: 6px; padding: 2px 10px; background: rgba(6, 8, 12, .7); clip-path: var(--corte-chico); font: 600 10.5px var(--boton); text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; }
+#estado-vision i { width: 7px; height: 7px; border-radius: 50%; background: var(--suave); flex: none; }
+#estado-vision.rival i { background: var(--rojo); box-shadow: 0 0 8px var(--rojo); } #estado-vision.rival { color: #ffb4ae; }
+#estado-vision.persona i { background: #fcd34d; } #estado-vision.persona { color: #fde68a; }
+#estado-vision.error i { background: var(--rojo); animation: espera .6s infinite; } #estado-vision.error { color: #ffb4ae; }
+#estado-vision.buscando i { animation: espera 1.2s infinite; }
+/* qué pasó con el tiro */
+#tiro-info { position: absolute; left: 50%; top: calc(50% + 80px); transform: translateX(-50%); margin: 0; font: 700 13px var(--boton); text-transform: uppercase; letter-spacing: 1px; padding: 3px 10px; background: rgba(0, 0, 0, .6); clip-path: var(--corte-chico); white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity .25s; }
+#tiro-info.on { opacity: 1; transition: none; }
+#tiro-info.acierto { color: #4ade80; } #tiro-info.fallo { color: #fde68a; } #tiro-info.nada { color: #cbd5e1; } #tiro-info.no { color: #67e8f9; }
+/* de dónde vino el tiro que te dieron */
+#golpe-dir { position: absolute; inset: 0; pointer-events: none; opacity: 0; background: radial-gradient(ellipse at center, transparent 55%, rgba(255, 30, 20, .45) 100%); }
+#golpe-dir.on { animation: golpe .7s ease-out; }
+@keyframes golpe { from { opacity: 1; } to { opacity: 0; } }
+.colores-mira button { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 4px; font-size: 12px; }
+.colores-mira i { width: 12px; height: 12px; border-radius: 50%; box-shadow: 0 0 0 1.5px #000; flex: none; }
+.fin-tiros { margin: 0; color: var(--suave); font: 600 11px var(--boton); text-transform: uppercase; letter-spacing: 1px; text-align: center; }
+#mira.rival { --mc: #ff2a1f !important; } #mira.amigo { --mc: #22d3ee !important; }

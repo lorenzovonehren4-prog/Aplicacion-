@@ -166,6 +166,11 @@
       <small>Tocar: un toque entra y otro sale. Mantener: apuntas mientras lo aprietas.</small>
     </div>
     <div class="ajuste">
+      <span>Color de la mira</span>
+      <div class="seg colores-mira" data-ajuste="colorMira"><button data-v="lima"><i style="background:#b6ff00"></i>Lima</button><button data-v="amarillo"><i style="background:#ffe600"></i>Amarillo</button><button data-v="cian"><i style="background:#00e5ff"></i>Cian</button><button data-v="blanco"><i style="background:#fff"></i>Blanco</button></div>
+      <small>Lima y amarillo se ven mejor con sol. Se pone roja cuando tienes a un rival en la mira.</small>
+    </div>
+    <div class="ajuste">
       <span>Mano para disparar</span>
       <div class="seg" data-ajuste="mano"><button data-v="der">Derecha</button><button data-v="izq">Izquierda</button></div>
     </div>
@@ -257,7 +262,7 @@
   <div class="hud-arriba">
     <button class="hud-btn" id="j-salir" aria-label="Salir"><svg><use href="#i-salir"/></svg></button>
     <div class="mi-lado"><div class="mi-vida"><div class="barra grande"><i id="mv-barra"></i></div><b id="mv-num">100</b></div><div class="amigos" id="amigos"></div></div>
-    <div class="marcador"><span id="m-yo">0</span><small id="m-ronda">Ronda 1</small><span id="m-el">0</span></div>
+    <div class="centro-arriba"><div class="marcador"><span id="m-yo">0</span><small id="m-ronda">Ronda 1</small><span id="m-el">0</span></div><p id="estado-vision" class="buscando"><i></i><span>Buscando…</span></p></div>
     <div class="lado-der"><div class="enemigos" id="enemigos"></div><ul id="feed" aria-live="polite"></ul></div>
   </div>
   <canvas id="radar" width="240" height="240"></canvas>
@@ -265,6 +270,8 @@
 
   <div id="mira" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
   <p id="etiqueta"></p>
+  <p id="tiro-info" aria-live="polite"></p>
+  <div id="golpe-dir" aria-hidden="true"></div>
   <div id="acierto" aria-hidden="true"></div>
   <div id="danos" aria-hidden="true"></div>
 
@@ -284,6 +291,7 @@
     <h2 id="fin-t"></h2>
     <p id="fin-s"></p>
     <ul id="fin-stats"></ul>
+    <p class="fin-tiros" id="fin-tiros"></p>
     <div class="fin-botones">
       <button class="btn grande primario" id="fin-revancha">Revancha</button>
       <button class="btn grande" id="fin-salir">Volver al menú</button>
