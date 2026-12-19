@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "En 1983, el mundo estuvo a un botón de una guerra nuclear... y un hombre decidió no pulsarlo.",
+  "gap": 0.25,
+  "dur": 5.613
+ },
+ {
+  "id": "s1",
+  "t": "El 26 de septiembre, Stanislav Petrov vigilaba la alerta de misiles de la Unión Soviética.",
+  "gap": 0.25,
+  "dur": 4.553
+ },
+ {
+  "id": "s2",
+  "t": "De repente, sonó la alarma: cinco misiles de Estados Unidos venían hacia ellos.",
+  "gap": 0.25,
+  "dur": 4.269
+ },
+ {
+  "id": "s3",
+  "t": "Su deber era avisar a sus jefes. Y ellos podían responder con un ataque.",
+  "gap": 0.25,
+  "dur": 4.496
+ },
+ {
+  "id": "s4",
+  "t": "Pero algo no cuadraba: un ataque de verdad tendría cientos de misiles, no cinco.",
+  "gap": 0.25,
+  "dur": 4.026
+ },
+ {
+  "id": "s5",
+  "t": "Así que lo informó como una falsa alarma. Y esperó.",
+  "gap": 0.25,
+  "dur": 3.419
+ },
+ {
+  "id": "s6",
+  "t": "No llegó ningún misil. El satélite había confundido el reflejo del Sol en las nubes.",
+  "gap": 0.25,
+  "dur": 4.936
+ },
+ {
+  "id": "s7",
+  "t": "Un hombre, unos minutos, y un botón que no pulsó. ¿Tú lo habrías pulsado?",
+  "gap": 0.5,
+  "dur": 4.658
+ }
+]
