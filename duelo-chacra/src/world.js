@@ -9,9 +9,9 @@ const W = {
   windU: { value: 0 }, sunDir: new THREE.Vector3(-0.62, 0.3, -0.42).normalize(), q: null, qName: 'media',
 };
 const QUALITY = {
-  baja: { pr: 0.7, shadow: 1024, grass: 0.3, aniso: 2, aa: false, cornShadow: false },
-  media: { pr: 1, shadow: 2048, grass: 0.65, aniso: 4, aa: true, cornShadow: true },
-  alta: { pr: 1.5, shadow: 4096, grass: 1, aniso: 8, aa: true, cornShadow: true },
+  baja: { pr: 0.7, shadow: 1024, grass: 0.3, aniso: 2, aa: false, cornShadow: false, tree: 1 },
+  media: { pr: 1, shadow: 2048, grass: 0.65, aniso: 4, aa: true, cornShadow: true, tree: 1 },
+  alta: { pr: 1.5, shadow: 4096, grass: 1, aniso: 8, aa: true, cornShadow: true, tree: 2 },
 };
 const PERF = { ema: 1 / 60, t: 0, scale: 1 };
 const clamp = (v, a, b) => v < a ? a : v > b ? b : v;

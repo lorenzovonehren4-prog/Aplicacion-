@@ -91,7 +91,8 @@ function buildGround() {
       sh.fragmentShader.replace('#include <map_fragment>', `
         vec4 gC = texture2D(map, vMapUv);
         vec4 gF = texture2D(map, vMapUv * 0.23 + 0.31);
-        gC.rgb = mix(gC.rgb, gF.rgb * vec3(1.05, 0.95, 0.75), 0.35);
+        float pt = smoothstep(0.3, 0.7, texture2D(map, vMapUv * 0.031 + 0.7).g * 1.7);
+        gC.rgb = mix(gC.rgb * vec3(0.9, 1.07, 0.8), gF.rgb * vec3(1.1, 0.96, 0.7), 0.12 + pt * 0.38);
         vec4 mk = texture2D(tMask, vWP.xz / maskS + 0.5);
         vec3 dC = texture2D(tDirt, vMapUv * 0.9).rgb;
         vec3 fC = texture2D(tField, vec2(vWP.x * 0.5, vWP.z * 0.25)).rgb;
@@ -237,7 +238,8 @@ function buildHouses() {
   const M = W.M;
   M.trim = plainMat('trim', 0xe8dcc4, { surf: 'yeso', p: { roughness: 0.9 } });
   M.floor = texMat('floor', 'piso', { surf: 'madera', color: 0xc8b090 });
-  M.ceiling = plainMat('ceiling', 0xd8ccb4, { surf: 'yeso' });
+  M.ceiling = plainMat('ceiling', 0xd8ccb4, { surf: 'yeso', p: { emissive: 0x3a3024 } });
+  M.floor.emissive = new THREE.Color(0x1c140c); // luz rebotada dentro de la casa
   M.stair = texMat('stair', 'tablas', { surf: 'madera' });
   M.shutter = texMat('shutter', 'tablas', { surf: 'madera', color: 0x5d7f66 });
   M.door = texMat('door', 'tablas', { surf: 'madera', color: 0x8a5a3a });
@@ -282,7 +284,21 @@ function car(x, z, rot, color, kind) {
   addCol(x, z, len / 2, 0.92, rot, 0, 1.5, { surf: 'metal' });
   if (kind === 'pickup') addCol(x - Math.cos(rot) * 0.3, z + Math.sin(rot) * 0.3, 0.95, 0.85, rot, 0, 1.66);
 }
-function crate(x, z, s = 1, rot = 0, y = 0) { box(W.M.crate, s, s, s, x, y, z, rot, { tile: s }); }
+function crate(x, z, s = 1, rot = 0, y = 0) {
+  box(W.M.crate, s, s, s, x, y, z, rot, { tile: s });
+  // marco de tablas más oscuras en las aristas, como una caja de madera de verdad
+  if (y > 3) return; // las cajas pequeñas de adentro van simples
+  const fm = W.M.crateFrame || (W.M.crateFrame = texMat('crateFrame', 'tablas', { surf: 'madera', color: 0x8a6a48 }));
+  const c = Math.cos(rot), sn = Math.sin(rot), t = 0.07 * s, e = s / 2 + 0.012, o = { solid: false, noShadow: true, tile: 0.5 };
+  const at = (lx, lz) => [x + lx * c + lz * sn, z - lx * sn + lz * c];
+  for (const [lx, lz] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { const [wx, wz] = at(lx * (s / 2 - t / 2 + 0.012), lz * (s / 2 - t / 2 + 0.012)); box(fm, t, s, t, wx, y, wz, rot, o); }
+  for (const yy of [y, y + s - t]) {
+    for (const lz of [-1, 1]) { const [wx, wz] = at(0, lz * (s / 2 - t / 2 + 0.012)); box(fm, s, t, t + 0.004, wx, yy, wz, rot, o); }
+    for (const lx of [-1, 1]) { const [wx, wz] = at(lx * (s / 2 - t / 2 + 0.012), 0); box(fm, t + 0.004, t, s, wx, yy, wz, rot, o); }
+  }
+  // tabla diagonal en dos caras
+  for (const lz of [-1, 1]) { const [wx, wz] = at(0, lz * e); box(fm, s * 1.2, t, 0.02, wx, y + s / 2 - t / 2, wz, rot, Object.assign({ rz: Math.PI / 4 * lz }, o)); }
+}
 function barrel(x, z, color, y = 0) {
   const m = texMat('barrel' + color, 'oxido', { surf: 'metal', color, metal: 0.55, rough: 0.5, env: 0.7 });
   cyl(m, 0.32, 0.92, x, y, z, { solid: true, seg: 14 });
@@ -349,7 +365,7 @@ function buildHuerto() {
       if (Math.abs(x + 2) < 1.1 || Math.abs(x - 12) < 1.2) continue; // pasillos
       if (Math.hypot(x - 5, z + 22.5) < 1.4) continue; // espantapájaros
       if (R() < 0.05) continue;
-      list.push([x + (R() - 0.5) * 0.15, 0, z + (R() - 0.5) * 0.2, R() * 6.28, 0.8 + R() * 0.35, (R() - 0.5) * 0.08, 0, (R() - 0.5) * 0.08]);
+      list.push([x + (R() - 0.5) * 0.15, 0, z + (R() - 0.5) * 0.2, R() * 6.28, 0.8 + R() * 0.35, (R() - 0.5) * 0.08, (R() - 0.5) * 0.08]);
     }
   }
   W.corn = instanced(cornGeo(), m, list, { shadow: W.q.cornShadow, depth, tint: (c, i) => c.setHSL(0.22 + R() * 0.04, 0.5, 0.48 + R() * 0.12) });
@@ -482,7 +498,7 @@ function buildPerimeter() {
 function canopyGeo(seed) {
   const R = rng(seed), parts = [];
   for (let i = 0; i < 6; i++) {
-    const g = new THREE.IcosahedronGeometry(1, 1), p = g.attributes.position;
+    const g = new THREE.IcosahedronGeometry(1, W.q.tree || 1), p = g.attributes.position;
     for (let k = 0; k < p.count; k++) { const s = 0.85 + R() * 0.3; p.setXYZ(k, p.getX(k) * s, p.getY(k) * s * 0.85, p.getZ(k) * s); }
     const a = i * 1.05, r = i === 0 ? 0 : 0.95;
     const sc = i === 0 ? 1.6 : 1.05 + R() * 0.3;
@@ -493,6 +509,13 @@ function canopyGeo(seed) {
   const uv = g.attributes.uv, pos = g.attributes.position;
   for (let i = 0; i < uv.count; i++) uv.setXY(i, pos.getX(i) * 0.35 + pos.getZ(i) * 0.2, pos.getY(i) * 0.35);
   g.computeVertexNormals();
+  // mezcla la normal de cada cara con la dirección desde el centro de la copa: luz suave como en follaje real
+  const nor = g.attributes.normal, v = new THREE.Vector3(), n = new THREE.Vector3();
+  for (let i = 0; i < nor.count; i++) {
+    v.set(pos.getX(i), pos.getY(i) - 0.4, pos.getZ(i)).normalize();
+    n.set(nor.getX(i), nor.getY(i), nor.getZ(i)).lerp(v, 0.75).normalize();
+    nor.setXYZ(i, n.x, n.y, n.z);
+  }
   return g;
 }
 function buildVegetation() {
@@ -542,14 +565,28 @@ function buildVegetation() {
 }
 // Cerros lejanos (siluetas) para el horizonte
 function buildFar() {
-  const ring = (r, hMin, hMax, col, seed, n = 90) => {
-    const R = rng(seed), pos = [];
-    const pts = []; for (let i = 0; i <= n; i++) { const a = i / n * Math.PI * 2; pts.push([Math.cos(a) * r, Math.sin(a) * r, i === n ? pts[0][2] : hMin + Math.pow(R(), 1.5) * (hMax - hMin)]); }
-    for (let i = 0; i < n; i++) { const [x0, z0, h0] = pts[i], [x1, z1, h1] = pts[i + 1]; pos.push(x0, -5, z0, x1, -5, z1, x1, h1, z1, x0, -5, z0, x1, h1, z1, x0, h0, z0); }
-    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.computeVertexNormals();
-    const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: col, side: THREE.DoubleSide, fog: true }));
-    W.scene.add(m);
+  // Tres cordilleras con bruma: la base se funde con el horizonte y la cresta es más oscura
+  const ridge = (r, base, amp, top, low, seed, n = 220) => {
+    const R = rng(seed), ph = [R() * 6, R() * 6, R() * 6, R() * 6], rows = 5;
+    const hAt = a => base + amp * Math.max(0.05, 0.5 + 0.28 * Math.sin(a * 3 + ph[0]) + 0.17 * Math.sin(a * 7 + ph[1]) + 0.1 * Math.sin(a * 17 + ph[2]) + 0.05 * Math.sin(a * 41 + ph[3]));
+    const pos = [], col = [], cT = new THREE.Color(top), cL = new THREE.Color(low), c = new THREE.Color();
+    const sun = Math.atan2(W.sunDir.z, W.sunDir.x);
+    for (let i = 0; i <= n; i++) {
+      const a = i / n * Math.PI * 2, h = hAt(a), lit = 0.5 + 0.5 * Math.cos(a - sun);
+      for (let k = 0; k <= rows; k++) {
+        const t = k / rows, rr = r - t * r * 0.06;
+        pos.push(Math.cos(a) * rr, -6 + (h + 6) * Math.pow(t, 0.8), Math.sin(a) * rr);
+        c.copy(cL).lerp(cT, Math.pow(t, 1.4)); c.lerp(cL, lit * 0.35 * t); col.push(c.r, c.g, c.b);
+      }
+    }
+    const idx = [];
+    for (let i = 0; i < n; i++) for (let k = 0; k < rows; k++) { const p = i * (rows + 1) + k, q = p + rows + 1; idx.push(p, q, p + 1, p + 1, q, q + 1); }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.setIndex(idx);
+    const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide, fog: false }));
+    m.renderOrder = -1; W.scene.add(m);
   };
-  ring(560, 60, 170, 0x8a6f86, 4, 60);
-  ring(330, 18, 55, 0x5a6a4a, 6, 80);
+  ridge(700, 70, 210, 0x6d6a8c, 0xf0b088, 4);
+  ridge(470, 25, 95, 0x5d5c55, 0xe0a47c, 6);
+  ridge(300, 6, 38, 0x4f5a38, 0xb99a6c, 9, 160);
 }
