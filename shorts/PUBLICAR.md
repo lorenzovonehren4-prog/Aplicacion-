@@ -264,3 +264,18 @@ Cuatro repiten tema con la tanda «¿Sabías que…?» (torre-eiffel, guerra-38m
 | 18 | j18-ada-lovelace | ¿Sabías que el primer programa de computadora lo escribió una mujer… en 1843? | La primera programadora. Hoy, un lenguaje de programación lleva su nombre: Ada. | #historia #sabiasque #curiosidades #shorts | https://youtube.com/shorts/qNaVXXJ8Vh0 (programado 03-jan 12:30, hora de Lima) |
 | 19 | j19-curie | ¿Sabías que los cuadernos de Marie Curie siguen siendo radiactivos más de cien años después? | Los cuadernos radiactivos. Su trabajo sigue… literalmente, brillando. | #historia #sabiasque #curiosidades #shorts | https://youtube.com/shorts/gYAW-vI5XDo (programado 03-jan 19:30, hora de Lima) |
 | 20 | j20-cerebro-einstein | ¿Sabías que el cerebro de Albert Einstein fue robado después de su muerte? | El cerebro robado. Hoy, algunos trozos se exhiben en museos. | #historia #sabiasque #curiosidades #shorts | https://youtube.com/shorts/ka5dG5IQqx0 (programado 04-jan 12:30, hora de Lima) |
+
+## Tanda de enero (subida el 19-dic-2026)
+
+| Fecha (Lima) | Vídeo | Enlace |
+|---|---|---|
+| 4 ene, 19:30 | q01-carrington-3d | https://youtube.com/shorts/1ojsRb512xg |
+| 5 ene, 12:30 | q02-sarajevo-3d | https://youtube.com/shorts/hf02yEp13bE |
+| 5 ene, 19:30 | p01-liechtenstein-3d | https://youtube.com/shorts/IUcK6ABxuY4 |
+| 6 ene, 12:30 | m01-roanoke | https://youtube.com/shorts/pHQUpiUBVac |
+| 6 ene, 19:30 | m02-dyatlov | https://youtube.com/shorts/AW-TtX87Vh4 |
+| 7 ene, 12:30 | m03-agatha-christie | https://youtube.com/shorts/8fhJxsROPcA |
+| 7 ene, 19:30 | m04-piedras-valle-muerte | https://youtube.com/shorts/NvsITA57aO8 |
+| 8 ene, 12:30 | m05-codex-gigas | https://youtube.com/shorts/P1pnARHvqGM |
+| 8 ene, 19:30 | m06-cicada-3301 | https://youtube.com/shorts/SJWvwwLhUow |
+| 9 ene, 12:30 | m08-hombre-tollund | https://youtube.com/shorts/v_H2idaTq58 |
