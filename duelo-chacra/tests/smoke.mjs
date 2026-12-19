@@ -115,6 +115,34 @@ await snap('10-casa-b-piso2');
 await view(-38, 1.2, 28, -Math.PI * 0.82, -0.05);
 await step(400);
 await snap('11-vista-general');
+// 1 contra 1 con el bot
+await page.evaluate(() => { if (document.pointerLockElement) document.exitPointerLock(); document.querySelector('#p-pause [data-act=quit]').click(); document.querySelector('[data-act=duel]').click(); });
+await step(300);
+ok(await page.evaluate(() => DUELO.G.mode === 'duelo' && DUELO.BOT.alive && DUELO.BOT.g.visible), 'empieza el duelo y aparece el bot');
+ok(await page.evaluate(() => DUELO.findPath(29.5, -3.5, -28.5, 1.5).length > 0), 'el bot encuentra camino de su casa a la tuya');
+const b0 = await page.evaluate(() => DUELO.BOT.pos.clone());
+await step(3000);
+const b1 = await page.evaluate(() => DUELO.BOT.pos.clone());
+ok(Math.hypot(b1.x - b0.x, b1.z - b0.z) > 3, 'el bot se mueve por el mapa');
+// a la vista y cerca: te dispara
+await page.evaluate(() => { const B = DUELO.BOT, P = DUELO.P; P.hp = 100; P.alive = true; B.pos.set(-8, 0.06, 13); B.path = []; B.state = 'patrulla'; P.pos.set(-14, 0.06, 13.5); P.camY = P.eye; B.yaw = Math.PI / 2; });
+let hurt = false;
+for (let i = 0; i < 10 && !hurt; i++) { await page.evaluate(() => { const P = DUELO.P; P.pos.set(-14, 0.06, 13.5); DUELO.step(0.5); }); hurt = await page.evaluate(() => DUELO.P.hp < 100 || !DUELO.P.alive); }
+ok(hurt, 'el bot te ve y te dispara');
+await snap('12-duelo');
+// tu disparo le quita vida y la baja suma al marcador
+await page.evaluate(() => { const B = DUELO.BOT, P = DUELO.P; P.alive = true; P.hp = 100; const t = B.g.position; P.pos.set(t.x - 5, 0.06, t.z); P.yaw = Math.PI / 2 * -1; P.yaw = Math.atan2(-(t.x - P.pos.x), -(t.z - P.pos.z)); P.pitch = Math.atan2(1.2 - P.eye, 5); P.camY = P.eye + 0.06; B.on = false; DUELO.WS.inv.pistola.mag = 12; DUELO.WS.cur = 'pistola'; DUELO.WS.switchT = 0; DUELO.WS.cool = 0; });
+await step(100);
+const hp0 = await page.evaluate(() => DUELO.BOT.hp);
+await page.evaluate(() => { DUELO.WS.cool = 0; DUELO.fire(); });
+ok(await page.evaluate(h => DUELO.BOT.hp < h, hp0), 'tu disparo le quita vida al bot');
+await page.evaluate(() => { const B = DUELO.BOT; B.on = true; while (B.alive) DUELO.hitBot(B.pos, 40, 2, 'body'); });
+ok(await page.evaluate(() => DUELO.G.duel.me === 1 && document.querySelector('#sc-me').textContent === '1'), 'eliminar al bot suma un punto');
+await page.evaluate(() => { DUELO.G.duel.me = 4; const B = DUELO.BOT; DUELO.step(4.5); while (B.alive) DUELO.hitBot(B.pos, 40, 2, 'body'); });
+await page.waitForTimeout(1900);
+ok(await page.evaluate(() => !document.querySelector('#ending').hidden && DUELO.G.state === 'end'), 'a las 5 bajas termina la partida');
+await snap('13-fin');
+
 const fps = await page.evaluate(() => DUELO.G.fps);
 console.log('FPS en la prueba (render por software, no es la velocidad real): ' + fps);
 

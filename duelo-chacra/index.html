@@ -23,6 +23,7 @@
   <div id="breath" hidden><span>Shift: aguantar la respiración</span><div class="bar"><i id="breath-fill"></i></div></div>
 
   <div id="stats"><div><small>DIANAS</small><b id="s-targets">0</b></div><div><small>PRECISIÓN</small><b id="s-acc">—</b></div></div>
+  <div id="score" hidden><div class="me"><small>TÚ</small><b id="sc-me">0</b></div><div class="goal"><small id="sc-diff">Normal</small><span>a <b id="sc-goal">5</b></span></div><div class="bot"><small>FORASTERO</small><b id="sc-bot">0</b></div></div>
   <div id="fps" hidden></div>
   <div id="feed"></div>
   <div id="hint" hidden></div>
@@ -45,20 +46,26 @@
     </div>
   </div>
   <div id="dead" hidden><h2>Fuera de combate</h2><p id="dead-why"></p><p>Reapareces en <b id="dead-t">3</b></p></div>
+  <div id="ending" hidden><h2 id="end-title">¡Ganaste!</h2><p id="end-score"></p><p id="end-stats" class="small"></p>
+    <div class="btns"><button data-act="rematch" class="big">Revancha</button><button data-act="quit">Salir al menú</button></div></div>
 </div>
 
 <!-- Menús -->
 <div id="menu">
   <section class="panel" id="p-main">
     <h1>DUELO<br><span>EN LA CHACRA</span></h1>
-    <p class="tag">Modo práctica · recorre el mapa, prueba las armas y derriba las dianas</p>
+    <p class="tag">Tú contra el Forastero: gana el primero en llegar a 5 bajas</p>
+    <div class="diff" role="radiogroup" aria-label="Dificultad del bot">
+      <button data-diff="facil">Fácil</button><button data-diff="normal">Normal</button><button data-diff="dificil">Difícil</button>
+    </div>
     <div class="btns">
-      <button data-act="play" class="big">Jugar</button>
+      <button data-act="duel" class="big">1 contra 1 · Bot</button>
+      <button data-act="play">Práctica (dianas)</button>
       <button data-act="controls">Controles</button>
       <button data-act="options">Opciones</button>
     </div>
     <p id="best" class="small"></p>
-    <p class="soon">Próximamente: 1 contra 1 con bot y en línea con un amigo</p>
+    <p class="soon">Próximamente: 1 contra 1 en línea con un amigo</p>
   </section>
 
   <section class="panel" id="p-pause" hidden>
@@ -89,7 +96,7 @@
       <tr><td><kbd>Espacio</kbd></td><td>Saltar</td></tr>
       <tr><td><kbd>Esc</kbd></td><td>Pausa</td></tr>
     </table>
-    <p class="small">El tanque de agua del corral se sube por su escalera (W). Arriba está el francotirador.<br>Los barriles rojos explotan: no te quedes cerca.</p>
+    <p class="small">El tanque de agua del corral se sube por su escalera (W). Arriba está el francotirador.<br>Los barriles rojos explotan: no te quedes cerca.<br>El Forastero te oye disparar y correr: agáchate en el maíz para que le cueste verte.</p>
     <div class="btns"><button data-act="back">Volver</button></div>
   </section>
 
@@ -116,6 +123,7 @@
 <script src="src/weapons.js"></script>
 <script src="src/items.js"></script>
 <script src="src/player.js"></script>
+<script src="src/bot.js"></script>
 <script src="src/game.js"></script>
 </body>
 </html>

@@ -12,7 +12,8 @@ const $ = s => document.querySelector(s);
 function loadSave() {
   let s = null; try { s = JSON.parse(localStorage.getItem(SAVE_KEY)); } catch (e) { /* guardado dañado */ }
   const auto = /CrOS/.test(navigator.userAgent) || (navigator.hardwareConcurrency || 4) <= 4 ? 'baja' : 'media';
-  s = Object.assign({ quality: auto, sens: 1.0, vol: 0.8, sound: true, fps: true, best: 0, totalTargets: 0, plays: 0 }, s || {});
+  s = Object.assign({ quality: auto, sens: 1.0, vol: 0.8, sound: true, fps: true, best: 0, totalTargets: 0, plays: 0, diff: 'normal', wins: { facil: 0, normal: 0, dificil: 0 }, losses: 0 }, s || {});
+  if (!BOT_DIFF[s.diff]) s.diff = 'normal';
   if (!QUALITY[s.quality]) s.quality = 'media';
   return s;
 }
@@ -26,6 +27,7 @@ function boot() {
   initFX();
   initWeapons();
   initItems();
+  buildBot();
   spawnPlayer();
   bindInput();
   bindMenu();
@@ -101,14 +103,19 @@ function bindMenu() {
   document.querySelectorAll('[data-act]').forEach(b => b.addEventListener('click', e => {
     SFX.init(); SFX.play('ui');
     const a = e.currentTarget.dataset.act;
-    if (a === 'play') startGame();
+    if (a === 'play') startGame('practica');
+    else if (a === 'duel') startGame('duelo');
+    else if (a === 'rematch') startGame('duelo');
     else if (a === 'resume') resumeGame();
     else if (a === 'controls') showMenu('controls');
     else if (a === 'options') showMenu('options');
     else if (a === 'back') showMenu(G.state === 'pause' ? 'pause' : 'main');
-    else if (a === 'quit') { G.state = 'menu'; SFX.ambience(false); showMenu('main'); }
-    else if (a === 'restart') { startGame(); }
+    else if (a === 'quit') { G.state = 'menu'; SFX.ambience(false); stopBot(); $('#ending').hidden = true; if (document.pointerLockElement) document.exitPointerLock(); showMenu('main'); }
+    else if (a === 'restart') { startGame(G.mode); }
   }));
+  const setDiff = k => { G.save.diff = k; writeSave(); document.querySelectorAll('[data-diff]').forEach(b => b.setAttribute('aria-checked', b.dataset.diff === k)); };
+  document.querySelectorAll('[data-diff]').forEach(b => { b.setAttribute('role', 'radio'); b.addEventListener('click', () => { SFX.init(); SFX.play('ui'); setDiff(b.dataset.diff); }); });
+  setDiff(G.save.diff);
   const q = $('#opt-quality'); q.value = G.save.quality;
   q.addEventListener('change', () => { G.save.quality = q.value; writeSave(); $('#opt-note').textContent = 'La calidad nueva se aplica al recargar la página.'; });
   const sens = $('#opt-sens'); sens.value = G.save.sens; $('#sens-v').textContent = (+G.save.sens).toFixed(1);
@@ -123,20 +130,33 @@ function bindMenu() {
 function showMenu(which) {
   $('#menu').hidden = false; $('#hud').hidden = which !== 'pause' && G.state !== 'pause';
   document.querySelectorAll('.panel').forEach(p => { p.hidden = p.id !== 'p-' + which; });
-  if (which === 'main') { $('#best').textContent = G.save.best ? 'Tu récord: ' + G.save.best + ' dianas en una partida' : ''; }
+  if (which === 'main') {
+    const w = G.save.wins, tot = w.facil + w.normal + w.dificil;
+    $('#best').textContent = [tot ? `Victorias contra el bot: ${tot} (fácil ${w.facil} · normal ${w.normal} · difícil ${w.dificil})` : '', G.save.best ? 'Récord de práctica: ' + G.save.best + ' dianas' : ''].filter(Boolean).join(' · ');
+  }
   document.body.classList.toggle('in-menu', G.state !== 'play');
 }
-function startGame() {
+function startGame(mode = 'practica') {
   SFX.init(); SFX.ambience(true);
+  G.mode = mode;
   resetWeapons(); resetItems(); spawnPlayer();
   P.bandages = 0; P.medkits = 0;
-  G.stats = { targets: 0, shots: 0, hits: 0, deaths: 0, barrels: 0, time: 0 };
+  G.stats = { targets: 0, shots: 0, hits: 0, deaths: 0, barrels: 0, time: 0, kills: 0, heads: 0 };
+  const duel = mode === 'duelo';
+  // en el duelo no hay dianas
+  for (const t of ITEMS.targets) { t.g.visible = !duel; t.body.layers.set(duel ? 1 : 0); t.head.layers.set(duel ? 1 : 0); }
+  $('#stats').hidden = duel; $('#score').hidden = !duel; $('#ending').hidden = true; $('#xhair').hidden = false;
+  if (duel) {
+    G.duel = { me: 0, bot: 0, goal: 5, over: false };
+    $('#sc-me').textContent = '0'; $('#sc-bot').textContent = '0'; $('#sc-goal').textContent = G.duel.goal; $('#sc-diff').textContent = BOT_DIFF[G.save.diff].name;
+    startBot(G.save.diff);
+  } else { G.duel = null; stopBot(); }
   G.save.plays++; writeSave();
   G.state = 'play';
   $('#menu').hidden = true; $('#hud').hidden = false; $('#dead').hidden = true;
   document.body.classList.remove('in-menu');
   lockPointer();
-  hint('Recoge armas, balas y botiquines con E · Derriba las dianas', 'info', 5);
+  hint(duel ? 'El Forastero está en la casa azul. Busca armas mejores en las cajas y gana 5 bajas' : 'Recoge armas, balas y botiquines con E · Derriba las dianas', 'info', 5);
 }
 function pauseGame() {
   if (G.state !== 'play') return;
@@ -167,17 +187,49 @@ function feed(txt) {
   setTimeout(() => d.classList.add('out'), 2600); setTimeout(() => d.remove(), 3100);
   while ($('#feed').children.length > 5) $('#feed').lastChild.remove();
 }
-G.hitmarker = (kill, head) => {
+G.hitmarker = (kill, head, what = 'diana') => {
   const h = $('#hitm'); h.className = kill ? 'kill' : head ? 'head' : ''; h.style.opacity = 1; h.dataset.t = performance.now();
-  if (kill) feed(head ? '🎯 ¡Diana derribada de un tiro a la cabeza!' : '🎯 Diana derribada');
+  if (kill && what === 'diana') feed(head ? '🎯 ¡Diana derribada de un tiro a la cabeza!' : '🎯 Diana derribada');
 };
+// Marcador del duelo
+function scorePop(id) { const e = $(id); e.classList.remove('pop'); void e.offsetWidth; e.classList.add('pop'); }
+G.onBotDown = head => {
+  G.stats.kills++; if (head) G.stats.heads++;
+  feed(head ? '💀 ¡Eliminaste al Forastero de un tiro a la cabeza!' : '💀 Eliminaste al Forastero');
+  if (!G.duel) return;
+  G.duel.me++; $('#sc-me').textContent = G.duel.me; scorePop('#sc-me');
+  checkDuelEnd();
+};
+function checkDuelEnd() {
+  const d = G.duel; if (!d || d.over) return;
+  if (d.me < d.goal && d.bot < d.goal) return;
+  d.over = true;
+  const win = d.me >= d.goal;
+  if (win) G.save.wins[G.save.diff]++; else G.save.losses++;
+  writeSave();
+  setTimeout(() => {
+    if (G.state === 'menu' || G.duel !== d) return;
+    $('#menu').hidden = true; $('#hud').hidden = false;
+    const acc = G.stats.shots ? Math.round(G.stats.hits / G.stats.shots * 100) : 0;
+    $('#end-title').textContent = win ? '¡Ganaste!' : 'Perdiste';
+    $('#ending').classList.toggle('lose', !win);
+    $('#end-score').textContent = `Tú ${d.me} — ${d.bot} Forastero (${BOT_DIFF[G.save.diff].name})`;
+    $('#end-stats').textContent = `${G.stats.kills} bajas · ${G.stats.heads} a la cabeza · precisión ${acc}% · ${Math.round(G.stats.time)} s` + (win && G.save.diff !== 'dificil' ? ' · Prueba una dificultad más alta' : '');
+    $('#ending').hidden = false; $('#dead').hidden = true; $('#xhair').hidden = true;
+    G.state = 'end'; G.keys = {}; G.mouse.l = G.mouse.r = false;
+    if (document.pointerLockElement) document.exitPointerLock();
+    SFX.play(win ? 'pickupGun' : 'hurt');
+  }, 1600);
+}
 G.damageFlash = (n, pos) => {
   $('#dmg').style.opacity = Math.min(1, 0.35 + n / 60);
   if (pos) { const a = Math.atan2(pos.x - P.pos.x, pos.z - P.pos.z); const rel = a - Math.atan2(-Math.sin(P.yaw), -Math.cos(P.yaw)); const el = $('#dmgdir'); el.style.transform = `translate(-50%,-50%) rotate(${-rel}rad)`; el.style.opacity = 1; }
 };
 G.onDeath = from => {
-  const why = from === 'caída' ? 'Te caíste de muy alto' : from === 'explosión' ? 'Te alcanzó la explosión de un barril' : 'Te eliminaron';
+  const why = from === 'caída' ? 'Te caíste de muy alto' : from === 'explosión' ? 'Te alcanzó la explosión de un barril' : from === 'bot' ? 'Te eliminó el Forastero' : 'Te eliminaron';
   $('#dead-why').textContent = why; $('#dead').hidden = false;
+  // en el duelo cualquier muerte le da el punto al rival
+  if (G.duel && !G.duel.over) { G.duel.bot++; $('#sc-bot').textContent = G.duel.bot; scorePop('#sc-bot'); checkDuelEnd(); }
 };
 
 /* ---------- bucle ---------- */
@@ -186,7 +238,7 @@ function frame(now) {
   const raw = (now - last) / 1000, dt = Math.min(0.05, raw); last = now;
   G.time += dt;
   if (G.state === 'play') { adaptResolution(raw); update(dt); }
-  else menuCamera(dt);
+  else if (G.state !== 'end' && G.state !== 'pause') menuCamera(dt);
   W.windU.value = G.time; W.skyU.time.value = G.time;
   updateFX(dt);
   render();
@@ -202,11 +254,12 @@ function update(dt) {
   updateHeal(dt, inp);
   updateWeapons(dt, inp);
   updateItems(dt);
+  updateBot(dt);
   // muerte y reaparición
   if (!P.alive) {
     P.deadT -= dt;
     $('#dead-t').textContent = Math.max(1, Math.ceil(P.deadT));
-    if (P.deadT <= 0) { $('#dead').hidden = true; resetWeapons(); spawnPlayer(); P.bandages = 0; P.medkits = 0; hint('Reapareciste en tu casa con la pistola', 'info'); }
+    if (P.deadT <= 0 && !(G.duel && G.duel.over)) { $('#dead').hidden = true; resetWeapons(); spawnPlayer(); P.bandages = 0; P.medkits = 0; hint('Reapareciste en tu casa con la pistola', 'info'); }
   }
   // objeto para recoger
   const dir = new THREE.Vector3(-Math.sin(P.yaw), 0, -Math.cos(P.yaw));
@@ -302,7 +355,7 @@ function updateHUD(dt) {
 }
 
 // Para las pruebas automáticas
-window.DUELO = { step: sec => { for (let t = 0; t < sec; t += 1 / 60) { G.time += 1 / 60; update(1 / 60); } },  G, P, W, WS, ITEMS, fire: () => fire(), giveWeapon, startGame, takePickup, findNearPickup, explodeBarrel, damagePlayer };
+window.DUELO = { BOT, NAV, findPath, hitBot,  step: sec => { for (let t = 0; t < sec; t += 1 / 60) { G.time += 1 / 60; update(1 / 60); } },  G, P, W, WS, ITEMS, fire: () => fire(), giveWeapon, startGame, takePickup, findNearPickup, explodeBarrel, damagePlayer };
 window.addEventListener('load', () => {
   try { boot(); }
   catch (e) { console.error(e); $('#loading').innerHTML = '<b>No se pudo iniciar el juego.</b><br>Tu navegador no tiene WebGL activado o la tarjeta de video no es compatible.<br><small>' + String(e.message || e) + '</small>'; }

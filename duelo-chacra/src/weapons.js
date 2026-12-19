@@ -311,7 +311,7 @@ function fire() {
   const targets = W.hitMeshes.concat(ITEMS.hitList);
   // punto de salida aproximado de la boca del arma (para la trazadora y el fogonazo)
   _mw.copy(_o).addScaledVector(_right, 0.12 * (1 - WS.adsT)).addScaledVector(_upv, -0.1 + 0.06 * WS.adsT).addScaledVector(_dir, 0.7);
-  let anyHit = false, kill = false, head = false;
+  let anyHit = false, kill = false, head = false, what = 'diana';
   for (let k = 0; k < w.pellets; k++) {
     const a = Math.random() * Math.PI * 2, r = Math.sqrt(Math.random()) * spread;
     const d = _dir.clone().addScaledVector(_right, Math.cos(a) * r).addScaledVector(_upv, Math.sin(a) * r).normalize();
@@ -328,7 +328,10 @@ function fire() {
     const n = h.face ? h.face.normal.clone().transformDirection(h.object.matrixWorld) : d.clone().negate();
     if (h.instanceId !== undefined) n.copy(d).negate();
     if (n.dot(d) > 0) n.negate();
-    if (ud.kind === 'target') {
+    if (ud.kind === 'bot') {
+      const r2 = hitBot(h.point, dmg, w.head, ud.part); anyHit = true; what = 'bot'; if (r2.kill) kill = true; if (r2.head) head = true;
+      impactFX(h.point, n, 'carne', false);
+    } else if (ud.kind === 'target') {
       const r2 = hitTarget(ud.ref, h.point, dmg, w.head); anyHit = true; if (r2.kill) kill = true; if (r2.head) head = true;
       impactFX(h.point, n, 'diana', false);
     } else if (ud.kind === 'barrel') {
@@ -358,7 +361,9 @@ function fire() {
   SFX.play('shot', WS.cur);
   G.shake = Math.max(G.shake, w.kick * 0.04);
   G.stats.shots++;
-  if (anyHit) { G.stats.hits++; G.hitmarker(kill, head); }
+  if (anyHit) { G.stats.hits++; G.hitmarker(kill, head, what); }
+  // el bot oye los disparos (el francotirador se oye más lejos)
+  if (typeof botHear === 'function') botHear(P.pos, WS.cur === 'francotirador' ? 90 : WS.cur === 'pistola' ? 45 : 65);
   // recarga sola al vaciar el cargador
   if (inv.mag === 0 && inv.reserve > 0) WS.autoT = WS.cur === 'escopeta' ? 0.45 : 0.3;
   else if (inv.mag === 0) G.hint('Cargador vacío y sin balas de reserva', 'warn');
