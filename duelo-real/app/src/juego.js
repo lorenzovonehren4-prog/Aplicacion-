@@ -76,10 +76,20 @@
     clearTimeout(tToast); tToast = setTimeout(() => t.classList.remove('on'), ms || 2600);
   }
   function vibrar(p) { if (G.cfg.vibrar === 'si' && navigator.vibrate) try { navigator.vibrate(p); } catch (e) { /* no */ } }
+  // pantallas de menú: muestran la barra de arriba (como una app)
+  const CON_BARRA = ['s-menu', 's-arsenal', 's-perfil', 's-amigos', 's-tipo', 's-modo', 's-unirse', 's-como', 's-ajustes'];
   function mostrar(id) {
+    if (!document.getElementById(id)) id = 's-menu';
     $$('.pantalla').forEach(p => p.classList.toggle('activa', p.id === id));
     document.body.dataset.pantalla = id;
+    document.body.classList.toggle('con-barra', CON_BARRA.includes(id));
+    $$('#barra [data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === id));
   }
+  // pestañas: se esconden las que todavía no tienen pantalla
+  $$('#barra [data-tab]').forEach(b => {
+    if (!document.getElementById(b.dataset.tab)) { b.hidden = true; return; }
+    b.addEventListener('click', () => { AUDIO.iniciar(); AUDIO.toque(); mostrar(b.dataset.tab); });
+  });
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const swatch = cols => (cols && cols.length ? cols : ['#2c3344']).map(c => `<i style="background:${esc(c)}"></i>`).join('');
 
@@ -101,7 +111,7 @@
 
   // ---------- 2. Menú y ajustes ----------
   $('#nombre').value = G.nombre;
-  $('#nombre').addEventListener('input', e => { G.nombre = e.target.value.trim().slice(0, 16); guardar(); });
+  $('#nombre').addEventListener('input', e => { G.nombre = e.target.value.trim().slice(0, 16); guardar(); $('#barra-nombre').textContent = nombre(); });
   $$('[data-ir]').forEach(b => b.addEventListener('click', () => { AUDIO.iniciar(); AUDIO.toque(); mostrar(b.dataset.ir); }));
   function pintarAjustes() {
     $$('[data-ajuste]').forEach(s => s.querySelectorAll('button').forEach(b => b.classList.toggle('on', G.cfg[s.dataset.ajuste] === b.dataset.v)));
@@ -115,7 +125,12 @@
   }));
   pintarAjustes();
   const nombre = () => G.nombre || 'Jugador';
-  function pintarPerfil() { $('#p-victorias').textContent = G.victorias; $('#p-partidas').textContent = G.partidas; }
+  function pintarPerfil() {
+    $('#p-victorias').textContent = G.victorias; $('#p-partidas').textContent = G.partidas;
+    $('#barra-nombre').textContent = nombre();
+    const nv = window.PERFIL && PERFIL.nivel ? PERFIL.nivel() : null;
+    $('#barra-nivel').textContent = nv && nv.n ? nv.n : Math.min(99, 1 + Math.floor(G.victorias / 2));
+  }
   pintarPerfil();
   // vitrina del menú: las armas van rotando con sus barras
   (function () {
@@ -147,8 +162,17 @@
   })();
 
   // ---------- 3/4. Crear o unirse ----------
-  function pintarFormato() { $$('[data-formato]').forEach(b => { const on = +b.dataset.formato === G.formato; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); }); }
-  $$('[data-formato]').forEach(b => b.addEventListener('click', () => { G.formato = +b.dataset.formato; guardar(); pintarFormato(); AUDIO.toque(); }));
+  const leerFormato = v => (v === 'todos' ? 'todos' : +v || 1);
+  const NOMBRE_FORMATO = f => (f === 'todos' ? 'Todos contra todos · 3 a 6' : f === 1 ? 'Duelo · 1 vs 1' : `Equipos · ${f} vs ${f}`);
+  function pintarFormato() {
+    $$('[data-formato]').forEach(b => b.classList.toggle('on', leerFormato(b.dataset.formato) === G.formato));
+    $('#modo-elegido').textContent = NOMBRE_FORMATO(G.formato);
+  }
+  $$('[data-formato]').forEach(b => b.addEventListener('click', e => {
+    e.stopPropagation(); AUDIO.iniciar(); AUDIO.toque();
+    G.formato = leerFormato(b.dataset.formato); guardar(); pintarFormato(); mostrar('s-modo');
+  }));
+  $('.tipo.equipos').addEventListener('click', () => { AUDIO.iniciar(); AUDIO.toque(); G.formato = G.formato === 3 ? 3 : 2; guardar(); pintarFormato(); mostrar('s-modo'); });
   pintarFormato();
   $$('[data-modo]').forEach(b => b.addEventListener('click', async () => {
     AUDIO.toque();
@@ -217,7 +241,7 @@
   const nombreDe = id => { const j = S.jugadores.find(x => x.id === id); return j ? j.nombre : '—'; };
   NET.escuchar('sala', m => {
     S.faseSrv = m.fase;
-    S.modo = m.modo; S.formato = m.formato || 1; S.host = m.host; S.jugadores = m.jugadores; S.ronda = m.ronda;
+    S.modo = m.modo; S.libre = !!m.libre; S.formato = m.formato || 1; S.max = m.max || S.formato * 2; S.host = m.host; S.jugadores = m.jugadores; S.ronda = m.ronda;
     S.yo = m.jugadores.find(j => j.id === G.pid) || null;
     S.miEquipo = S.yo ? S.yo.equipo : 'A';
     const enemigos = m.jugadores.filter(j => j.id !== G.pid && j.equipo !== S.miEquipo);
@@ -229,27 +253,35 @@
       polo: j.polo ? j.polo.hist : null, arriba: histRopa(j.ropa && j.ropa.arriba), abajo: histRopa(j.ropa && j.ropa.abajo),
     }));
     const p = m.puntos || { A: 0, B: 0 };
-    S.puntos = [p[S.miEquipo] || 0, p[otroEq(S.miEquipo)] || 0];
+    S.puntosTodos = p;
+    // en todos contra todos el marcador es tú contra el que va mejor
+    S.puntos = S.libre ? [p[S.miEquipo] || 0, Math.max(0, ...m.jugadores.filter(j => j.equipo !== S.miEquipo).map(j => p[j.equipo] || 0))]
+      : [p[S.miEquipo] || 0, p[otroEq(S.miEquipo)] || 0];
     if (S.yo) { S.cura = S.yo.cura; if (S.fase === 'juego' && S.faseSrv === 'juego') S.vivo = S.yo.vivo; }
     pintarSala(m);
     pintarMarcador();
     if (S.fase === 'juego') pintarRanuras();
   });
   const figura = (r, cls) => `<svg class="${cls || 'mini-figura'}" viewBox="0 0 40 64" style="--arriba:${r && r.arriba ? r.arriba : '#3a4152'};--abajo:${r && r.abajo ? r.abajo : '#2a3040'}" aria-hidden="true"><use href="#figura"/></svg>`;
-  function pintarSala(m) {
-    const f = S.formato;
-    $('#sala-modo').textContent = `${f} contra ${f} · ` + (m.modo === 'abierto' ? 'Espacio abierto · Pistola, Rifle, Sniper' : 'Espacio cerrado · Pistola, Escopeta, Subfusil');
-    const col = e => {
-      const js = m.jugadores.filter(j => j.equipo === e);
-      const filas = js.map(j => `
+  function filaJugador(j) {
+    return `
         <li class="${j.id === G.pid ? 'yo' : ''}">
           ${j.ropa ? figura(j.ropa) : `<span class="swatch">${swatch(j.polo && j.polo.colores)}</span>`}
           <span class="j-txt"><b>${esc(j.nombre)}</b><span class="estado ${j.listo ? 'listo' : ''}">${!j.on ? 'Desconectado' : j.listo ? 'Listo' : tieneRopa(j) ? 'Con ropa' : 'Sin ropa'}</span></span>
           ${j.id === G.pid ? '<span class="rol">Tú</span>' : ''}
-        </li>`);
+        </li>`;
+  }
+  function pintarSala(m) {
+    if (S.libre) return pintarSalaLibre(m);
+    $('#jugadores').classList.remove('libre');
+    const f = S.formato;
+    $('#sala-modo').textContent = `${f} contra ${f} · ` + (m.modo === 'abierto' ? 'Espacio abierto · Pistola, Rifle, Sniper' : 'Espacio cerrado · Pistola, Escopeta, Subfusil');
+    const col = e => {
+      const js = m.jugadores.filter(j => j.equipo === e);
+      const filas = js.map(filaJugador);
       for (let i = js.length; i < f; i++) filas.push('<li class="vacio"><span class="swatch"></span><span>Libre</span></li>');
       const mio = e === S.miEquipo;
-      return `<div class="equipo ${e === 'A' ? 'alfa' : 'bravo'} ${mio ? 'mio' : ''}"><h3>${f > 1 ? 'Equipo ' + EQ[e] : mio ? 'Tú' : 'Rival'}<small>${m.puntos ? m.puntos[e] : 0}</small></h3><ul>${filas.join('')}</ul></div>`;
+      return `<div class="equipo ${e === 'A' ? 'alfa' : 'bravo'} ${mio ? 'mio' : ''}"><h3>${f > 1 ? 'Equipo ' + EQ[e] : mio ? 'Tú' : 'Rival'}<small>${(m.puntos && m.puntos[e]) || 0}</small></h3><ul>${filas.join('')}</ul></div>`;
     };
     $('#jugadores').innerHTML = col(S.miEquipo) + '<span class="vs">VS</span>' + col(otroEq(S.miEquipo));
     $('#jugadores').classList.toggle('uno', f === 1);
@@ -265,6 +297,25 @@
       : aA !== f ? 'Los equipos tienen que quedar parejos: alguien tiene que cambiar de equipo.'
       : sinRopa.length ? `${sinRopa.map(j => j.nombre).join(', ')} todavía no elige su ropa.` + (f === 1 ? ' Sin ropa, el juego cuenta a cualquier persona.' : '')
       : S.listo ? 'Esperando a que todos toquen Listo…' : 'Cuando todos estén listos empieza la cuenta.';
+    if ((m.fase === 'cuenta' || m.fase === 'juego' || m.fase === 'pausa') && S.fase !== 'juego') empezarJuego();
+  }
+  // todos contra todos: una sola lista, de 3 a 6 jugadores
+  function pintarSalaLibre(m) {
+    const n = m.jugadores.length, max = S.max || 6;
+    $('#sala-modo').textContent = `Todos contra todos · ${n}/${max} · ` + (m.modo === 'abierto' ? 'Espacio abierto · Pistola, Rifle, Sniper' : 'Espacio cerrado · Pistola, Escopeta, Subfusil');
+    const filas = m.jugadores.map(filaJugador);
+    for (let i = n; i < Math.max(3, Math.min(max, n + 1)); i++) filas.push('<li class="vacio"><span class="swatch"></span><span>Libre</span></li>');
+    $('#jugadores').innerHTML = `<div class="equipo todos"><h3>Todos contra todos<small>${n}/${max}</small></h3><ul>${filas.join('')}</ul></div>`;
+    $('#jugadores').classList.add('libre'); $('#jugadores').classList.remove('uno');
+    const yo = m.jugadores.find(j => j.id === G.pid);
+    S.listo = !!(yo && yo.listo);
+    $('#listo-btn').classList.toggle('on', S.listo);
+    $('#listo-btn').textContent = S.listo ? 'Listo ✓ · tocar para cancelar' : '¡Listo!';
+    $('#equipo-btn').hidden = true;
+    const sinRopa = m.jugadores.filter(j => j.id !== G.pid && !tieneRopa(j));
+    $('#sala-nota').textContent = n < 3 ? (3 - n === 1 ? "Falta 1 jugador" : `Faltan ${3 - n} jugadores`) + ` para empezar (mínimo 3, máximo ${max}). Comparte el código.`
+      : sinRopa.length ? `${sinRopa.map(j => j.nombre).join(', ')} todavía no elige su ropa.`
+      : S.listo ? 'Esperando a que todos toquen Listo…' : 'Cuando todos toquen Listo empieza la cuenta.';
     if ((m.fase === 'cuenta' || m.fase === 'juego' || m.fase === 'pausa') && S.fase !== 'juego') empezarJuego();
   }
   function pintarPolo() {
@@ -337,7 +388,7 @@
   $('#listo-btn').addEventListener('click', async () => {
     AUDIO.iniciar();
     if (S.listo) { NET.enviar({ t: 'listo', v: false }); return; }
-    if (S.formato > 1 && !G.ropa.arriba && !G.ropa.abajo && !S.miPolo) { toast('En equipos, primero elige tu ropa: así no le disparas a tu compañero.', 4000); pintarRopa(); mostrar('s-ropa'); return; }
+    if ((S.formato > 1 || S.libre) && !G.ropa.arriba && !G.ropa.abajo && !S.miPolo) { toast(S.libre ? 'Con varios jugadores, primero elige tu ropa: así el juego sabe quién es quién.' : 'En equipos, primero elige tu ropa: así no le disparas a tu compañero.', 4000); pintarRopa(); mostrar('s-ropa'); return; }
     const b = $('#listo-btn'); b.disabled = true; b.textContent = 'Preparando cámara…';
     const ok = await prepararPermisos();
     b.disabled = false;
@@ -654,18 +705,22 @@
     if (m.id === G.pid) { S.vivo = false; S.gatillo = false; apuntar(false); }
     pintarRanuras(); pintarEquipos();
     if (!m.ronda) { // la ronda sigue: todavía queda gente en pie
-      if (m.id === G.pid) { $('#eliminado').classList.remove('oculto'); aviso('Te eliminaron', m.cabeza ? 'Tiro a la cabeza' : '', 1600); AUDIO.pierde(); }
-      else if (yoLo) { aviso('¡Eliminado!', `${nombreDe(m.id)}${m.cabeza ? ' · a la cabeza' : ''}`, 1300); AUDIO.gana(); }
+      const quedan = m.quedan ? ` · Quedan ${m.quedan} en pie` : '';
+      if (m.id === G.pid) { $('#eliminado-s').textContent = S.libre ? 'Espera la siguiente ronda' : 'Tu equipo sigue peleando · espera la siguiente ronda'; $('#eliminado').classList.remove('oculto'); $('#eliminado-q').textContent = m.quedan ? `Quedan ${m.quedan} en pie` : ''; aviso('Te eliminaron', (m.cabeza ? 'Tiro a la cabeza' : '') + (S.libre ? quedan : ''), 1600); AUDIO.pierde(); }
+      else if (yoLo) { aviso('¡Eliminado!', `${nombreDe(m.id)}${m.cabeza ? ' · a la cabeza' : ''}${S.libre ? quedan : ''}`, 1300); AUDIO.gana(); }
+      else if (S.libre && S.vivo) aviso(`Quedan ${m.quedan} en pie`, '', 1100);
       return;
     }
-    const gano = m.gana === S.miEquipo, equipos = S.formato > 1;
+    const gano = m.gana === S.miEquipo, equipos = S.formato > 1 && !S.libre;
+    if (S.libre && m.gana) { S.puntosTodos = Object.assign({}, S.puntosTodos); S.puntosTodos[m.gana] = (S.puntosTodos[m.gana] || 0) + 1; }
     S.gatillo = false; apuntar(false);
     $('#eliminado').classList.add('oculto');
     if (m.fin) {
       setTimeout(() => finPartida(gano), 1300);
       aviso(gano ? '¡Bien!' : m.id === G.pid ? 'Te dieron' : 'Perdieron', m.cabeza ? 'Tiro a la cabeza' : '', 1300);
     } else {
-      const t = gano ? (equipos ? '¡Ronda de tu equipo!' : '¡Ronda tuya!') : (m.id === G.pid ? 'Te dieron' : equipos ? 'Ronda perdida' : 'Te dieron');
+      const ganaNombre = (S.jugadores.find(j => j.equipo === m.gana) || {}).nombre || 'Nadie';
+      const t = gano ? (equipos ? '¡Ronda de tu equipo!' : '¡Ronda tuya!') : S.libre ? `Ronda para ${ganaNombre}` : (m.id === G.pid ? 'Te dieron' : equipos ? 'Ronda perdida' : 'Te dieron');
       aviso(t, (m.cabeza ? '¡A la cabeza! · ' : '') + 'Siguiente ronda en 4 s', 3500);
       if (gano) AUDIO.gana(); else AUDIO.pierde();
     }
@@ -679,9 +734,10 @@
     G.partidas++; if (gane) G.victorias++; guardar();
     if (gane) AUDIO.gana(); else AUDIO.pierde();
     const h = $('#fin-t'); h.textContent = gane ? '¡Ganaste!' : 'Perdiste'; h.className = gane ? 'gana' : 'pierde';
-    $('#fin-tag').textContent = (gane ? 'Victoria' : 'Derrota') + (S.formato > 1 ? ` · Equipo ${EQ[S.miEquipo]}` : ''); pintarPerfil();
+    $('#fin-tag').textContent = (gane ? 'Victoria' : 'Derrota') + (S.libre ? ' · Todos contra todos' : S.formato > 1 ? ` · Equipo ${EQ[S.miEquipo]}` : ''); pintarPerfil();
     const rivales = S.jugadores.filter(j => j.equipo !== S.miEquipo).map(j => j.nombre);
-    $('#fin-s').textContent = `${S.puntos[0]} – ${S.puntos[1]} contra ${rivales.length ? rivales.join(' y ') : 'tu rival'}`;
+    $('#fin-s').textContent = S.libre ? `Ganaste ${S.puntos[0]} ${S.puntos[0] === 1 ? 'ronda' : 'rondas'} contra ${rivales.length} rivales` : `${S.puntos[0]} – ${S.puntos[1]} contra ${rivales.length ? rivales.join(' y ') : 'tu rival'}`;
+    pintarPodio();
     const prec = S.stats.tiros ? Math.round(S.stats.aciertos / S.stats.tiros * 100) : 0;
     const bajas = S.yo ? S.yo.bajas || 0 : 0;
     $('#fin-stats').innerHTML = `<li><b>${bajas}</b>Bajas</li><li><b>${S.stats.dano}</b>Daño hecho</li><li><b>${prec}%</b>Puntería</li><li><b>${S.stats.cabeza}</b>A la cabeza</li><li><b>${G.victorias}/${G.partidas}</b>Victorias</li>`;
@@ -690,7 +746,23 @@
     $('#fin').classList.remove('oculto'); $('#aviso').classList.add('oculto'); $('#eliminado').classList.add('oculto');
     $('#fin-revancha').textContent = 'Revancha';
   }
-  $('#fin-revancha').addEventListener('click', () => { NET.enviar({ t: 'listo', v: true }); $('#fin-revancha').textContent = S.formato > 1 ? 'Esperando a los demás…' : 'Esperando al rival…'; });
+  // podio: 1.º al centro, 2.º a la izquierda, 3.º a la derecha
+  function pintarPodio() {
+    const p = S.puntosTodos || {};
+    let filas;
+    if (S.libre) filas = S.jugadores.map(j => ({ nombre: j.nombre, ropa: j.ropa, pts: p[j.equipo] || 0, bajas: j.bajas || 0, yo: j.id === G.pid }));
+    else filas = ['A', 'B'].map(e => {
+      const js = S.jugadores.filter(j => j.equipo === e);
+      return { nombre: S.formato > 1 ? 'Equipo ' + EQ[e] : (js[0] || {}).nombre || '—', ropa: (js[0] || {}).ropa, pts: p[e] || 0, bajas: js.reduce((a, j) => a + (j.bajas || 0), 0), yo: e === S.miEquipo };
+    });
+    filas.sort((a, b) => b.pts - a.pts || b.bajas - a.bajas);
+    const top = filas.slice(0, 3), orden = [1, 0, 2].filter(i => top[i]);
+    $('#podio').innerHTML = orden.map(i => `<div class="puesto p${i + 1}${top[i].yo ? ' yo' : ''}">
+      ${figura(top[i].ropa, 'podio-figura')}<b>${esc(top[i].nombre)}</b><small>${top[i].pts} ${top[i].pts === 1 ? 'ronda' : 'rondas'} · ${top[i].bajas} bajas</small>
+      <span class="peana">${i + 1}</span></div>`).join('')
+      + (filas.length > 3 ? `<ol class="resto" start="4">${filas.slice(3).map(f => `<li class="${f.yo ? 'yo' : ''}">${esc(f.nombre)} · ${f.pts}</li>`).join('')}</ol>` : '');
+  }
+  $('#fin-revancha').addEventListener('click', () => { NET.enviar({ t: 'listo', v: true }); $('#fin-revancha').textContent = S.formato > 1 || S.libre ? 'Esperando a los demás…' : 'Esperando al rival…'; });
   $('#fin-salir').addEventListener('click', () => { terminarJuegoLocal(); salirSala(); });
   function soltarHorizontal() { try { if (screen.orientation && screen.orientation.unlock) screen.orientation.unlock(); if (document.fullscreenElement) document.exitFullscreen(); } catch (e) { /* nada */ } }
 

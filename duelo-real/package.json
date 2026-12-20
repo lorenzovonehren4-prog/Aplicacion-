@@ -6,7 +6,7 @@
     "preparar": "node scripts/preparar.mjs",
     "dev": "npm run preparar && wrangler dev --ip 127.0.0.1 --port 8787",
     "deploy": "npm run preparar && wrangler deploy",
-    "test": "node tests/sala.mjs && node tests/equipos.mjs",
+    "test": "node tests/sala.mjs && node tests/equipos.mjs && node tests/todos.mjs",
     "nube": "npm run preparar && NODE_USE_ENV_PROXY=1 node scripts/subir-kv.mjs && wrangler deploy -c wrangler.nube.toml"
   },
   "devDependencies": {

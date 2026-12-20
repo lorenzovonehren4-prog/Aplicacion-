@@ -52,51 +52,78 @@
 </svg>
 
 <!-- Fondo de los menús -->
+<!-- Barra de arriba (menús): como una app -->
+<header id="barra">
+  <div class="barra-logo"><b>DUELO</b><b>REAL</b></div>
+  <nav class="barra-tabs" aria-label="Secciones">
+    <button data-tab="s-menu" class="on">Inicio</button>
+    <button data-tab="s-arsenal">Arsenal</button>
+    <button data-tab="s-perfil">Perfil</button>
+    <button data-tab="s-amigos">Amigos</button>
+  </nav>
+  <div class="barra-der">
+    <span class="barra-jugador" id="barra-jugador"><i class="barra-nivel" id="barra-nivel">1</i><b id="barra-nombre">Jugador</b></span>
+    <button class="barra-btn" data-ir="s-como" aria-label="Cómo se juega"><svg><use href="#i-info"/></svg></button>
+    <button class="barra-btn" data-ir="s-ajustes" aria-label="Ajustes"><svg><use href="#i-ajustes"/></svg></button>
+  </div>
+</header>
 <div id="fondo" aria-hidden="true"><div class="fondo-brillo"></div><div class="fondo-rejilla"></div><div class="fondo-chispas"></div></div>
 
 <!-- 2. Menú -->
-<section id="s-menu" class="pantalla menu" aria-labelledby="logo">
-  <div class="menu-izq">
-    <h1 id="logo" class="logo"><span class="logo-1">DUELO</span><span class="logo-2">REAL</span></h1>
-    <p class="sub">1 contra 1 en la vida real · con la cámara del celular</p>
-    <nav class="menu-lista">
-      <button class="opcion principal" data-ir="s-modo"><svg><use href="#i-mira"/></svg><span><b>Jugar</b><small>Crear sala</small></span></button>
-      <button class="opcion" data-ir="s-unirse"><svg><use href="#i-unirse"/></svg><span><b>Unirme</b><small>Con código</small></span></button>
-      <button class="opcion" data-ir="s-arsenal"><svg><use href="#i-arsenal"/></svg><span><b>Arsenal</b><small>Las 5 armas</small></span></button>
-      <div class="menu-chicas">
-        <button class="opcion chica" data-ir="s-como" aria-label="Cómo se juega"><svg><use href="#i-info"/></svg><b>Cómo se juega</b></button>
-        <button class="opcion chica" data-ir="s-ajustes" aria-label="Ajustes"><svg><use href="#i-ajustes"/></svg><b>Ajustes</b></button>
-      </div>
-    </nav>
-  </div>
-  <div class="menu-der">
+<section id="s-menu" class="pantalla menu inicio" aria-labelledby="logo">
+  <h1 id="logo" class="sr">Duelo Real</h1>
+  <div class="inicio-izq">
     <div class="perfil">
       <div class="perfil-avatar"><svg><use href="#i-polo"/></svg></div>
       <label class="perfil-nombre"><small>Jugador</small><input id="nombre" maxlength="16" autocomplete="nickname" placeholder="Tu nombre"></label>
       <div class="perfil-stats"><b id="p-victorias">0</b><small>Victorias</small></div>
       <div class="perfil-stats"><b id="p-partidas">0</b><small>Partidas</small></div>
     </div>
-    <div class="vitrina" id="vitrina">
-      <img id="vitrina-img" alt="" src="img/arma-rifle.webp">
-      <div class="vitrina-info">
-        <small id="vitrina-modo">Espacio abierto</small>
-        <b id="vitrina-nombre">Rifle</b>
-        <div class="stats" id="vitrina-stats"></div>
-      </div>
+    <div class="inicio-modos">
+      <small>Modos</small>
+      <span><b>Duelo</b> 1 vs 1</span>
+      <span><b>Equipos</b> 2 vs 2 · 3 vs 3</span>
+      <span><b>Todos contra todos</b> 3 a 6</span>
     </div>
+  </div>
+  <div class="vitrina" id="vitrina">
+    <img id="vitrina-img" alt="" src="img/arma-rifle.webp">
+    <div class="vitrina-info">
+      <small id="vitrina-modo">Espacio abierto</small>
+      <b id="vitrina-nombre">Rifle</b>
+      <div class="stats" id="vitrina-stats"></div>
+    </div>
+  </div>
+  <div class="inicio-der">
+    <button class="btn-jugar" data-ir="s-tipo"><svg><use href="#i-mira"/></svg><span><b>Jugar</b><small>Crear sala</small></span></button>
+    <button class="opcion" data-ir="s-unirse"><svg><use href="#i-unirse"/></svg><span><b>Unirme</b><small>Con código</small></span></button>
   </div>
   <footer class="credito">Creado por <b>Von Ehren</b></footer>
 </section>
 
+<!-- 3a. Elegir modo -->
+<section id="s-tipo" class="pantalla menu">
+  <header class="cab"><button class="volver" data-ir="s-menu" aria-label="Volver"><svg><use href="#i-volver"/></svg></button><h2>Elige el modo</h2></header>
+  <div class="tipos">
+    <button class="tipo duelo" data-formato="1">
+      <span class="tipo-arte"><img src="img/arma-pistola.webp" alt=""><img src="img/arma-pistola.webp" alt="" class="espejo"></span>
+      <span class="tipo-t">Duelo</span><span class="tipo-d">1 vs 1</span>
+    </button>
+    <div class="tipo equipos" role="group" aria-label="Equipos">
+      <span class="tipo-arte"><img src="img/arma-rifle.webp" alt=""><img src="img/arma-subfusil.webp" alt="" class="espejo"></span>
+      <span class="tipo-t">Equipos</span>
+      <span class="tipo-chips"><button data-formato="2">2 vs 2</button><button data-formato="3">3 vs 3</button></span>
+    </div>
+    <button class="tipo todos" data-formato="todos">
+      <span class="tipo-arte"><img src="img/arma-escopeta.webp" alt=""><img src="img/arma-francotirador.webp" alt="" class="espejo"></span>
+      <span class="tipo-t">Todos contra todos</span><span class="tipo-d">De 3 a 6 · gana el último en pie</span>
+    </button>
+  </div>
+</section>
+
 <!-- 3. Elegir espacio -->
 <section id="s-modo" class="pantalla menu">
-  <header class="cab"><button class="volver" data-ir="s-menu" aria-label="Volver"><svg><use href="#i-volver"/></svg></button><h2>Elige el terreno</h2>
-    <div class="formatos" id="formatos" role="radiogroup" aria-label="Jugadores">
-      <button data-formato="1" class="on" role="radio">1 <i>vs</i> 1</button>
-      <button data-formato="2" role="radio">2 <i>vs</i> 2</button>
-      <button data-formato="3" role="radio">3 <i>vs</i> 3</button>
-    </div>
-  </header>
+  <header class="cab"><button class="volver" data-ir="s-tipo" aria-label="Volver"><svg><use href="#i-volver"/></svg></button><h2>Elige el terreno</h2><p class="sala-modo" id="modo-elegido">Duelo · 1 vs 1</p></header>
   <div class="modos">
     <button class="modo" data-modo="cerrado">
       <img src="img/arma-escopeta.webp" alt="">
@@ -275,7 +302,7 @@
   <div id="acierto" aria-hidden="true"></div>
   <div id="danos" aria-hidden="true"></div>
 
-  <div id="eliminado" class="oculto"><b>Eliminado</b><small>Tu equipo sigue peleando · espera la siguiente ronda</small></div>
+  <div id="eliminado" class="oculto"><b>Eliminado</b><small id="eliminado-s">Tu equipo sigue peleando · espera la siguiente ronda</small><small id="eliminado-q"></small></div>
   <div id="aviso" class="oculto"><strong id="aviso-t"></strong><small id="aviso-s"></small></div>
 
   <div class="hud-abajo">
@@ -289,6 +316,7 @@
   <div id="fin" class="oculto">
     <p class="fin-tag" id="fin-tag">Partida terminada</p>
     <h2 id="fin-t"></h2>
+    <div class="podio" id="podio"></div>
     <p id="fin-s"></p>
     <ul id="fin-stats"></ul>
     <p class="fin-tiros" id="fin-tiros"></p>

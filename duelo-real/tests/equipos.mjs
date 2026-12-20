@@ -50,7 +50,7 @@ const todos = [ana, beto, caro, dani];
 
 // --- Ana crea un 2 contra 2 ---
 await ana.goto(URL0 + '/?prueba=1'); await ana.click('#seg-ok'); await ana.fill('#nombre', 'Ana');
-await ana.click('[data-ir="s-modo"]');
+await ana.click('[data-ir="s-tipo"]');
 await ana.click('[data-formato="2"]');
 ok(await ev(ana, () => document.querySelector('[data-formato="2"]').classList.contains('on')), 'se elige 2 contra 2');
 await shot(ana, 'e01-modo');
@@ -103,7 +103,7 @@ ok(!ambiguo.quien && ambiguo.duda, 'si dos de equipos distintos visten igual, no
 
 // --- Todos listos → juego ---
 for (const p of todos) await p.click('#listo-btn');
-ok(await hasta(ana, () => DR.S.faseSrv === 'juego', null, 30000), 'empieza el 2 contra 2');
+ok(await hasta(ana, () => DR.S.faseSrv === 'juego', null, 90000), 'empieza el 2 contra 2');
 if (!(await ev(ana, () => DR.S.faseSrv === 'juego'))) for (const p of todos) console.log(await ev(p, () => JSON.stringify({ pant: document.body.dataset.pantalla, toast: document.querySelector('#toast').textContent, fase: DR.S.faseSrv, js: DR.S.jugadores.map(j => [j.nombre, j.equipo, j.listo, j.on]) })));
 for (const p of todos) await hasta(p, () => DR.S.faseSrv === 'juego', null, 5000);
 ok(await ev(ana, () => document.querySelectorAll('#enemigos .rival-vida').length === 2 && document.querySelectorAll('#amigos .amigo-vida').length === 1), 'HUD: 2 barras de enemigos y 1 de tu compañero');

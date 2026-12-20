@@ -23,6 +23,7 @@ const META = 3;          // gana quien llega primero a 3 rondas
 const CURA = 50;         // la poción cura 50 (una por partida)
 const COLOR = /^#[0-9a-f]{6}$/i;
 const otro = e => (e === 'A' ? 'B' : 'A');
+const MAX_LIBRE = 6; // todos contra todos: de 3 a 6 jugadores
 
 export default {
   async fetch(req, env) {
@@ -77,10 +78,10 @@ export class Sala {
   constructor(state, env) {
     this.state = state;
     this.jug = new Map();      // id → jugador
-    this.modo = null; this.formato = 1; this.host = null; this.fase = 'sala'; this.ronda = 0; this.timer = null; this.creada = 0;
+    this.modo = null; this.formato = 1; this.libre = false; this.host = null; this.fase = 'sala'; this.ronda = 0; this.timer = null; this.creada = 0;
     this.puntos = { A: 0, B: 0 };
   }
-  get max() { return this.formato * 2; }
+  get max() { return this.libre ? MAX_LIBRE : this.formato * 2; }
   async fetch(req) {
     const url = new URL(req.url);
     if (url.pathname === '/estado') return json({ ocupada: this.jug.size > 0 });
@@ -99,13 +100,16 @@ export class Sala {
       if (crear && this.jug.size > 0) return cerrar('Ese código ya está en uso.', 4009);
       if (crear) {
         this.modo = modo === 'abierto' ? 'abierto' : 'cerrado';
-        this.formato = Math.max(1, Math.min(3, parseInt(url.searchParams.get('formato'), 10) || 1));
-        this.host = pid; this.creada = Date.now(); this.fase = 'sala'; this.ronda = 0; this.puntos = { A: 0, B: 0 };
+        this.libre = url.searchParams.get('formato') === 'todos';
+        this.formato = this.libre ? 1 : Math.max(1, Math.min(3, parseInt(url.searchParams.get('formato'), 10) || 1));
+        this.host = pid; this.creada = Date.now(); this.fase = 'sala'; this.ronda = 0; this.puntos = {};
       }
-      if (this.jug.size >= this.max) return cerrar(`La sala ya está llena (${this.formato} contra ${this.formato}).`, 4003);
+      if (this.jug.size >= this.max) return cerrar(this.libre ? `La sala ya está llena (${MAX_LIBRE} jugadores).` : `La sala ya está llena (${this.formato} contra ${this.formato}).`, 4003);
       if (this.fase !== 'sala' && this.fase !== 'fin') return cerrar('La partida ya empezó. Espera a que termine.', 4005);
       const enA = this.equipo('A').length, enB = this.equipo('B').length;
-      j = { id: pid, ws: srv, on: true, nombre, equipo: enA <= enB ? 'A' : 'B', listo: false, polo: null, ropa: null, hp: 100, vivo: true, cura: true, ultimo: {}, bajas: 0 };
+      // todos contra todos: cada uno es su propio "equipo" (J1…J6)
+      const libre = () => { for (let n = 1; n <= MAX_LIBRE; n++) if (!this.equipo('J' + n).length) return 'J' + n; return 'J' + (this.jug.size + 1); };
+      j = { id: pid, ws: srv, on: true, nombre, equipo: this.libre ? libre() : enA <= enB ? 'A' : 'B', listo: false, polo: null, ropa: null, hp: 100, vivo: true, cura: true, ultimo: {}, bajas: 0 };
       this.jug.set(pid, j);
     }
     srv.addEventListener('message', ev => { try { this.mensaje(j, JSON.parse(ev.data)); } catch (e) { /* mensaje dañado */ } });
@@ -119,7 +123,7 @@ export class Sala {
   a(j, o) { if (j && j.on) try { j.ws.send(JSON.stringify(o)); } catch (e) { /* desconectado */ } }
   todos(o, menos) { for (const j of this.jug.values()) if (j !== menos) this.a(j, o); }
   enviarSala() {
-    this.todos({ t: 'sala', modo: this.modo, formato: this.formato, host: this.host, fase: this.fase, ronda: this.ronda, meta: META, puntos: this.puntos,
+    this.todos({ t: 'sala', modo: this.modo, formato: this.formato, libre: this.libre, max: this.max, host: this.host, fase: this.fase, ronda: this.ronda, meta: META, puntos: this.puntos,
       jugadores: [...this.jug.values()].map(j => ({ id: j.id, nombre: j.nombre, equipo: j.equipo, listo: j.listo, on: j.on, polo: j.polo, ropa: j.ropa, hp: j.hp, vivo: j.vivo, cura: j.cura, bajas: j.bajas })) });
   }
   salio(j) {
@@ -130,7 +134,7 @@ export class Sala {
     if (![...this.jug.values()].some(x => x.on)) { clearTimeout(this.timer); this.jug.clear(); this.fase = 'sala'; this.modo = null; return; }
     this.todos({ t: 'aviso', msg: j.nombre + ' se desconectó' });
     // en plena ronda, el que se va cuenta como fuera de combate
-    if (this.fase === 'juego' && j.vivo) { j.vivo = false; j.hp = 0; this.todos({ t: 'baja', id: j.id, por: null, desconecto: true, ...this.revisarRonda(otro(j.equipo)) }); }
+    if (this.fase === 'juego' && j.vivo) { j.vivo = false; j.hp = 0; this.todos({ t: 'baja', id: j.id, por: null, desconecto: true, ...this.revisarRonda() }); }
     this.enviarSala();
   }
   mensaje(j, m) {
@@ -146,13 +150,15 @@ export class Sala {
       }
       case 'equipo':
         if (this.fase !== 'sala' && this.fase !== 'fin') return;
+        if (this.libre) return;
         if (this.equipo(otro(j.equipo)).length >= this.formato) { this.a(j, { t: 'aviso', msg: 'El otro equipo está lleno' }); return; }
         j.equipo = otro(j.equipo); j.listo = false; this.enviarSala();
         break;
       case 'listo':
         if (this.fase !== 'sala' && this.fase !== 'fin') return;
         j.listo = !!m.v; this.enviarSala();
-        if (this.jug.size === this.max && this.equipo('A').length === this.formato && [...this.jug.values()].every(x => x.listo && x.on)) this.empezarPartida();
+        const todosListos = [...this.jug.values()].every(x => x.listo && x.on);
+        if (this.libre ? this.jug.size >= 3 && todosListos : this.jug.size === this.max && this.equipo('A').length === this.formato && todosListos) this.empezarPartida();
         break;
       case 'disparo':
         if (this.fase === 'juego') this.todos({ t: 'disparo', id: j.id, w: ARMAS[m.w] ? m.w : 'pistola' }, j);
@@ -172,7 +178,8 @@ export class Sala {
   }
   empezarPartida() {
     for (const x of this.jug.values()) { x.cura = true; x.listo = false; x.bajas = 0; }
-    this.puntos = { A: 0, B: 0 };
+    this.puntos = {};
+    for (const x of this.jug.values()) this.puntos[x.equipo] = 0;
     this.ronda = 0; this.empezarRonda();
   }
   empezarRonda() {
@@ -183,11 +190,16 @@ export class Sala {
     clearTimeout(this.timer);
     this.timer = setTimeout(() => { this.fase = 'juego'; this.inicio = Date.now(); this.enviarSala(); this.todos({ t: 'ya', ronda: this.ronda }); }, 5000);
   }
-  // ¿Quedó un equipo sin nadie en pie? Entonces la ronda es del otro.
-  revisarRonda(ganador) {
-    const perdedor = otro(ganador);
-    if (this.equipo(perdedor).some(x => x.vivo)) return { ronda: false };
-    this.puntos[ganador]++;
+  // ¿Queda un solo equipo (o jugador, en todos contra todos) en pie? Entonces la ronda es suya.
+  revisarRonda() {
+    const enPie = [...new Set([...this.jug.values()].filter(x => x.vivo).map(x => x.equipo))];
+    if (enPie.length > 1) return { ronda: false, quedan: [...this.jug.values()].filter(x => x.vivo).length };
+    const ganador = enPie[0];
+    if (!ganador) { // nadie en pie (todos desconectados): se repite la ronda
+      this.fase = 'pausa'; clearTimeout(this.timer); this.timer = setTimeout(() => this.empezarRonda(), 4000);
+      return { ronda: true, gana: null, fin: false };
+    }
+    this.puntos[ganador] = (this.puntos[ganador] || 0) + 1;
     const fin = this.puntos[ganador] >= META;
     this.fase = fin ? 'fin' : 'pausa';
     clearTimeout(this.timer);
@@ -210,7 +222,7 @@ export class Sala {
     this.todos({ t: 'vida', id: r.id, hp: r.hp, por: j.id, dmg, cabeza, w: m.w, dist: Math.round(d) });
     if (r.hp <= 0) {
       r.vivo = false; j.bajas++;
-      this.todos({ t: 'baja', id: r.id, por: j.id, w: m.w, cabeza, ...this.revisarRonda(j.equipo) });
+      this.todos({ t: 'baja', id: r.id, por: j.id, w: m.w, cabeza, ...this.revisarRonda() });
       this.enviarSala();
     }
   }

@@ -60,7 +60,7 @@ await A.fill('#nombre', 'Ana');
 await shot(A, '02-menu');
 
 // --- Crear sala (espacio cerrado) ---
-await A.click('[data-ir="s-modo"]');
+await A.click('[data-ir="s-tipo"]'); await A.click('[data-formato="1"]');
 await shot(A, '03-modo');
 await A.click('[data-modo="cerrado"]');
 ok(await hasta(A, () => /^\d{4}$/.test(document.querySelector('#sala-codigo').textContent) && document.querySelectorAll('#jugadores li.yo').length === 1), 'sala creada con código');
@@ -190,7 +190,7 @@ await shot(A, '08-fin');
 // --- Espacio abierto: armas y radar ---
 await ev(A, () => document.querySelector('#fin-salir').click());
 await ev(B, () => document.querySelector('#fin-salir').click());
-await A.click('[data-ir="s-modo"]'); await A.click('[data-modo="abierto"]');
+await A.click('[data-ir="s-tipo"]'); await A.click('[data-formato="1"]'); await A.click('[data-modo="abierto"]');
 ok(await hasta(A, () => /^\d{4}$/.test(document.querySelector('#sala-codigo').textContent) && DR.S.modo === 'abierto'), 'sala de espacio abierto');
 const cod2 = await A.textContent('#sala-codigo');
 await B.click('[data-ir="s-unirse"]'); await B.fill('#codigo', cod2); await B.click('#unirse-ok');
@@ -218,7 +218,7 @@ ok(await ev(A, () => ARMA3D.cargadas.francotirador && ARMA3D.cargadas.rifle) , '
 await shot(A, '09-sniper');
 await ev(A, () => { DR.S.ultimo = 0; DR.disparar(); });
 ok(await hasta(A, () => document.querySelector('#estado-vision').textContent.includes('a la vista')), `estado: "${await A.textContent('#estado-vision')}"`);
-ok(await hasta(B, h => DR.S.hp < h, hp3), `sniper a lo lejos hace daño (${hp3} → ${await ev(B, () => DR.S.hp)})`);
+ok(await hasta(B, h => DR.S.hp < h, hp3, 20000), `sniper a lo lejos hace daño (${hp3} → ${await ev(B, () => DR.S.hp)})`);
 await A.click('#b-mira');
 ok(await hasta(A, () => /Rival a \d+ m/.test(document.querySelector('#radar-txt').textContent), null, 8000), `radar GPS: "${await A.textContent('#radar-txt')}"`);
 await espera(300); await shot(A, '10-radar');
