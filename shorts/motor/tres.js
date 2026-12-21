@@ -50,8 +50,10 @@ run(cfg){
   segs.forEach(s=>{ const ch=capChunks(s.t), tot=ch.reduce((a,x)=>a+x.length+2,0); let a=0; s.caps=ch.map(x=>{ const o={t0:s.start+s.dur*a/tot,txt:x}; a+=x.length+2; o.t1=s.start+s.dur*a/tot; return o; }); s.caps[s.caps.length-1].t1=s.start+s.dur+.12; });
   const hl=(txt,on)=>txt.split(' ').map((w,i)=>{ const hot=HOT.test(w.replace(/[^\p{L}\p{N}.%]/gu,'').replace(/\.$/,'')); return i===on?`<span class="on">${w}</span>`:hot?`<b>${w}</b>`:w; }).join(' ');
   const R=new THREE.WebGLRenderer({canvas:$('gl'),antialias:true,preserveDrawingBuffer:true});
-  R.setPixelRatio(1); R.setSize(W,H,false); R.outputColorSpace=THREE.SRGBColorSpace; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=cfg.exposicion||1.05;
+  R.setPixelRatio(cfg.calidad?1.6:1); R.setSize(W,H,false); R.outputColorSpace=THREE.SRGBColorSpace; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=cfg.exposicion||1.05;
   R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFSoftShadowMap;
+  // calidad alta: resplandor en las luces (copia reducida y desenfocada en modo «screen»)
+  let glow=null; if(cfg.calidad){ const c=document.createElement('canvas'); c.width=270; c.height=480; c.className='ov'; c.style.mixBlendMode='screen'; c.style.opacity=(cfg.brillo??.5); $('gl').insertAdjacentElement('afterend',c); glow=c.getContext('2d'); window.__HQ=true; }
   const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(cfg.fov||40,W/H,.1,4000);
   const hud=$('hud').getContext('2d');
   const ctx={THREE,R,scene,cam,hud,W,H,TL,segs};
@@ -64,6 +66,7 @@ run(cfg){
     tomas[i](t-s.ini,t,s);
     if(sh){ cam.position.x+=(rnd(Math.floor(t*30))-.5)*sh; cam.position.y+=(rnd(Math.floor(t*30)+7)-.5)*sh; }
     R.render(scene,cam);
+    if(glow){ glow.filter='brightness(.8) contrast(2.1) blur(7px)'; glow.drawImage($('gl'),0,0,270,480); }
     const near=t-s.ini; $('flash').style.opacity=(i>0&&near<.2?(1-near/.2)*.35:0).toFixed(3);
     $('dark').style.opacity=(t>TL.total-.6)?k01(t,TL.total-.6,TL.total).toFixed(3):(t<.15?(1-t/.15).toFixed(3):0);
     $('grain').style.transform=`translate(${(Math.floor(t*12)%3)*-4}px,${(Math.floor(t*12)%2)*-4}px) scale(2.02)`; $('grain').style.transformOrigin='0 0';

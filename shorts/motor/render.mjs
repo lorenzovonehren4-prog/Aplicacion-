@@ -25,13 +25,14 @@ if (rest[0] === '--fotos') {
   await browser.close(); process.exit(0);
 }
 const out = path.resolve(rest[0] || path.join(dir, 'video.mp4'));
+const HQ = await page.evaluate(() => !!window.__HQ);
 const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-  '-i', path.join(dir, 'audio.wav'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-pix_fmt', 'yuv420p',
+  '-i', path.join(dir, 'audio.wav'), '-c:v', 'libx264', '-preset', 'medium', '-crf', HQ ? '18' : '21', '-pix_fmt', 'yuv420p',
   '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
 const n = Math.round(TL.total * FPS);
 for (let i = 0; i < n; i++) {
   await page.evaluate(t => window.setT(t), i / FPS);
-  const buf = await page.screenshot({ type: 'jpeg', quality: 92 });
+  const buf = await page.screenshot({ type: 'jpeg', quality: HQ ? 97 : 92 });
   if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
 }
 ff.stdin.end(); await new Promise(r => ff.on('close', r)); await browser.close();
