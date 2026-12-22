@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que un sastre creó un traje paracaídas y decidió probarlo él mismo?",
+  "gap": 0.25,
+  "dur": 4.27
+ },
+ {
+  "id": "s1",
+  "t": "París, mil novecientos doce. Los aviones eran nuevos y muy peligrosos.",
+  "gap": 0.2,
+  "dur": 5.217
+ },
+ {
+  "id": "s2",
+  "t": "Franz Reichelt quería salvar a los pilotos con un traje que se abriera en el aire.",
+  "gap": 0.2,
+  "dur": 4.316
+ },
+ {
+  "id": "s3",
+  "t": "Las pruebas con muñecos habían fallado.",
+  "gap": 0.2,
+  "dur": 2.127
+ },
+ {
+  "id": "s4",
+  "t": "Aun así, pidió permiso para lanzar un muñeco desde la torre Eiffel.",
+  "gap": 0.2,
+  "dur": 4.09
+ },
+ {
+  "id": "s5",
+  "t": "Pero a última hora dijo que saltaría él, a pesar de las advertencias.",
+  "gap": 0.2,
+  "dur": 4.009
+ },
+ {
+  "id": "s6",
+  "t": "El traje no se abrió, y murió en el acto.",
+  "gap": 0.2,
+  "dur": 2.518
+ },
+ {
+  "id": "s7",
+  "t": "Las ideas valientes también necesitan pruebas. ¿Tú lo habrías detenido?",
+  "gap": 0.5,
+  "dur": 4.739
+ }
+]
