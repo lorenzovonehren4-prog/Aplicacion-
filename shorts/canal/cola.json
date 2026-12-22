@@ -7,6 +7,11 @@
    "id": "RsAVSUQKR-s"
   },
   {
+   "carpeta": "f01-lustig",
+   "publicar": "2026-11-14T17:30:00Z",
+   "id": "g2YX5KDrPqY"
+  },
+  {
    "carpeta": "e02-machu-picchu",
    "publicar": "2026-11-15T00:30:00Z",
    "id": "Eq0Dt9pS7ZA",
@@ -26,11 +31,6 @@
    "carpeta": "e06-vomitorios",
    "publicar": "2026-11-16T17:30:00Z",
    "id": "ZbCY2Vji6NE"
-  },
-  {
-   "carpeta": "f01-lustig",
-   "publicar": "2026-11-14T17:30:00Z",
-   "id": "g2YX5KDrPqY"
   },
   {
    "carpeta": "cleopatra",
@@ -410,14 +410,64 @@
    "id": "_EFIKN0hxK4"
   },
   {
+   "carpeta": "v01-troya",
+   "publicar": "2026-12-22T13:35:00Z",
+   "id": "IoObE74tipw"
+  },
+  {
+   "carpeta": "v02-julio-cesar",
+   "publicar": "2026-12-22T14:50:00Z",
+   "id": "DzmPfS124vo"
+  },
+  {
+   "carpeta": "v03-arquimedes",
+   "publicar": "2026-12-22T16:10:00Z",
+   "id": "WfAcI_JI-OI"
+  },
+  {
+   "carpeta": "v04-magallanes",
+   "publicar": "2026-12-22T17:00:00Z",
+   "id": "Cn6GNbsVQFc"
+  },
+  {
    "carpeta": "i14-tunguska",
    "publicar": "2026-12-22T17:30:00Z",
    "id": "-wEKYzQfLeE"
   },
   {
+   "carpeta": "v05-apolo-11",
+   "publicar": "2026-12-22T18:50:00Z",
+   "id": "VtYoSqjH3d0"
+  },
+  {
+   "carpeta": "v06-bastilla",
+   "publicar": "2026-12-22T20:10:00Z",
+   "id": "krhKr5m8BtM"
+  },
+  {
+   "carpeta": "v07-peste-negra",
+   "publicar": "2026-12-22T21:30:00Z",
+   "id": "iBcJKDYwQiw"
+  },
+  {
+   "carpeta": "v08-rayos-x",
+   "publicar": "2026-12-22T22:50:00Z",
+   "id": "MzBeRANABKk"
+  },
+  {
+   "carpeta": "v09-guerra-mundos",
+   "publicar": "2026-12-23T00:10:00Z",
+   "id": "SnP1jazgHFE"
+  },
+  {
    "carpeta": "i15-krakatoa",
    "publicar": "2026-12-23T00:30:00Z",
    "id": "Nh469qUDkfo"
+  },
+  {
+   "carpeta": "v10-espartaco",
+   "publicar": "2026-12-23T01:30:00Z",
+   "id": "gE17DpAtL9w"
   },
   {
    "carpeta": "i16-gran-hedor",

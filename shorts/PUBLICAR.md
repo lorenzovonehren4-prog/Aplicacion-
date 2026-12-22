@@ -279,3 +279,18 @@ Cuatro repiten tema con la tanda «¿Sabías que…?» (torre-eiffel, guerra-38m
 | 8 ene, 12:30 | m05-codex-gigas | https://youtube.com/shorts/P1pnARHvqGM |
 | 8 ene, 19:30 | m06-cicada-3301 | https://youtube.com/shorts/SJWvwwLhUow |
 | 9 ene, 12:30 | m08-hombre-tollund | https://youtube.com/shorts/v_H2idaTq58 |
+
+## 50 vídeos 3D: día 1 (subida el 22-dic-2026)
+
+| Hora (Lima) | Vídeo | Enlace |
+|---|---|---|
+| 22 dic, 08:35 | v01-troya | https://youtube.com/shorts/IoObE74tipw |
+| 22 dic, 09:50 | v02-julio-cesar | https://youtube.com/shorts/DzmPfS124vo |
+| 22 dic, 11:10 | v03-arquimedes | https://youtube.com/shorts/WfAcI_JI-OI |
+| 22 dic, 12:00 | v04-magallanes | https://youtube.com/shorts/Cn6GNbsVQFc |
+| 22 dic, 13:50 | v05-apolo-11 | https://youtube.com/shorts/VtYoSqjH3d0 |
+| 22 dic, 15:10 | v06-bastilla | https://youtube.com/shorts/krhKr5m8BtM |
+| 22 dic, 16:30 | v07-peste-negra | https://youtube.com/shorts/iBcJKDYwQiw |
+| 22 dic, 17:50 | v08-rayos-x | https://youtube.com/shorts/MzBeRANABKk |
+| 22 dic, 19:10 | v09-guerra-mundos | https://youtube.com/shorts/SnP1jazgHFE |
+| 22 dic, 20:30 | v10-espartaco | https://youtube.com/shorts/gE17DpAtL9w |
