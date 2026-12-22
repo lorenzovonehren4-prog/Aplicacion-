@@ -5,11 +5,12 @@
 import json,os,sys,re
 SH=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 CARAS={'normal','alarma','duda','alivio','sorpresa'}
-LISTA=[]
+LISTA=[]; NS={}
 ERAS={'antigua':'v01 v02 v03 v10 v11 v26 v28 v41','medieval':'v07 v12','japon':'v21','moderna':'v04 v06 v13 v20 v25 v34 v36 v42 v45 v47','xix':'v08 v15 v22 v24 v31 v32 v35 v38 v39 v40 v43 v44 v46'}
 ALEGRES='v03 v05 v16 v17 v22 v27 v32 v34 v35 v38 v39 v40 v45 v48 v50'.split()
 def era(d):
     n=d[:3]
+    if n in NS.get('ERA',{}): return NS['ERA'][n]
     return next((k for k,v in ERAS.items() if n in v.split()),'xx')
 def EP(d,titulo,sub,yt,fuentes,esc): LISTA.append((d,titulo,sub,yt,fuentes,esc))
 def objs(s):
@@ -34,7 +35,7 @@ def gente(s):
     return r
 STOP=set('el la los las un una unos unas de del que en y a se su sus por con al lo le les no si más pero como cuando este esta ese esa son fue era ser ha han hay muy ya o e ni desde hasta sobre entre sin para porque donde quien cual sabías'.split())
 def generar(path):
-    exec(open(path).read(),{'EP':EP})
+    NS['EP']=EP; exec(open(path).read(),NS); ALEGRES.extend(NS.get('ALEGRE','').split())
     for d,titulo,sub,yt,fuentes,esc in LISTA:
         D=os.path.join(SH,d); os.makedirs(D,exist_ok=True)
         guion=[{'id':f's{i}','t':x[0],'gap':.25 if i in(0,len(esc)-1) else .2} for i,x in enumerate(esc)]
@@ -54,9 +55,9 @@ def generar(path):
                 if w.lower() not in STOP and len(w)>2: hot.append(w.lower())
             pal=[w for w in re.findall(r'\w+',texto.lower()) if w not in STOP and len(w)>4]
             hot+= sorted(pal,key=len,reverse=True)[:2]
-        ep={'era':era(d),'titulo':titulo,'sub':sub,'hot':'|'.join(sorted(set(hot))),'escenas':escenas}
+        ep={**({'estilo':'tinta'} if os.environ.get('ESTILO')=='tinta' else {}),'era':era(d),'titulo':titulo,'sub':sub,'hot':'|'.join(sorted(set(hot))),'escenas':escenas}
         open(D+'/ep.js','w').write('window.EP='+json.dumps(ep,ensure_ascii=False)+';\n')
-        open(D+'/escena.html','w').write('<!doctype html><html lang="es"><head><meta charset="utf-8"></head><body>'+''.join(f'<script src="{s}"></script>' for s in ['../motor/three.min.js','../motor/tres.js','../motor/mundo.js','../motor/mascota.js','ep.js','../motor/auto3d.js'])+'</body></html>')
+        open(D+'/escena.html','w').write('<!doctype html><html lang="es"><head><meta charset="utf-8"></head><body>'+''.join(f'<script src="{s}"></script>' for s in ['../motor/three.min.js','../motor/tres.js','../motor/mundo.js','../motor/mascota.js','../motor/tinta.js','ep.js','../motor/auto3d.js'])+'</body></html>')
         n=len(esc)
         cues=[['T:s0','riser',.5],[f'T:s{n-1}','bell',.4,{'f':196}],[f'E:s{n-1}','boom',.6]]+[[f'T:s{i}','whoosh',.25] for i in range(1,n)]
         for i,x in enumerate(esc):

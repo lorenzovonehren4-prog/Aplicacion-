@@ -58,15 +58,15 @@ EP('v36-viruela','1520','LA ENFERMEDAD QUE CONQUISTÓ','Un enemigo invisible ven
 ("En mil novecientos ochenta se declaró erradicada de todo el planeta, gracias a las vacunas.",'interior:dia','amplio,cara','bandera_azul -4 -4','cientifica -1.3 0 20 alivio brazos; cientifico 1.3 0 -20 alivio brazos','ERRADICADA'),
 ("Es la única enfermedad humana que hemos eliminado. ¿Lo sabías?",'espacio:espacio','heroe,amplio','tierra 0 -4 1.1 @-.4; interrogacion 2.4 -1','','LA ÚNICA'),
 ])
-EP('v37-sastre','1912','EL HOMBRE QUE MOVIÓ CONTINENTES','Saltó de una montaña con un paracaídas casero 🪂',['Britannica: Franz Reichelt','BBC History Extra: the flying tailor'],[
-("¿Sabías que un sastre creó un traje paracaídas y decidió probarlo él mismo?",'ciudad:dia','amplio,cara','torre 4 -8 1.4','noble 0 0 0 alivio brazos','UN SASTRE'),
-("París, mil novecientos doce. Los aviones eran nuevos y muy peligrosos.",'campo:dia','grua,lado','avion 0 -8 .9 @4 >5,1,0','mujer -1.6 1 20 alarma señala; hombre 1.6 1 -20 sorpresa','1912'),
+EP('v37-sastre','1912','EL SASTRE VOLADOR','Saltó de la torre Eiffel con un paracaídas casero 🪂',['Britannica: Franz Reichelt','BBC History Extra: the flying tailor'],[
+("¿Sabías que un sastre creó un traje paracaídas y decidió probarlo él mismo?",'ciudad:dia','amplio,cara','torre_eiffel .4 -36 1.5; paracaidas -2 -1.6 .55','noble 0 0 0 alivio brazos','UN SASTRE'),
+("París, mil novecientos doce. Los aviones eran nuevos y muy peligrosos.",'campo:dia','grua,lado','biplano -2 -9 .75 @5.4 >5,1,0; torre_eiffel -5 -34 1.3','mujer -1.6 1 20 alarma señala; hombre 1.6 1 -20 sorpresa','1912'),
 ("Franz Reichelt quería salvar a los pilotos con un traje que se abriera en el aire.",'interior:sala','cara,cerca','mesa 0 -1.8; libro 0 -1.8 .7 @1.9; silla -3 -1','noble -1.3 0 30 duda piensa','LA IDEA'),
-("Las pruebas con muñecos habían fallado.",'interior:noche','lado,cerca','mesa -3 -3','noble 0 0 0 alarma; hombre 2 .6 -30 duda tumbado','FALLARON'),
-("Aun así, pidió permiso para lanzar un muñeco desde la torre Eiffel.",'ciudad:tormenta','baja,subir','torre 0 -8 2.2','policia 1.8 1 180 duda; noble -1.4 1 180 alivio señala','LA TORRE'),
-("Pero a última hora dijo que saltaría él, a pesar de las advertencias.",'ciudad:tarde','cara,orbita','torre -5 -8 1.6','noble 0 0 0 alivio saluda; policia -2.2 -.6 30 alarma; periodista 2.2 -.6 -30 alarma brazos','SALTARÉ YO'),
-("El traje no se abrió, y murió en el acto.",'ciudad:tormenta','cerca,lejos','torre 0 -10 1.8; nube -3 -12','periodista -1.6 1 180 alarma señala; mujer 1.6 1 180 alarma','NO SE ABRIÓ','shake'),
-("Las ideas valientes también necesitan pruebas. ¿Tú lo habrías detenido?",'ciudad:noche','heroe,amplio','torre 3 -10 1.6; interrogacion -2.6 -1; luna -5 -22','','¿LO PARABAS?'),
+("Las pruebas con muñecos habían fallado.",'interior:noche','lado,cerca','mesa -3 -3; muneco 1.9 -.6 1; muneco -1.9 -1.6 .9','noble 0 0 20 alarma','FALLARON'),
+("Aun así, pidió permiso para lanzar un muñeco desde la torre Eiffel.",'ciudad:tormenta','baja,subir','torre_eiffel 0 -36 1.8','policia 1.8 1 180 duda; noble -1.4 1 180 alivio señala','LA TORRE'),
+("Pero a última hora dijo que saltaría él, a pesar de las advertencias.",'ciudad:tarde','cara,orbita','torre_eiffel -.6 -36 1.7','noble 0 0 0 alivio saluda; policia -2.2 -.6 30 alarma; periodista 2.2 -.6 -30 alarma brazos','SALTARÉ YO'),
+("El traje no se abrió, y murió en el acto.",'ciudad:tormenta','cerca,lejos','torre_eiffel 0 -36 1.8; nube -3 -12','periodista -1.6 1 180 alarma señala; mujer 1.6 1 180 alarma','NO SE ABRIÓ','shake'),
+("Las ideas valientes también necesitan pruebas. ¿Tú lo habrías detenido?",'ciudad:noche','heroe,amplio','torre_eiffel .8 -36 1.6; interrogacion -2.1 -1 .8; luna -3 -30','','¿LO PARABAS?'),
 ])
 EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por un cerdo 🐷',['National Park Service: The Pig War','HistoryLink: San Juan Island Pig War'],[
 ("¿Sabías que dos potencias estuvieron a punto de ir a la guerra por un cerdo?",'campo:dia','amplio,cara','cerdo 0 0 1.3; bandera -3 -2; bandera_azul 3 -2','','¿UN CERDO?'),
