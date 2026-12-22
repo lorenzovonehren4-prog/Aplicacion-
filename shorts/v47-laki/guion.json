@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que un volcán en Islandia cubrió de niebla a media Europa durante meses?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.396
  },
  {
   "id": "s1",
   "t": "En mil setecientos ochenta y tres se abrió una grieta de muchos kilómetros: el Laki.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.792
  },
  {
   "id": "s2",
   "t": "Expulsó lava y gases venenosos durante ocho meses.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.15
  },
  {
   "id": "s3",
   "t": "En Islandia murió gran parte del ganado, y después llegó el hambre.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.889
  },
  {
   "id": "s4",
   "t": "La nube llegó a Europa y el sol se veía rojo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.766
  },
  {
   "id": "s5",
   "t": "Muchos enfermaron al respirarla, y siguió un invierno durísimo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.776
  },
  {
   "id": "s6",
   "t": "Benjamin Franklin sospechó que la niebla podía venir de un volcán.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.649
  },
  {
   "id": "s7",
   "t": "Un volcán lejano puede cambiar tu cielo. ¿Lo imaginabas?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.127
  }
 ]

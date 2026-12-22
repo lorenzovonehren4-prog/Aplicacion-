@@ -6,7 +6,7 @@ import json,os,sys,re
 SH=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 CARAS={'normal','alarma','duda','alivio','sorpresa'}
 LISTA=[]
-ERAS={'antigua':'v01 v02 v03 v10 v11 v26 v28 v41','medieval':'v07 v12','moderna':'v04 v06 v13 v20 v21 v25 v34 v36 v42 v45 v47','xix':'v08 v15 v22 v24 v31 v32 v35 v38 v39 v40 v43 v44 v46'}
+ERAS={'antigua':'v01 v02 v03 v10 v11 v26 v28 v41','medieval':'v07 v12','japon':'v21','moderna':'v04 v06 v13 v20 v25 v34 v36 v42 v45 v47','xix':'v08 v15 v22 v24 v31 v32 v35 v38 v39 v40 v43 v44 v46'}
 ALEGRES='v03 v05 v16 v17 v22 v27 v32 v34 v35 v38 v39 v40 v45 v48 v50'.split()
 def era(d):
     n=d[:3]
@@ -67,10 +67,10 @@ def generar(path):
             st,luz=x[1].split(':'); hasta=f'T:s{i+1}' if i+1<n else 'END'; T0=f'T:s{i}' if i else 0
             if 'fuego' in x[3]: AMB.append([T0,hasta,'fire',{'gain':1.1}])
             if luz=='tormenta' and st not in('interior','bunker','cueva'): AMB.append([T0,hasta,'storm',{'gain':1.0}])
-            k={'mar':'sea','playa':'sea','hielo':'wind','nieve':'wind','montana':'wind','desierto':'wind','ciudad':'crowd','calle_nueva':'city','interior':'room','luna':'room','espacio':'room','cueva':'room'}.get(st)
+            k={'mar':'sea','playa':'sea','hielo':'wind','nieve':'wind','antartida':'wind','montana':'wind','desierto':'wind','ciudad':'crowd','calle_nueva':'city','interior':'room','luna':'room','espacio':'room','cueva':'room'}.get(st)
             if k: AMB.append([T0,hasta,k,{'gain':.9}])
             if 'camina' in x[4] or 'corre' in x[4]: AMB.append([T0,hasta,'march',{'gain':.5}])
-            for o,f,vv in (('explosion','cannon',.8),('canon','cannon',.55),('cohete','rocket',.6),('nube','thunder',.5),('reloj','bell',.4)):
+            for o,f,vv in (('explosion','cannon',.8),('canon','cannon',.55),('cohete','rocket',.6),('ola','cannon',.6),('nube','thunder',.5),('reloj','bell',.4)):
                 if o in x[3]: cues.append([f'T:s{i}',f,vv]); break
         key=['re','mi','la','sol','do'][sum(map(ord,d))%5]
         json.dump({'duck':.72,'bed':.75,'reverb':.2,'plan':AMB+[[0,'END','pad',{'chord':[.5,.63,.75] if d[:3] in ALEGRES else [.5,.6,.9],'key':key}],['T:s1',f'T:s{n//2}','ostinato',{'bpm':100,'amp':.045,'key':key}],[f'T:s{n//2}',f'T:s{n-1}','drums',{'bpm':116,'pat':'BtbtBtbb'}],[f'T:s{n//2}','END','drone',{'gain':.3}]],'cues':cues},open(D+'/pista.json','w'))

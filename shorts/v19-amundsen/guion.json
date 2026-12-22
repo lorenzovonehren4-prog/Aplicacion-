@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que dos hombres hicieron una carrera hasta el fin del mundo, y uno no volvió?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.637
  },
  {
   "id": "s1",
   "t": "En mil novecientos once, el noruego Amundsen y el británico Scott querían llegar al Polo Sur.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.359
  },
  {
   "id": "s2",
   "t": "Amundsen usó perros de trineo y ropa de pieles.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.868
  },
  {
   "id": "s3",
   "t": "Scott confió en ponis y motores, que fallaron, y sus hombres arrastraron los trineos.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.045
  },
  {
   "id": "s4",
   "t": "Amundsen llegó primero, el catorce de diciembre.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.002
  },
  {
   "id": "s5",
   "t": "Un mes después, Scott encontró la bandera noruega.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.041
  },
  {
   "id": "s6",
   "t": "En el regreso, él y sus cuatro compañeros murieron por el frío y el hambre.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.317
  },
  {
   "id": "s7",
   "t": "Llegar es solo la mitad del viaje. ¿A cuál de los dos admiras más?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.309
  }
 ]

@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que una epidemia encerró a un estudiante en casa, y él cambió la ciencia?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.474
  },
  {
   "id": "s1",
   "t": "Inglaterra, mil seiscientos sesenta y cinco. La peste obligó a cerrar la universidad de Cambridge.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 6.439
  },
  {
   "id": "s2",
   "t": "Isaac Newton, con veintidós años, volvió a la casa de campo de su familia.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.558
  },
  {
   "id": "s3",
   "t": "Allí pensó en la luz, en las matemáticas y en el movimiento.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.608
  },
  {
   "id": "s4",
   "t": "Con un prisma, mostró que la luz blanca esconde todos los colores.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.85
  },
  {
   "id": "s5",
   "t": "Según contó él mismo, ver caer una manzana lo hizo preguntarse por qué caía hacia abajo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.264
  },
  {
   "id": "s6",
   "t": "La misma fuerza que la hacía caer mantenía la Luna girando.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.395
  },
  {
   "id": "s7",
   "t": "La idea de que le cayó en la cabeza es un adorno. ¿Tú te la creías?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.486
  }
 ]

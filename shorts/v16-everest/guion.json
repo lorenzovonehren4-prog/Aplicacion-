@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que dos hombres pisaron el punto más alto del planeta, y solo se quedaron quince minutos?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.593
  },
  {
   "id": "s1",
   "t": "Mil novecientos cincuenta y tres. El Everest nunca había sido conquistado.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.398
  },
  {
   "id": "s2",
   "t": "Edmund Hillary, de Nueva Zelanda, y Tenzing Norgay, un sherpa, formaron equipo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.542
  },
  {
   "id": "s3",
   "t": "Arriba hay muy poco oxígeno y un frío extremo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.243
  },
  {
   "id": "s4",
   "t": "Tuvieron que superar una pared de roca casi vertical.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.427
  },
  {
   "id": "s5",
   "t": "A las once y media del veintinueve de mayo, llegaron a la cima.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.089
  },
  {
   "id": "s6",
   "t": "Tenzing dejó una ofrenda de dulces, y Hillary tomó la famosa foto.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.393
  },
  {
   "id": "s7",
   "t": "Hoy miles lo han intentado. ¿Tú subirías?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 2.998
  }
 ]

@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que un oso fue inscrito como soldado en la Segunda Guerra Mundial?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.378
  },
  {
   "id": "s1",
   "t": "Soldados polacos lo encontraron en Irán cuando era apenas un cachorro.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.337
  },
  {
   "id": "s2",
   "t": "Lo criaron con leche y creció junto a ellos.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.265
  },
  {
   "id": "s3",
   "t": "Para poder llevarlo en barco a Italia, lo alistaron oficialmente.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.224
  },
  {
   "id": "s4",
   "t": "Le dieron nombre, rango y número.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 1.76
  },
  {
   "id": "s5",
   "t": "En la batalla de Montecassino ayudó a cargar cajas de munición.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.922
  },
  {
   "id": "s6",
   "t": "Su unidad adoptó como emblema un oso llevando un proyectil.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.795
  },
  {
   "id": "s7",
   "t": "Terminó sus días en un zoológico de Escocia. ¿Conocías a Wojtek?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.047
  }
 ]

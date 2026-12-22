@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que para unir dos océanos hubo que partir un continente en dos?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.132
  },
  {
   "id": "s1",
   "t": "Antes, los barcos tenían que rodear toda Sudamérica.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.759
  },
  {
   "id": "s2",
   "t": "Francia intentó construir el canal primero, y fracasó.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.705
  },
  {
   "id": "s3",
   "t": "La selva, los derrumbes y las enfermedades mataron a más de veinte mil trabajadores.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.945
  },
  {
   "id": "s4",
   "t": "Estados Unidos retomó la obra y primero combatió a los mosquitos.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.163
  },
  {
   "id": "s5",
   "t": "En lugar de cortar todo a nivel del mar, subieron los barcos con esclusas.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.57
  },
  {
   "id": "s6",
   "t": "El canal abrió en mil novecientos catorce.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.057
  },
  {
   "id": "s7",
   "t": "Hoy pasan por ahí miles de barcos al año. ¿Valió la pena?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 3.581
  }
 ]

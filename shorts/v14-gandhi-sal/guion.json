@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que un hombre desafió a un imperio recogiendo un puñado de sal?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.117
  },
  {
   "id": "s1",
   "t": "India, mil novecientos treinta. El gobierno británico prohibía fabricar sal libremente.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.402
  },
  {
   "id": "s2",
   "t": "Todos necesitaban sal, y había que pagar un impuesto por ella.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.979
  },
  {
   "id": "s3",
   "t": "Gandhi decidió caminar hasta el mar. Eran casi cuatrocientos kilómetros.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.314
  },
  {
   "id": "s4",
   "t": "Salió con unas decenas de seguidores, y por el camino se unieron miles.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.472
  },
  {
   "id": "s5",
   "t": "Al llegar, se agachó y tomó sal de la orilla. Estaba rompiendo la ley.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.398
  },
  {
   "id": "s6",
   "t": "Lo arrestaron, junto a decenas de miles de personas, sin que respondieran con violencia.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.339
  },
  {
   "id": "s7",
   "t": "India logró su independencia en mil novecientos cuarenta y siete. ¿Tú habrías caminado con él?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 5.166
  }
 ]

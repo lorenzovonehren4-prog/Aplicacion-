@@ -24,7 +24,7 @@ EP('v33-tesla','1901','LA TORRE DE TESLA','Quiso enviar energía sin cables ⚡'
 ("Ayudó a que la corriente alterna llegara a las casas.",'calle_nueva:noche','dron,cerca','casa -5 -5; casa 5 -5','noble -1.4 1 20 alivio señala; mujer 1.4 1 -20 sorpresa','LA ELECTRICIDAD'),
 ("En mil novecientos uno empezó su torre de Wardenclyffe, cerca de Nueva York.",'campo:dia','subir,amplio','torre 0 -9 2.2; casa -7 -6','obrero -1.6 1 20 normal señala; ingeniero 1.6 1 -20 duda','1901'),
 ("Un banquero la financió, pero después se negó a poner más dinero.",'interior:sala','cara,orbita','mesa 0 -1.8; oro 0 -1.8 .5 @1.5','noble -1.4 0 30 alarma; noble 1.4 0 -30 duda','SIN DINERO'),
-("La torre nunca funcionó como soñaba, y en mil novecientos diecisiete la demolieron.",'campo:tormenta','baja,lejos','torre 0 -9 1.8; explosion 0 -9 1.2; humo -3 -10','noble 0 2 180 alarma','DEMOLIDA','shake'),
+("La torre nunca funcionó como soñaba, y en mil novecientos diecisiete la demolieron.",'campo:tormenta','baja,lejos','torre 0 -9 1.8; polvo 0 -7 .9; humo -3 -10','noble 0 2 180 alarma','DEMOLIDA','shake'),
 ("Tesla murió solo y casi sin dinero, en un hotel.",'interior:noche','cerca,cara','cama 1.4 -1.6; paloma -2 0 .7 @-1','noble -1.2 0 20 duda','SOLO'),
 ("Hoy tu teléfono funciona sin cables. ¿Se adelantó demasiado?",'calle_nueva:tarde','heroe,amplio','torre -5 -12; interrogacion 2.6 -1','noble -1.5 0 20 alivio saluda','¿SE ADELANTÓ?'),
 ])
@@ -53,8 +53,8 @@ EP('v36-viruela','1520','LA ENFERMEDAD QUE CONQUISTÓ','Un enemigo invisible ven
 ("Era la viruela, una enfermedad que no existía en el continente.",'interior:noche','cerca,cara','bacteria 0 0 .9; fuego 4 -4 .4','','VIRUELA'),
 ("En Europa llevaba siglos circulando, y muchos adultos ya la habían superado.",'ciudad:dia','grua,lado','casa -5 -6; casa 5 -6; bacteria 0 -6 .6','marinero -1.4 1 25 normal; soldado 1.4 1 -25 normal','DEFENSAS'),
 ("En América nadie tenía defensas contra ella.",'selva:dia','cara,cerca','palma -5 -4; bacteria 3.4 -3 .5','indigena 0 0 0 alarma; indigena -2 -.6 30 duda tumbado; indigena 2 -.6 -30 alarma','SIN DEFENSAS'),
-("Llegó en mil quinientos veinte a México, y se extendió más rápido que los ejércitos.",'ciudad:tormenta','dron,amplio','piramide 0 -14 1.3; bacteria -4 -4 .7; bacteria 4 -5 .7','','1520','shake'),
-("Mató a una parte enorme de la población, incluido el gobernante de los mexicas.",'campo:tormenta','lejos,orbita','tumba -3 -2; tumba 0 -3; tumba 3 -2; tumba -2 -6; tumba 2 -6; corona 0 0 .8 @.2','','MILLONES'),
+("Llegó en mil quinientos veinte a México, y se extendió más rápido que los ejércitos.",'ciudad:tormenta','dron,amplio','piramide_mexica 0 -14 1.3; bacteria -4 -4 .7; bacteria 4 -5 .7','','1520','shake'),
+("Mató a una parte enorme de la población, incluido el gobernante de los mexicas.",'campo:tormenta','lejos,orbita','lapida -3 -2; lapida 0 -3; lapida 3 -2; lapida -2 -6; lapida 2 -6; corona 0 0 .8 @.2','','MILLONES'),
 ("En mil novecientos ochenta se declaró erradicada de todo el planeta, gracias a las vacunas.",'interior:dia','amplio,cara','bandera_azul -4 -4','cientifica -1.3 0 20 alivio brazos; cientifico 1.3 0 -20 alivio brazos','ERRADICADA'),
 ("Es la única enfermedad humana que hemos eliminado. ¿Lo sabías?",'espacio:espacio','heroe,amplio','tierra 0 -4 1.1 @-.4; interrogacion 2.4 -1','','LA ÚNICA'),
 ])

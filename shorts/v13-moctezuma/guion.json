@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que hace quinientos años había una ciudad enorme construida sobre un lago?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.483
  },
  {
   "id": "s1",
   "t": "Era Tenochtitlan, la capital de los mexicas, donde hoy está Ciudad de México.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.68
  },
  {
   "id": "s2",
   "t": "Tenía calzadas, canales, mercados y cientos de miles de habitantes, según las estimaciones.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.947
  },
  {
   "id": "s3",
   "t": "Cultivaban en islas artificiales llamadas chinampas.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.045
  },
  {
   "id": "s4",
   "t": "En mil quinientos diecinueve, Hernán Cortés llegó, y Moctezuma lo recibió.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.653
  },
  {
   "id": "s5",
   "t": "Los españoles escribieron que la ciudad parecía un sueño.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.162
  },
  {
   "id": "s6",
   "t": "Dos años después, la guerra, las alianzas indígenas y la viruela acabaron con el imperio.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.515
  },
  {
   "id": "s7",
   "t": "Sus restos siguen bajo las calles actuales. ¿Sabías que allí aún encuentran templos?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 5.534
  }
 ]

@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que una vez se levantó una ola más alta que un rascacielos?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.772
  },
  {
   "id": "s1",
   "t": "Fue en la bahía Lituya, en Alaska, en mil novecientos cincuenta y ocho.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.23
  },
  {
   "id": "s2",
   "t": "Un terremoto hizo caer millones de toneladas de roca al agua.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.429
  },
  {
   "id": "s3",
   "t": "El golpe lanzó el agua hasta la ladera de enfrente.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.686
  },
  {
   "id": "s4",
   "t": "Arrancó árboles hasta una altura de más de quinientos metros.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.449
  },
  {
   "id": "s5",
   "t": "Un padre y su hijo estaban pescando en un barco, y la ola los levantó.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.019
  },
  {
   "id": "s6",
   "t": "Increíblemente, sobrevivieron.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.033
  },
  {
   "id": "s7",
   "t": "La naturaleza no avisa. ¿Te imaginas verla venir?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 3.776
  }
 ]

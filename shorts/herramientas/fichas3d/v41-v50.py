@@ -1,11 +1,11 @@
 EP('v41-hammurabi','1754 a.C.','LAS PRIMERAS LEYES','Si tu casa se caía, el constructor pagaba 🏛️',['Britannica: Code of Hammurabi','Museo del Louvre'],[
 ("¿Sabías que hace casi cuatro mil años, si una casa se caía, el constructor podía pagarlo con su vida?",'desierto:tarde','amplio,cara','casa -4 -5; casa 4 -6; roca 0 -3 1.4','rey -1.4 0 25 duda; obrero 1.4 0 -25 alarma','¡CON SU VIDA!','shake'),
 ("Ocurría en Babilonia, en el reinado de Hammurabi.",'desierto:dia','grua,lado','templo 0 -13 1.3; palma -7 -6; palma 7 -7','rey 0 .4 0 alivio saluda','BABILONIA'),
-("El rey mandó grabar cerca de doscientas ochenta leyes en una gran piedra.",'interior:sala','cara,cerca','tumba 0 -2 1.8','obrero -1.8 .2 45 normal escribe; rey 1.8 0 -35 normal señala','282 LEYES'),
+("El rey mandó grabar cerca de doscientas ochenta leyes en una gran piedra.",'interior:sala','cara,cerca','estela 0 -1.6 1.2','obrero -1.8 .2 45 normal escribe; rey 1.8 0 -35 normal señala','282 LEYES'),
 ("Muchas seguían la idea de ojo por ojo, diente por diente.",'ciudad:tarde','lado,cara','casa -5 -5; casa 5 -5','campesino -1.2 0 40 alarma; mercader 1.2 0 -40 alarma señala','OJO POR OJO'),
 ("Pero el castigo cambiaba según quién fueras: rico, pobre o esclavo.",'interior:sala','amplio,cerca','oro -3 -1 1; barril 3 -1','noble -2 0 20 alivio; campesino 0 .4 0 duda; obrero 2 0 -20 alarma','NO ERA IGUAL'),
 ("También había reglas sobre salarios, deudas y familia.",'ciudad:dia','dron,cara','mesa 0 -1.6; oro -.8 -1.6 .4 @1.5; carta 1 -1.6 .5 @1.8','mercader -1.6 0 30 normal; mujer 1.6 0 -30 normal','SALARIOS'),
-("La piedra se encontró en mil novecientos uno y hoy está en París.",'interior:dia','cerca,amplio','tumba 0 -2 2; bandera_azul -3.6 -3','arqueologo -2 .6 40 alivio señala','HOY EN PARÍS'),
+("La piedra se encontró en mil novecientos uno y hoy está en París.",'interior:dia','cerca,amplio','estela 0 -1.6 1.3; bandera_azul -3.6 -3','arqueologo -2 .6 40 alivio señala','HOY EN PARÍS'),
 ("¿Cuál de nuestras leyes crees que sorprenderá en cuatro mil años?",'desierto:noche','heroe,amplio','templo 0 -14; luna 5 -22; interrogacion 2.6 -1','','¿Y LAS TUYAS?'),
 ])
 EP('v42-mascara-hierro','1698','LA MÁSCARA DE HIERRO','Un preso al que nadie podía ver la cara 🎭',['Britannica: the Man in the Iron Mask','Château de la Bastille: registros'],[
@@ -61,7 +61,7 @@ EP('v46-metro','1863','EL PRIMER METRO','Viajaban bajo tierra entre humo de carb
 EP('v47-laki','1783','EL AÑO DE LA NIEBLA','Un volcán cubrió Europa de niebla 🌫️',['USGS: Laki eruption','Britannica: Laki'],[
 ("¿Sabías que un volcán en Islandia cubrió de niebla a media Europa durante meses?",'montana:tormenta','amplio,cara','volcan 0 -15 1.8; humo -6 -9 1.4; humo 6 -9 1.4','campesino 0 1 0 alarma','MESES','shake'),
 ("En mil setecientos ochenta y tres se abrió una grieta de muchos kilómetros: el Laki.",'montana:noche','grua,lado','fuego -6 -10 2; fuego -2 -9 2.4; fuego 2 -10 2.2; fuego 6 -9 2; volcan 0 -26 1.4','','1783 ~ LAKI'),
-("Expulsó lava y gases venenosos durante ocho meses.",'cueva:tarde','cerca,baja','fuego -2.4 -3 2; fuego 2.4 -4 2; explosion 0 -7 1.2','','8 MESES'),
+("Expulsó lava y gases venenosos durante ocho meses.",'cueva:tarde','cerca,baja','fuego -2.4 -3 2; fuego 2.4 -4 2; volcan 0 -16 .8','','8 MESES'),
 ("En Islandia murió gran parte del ganado, y después llegó el hambre.",'campo:tormenta','lado,cara','tumba -3 -3; tumba 3 -4; perro 2.2 0 .8; humo -5 -8','campesino -1 0 20 duda; mujer -2.6 -.6 30 alarma','HAMBRE'),
 ("La nube llegó a Europa y el sol se veía rojo.",'ciudad:tarde','subir,amplio','sol 0 -20 2.4 @-3; humo -6 -10; humo 6 -10; casa -5 -5; casa 5 -5','noble -1.3 1 180 sorpresa señala; mujer 1.3 1 180 alarma','SOL ROJO'),
 ("Muchos enfermaron al respirarla, y siguió un invierno durísimo.",'nieve:tormenta','dron,cerca','casa -4 -6; casa 4 -7; cama 0 -1 .9','campesino -2 1 20 duda; monje 2 1 -20 alarma','EL INVIERNO'),
@@ -81,9 +81,9 @@ EP('v48-wojtek-3d','1943','EL OSO QUE FUE SOLDADO','Cargaba munición y tenía n
 EP('v49-megaola','1958','LA OLA MÁS ALTA','Más alta que un rascacielos 🌊',['USGS: 1958 Lituya Bay tsunami','Smithsonian: Lituya Bay'],[
 ("¿Sabías que una vez se levantó una ola más alta que un rascacielos?",'mar:tormenta','amplio,baja','barco 0 -2 .8 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),
 ("Fue en la bahía Lituya, en Alaska, en mil novecientos cincuenta y ocho.",'montana:dia','grua,lado','barco -3 -6 .6 >4,0,0; arbol -7 -5; arbol 7 -6','','ALASKA 1958'),
-("Un terremoto hizo caer millones de toneladas de roca al agua.",'montana:tormenta','cerca,amplio','roca -2 -8 3 @8 >0,-8,0; roca 2 -9 4 @11 >0,-11,0; roca 0 -7 2.4 @13 >0,-13,0; explosion 0 -10 1.4','','EL DERRUMBE','shake'),
-("El golpe lanzó el agua hasta la ladera de enfrente.",'mar:tormenta','subir,baja','explosion -5 -14 2; explosion 0 -18 2.4; explosion 5 -14 2','','LA OLA'),
-("Arrancó árboles hasta una altura de más de quinientos metros.",'selva:tormenta','dron,lejos','roca -4 -3; roca 4 -4; explosion 0 -12 2','','SIN ÁRBOLES'),
+("Un terremoto hizo caer millones de toneladas de roca al agua.",'montana:tormenta','cerca,amplio','roca -2 -8 3 @8 >0,-8,0; roca 2 -9 4 @11 >0,-11,0; roca 0 -7 2.4 @13 >0,-13,0; polvo 0 -10 1','','EL DERRUMBE','shake'),
+("El golpe lanzó el agua hasta la ladera de enfrente.",'mar:tormenta','subir,baja','ola 0 -9 1.2; barco 0 0 .6','','LA OLA'),
+("Arrancó árboles hasta una altura de más de quinientos metros.",'selva:tormenta','dron,lejos','roca -4 -3; roca 4 -4; ola 0 -13 1.2','','SIN ÁRBOLES'),
 ("Un padre y su hijo estaban pescando en un barco, y la ola los levantó.",'mar:noche','cara,cerca','barco 0 -1.4 .8 >0,.8,0; luna -5 -22','marinero -1 2.4 0 alarma brazos; nino 1 2.4 0 alarma brazos','PADRE E HIJO','shake'),
 ("Increíblemente, sobrevivieron.",'playa:dia','amplio,cara','barco 2 -7 .8; bandera_blanca -3 -2; sol 8 -28','marinero -1 0 15 alivio brazos; nino 1 .4 -15 alivio brazos','¡VIVOS!'),
 ("La naturaleza no avisa. ¿Te imaginas verla venir?",'mar:tarde','heroe,amplio','barco 3 -8 .7; interrogacion -2.6 -1','','¿LA IMAGINAS?'),

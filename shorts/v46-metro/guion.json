@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que el primer metro del mundo funcionaba con locomotoras de humo, bajo tierra?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.058
  },
  {
   "id": "s1",
   "t": "Londres, mil ochocientos sesenta y tres. Las calles estaban siempre atascadas.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.065
  },
  {
   "id": "s2",
   "t": "La idea fue mover los trenes por debajo de la ciudad.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.313
  },
  {
   "id": "s3",
   "t": "Cavaron una zanja enorme en las calles y luego la taparon.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.684
  },
  {
   "id": "s4",
   "t": "El primer día subieron decenas de miles de personas.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.451
  },
  {
   "id": "s5",
   "t": "El humo era tan molesto que costaba respirar.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.119
  },
  {
   "id": "s6",
   "t": "Años después llegaron los trenes eléctricos.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.157
  },
  {
   "id": "s7",
   "t": "Hoy millones lo usan cada día. ¿Habrías viajado en el primero?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 3.818
  }
 ]

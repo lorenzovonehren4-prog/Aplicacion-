@@ -19,14 +19,14 @@ EP('v12-marco-polo','1271','MARCO POLO','Volvió tan rico en historias que nadie
 ("Su libro inspiró a otros exploradores, como Colón. ¿Tú le habrías creído?",'mar:tarde','heroe,amplio','barco 0 -8 1.2; interrogacion 2.6 -1','','¿LE CREES?'),
 ])
 EP('v13-moctezuma','1519','LA CIUDAD DEL LAGO','La ciudad que asombró a los españoles 🌋',['Britannica: Tenochtitlan','World History Encyclopedia: Tenochtitlan'],[
-("¿Sabías que hace quinientos años había una ciudad enorme construida sobre un lago?",'mar:dia','dron,amplio','piramide 0 -10 1.2; templo -10 -14; templo 10 -14; volcan 14 -28','','SOBRE UN LAGO'),
-("Era Tenochtitlan, la capital de los mexicas, donde hoy está Ciudad de México.",'selva:dia','grua,cara','piramide 0 -12 1.4; bandera_verde -4 -3','indigena 0 0 0 normal saluda; indigena -2.4 -1 30; indigena 2.4 -1 -30','TENOCHTITLAN'),
-("Tenía calzadas, canales, mercados y cientos de miles de habitantes, según las estimaciones.",'ciudad:dia','lado,dron','barco -6 -3 .6 >8,0,0; piramide 0 -18 1.3; puente 0 -9','indigena -1.6 1 90 normal camina; indigena 1.6 1.4 -90 normal camina','CANALES'),
+("¿Sabías que hace quinientos años había una ciudad enorme construida sobre un lago?",'mar:dia','dron,amplio','piramide_mexica 0 -10 1.2; templo -10 -14; templo 10 -14; volcan 14 -28','','SOBRE UN LAGO'),
+("Era Tenochtitlan, la capital de los mexicas, donde hoy está Ciudad de México.",'selva:dia','grua,cara','piramide_mexica 0 -12 1.4; bandera_verde -4 -3','indigena 0 0 0 normal saluda; indigena -2.4 -1 30; indigena 2.4 -1 -30','TENOCHTITLAN'),
+("Tenía calzadas, canales, mercados y cientos de miles de habitantes, según las estimaciones.",'ciudad:dia','lado,dron','barco -6 -3 .6 >8,0,0; piramide_mexica 0 -18 1.3; puente 0 -9','indigena -1.6 1 90 normal camina; indigena 1.6 1.4 -90 normal camina','CANALES'),
 ("Cultivaban en islas artificiales llamadas chinampas.",'campo:dia','cerca,cara','palma -5 -4; arbol 5 -5; pez -2 -2 .7','campesino -1.2 0 20 alivio; indigena 1.3 0 -20 normal señala','CHINAMPAS'),
-("En mil quinientos diecinueve, Hernán Cortés llegó, y Moctezuma lo recibió.",'ciudad:tarde','amplio,cara','piramide 0 -16 1.2; caballo 4 -3','indigena -1.3 0 60 duda; capitan 1.3 0 -60 normal saluda','1519'),
-("Los españoles escribieron que la ciudad parecía un sueño.",'selva:tarde','orbita,lejos','piramide 0 -10 1.5; templo -9 -12','capitan 0 1 180 sorpresa; soldado -2 1.6 180 sorpresa','UN SUEÑO'),
-("Dos años después, la guerra, las alianzas indígenas y la viruela acabaron con el imperio.",'ciudad:tormenta','baja,dron','fuego -4 -8 2; fuego 4 -9 2; humo 0 -12; piramide 0 -18; bacteria 0 -4 .6','indigena -1.4 1 0 alarma; soldado 1.6 0 -20 alarma','1521','shake'),
-("Sus restos siguen bajo las calles actuales. ¿Sabías que allí aún encuentran templos?",'calle_nueva:tarde','heroe,amplio','piramide 0 -7 .5; coche -5 -3; interrogacion 2.8 -1','arqueologo -1.6 0 20 sorpresa','BAJO LA CIUDAD'),
+("En mil quinientos diecinueve, Hernán Cortés llegó, y Moctezuma lo recibió.",'ciudad:tarde','amplio,cara','piramide_mexica 0 -16 1.2; caballo 4 -3','indigena -1.3 0 60 duda; capitan 1.3 0 -60 normal saluda','1519'),
+("Los españoles escribieron que la ciudad parecía un sueño.",'selva:tarde','orbita,lejos','piramide_mexica 0 -10 1.5; templo -9 -12','capitan 0 1 180 sorpresa; soldado -2 1.6 180 sorpresa','UN SUEÑO'),
+("Dos años después, la guerra, las alianzas indígenas y la viruela acabaron con el imperio.",'ciudad:tormenta','baja,dron','fuego -4 -8 2; fuego 4 -9 2; humo 0 -12; piramide_mexica 0 -18; bacteria 0 -4 .6','indigena -1.4 1 0 alarma; soldado 1.6 0 -20 alarma','1521','shake'),
+("Sus restos siguen bajo las calles actuales. ¿Sabías que allí aún encuentran templos?",'calle_nueva:tarde','heroe,amplio','piramide_mexica 0 -7 .5; coche -5 -3; interrogacion 2.8 -1','arqueologo -1.6 0 20 sorpresa','BAJO LA CIUDAD'),
 ])
 EP('v14-gandhi-sal','1930','LA MARCHA DE LA SAL','Desafió a un imperio recogiendo un puñado de sal 🧂',['Britannica: Salt March','Britannica: Mahatma Gandhi'],[
 ("¿Sabías que un hombre desafió a un imperio recogiendo un puñado de sal?",'playa:tarde','amplio,cara','sol -6 -28','gandhi 0 0 0 normal brazos; mujer -2.4 -1 30 alivio; campesino 2.4 -1 -30 alivio','SAL'),
@@ -79,14 +79,14 @@ EP('v18-amelia','1937','AMELIA EARHART','Desapareció sobre el océano y aún la
 ("Muchos creen que cayó al mar. ¿Cuál es tu teoría?",'playa:noche','heroe,amplio','interrogacion 0 -3 1.6; luna 5 -20','','¿TU TEORÍA?'),
 ])
 EP('v19-amundsen','1911','LA CARRERA AL POLO SUR','Dos equipos corrieron al fin del mundo y uno no volvió 🧊',['Britannica: Roald Amundsen','Britannica: Robert Falcon Scott'],[
-("¿Sabías que dos hombres hicieron una carrera hasta el fin del mundo, y uno no volvió?",'nieve:tormenta','amplio,cara','bandera -3 -3; bandera_azul 3 -3','explorador -1.3 0 25 duda; capitan 1.3 0 -25 duda','LA CARRERA'),
-("En mil novecientos once, el noruego Amundsen y el británico Scott querían llegar al Polo Sur.",'nieve:dia','grua,lado','tienda -4 -3; tienda 4 -4; barco 0 -20 1.2','explorador -1.6 0 20 normal saluda; capitan 1.6 0 -20 normal saluda','1911'),
-("Amundsen usó perros de trineo y ropa de pieles.",'nieve:dia','lado,cerca','perro -2 -1 >5,0,0; perro -.4 -1.6 >5,0,0; perro -1 .4 >5,0,0','explorador -3.6 0 90 alivio camina','PERROS'),
-("Scott confió en ponis y motores, que fallaron, y sus hombres arrastraron los trineos.",'nieve:tormenta','lado,cara','caballo -3 -4 1; coche 4 -5 .8; cofre -.2 -.6 1.2','capitan 1.6 .4 90 alarma camina; marinero 2.8 .8 90 duda camina','FALLARON'),
-("Amundsen llegó primero, el catorce de diciembre.",'nieve:dia','orbita,baja','bandera 1.8 -.6 1.2; perro -2.4 -1','explorador 0 0 0 alivio brazos; explorador -2 1 30 alivio brazos','14 DE DICIEMBRE'),
-("Un mes después, Scott encontró la bandera noruega.",'nieve:tormenta','cara,amplio','bandera 2.4 -2 1.4','capitan -.6 0 10 alarma; marinero -2.6 -1 30 duda; marinero 1 -2 -10 duda','DEMASIADO TARDE','shake'),
-("En el regreso, él y sus cuatro compañeros murieron por el frío y el hambre.",'nieve:noche','cerca,lejos','tienda 0 -1.5 1.3; luna 5 -20','','NO VOLVIÓ'),
-("Llegar es solo la mitad del viaje. ¿A cuál de los dos admiras más?",'nieve:dia','heroe,amplio','bandera -2.8 -2; bandera_azul 2.8 -2; interrogacion 0 -3','','¿A CUÁL?'),
+("¿Sabías que dos hombres hicieron una carrera hasta el fin del mundo, y uno no volvió?",'antartida:tormenta','amplio,cara','bandera -3 -3; bandera_azul 3 -3','explorador -1.3 0 25 duda; capitan 1.3 0 -25 duda','LA CARRERA'),
+("En mil novecientos once, el noruego Amundsen y el británico Scott querían llegar al Polo Sur.",'antartida:dia','grua,lado','tienda -4 -3; tienda 4 -4; barco 0 -20 1.2','explorador -1.6 0 20 normal saluda; capitan 1.6 0 -20 normal saluda','1911'),
+("Amundsen usó perros de trineo y ropa de pieles.",'antartida:dia','lado,cerca','perro -2 -1 >5,0,0; perro -.4 -1.6 >5,0,0; perro -1 .4 >5,0,0','explorador -3.6 0 90 alivio camina','PERROS'),
+("Scott confió en ponis y motores, que fallaron, y sus hombres arrastraron los trineos.",'antartida:tormenta','lado,cara','caballo -3 -4 1; coche 4 -5 .8; cofre -.2 -.6 1.2','capitan 1.6 .4 90 alarma camina; marinero 2.8 .8 90 duda camina','FALLARON'),
+("Amundsen llegó primero, el catorce de diciembre.",'antartida:dia','orbita,baja','bandera 1.8 -.6 1.2; perro -2.4 -1','explorador 0 0 0 alivio brazos; explorador -2 1 30 alivio brazos','14 DE DICIEMBRE'),
+("Un mes después, Scott encontró la bandera noruega.",'antartida:tormenta','cara,amplio','bandera 2.4 -2 1.4','capitan -.6 0 10 alarma; marinero -2.6 -1 30 duda; marinero 1 -2 -10 duda','DEMASIADO TARDE','shake'),
+("En el regreso, él y sus cuatro compañeros murieron por el frío y el hambre.",'antartida:noche','cerca,lejos','tienda 0 -1.5 1.3; luna 5 -20','','NO VOLVIÓ'),
+("Llegar es solo la mitad del viaje. ¿A cuál de los dos admiras más?",'antartida:dia','heroe,amplio','bandera -2.8 -2; bandera_azul 2.8 -2; interrogacion 0 -3','','¿A CUÁL?'),
 ])
 EP('v20-galileo','1610','GALILEO','Miró al cielo y casi le cuesta todo 🔭',['Britannica: Galileo Galilei','Museo Galileo de Florencia'],[
 ("¿Sabías que a un hombre lo encerraron en su casa por decir que la Tierra se mueve?",'interior:noche','amplio,cara','telescopio 2.6 -1.4; tierra -3 -2 .5 @.6','sabio -.4 0 0 duda','¡SE MUEVE!'),

@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que antes las operaciones se hacían con el paciente despierto?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.698
  },
  {
   "id": "s1",
   "t": "Los mejores cirujanos eran los más rápidos.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.402
  },
  {
   "id": "s2",
   "t": "En mil ochocientos cuarenta y seis, en Boston, un dentista probó algo nuevo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.565
  },
  {
   "id": "s3",
   "t": "William Morton hizo que un paciente respirara éter antes de operarlo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.84
  },
  {
   "id": "s4",
   "t": "El cirujano cortó, y el paciente no gritó.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.77
  },
  {
   "id": "s5",
   "t": "Se cuenta que el cirujano dijo: señores, esto no es ningún engaño.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.337
  },
  {
   "id": "s6",
   "t": "La noticia cruzó el océano en pocas semanas.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.603
  },
  {
   "id": "s7",
   "t": "Gracias a ese día puedes dormir en un quirófano. ¿Lo habías pensado?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.68
  }
 ]
