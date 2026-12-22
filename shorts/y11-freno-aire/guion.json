@@ -1,0 +1,92 @@
+[
+ {
+  "id": "s0",
+  "t": "Se rompe la manguera del freno… y el tren se para solo.",
+  "gap": 0.25,
+  "dur": 2.65
+ },
+ {
+  "id": "s1",
+  "t": "¿No debería quedarse sin frenos?",
+  "gap": 0.2,
+  "dur": 1.502
+ },
+ {
+  "id": "s2",
+  "t": "Durante años, para frenar, unos hombres corrían por los techos,",
+  "gap": 0.2,
+  "dur": 3.143
+ },
+ {
+  "id": "s3",
+  "t": "girando una rueda en cada vagón. Con lluvia, y en marcha.",
+  "gap": 0.2,
+  "dur": 3.686
+ },
+ {
+  "id": "s4",
+  "t": "Un oficio tranquilo, vamos.",
+  "gap": 0.2,
+  "dur": 1.678
+ },
+ {
+  "id": "s5",
+  "t": "En mil ochocientos sesenta y nueve, George Westinghouse propuso frenar con aire.",
+  "gap": 0.2,
+  "dur": 3.695
+ },
+ {
+  "id": "s6",
+  "t": "Se cuenta que, en el primer viaje, había un carro cruzado en la vía. Paró a unos pasos.",
+  "gap": 0.2,
+  "dur": 5.306
+ },
+ {
+  "id": "s7",
+  "t": "Pero tenía trampa. Para apretar las ruedas, había que mandar aire por un tubo.",
+  "gap": 0.2,
+  "dur": 4.457
+ },
+ {
+  "id": "s8",
+  "t": "¿Y si el tubo se rompía? Adiós, frenos.",
+  "gap": 0.2,
+  "dur": 3.247
+ },
+ {
+  "id": "s9",
+  "t": "Tres años después, le dio la vuelta: cada vagón, con su propio depósito de aire.",
+  "gap": 0.2,
+  "dur": 4.264
+ },
+ {
+  "id": "s10",
+  "t": "El tubo va siempre lleno, y mientras empuja, una válvula deja las ruedas libres.",
+  "gap": 0.2,
+  "dur": 3.935
+ },
+ {
+  "id": "s11",
+  "t": "Si el aire se escapa, la válvula baja, y el depósito aprieta el freno.",
+  "gap": 0.2,
+  "dur": 3.699
+ },
+ {
+  "id": "s12",
+  "t": "¿Manguera rota? Frena. ¿Vagón suelto? También frena.",
+  "gap": 0.2,
+  "dur": 5.197
+ },
+ {
+  "id": "s13",
+  "t": "Más de un siglo después, los trenes aún usan esa idea.",
+  "gap": 0.2,
+  "dur": 2.833
+ },
+ {
+  "id": "s14",
+  "t": "¿Qué trabajo eliges? ¿A, maquinista, o B, correr por los techos? Comenta tu letra.",
+  "gap": 0.5,
+  "dur": 6.422
+ }
+]
