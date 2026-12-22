@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que a Julio César le avisaron que iban a matarlo, y aun así fue?",
+  "gap": 0.25,
+  "dur": 3.478
+ },
+ {
+  "id": "s1",
+  "t": "Roma, año cuarenta y cuatro antes de Cristo. César era el hombre más poderoso del mundo.",
+  "gap": 0.2,
+  "dur": 5.494
+ },
+ {
+  "id": "s2",
+  "t": "Un adivino le dijo: cuídate de los idus de marzo.",
+  "gap": 0.2,
+  "dur": 2.546
+ },
+ {
+  "id": "s3",
+  "t": "Su esposa soñó que algo terrible pasaba, y le rogó que se quedara en casa.",
+  "gap": 0.2,
+  "dur": 3.74
+ },
+ {
+  "id": "s4",
+  "t": "Incluso, por el camino, le entregaron una nota con los nombres de los traidores. No la leyó.",
+  "gap": 0.2,
+  "dur": 5.612
+ },
+ {
+  "id": "s5",
+  "t": "Al llegar al Senado, un grupo de senadores lo rodeó.",
+  "gap": 0.2,
+  "dur": 2.592
+ },
+ {
+  "id": "s6",
+  "t": "Entre ellos estaba Bruto, a quien César quería como a un hijo.",
+  "gap": 0.2,
+  "dur": 3.058
+ },
+ {
+  "id": "s7",
+  "t": "César murió ese quince de marzo. Y tú, ¿habrías hecho caso al aviso?",
+  "gap": 0.5,
+  "dur": 4.528
+ }
+]

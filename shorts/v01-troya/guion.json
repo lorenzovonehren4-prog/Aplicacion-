@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que, según la leyenda, una ciudad invencible cayó por aceptar un regalo?",
+  "gap": 0.25,
+  "dur": 4.917
+ },
+ {
+  "id": "s1",
+  "t": "Los griegos llevaban diez años intentando conquistar Troya, sin lograrlo.",
+  "gap": 0.2,
+  "dur": 4.325
+ },
+ {
+  "id": "s2",
+  "t": "Entonces fingieron rendirse, y dejaron en la playa un caballo gigante de madera.",
+  "gap": 0.2,
+  "dur": 4.678
+ },
+ {
+  "id": "s3",
+  "t": "Los troyanos creyeron que habían ganado, y lo metieron dentro de sus murallas.",
+  "gap": 0.2,
+  "dur": 4.357
+ },
+ {
+  "id": "s4",
+  "t": "Pero dentro del caballo había soldados escondidos, en silencio.",
+  "gap": 0.2,
+  "dur": 3.533
+ },
+ {
+  "id": "s5",
+  "t": "Esa noche, mientras la ciudad dormía, salieron y abrieron las puertas.",
+  "gap": 0.2,
+  "dur": 4.321
+ },
+ {
+  "id": "s6",
+  "t": "El ejército griego entró, y Troya ardió.",
+  "gap": 0.2,
+  "dur": 2.564
+ },
+ {
+  "id": "s7",
+  "t": "Desde entonces, a una trampa disfrazada de regalo se le llama caballo de Troya. ¿Tú lo habrías aceptado?",
+  "gap": 0.5,
+  "dur": 6.734
+ }
+]

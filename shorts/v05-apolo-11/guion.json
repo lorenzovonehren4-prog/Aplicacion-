@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que el hombre llegó a la Luna con combustible para apenas unos segundos más?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Julio de mil novecientos sesenta y nueve. El Apolo once despega con tres astronautas.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Neil Armstrong y Buzz Aldrin bajan hacia la Luna en una pequeña nave.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "De pronto suenan alarmas en la computadora.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Además, el lugar elegido estaba lleno de rocas. Armstrong tomó el control con sus manos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "En la Tierra, todos contenían la respiración mientras el combustible se acababa.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Hasta que se oyó su voz: el Águila ha aterrizado.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Un pequeño paso para un hombre. ¿Tú habrías viajado a la Luna?",
+  "gap": 0.5
+ }
+]

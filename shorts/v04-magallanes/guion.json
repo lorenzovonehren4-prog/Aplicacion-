@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que para dar la primera vuelta al mundo salieron unos doscientos setenta hombres, y volvieron dieciocho?",
+  "gap": 0.25,
+  "dur": 5.075
+ },
+ {
+  "id": "s1",
+  "t": "En mil quinientos diecinueve, Fernando de Magallanes partió desde España con cinco barcos.",
+  "gap": 0.2,
+  "dur": 4.428
+ },
+ {
+  "id": "s2",
+  "t": "Buscaban un paso para llegar a Asia navegando hacia el oeste.",
+  "gap": 0.2,
+  "dur": 2.909
+ },
+ {
+  "id": "s3",
+  "t": "En el sur encontraron un estrecho helado y peligroso, que hoy lleva su nombre.",
+  "gap": 0.2,
+  "dur": 3.693
+ },
+ {
+  "id": "s4",
+  "t": "Luego cruzaron un océano inmenso. El hambre fue tan grande que comieron cuero.",
+  "gap": 0.2,
+  "dur": 4.507
+ },
+ {
+  "id": "s5",
+  "t": "Magallanes murió en Filipinas, en una batalla. Nunca completó el viaje.",
+  "gap": 0.2,
+  "dur": 4.755
+ },
+ {
+  "id": "s6",
+  "t": "Tres años después de salir, Juan Sebastián Elcano regresó con un solo barco.",
+  "gap": 0.2,
+  "dur": 3.86
+ },
+ {
+  "id": "s7",
+  "t": "Habían demostrado que se podía rodear el planeta. ¿Te habrías subido a ese barco?",
+  "gap": 0.5,
+  "dur": 4.63
+ }
+]
