@@ -32,7 +32,7 @@ EP('y13-barco-de-hielo','1943','EL BARCO DE HIELO','El portaaviones de hielo que
 ("Al derretirse por fuera, las fibras hacen de abrigo.",'corte:dia','c1,c1b','abrigo 0 0','',''),
 ("Se cuenta que un jefe militar disparó al hielo normal: hecho añicos.",'taller:dia','tiro1,tiro2','tiro_hielo 0 0','_oficial -1.5 0 90 normal señala','SE CUENTA','shake'),
 ("Luego, al otro. La bala rebotó, y casi le da a un almirante.",'taller:dia','tiro1,tiro3','tiro_rebota 0 0','_oficial -1.5 0 90 sorpresa señala; _almirante .4 -2.6 5 alarma brazos','¡REBOTA!'),
-("¿Qué falló? Enfriarlo pedía más acero que un barco de acero.",'corte:dia','c1,c1b','balanza 0 0','','DEMASIADO ACERO'),
+("¿Qué falló? Según un científico del equipo, enfriarlo pedía más acero que un barco de acero.",'corte:dia','c1,c1b','balanza 0 0','','DEMASIADO ACERO'),
 ("Y los aviones ya volaban más lejos. Cancelado.",'corte:dia','c1,c1b','mapa_cubre 0 0','','CANCELADO'),
 ("¿El de prueba? Dicen que tardó tres veranos en derretirse.",'lago:dia','lago2,lago1','caseta_derrite 0 -3; sol_grande 2.4 -30 1.3 @15','_obrera -1.7 1.2 160 normal; _pyke 1.9 1.2 200 normal','TRES VERANOS'),
 ("¿Subirías? ¿A, con buen abrigo, o B, ni con flotador? Comenta tu letra.",'mar13:dia','final,final','gigante_frente 0 -15; tempano 0 0','_abrigo -1.2 .2 15 alivio saluda @.3; _flota 1.3 .2 -15 alarma tapa @.3','¿SUBES?','AB=Con buen abrigo|Ni con flotador'),
