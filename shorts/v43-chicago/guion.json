@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que durante más de un siglo se culpó a una vaca de quemar una ciudad?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Chicago, mil ochocientos setenta y uno. Todo era de madera y llevaba meses sin llover.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "El fuego empezó en el granero de la familia O'Leary.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "La historia decía que su vaca pateó un farol.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Un periodista reconoció después que se lo había inventado.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "El incendio duró más de un día y dejó a unas cien mil personas sin hogar.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "La ciudad se reconstruyó y en poco tiempo levantó los primeros rascacielos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "En mil novecientos noventa y siete la ciudad absolvió a la vaca. ¿Justicia tardía?",
+  "gap": 0.5
+ }
+]

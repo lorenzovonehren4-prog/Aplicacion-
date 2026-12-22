@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que un programa de radio anunció una invasión marciana, y algunos la creyeron?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.866
  },
  {
   "id": "s1",
   "t": "Estados Unidos, mil novecientos treinta y ocho. La radio era la reina de cada casa.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.3
  },
  {
   "id": "s2",
   "t": "Un joven llamado Orson Welles adaptó una novela como si fueran noticias en directo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.804
  },
  {
   "id": "s3",
   "t": "Entre música y boletines, contaron que unas naves habían aterrizado.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.306
  },
  {
   "id": "s4",
   "t": "Quien sintonizó tarde no oyó que era ficción.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.16
  },
  {
   "id": "s5",
   "t": "Hubo gente que llamó asustada a la policía y a los periódicos.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.794
  },
  {
   "id": "s6",
   "t": "Al día siguiente la prensa habló de pánico masivo, aunque hoy se sabe que fue muy exagerado.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.345
  },
  {
   "id": "s7",
   "t": "La noticia falsa sobre la noticia falsa. ¿Tú te lo habrías creído?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 3.894
  }
 ]

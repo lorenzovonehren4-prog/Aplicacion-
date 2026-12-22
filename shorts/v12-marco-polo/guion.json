@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que un viajero contó cosas tan increíbles que muchos pensaron que mentía?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Marco Polo salió de Venecia en mil doscientos setenta y uno, cuando era un adolescente.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Viajó con su padre y su tío por desiertos y montañas hacia China.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Allí conoció a Kublai Kan, el emperador más poderoso de su tiempo.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Vio papel usado como dinero, y carbón, piedras negras que ardían.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Volvió a Venecia más de veinte años después.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Estando preso, dictó sus aventuras a un compañero de celda.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Su libro inspiró a otros exploradores, como Colón. ¿Tú le habrías creído?",
+  "gap": 0.5
+ }
+]

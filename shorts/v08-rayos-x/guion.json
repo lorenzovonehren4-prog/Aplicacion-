@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que un científico vio los huesos de la mano de su esposa, y ella creyó ver su propia muerte?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.571
  },
  {
   "id": "s1",
   "t": "Alemania, mil ochocientos noventa y cinco. Wilhelm Röntgen experimentaba a oscuras.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.411
  },
  {
   "id": "s2",
   "t": "De repente, una pantalla al otro lado del cuarto empezó a brillar.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.209
  },
  {
   "id": "s3",
   "t": "Algo invisible atravesaba el cartón y la madera.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.237
  },
  {
   "id": "s4",
   "t": "Como no sabía qué era, lo llamó rayos equis. La equis de lo desconocido.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.713
  },
  {
   "id": "s5",
   "t": "En pocos meses, los médicos ya los usaban para encontrar balas y huesos rotos.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.063
  },
  {
   "id": "s6",
   "t": "Röntgen ganó el primer Premio Nobel de Física, y no quiso patentar su descubrimiento.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.138
  },
  {
   "id": "s7",
   "t": "Gracias a él podemos ver dentro del cuerpo. ¿Te has hecho alguna radiografía?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.262
  }
 ]

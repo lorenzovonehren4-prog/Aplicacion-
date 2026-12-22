@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que los primeros pasajeros de un globo fueron una oveja, un pato y un gallo?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Francia, mil setecientos ochenta y tres. Los hermanos Montgolfier experimentaban con aire caliente.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "El aire caliente pesa menos, y empuja la tela hacia arriba.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Nadie sabía si se podía respirar allá arriba. Por eso probaron con animales.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Volaron unos minutos ante el rey, y aterrizaron vivos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Dos meses después, subieron dos personas.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Por primera vez, alguien vio la ciudad desde el cielo.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "¿Tú te habrías subido a ese primer globo?",
+  "gap": 0.5
+ }
+]

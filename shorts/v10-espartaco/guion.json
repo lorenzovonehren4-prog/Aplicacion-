@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que un esclavo escapó con cuchillos de cocina y puso en jaque a Roma?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 3.531
  },
  {
   "id": "s1",
   "t": "Se llamaba Espartaco, y lo obligaban a luchar como gladiador para entretener a otros.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.045
  },
  {
   "id": "s2",
   "t": "En el año setenta y tres antes de Cristo, escapó con unos setenta compañeros.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.854
  },
  {
   "id": "s3",
   "t": "Se refugiaron en el monte Vesubio, y miles de esclavos se unieron a ellos.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.699
  },
  {
   "id": "s4",
   "t": "Durante dos años derrotaron a varios ejércitos romanos.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.786
  },
  {
   "id": "s5",
   "t": "Roma envió entonces a Craso, el hombre más rico de la ciudad, con un enorme ejército.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.522
  },
  {
   "id": "s6",
   "t": "Espartaco cayó en la batalla final, y nunca encontraron su cuerpo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.303
  },
  {
   "id": "s7",
   "t": "Su nombre sigue siendo símbolo de libertad. ¿Te habrías unido a él?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 3.931
  }
 ]

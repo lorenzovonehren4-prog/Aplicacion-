@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que un niño mordido por un perro rabioso cambió la medicina?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Francia, mil ochocientos ochenta y cinco. Joseph Meister tenía nueve años.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "La rabia, cuando aparecían los síntomas, casi siempre era mortal.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Su madre lo llevó con Louis Pasteur, un científico que experimentaba con una vacuna.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Pasteur no era médico, y la vacuna nunca se había probado así en una persona.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Le pusieron trece inyecciones en once días.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "El niño nunca desarrolló la enfermedad. Se salvó.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Años después, trabajó como conserje en el instituto de Pasteur. ¿Lo sabías?",
+  "gap": 0.5
+ }
+]

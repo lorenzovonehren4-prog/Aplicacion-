@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que mientras un volcán estallaba, un hombre navegó directo hacia él?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Año setenta y nueve. El Vesubio empezó a lanzar una columna enorme de ceniza.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Plinio el Viejo, comandante de la flota romana, la vio desde el otro lado de la bahía.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Primero quiso estudiarla. Luego recibió una petición de ayuda.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Ordenó zarpar con los barcos para rescatar a la gente.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Caía ceniza y piedras, y aun así siguió adelante.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Murió en la playa, probablemente por los gases y su mala salud.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Su sobrino lo escribió todo. ¿Tú habrías ido hacia el volcán?",
+  "gap": 0.5
+ }
+]

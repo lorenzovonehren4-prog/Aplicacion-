@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que ciento veintinueve hombres entraron en el hielo y ninguno volvió?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "En mil ochocientos cuarenta y cinco, John Franklin partió desde Inglaterra.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Buscaba una ruta por el norte entre el Atlántico y el Pacífico.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Los dos barcos, el Erebus y el Terror, quedaron atrapados.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Pasaron más de un invierno encerrados, con frío y enfermedades.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Al final intentaron escapar caminando sobre la nieve.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Los barcos no se encontraron hasta más de ciento sesenta años después.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Los inuit habían contado dónde estaban. ¿Por qué nadie les hizo caso?",
+  "gap": 0.5
+ }
+]

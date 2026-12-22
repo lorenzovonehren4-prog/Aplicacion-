@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que la maratón nació de un hombre que, según la leyenda, murió al terminar de correr?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Año cuatrocientos noventa antes de Cristo. Los persas desembarcan cerca de Atenas.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Los atenienses, mucho menos numerosos, les hicieron frente en Maratón.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Y contra todo pronóstico, ganaron.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Un mensajero corrió hasta la ciudad para dar la noticia.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Llegó, dijo: hemos vencido, y cayó muerto.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Esa escena se escribió siglos después, así que probablemente es leyenda.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Aun así, hoy millones corren esos cuarenta y dos kilómetros. ¿Tú podrías?",
+  "gap": 0.5
+ }
+]

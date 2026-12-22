@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que tres puntitos de sonido cambiaron el mundo para siempre?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "En mil novecientos uno, muchos creían que las ondas no podían seguir la curva de la Tierra.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Guillermo Marconi, un joven italiano, quiso intentarlo de todos modos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Desde Inglaterra, sus compañeros enviaban la letra S en código Morse.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Al otro lado del océano, en Canadá, él levantó una antena con una cometa.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "El doce de diciembre aseguró haber oído los tres puntos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Había más de tres mil kilómetros de distancia.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "De ahí nació un mundo conectado. ¿Qué mensaje habrías enviado tú?",
+  "gap": 0.5
+ }
+]

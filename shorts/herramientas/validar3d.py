@@ -7,7 +7,7 @@ for f in sys.argv[1:]:
     for a in L:
         for x in a[5]:
             st=x[1].split(':')[0]
-            if not re.search(r'^\s+'+st+r'\(g\)\{',src,re.M): bad.add('set '+st)
+            if not re.search(r'^\s+'+st+r'\(g[^)]*\)\{',src,re.M): bad.add('set '+st)
             for o in objs(x[3]):
                 if not re.search(r'(^|[\s,{])'+o[0]+r'(\(|:|,| \})',src,re.M): bad.add('obj '+o[0])
             for g in gente(x[4]):

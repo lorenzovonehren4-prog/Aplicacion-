@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que unos barcos llegaron a puerto casi sin nadie vivo, y empezó la peor pandemia de Europa?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.685
  },
  {
   "id": "s1",
   "t": "Fue en mil trescientos cuarenta y siete, en Sicilia, en el sur de Italia.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.666
  },
  {
   "id": "s2",
   "t": "La enfermedad viajaba sobre todo en pulgas que vivían en las ratas.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.043
  },
  {
   "id": "s3",
   "t": "Se extendió por los puertos y los caminos, de ciudad en ciudad.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.022
  },
  {
   "id": "s4",
   "t": "Los médicos no sabían qué hacer. Algunos usaban máscaras llenas de hierbas.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.617
  },
  {
   "id": "s5",
   "t": "En pocos años murió cerca de un tercio de la población de Europa.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.01
  },
  {
   "id": "s6",
   "t": "En muchos lugares faltaron trabajadores, y los campesinos empezaron a exigir mejores salarios.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.739
  },
  {
   "id": "s7",
   "t": "De aquellos tiempos viene la palabra cuarentena. ¿Sabías de dónde salía?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.263
  }
 ]

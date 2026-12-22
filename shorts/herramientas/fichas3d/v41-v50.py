@@ -19,14 +19,14 @@ EP('v42-mascara-hierro','1698','LA MÁSCARA DE HIERRO','Un preso al que nadie po
 ("El secreto sigue abierto. ¿Tú quién crees que era?",'cueva:tarde','heroe,amplio','muro -5 -6; interrogacion 2.6 -1','monje -1.4 0 20 duda','¿TÚ QUÉ?'),
 ])
 EP('v43-chicago','1871','EL GRAN INCENDIO DE CHICAGO','Culparon a una vaca que no tuvo la culpa 🐄',['Britannica: Chicago fire of 1871','Chicago History Museum'],[
-("¿Sabías que durante más de un siglo se culpó a una vaca de quemar una ciudad?",'ciudad:noche','amplio,cara','caballo 0 -2 1; fuego -5 -7 2; fuego 5 -8 2','mujer -2 1 25 alarma','¿UNA VACA?','shake'),
+("¿Sabías que durante más de un siglo se culpó a una vaca de quemar una ciudad?",'ciudad:noche','amplio,cara','vaca 0 -2 1; fuego -5 -7 2; fuego 5 -8 2','mujer -2 1 25 alarma','¿UNA VACA?','shake'),
 ("Chicago, mil ochocientos setenta y uno. Todo era de madera y llevaba meses sin llover.",'ciudad:tarde','grua,lado','casa -3 -5; casa 0 -5.4; casa 3 -5; sol 9 -28','obrero 0 1 90 duda camina','1871'),
-("El fuego empezó en el granero de la familia O'Leary.",'interior:noche','cara,cerca','barril -3 -2; fuego 2.4 -2 1; caballo -2 -4 .8','mujer 0 0 0 alarma','EL GRANERO'),
-("La historia decía que su vaca pateó un farol.",'campo:noche','lado,cara','caballo -1 -1 .9; fuego 2 0 .5; casa -6 -8; luna 6 -22','','UN FAROL'),
+("El fuego empezó en el granero de la familia O'Leary.",'interior:noche','cara,cerca','barril -3 -2; fuego 2.4 -2 1; vaca -2 -4 .8','mujer 0 0 0 alarma','EL GRANERO'),
+("La historia decía que su vaca pateó un farol.",'campo:noche','lado,cara','vaca -1 -1 .9; fuego 2 0 .5; casa -6 -8; luna 6 -22','','UN FAROL'),
 ("Un periodista reconoció después que se lo había inventado.",'interior:sala','cerca,orbita','mesa 0 -1.6; carta 0 -1.6 .7 @1.9','periodista -1.2 0 30 alivio escribe; policia 1.4 0 -30 sorpresa','INVENTADO'),
 ("El incendio duró más de un día y dejó a unas cien mil personas sin hogar.",'ciudad:noche','dron,lejos','fuego -5 -5 2.2; fuego 0 -9 2.8; fuego 5 -5 2.2; humo -3 -11; humo 3 -11','mujer -1 3 180 alarma corre; hombre 1.2 3 180 alarma corre','100.000'),
 ("La ciudad se reconstruyó y en poco tiempo levantó los primeros rascacielos.",'calle_nueva:dia','subir,amplio','torre -6 -10; bandera -3 -1; bandera_azul 3 -1','ingeniero -1.4 1 20 alivio señala; obrero 1.4 1 -20 alivio brazos','RASCACIELOS'),
-("En mil novecientos noventa y siete la ciudad absolvió a la vaca. ¿Justicia tardía?",'campo:dia','heroe,amplio','caballo 1.4 -3 1; interrogacion -2.6 -1; arbol -6 -8','','INOCENTE'),
+("En mil novecientos noventa y siete la ciudad absolvió a la vaca. ¿Justicia tardía?",'campo:dia','heroe,amplio','vaca 1.4 -3 1; interrogacion -2.6 -1; arbol -6 -8','','INOCENTE'),
 ])
 EP('v44-franklin','1845','LA EXPEDICIÓN PERDIDA','Dos barcos desaparecieron en el hielo 🧊',['Britannica: John Franklin','Parks Canada: Wrecks of Erebus and Terror'],[
 ("¿Sabías que ciento veintinueve hombres entraron en el hielo y ninguno volvió?",'nieve:tormenta','amplio,cara','barco 0 -7 1.4; iceberg -7 -8; iceberg 7 -9','capitan 0 1 0 alarma','129 HOMBRES','shake'),
@@ -40,7 +40,7 @@ EP('v44-franklin','1845','LA EXPEDICIÓN PERDIDA','Dos barcos desaparecieron en 
 ])
 EP('v45-cafe','1600','EL CAFÉ PROHIBIDO','Hubo un tiempo en que beberlo era un escándalo ☕',['Britannica: coffee history','National Coffee Association: history of coffee'],[
 ("¿Sabías que hubo lugares donde beber café podía meterte en problemas?",'ciudad:tarde','amplio,cara','mesa 0 -.8; cubo 0 -.8 .4 @1.5; humo 0 -.8 .2','mercader -1.6 .2 30 alivio; policia 1.6 .2 -30 alarma señala','PROHIBIDO','shake'),
-("Según la leyenda, un pastor notó que sus cabras no paraban de saltar.",'montana:dia','grua,lado','perro -1.6 0 .9; perro 1.8 -1 .8; arbol -5 -5','campesino 0 0 0 sorpresa','LAS CABRAS'),
+("Según la leyenda, un pastor notó que sus cabras no paraban de saltar.",'montana:dia','grua,lado','cabra -1.6 0 .9; cabra 1.8 -1 .8; arbol -5 -5','campesino 0 0 0 sorpresa','LAS CABRAS'),
 ("Lo seguro es que en Yemen ya se bebía hace unos quinientos años.",'desierto:tarde','cerca,dron','tienda -4 -3; palma 5 -5; fuego 0 -1 .5','mercader -1.3 0 30 alivio; monje 1.3 0 -30 alivio','YEMEN'),
 ("En La Meca y en Estambul, algunos gobernantes cerraron las cafeterías.",'ciudad:noche','lado,cara','muro -5 -5; muro 5 -5','policia -1.4 1 25 alarma señala; mercader 1.4 1 -25 alarma','CERRADAS'),
 ("Pensaban que allí la gente se reunía a conspirar.",'interior:sala','cara,orbita','mesa 0 -1.6; fuego 3.6 -4 .5','mercader -1.6 0 35 normal; noble 0 -1.8 0 duda; obrero 1.6 0 -35 sorpresa señala','CONSPIRAR'),
@@ -69,14 +69,14 @@ EP('v47-laki','1783','EL AÑO DE LA NIEBLA','Un volcán cubrió Europa de niebla
 ("Un volcán lejano puede cambiar tu cielo. ¿Lo imaginabas?",'montana:tarde','heroe,lejos','volcan -1 -15 1.6; interrogacion 2.8 -1','','¿LO IMAGINABAS?'),
 ])
 EP('v48-wojtek-3d','1943','EL OSO QUE FUE SOLDADO','Cargaba munición y tenía número de soldado 🐻',['Imperial War Museums: Wojtek','Britannica: Wojtek'],[
-("¿Sabías que un oso fue inscrito como soldado en la Segunda Guerra Mundial?",'campo:dia','amplio,cara','elefante 0 -3 .7; bandera -3.4 -1','soldado -2 1 25 sorpresa; soldado 2 1 -25 alivio saluda','¡UN OSO!'),
-("Soldados polacos lo encontraron en Irán cuando era apenas un cachorro.",'desierto:tarde','cara,cerca','mono 1 0 1','soldado -1 0 25 sorpresa','WOJTEK'),
-("Lo criaron con leche y creció junto a ellos.",'interior:noche','lado,cara','mono 1.2 0 1.1; cama -3 -3; fuego 3.6 -3 .4','soldado -1.2 0 30 alivio','EN FAMILIA'),
-("Para poder llevarlo en barco a Italia, lo alistaron oficialmente.",'playa:dia','grua,lado','barco 0 -9 1.3; mono -1.6 1 .9','capitan .8 .6 -20 duda escribe; soldado 2.6 .4 -30 alivio','ALISTADO'),
-("Le dieron nombre, rango y número.",'interior:sala','cerca,cara','mesa 0 -1.8; carta 0 -1.8 .7 @1.9; mono 1.8 .4 .9','capitan -1.4 0 30 normal señala','SOLDADO RASO'),
-("En la batalla de Montecassino ayudó a cargar cajas de munición.",'montana:tormenta','amplio,baja','mono 0 0 1.3; cofre 0 .8 .8 @1; explosion -6 -12; canon 5 -4','soldado -2.6 1 30 sorpresa señala','MONTECASSINO','shake'),
-("Su unidad adoptó como emblema un oso llevando un proyectil.",'interior:sala','cara,orbita','bandera -2.4 -1; bandera 2.4 -1; mono 0 -.6 1.1; bomba 0 1 .6','','EL EMBLEMA'),
-("Terminó sus días en un zoológico de Escocia. ¿Conocías a Wojtek?",'campo:tarde','heroe,amplio','mono 1.8 -1 1.2; arbol -5 -6; interrogacion -2.8 -1','','¿LO CONOCÍAS?'),
+("¿Sabías que un oso fue inscrito como soldado en la Segunda Guerra Mundial?",'campo:dia','amplio,cara','oso 0 -2.4 1.5; bandera -3.4 -1','soldado -2 1 25 sorpresa; soldado 2 1 -25 alivio saluda','¡UN OSO!'),
+("Soldados polacos lo encontraron en Irán cuando era apenas un cachorro.",'desierto:tarde','cara,cerca','osito 1.2 0 1','soldado -1 0 25 sorpresa','WOJTEK'),
+("Lo criaron con leche y creció junto a ellos.",'interior:noche','lado,cara','osito 1.4 0 1.2; cama -3 -3; fuego 3.6 -3 .4','soldado -1.2 0 30 alivio','EN FAMILIA'),
+("Para poder llevarlo en barco a Italia, lo alistaron oficialmente.",'playa:dia','grua,lado','barco 0 -9 1.3; oso -1.6 1 .9','capitan .8 .6 -20 duda escribe; soldado 2.6 .4 -30 alivio','ALISTADO'),
+("Le dieron nombre, rango y número.",'interior:sala','cerca,cara','mesa 0 -1.8; carta 0 -1.8 .7 @1.9; oso 1.8 .4 .9','capitan -1.4 0 30 normal señala','SOLDADO RASO'),
+("En la batalla de Montecassino ayudó a cargar cajas de munición.",'montana:tormenta','amplio,baja','oso 0 0 1.3; cofre 0 .8 .8 @1; explosion -6 -12; canon 5 -4','soldado -2.6 1 30 sorpresa señala','MONTECASSINO','shake'),
+("Su unidad adoptó como emblema un oso llevando un proyectil.",'interior:sala','cara,orbita','bandera -2.4 -1; bandera 2.4 -1; oso 0 -.6 1.1; bomba 0 1 .6','','EL EMBLEMA'),
+("Terminó sus días en un zoológico de Escocia. ¿Conocías a Wojtek?",'campo:tarde','heroe,amplio','oso 1.8 -1 1.2; arbol -5 -6; interrogacion -2.8 -1','','¿LO CONOCÍAS?'),
 ])
 EP('v49-megaola','1958','LA OLA MÁS ALTA','Más alta que un rascacielos 🌊',['USGS: 1958 Lituya Bay tsunami','Smithsonian: Lituya Bay'],[
 ("¿Sabías que una vez se levantó una ola más alta que un rascacielos?",'mar:tormenta','amplio,baja','barco 0 -2 .8 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),

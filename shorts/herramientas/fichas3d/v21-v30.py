@@ -1,12 +1,12 @@
 EP('v21-47-ronin','1703','LOS 47 RONIN','Esperaron casi dos años para vengar a su señor 🗡️',['Britannica: Forty-seven ronin','World History Encyclopedia: 47 Ronin'],[
-("¿Sabías que cuarenta y siete guerreros esperaron casi dos años para vengar a su señor?",'nieve:noche','amplio,cara','luna 6 -22; torre 0 -14','monje -1.4 0 20 duda; monje 1.4 0 -20 duda; monje 0 -1.6 0 normal','47'),
-("Japón, mil setecientos uno. El señor Asano atacó a un alto funcionario dentro del palacio.",'interior:sala','lado,cerca','bandera 3.6 -4','noble -1.3 0 70 alarma señala; mercader 1.4 0 -70 sorpresa','1701'),
-("Como castigo, lo obligaron a quitarse la vida, y sus samuráis quedaron sin amo.",'interior:noche','cara,orbita','mesa 0 -1.8; fuego 3.6 -4 .5','monje -1.2 0 20 alarma; monje 1.2 0 -20 alarma','SIN AMO'),
+("¿Sabías que cuarenta y siete guerreros esperaron casi dos años para vengar a su señor?",'nieve:noche','amplio,cara','luna 6 -22; torre 0 -14','samurai -1.4 0 20 duda; samurai 1.4 0 -20 duda; samurai 0 -1.6 0 normal','47'),
+("Japón, mil setecientos uno. El señor Asano atacó a un alto funcionario dentro del palacio.",'interior:sala','lado,cerca','corona 0 -40','samurai -1.3 0 70 alarma señala; mercader 1.4 0 -70 sorpresa','1701'),
+("Como castigo, lo obligaron a quitarse la vida, y sus samuráis quedaron sin amo.",'interior:noche','cara,orbita','mesa 0 -1.8; fuego 3.6 -4 .5','samurai -1.2 0 20 alarma; samurai 1.2 0 -20 alarma','SIN AMO'),
 ("Su líder, Oishi, fingió olvidarlo todo y llevar una vida desordenada.",'ciudad:noche','lado,cara','barril -2.6 0; barril 2.8 -1','hombre 0 0 0 alivio brazos; mujer -2.4 -1 30 sorpresa','FINGIÓ'),
-("Una noche de invierno atacaron juntos la mansión de su enemigo.",'nieve:noche','grua,baja','casa -5 -8; casa 5 -8; torre 0 -13','monje -1.6 1 180 alarma corre; monje 0 .4 180 alarma corre; monje 1.6 1 180 alarma corre; soldado 0 -2 180 alarma corre','EL ATAQUE','shake'),
-("Cumplieron su venganza y luego se entregaron.",'nieve:dia','cerca,amplio','bandera_blanca 2.8 -1','monje -1.4 0 15 alivio; monje 0 -.6 0 alivio; monje 1.4 0 -15 alivio','VENGANZA'),
+("Una noche de invierno atacaron juntos la mansión de su enemigo.",'nieve:noche','grua,baja','casa -5 -8; casa 5 -8; torre 0 -13','samurai -1.6 1 180 alarma corre; samurai 0 .4 180 alarma corre; samurai 1.6 1 180 alarma corre; samurai 0 -2 180 alarma corre','EL ATAQUE','shake'),
+("Cumplieron su venganza y luego se entregaron.",'nieve:dia','cerca,amplio','bandera_blanca 2.8 -1','samurai -1.4 0 15 alivio; samurai 0 -.6 0 alivio; samurai 1.4 0 -15 alivio','VENGANZA'),
 ("Les ordenaron morir como samuráis, y casi todos lo hicieron el mismo día.",'campo:tarde','dron,lejos','tumba -3 -2; tumba -1 -2; tumba 1 -2; tumba 3 -2; tumba -3 -5; tumba -1 -5; tumba 1 -5; tumba 3 -5','','LEALTAD'),
-("Japón todavía los recuerda cada año. ¿Lealtad o locura?",'nieve:dia','heroe,amplio','interrogacion 2.6 -1; torre 0 -14','monje -1.5 0 15 normal saluda','¿TÚ QUÉ?'),
+("Japón todavía los recuerda cada año. ¿Lealtad o locura?",'nieve:dia','heroe,amplio','interrogacion 2.6 -1; torre 0 -14','samurai -1.5 0 15 normal saluda','¿TÚ QUÉ?'),
 ])
 EP('v22-pasteur','1885','LA PRIMERA VACUNA CONTRA LA RABIA','Un niño mordido fue su gran apuesta 🐕',['Institut Pasteur: Joseph Meister','Britannica: Louis Pasteur'],[
 ("¿Sabías que un niño mordido por un perro rabioso cambió la medicina?",'campo:tormenta','amplio,cara','perro 1.8 0 1.1 >-1,0,.5','nino -1 0 40 alarma','¡RABIA!','shake'),

@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que la cárcel más famosa de Francia tenía solo siete presos el día que la tomaron?",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.128
  },
  {
   "id": "s1",
   "t": "París, mil setecientos ochenta y nueve. El pan era carísimo y la gente pasaba hambre.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.108
  },
  {
   "id": "s2",
   "t": "Mientras tanto, el rey Luis dieciséis vivía rodeado de lujo en Versalles.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.882
  },
  {
   "id": "s3",
   "t": "El catorce de julio, una multitud enfurecida marchó hacia la Bastilla.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.456
  },
  {
   "id": "s4",
   "t": "Querían pólvora para sus armas. Los guardias abrieron fuego.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.904
  },
  {
   "id": "s5",
   "t": "Tras horas de combate, la fortaleza se rindió.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.346
  },
  {
   "id": "s6",
   "t": "Aquel asalto encendió la Revolución Francesa. Y el rey acabó en la guillotina.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.825
  },
  {
   "id": "s7",
   "t": "Hoy, ese día es la fiesta nacional de Francia. ¿Tú habrías ido a la Bastilla?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.582
  }
 ]

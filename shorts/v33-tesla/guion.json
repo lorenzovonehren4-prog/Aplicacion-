@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que un inventor construyó una torre para enviar señales, y hasta energía, sin cables?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Nikola Tesla nació en la actual Croacia y emigró a Estados Unidos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Ayudó a que la corriente alterna llegara a las casas.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "En mil novecientos uno empezó su torre de Wardenclyffe, cerca de Nueva York.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Un banquero la financió, pero después se negó a poner más dinero.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "La torre nunca funcionó como soñaba, y en mil novecientos diecisiete la demolieron.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Tesla murió solo y casi sin dinero, en un hotel.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Hoy tu teléfono funciona sin cables. ¿Se adelantó demasiado?",
+  "gap": 0.5
+ }
+]

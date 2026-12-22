@@ -29,10 +29,10 @@ EP('v33-tesla','1901','LA TORRE DE TESLA','Quiso enviar energía sin cables ⚡'
 ("Hoy tu teléfono funciona sin cables. ¿Se adelantó demasiado?",'calle_nueva:tarde','heroe,amplio','torre -5 -12; interrogacion 2.6 -1','noble -1.5 0 20 alivio saluda','¿SE ADELANTÓ?'),
 ])
 EP('v34-primer-globo','1783','EL PRIMER VUELO','Los primeros pasajeros fueron tres animales 🎈',['Britannica: Montgolfier brothers','Smithsonian National Air and Space Museum'],[
-("¿Sabías que los primeros pasajeros de un globo fueron una oveja, un pato y un gallo?",'campo:dia','amplio,cara','globo 0 -5 1.1 @1 >0,2,0; pollo -2 1 .9; paloma 2.4 0 .6 @-1.4; perro 3 -1 .7','','¿UN GALLO?'),
+("¿Sabías que los primeros pasajeros de un globo fueron una oveja, un pato y un gallo?",'campo:dia','amplio,cara','globo 0 -5 1.1 @1 >0,2,0; pollo -2 1 .9; pato 2.4 0 .7 @-1.6; oveja 3 -1 .7','','¿UN GALLO?'),
 ("Francia, mil setecientos ochenta y tres. Los hermanos Montgolfier experimentaban con aire caliente.",'interior:sala','cara,cerca','globo 2.4 -2 .4 @.2; mesa -2.6 -2; fuego 0 -3 .5','noble -1.4 0 30 alivio; noble 1.4 0 -30 sorpresa señala','1783'),
 ("El aire caliente pesa menos, y empuja la tela hacia arriba.",'campo:tarde','cerca,subir','fuego 0 -3 1; globo 0 -3 1.2 @0 >0,3,0','noble -2.6 1 30 sorpresa señala','AIRE CALIENTE'),
-("Nadie sabía si se podía respirar allá arriba. Por eso probaron con animales.",'campo:dia','lado,cara','pollo -1.6 0 1; perro 1.6 0 1; globo 0 -10 1','cientifico -3 1 30 duda','LA PRUEBA'),
+("Nadie sabía si se podía respirar allá arriba. Por eso probaron con animales.",'campo:dia','lado,cara','pollo -1.6 0 1; oveja 1.6 0 1; globo 0 -10 1','cientifico -3 1 30 duda','LA PRUEBA'),
 ("Volaron unos minutos ante el rey, y aterrizaron vivos.",'ciudad:dia','dron,amplio','globo 0 -4 1 @5 >0,-4,0; castillo 0 -20','rey -2.4 1 180 sorpresa; reina 2.4 1 180 sorpresa brazos','¡VIVOS!'),
 ("Dos meses después, subieron dos personas.",'campo:dia','baja,grua','globo 0 -3 1.3 >0,5,0','noble -2 1 20 alivio brazos; mujer 2 1 -20 sorpresa brazos; nino 0 2 180 sorpresa señala','AHORA HUMANOS'),
 ("Por primera vez, alguien vio la ciudad desde el cielo.",'ciudad:tarde','dron,lejos','globo 0 0 .8 @5 >3,.6,0','','DESDE EL CIELO'),
@@ -69,10 +69,10 @@ EP('v37-sastre','1912','EL HOMBRE QUE MOVIÓ CONTINENTES','Saltó de una montañ
 ("Las ideas valientes también necesitan pruebas. ¿Tú lo habrías detenido?",'ciudad:noche','heroe,amplio','torre 3 -10 1.6; interrogacion -2.6 -1; luna -5 -22','','¿LO PARABAS?'),
 ])
 EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por un cerdo 🐷',['National Park Service: The Pig War','HistoryLink: San Juan Island Pig War'],[
-("¿Sabías que dos potencias estuvieron a punto de ir a la guerra por un cerdo?",'campo:dia','amplio,cara','perro 0 0 1.3; bandera -3 -2; bandera_azul 3 -2','','¿UN CERDO?'),
+("¿Sabías que dos potencias estuvieron a punto de ir a la guerra por un cerdo?",'campo:dia','amplio,cara','cerdo 0 0 1.3; bandera -3 -2; bandera_azul 3 -2','','¿UN CERDO?'),
 ("Mil ochocientos cincuenta y nueve. La isla de San Juan la reclamaban Estados Unidos y Gran Bretaña.",'playa:dia','grua,lado','bandera -3 -3; bandera_azul 3 -3; barco 0 -16','campesino -1.6 1 20 duda; noble 1.6 1 -20 duda','1859'),
-("Un granjero estadounidense encontró un cerdo comiéndose sus patatas.",'campo:tarde','cara,cerca','casa -6 -6; perro 1.3 0 1','campesino -1.3 0 35 alarma señala','SUS PATATAS'),
-("Se enfadó, y le disparó.",'campo:tormenta','lado,cerca','perro 2.4 -1 1','campesino -1 0 60 alarma','¡PUM!','shake'),
+("Un granjero estadounidense encontró un cerdo comiéndose sus patatas.",'campo:tarde','cara,cerca','casa -6 -6; cerdo 1.3 0 1','campesino -1.3 0 35 alarma señala','SUS PATATAS'),
+("Se enfadó, y le disparó.",'campo:tormenta','lado,cerca','cerdo 2.4 -1 1','campesino -1 0 60 alarma','¡PUM!','shake'),
 ("El cerdo era de un empleado de una compañía británica.",'interior:sala','cara,orbita','mesa 0 -1.8','noble 1.2 0 -30 alarma señala; campesino -1.2 0 30 duda','ERA BRITÁNICO'),
 ("Los dos países enviaron soldados y barcos de guerra.",'mar:tormenta','dron,amplio','barco -6 -5; barco 0 -9; barco 6 -5; barco -3 -14; barco 3 -15','','¿GUERRA?'),
 ("Pero los mandos ordenaron no disparar. La única víctima fue el cerdo.",'playa:tarde','amplio,cara','bandera_blanca 0 -3 1.2','soldado -1.6 0 25 alivio saluda; soldado_azul 1.6 0 -25 alivio saluda','UNA VÍCTIMA'),

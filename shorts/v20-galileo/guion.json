@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que a un hombre lo encerraron en su casa por decir que la Tierra se mueve?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Galileo Galilei mejoró un invento nuevo: el telescopio.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "En mil seiscientos diez descubrió cuatro lunas girando alrededor de Júpiter.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "No todo giraba alrededor de la Tierra.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Sus ideas chocaban con lo que enseñaba la Iglesia en esa época.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "En mil seiscientos treinta y tres lo juzgaron y lo obligaron a retractarse.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Pasó sus últimos años bajo arresto en su casa, y siguió trabajando.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Tenía razón. ¿Habrías defendido tu idea como él?",
+  "gap": 0.5
+ }
+]
