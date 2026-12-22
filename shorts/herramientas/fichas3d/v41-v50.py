@@ -1,0 +1,100 @@
+EP('v41-hammurabi','1754 a.C.','LAS PRIMERAS LEYES','Si tu casa se caía, el constructor pagaba 🏛️',['Britannica: Code of Hammurabi','Museo del Louvre'],[
+("¿Sabías que hace casi cuatro mil años, si una casa se caía, el constructor podía pagarlo con su vida?",'desierto:tarde','amplio,cara','casa -4 -5; casa 4 -6; roca 0 -3 1.4','rey -1.4 0 25 duda; obrero 1.4 0 -25 alarma','¡CON SU VIDA!','shake'),
+("Ocurría en Babilonia, en el reinado de Hammurabi.",'desierto:dia','grua,lado','templo 0 -13 1.3; palma -7 -6; palma 7 -7','rey 0 .4 0 alivio saluda','BABILONIA'),
+("El rey mandó grabar cerca de doscientas ochenta leyes en una gran piedra.",'interior:sala','cara,cerca','tumba 0 -2 1.8','obrero -1.8 .2 45 normal escribe; rey 1.8 0 -35 normal señala','282 LEYES'),
+("Muchas seguían la idea de ojo por ojo, diente por diente.",'ciudad:tarde','lado,cara','casa -5 -5; casa 5 -5','campesino -1.2 0 40 alarma; mercader 1.2 0 -40 alarma señala','OJO POR OJO'),
+("Pero el castigo cambiaba según quién fueras: rico, pobre o esclavo.",'interior:sala','amplio,cerca','oro -3 -1 1; barril 3 -1','noble -2 0 20 alivio; campesino 0 .4 0 duda; obrero 2 0 -20 alarma','NO ERA IGUAL'),
+("También había reglas sobre salarios, deudas y familia.",'ciudad:dia','dron,cara','mesa 0 -1.6; oro -.8 -1.6 .4 @1.5; carta 1 -1.6 .5 @1.8','mercader -1.6 0 30 normal; mujer 1.6 0 -30 normal','SALARIOS'),
+("La piedra se encontró en mil novecientos uno y hoy está en París.",'interior:dia','cerca,amplio','tumba 0 -2 2; bandera_azul -3.6 -3','arqueologo -2 .6 40 alivio señala','HOY EN PARÍS'),
+("¿Cuál de nuestras leyes crees que sorprenderá en cuatro mil años?",'desierto:noche','heroe,amplio','templo 0 -14; luna 5 -22; interrogacion 2.6 -1','','¿Y LAS TUYAS?'),
+])
+EP('v42-moho','1928','EL MOHO QUE SALVÓ VIDAS','Un descuido creó la penicilina 🧫',['Premio Nobel de Medicina 1945','Britannica: Alexander Fleming'],[
+("¿Sabías que un descuido en un laboratorio ha salvado millones de vidas?",'interior:dia','amplio,cara','mesa 0 -1.8; bacteria 3 -3 .6','cientifico 0 0 0 sorpresa','UN DESCUIDO'),
+("Londres, mil novecientos veintiocho. Alexander Fleming volvió de sus vacaciones.",'ciudad:dia','grua,lado','coche -7 0 .8; casa -5 -5; reloj 4 -10','cientifico -1 1 90 alivio camina','1928'),
+("Había dejado sin lavar unas placas con bacterias.",'interior:sala','cara,cerca','mesa 0 -1.6; moneda -.9 -1.6 .4 @1.7; moneda .9 -1.6 .4 @1.7; bacteria 0 -3 .5','cientifico -1.8 0 35 duda','SIN LAVAR'),
+("En una había crecido moho, y alrededor las bacterias habían muerto.",'fondo:dia','cerca,amplio','bacteria -2.6 -1 .7; moneda 1.6 0 1.4 @2.4','','EL MOHO'),
+("Algo que producía ese moho las estaba matando.",'interior:noche','cara,baja','mesa 0 -1.8; bacteria 3.4 -2 .4','cientifico 0 0 0 sorpresa señala','LAS MATABA'),
+("Lo llamó penicilina, pero producirla en cantidad era muy difícil.",'interior:sala','lado,cara','barril -3 -2; mesa 2.4 -1.8','cientifico -.8 0 15 duda piensa','PENICILINA'),
+("Años después, Florey, Chain y su equipo lograron fabricarla a gran escala.",'bunker:sala','dron,amplio','barril -3 -1; barril 3 -1','cientifico -1.6 1 20 alivio; cientifica 0 .2 0 alivio escribe; cientifico 1.6 1 -20 alivio saluda','A GRAN ESCALA'),
+("Así nacieron los antibióticos. ¿Lavarías hoy tus platos?",'interior:dia','heroe,amplio','interrogacion 2.6 -1; bacteria -3 -3 .5','cientifico -1.6 0 20 alivio saluda','ANTIBIÓTICOS'),
+])
+EP('v43-chicago','1871','EL GRAN INCENDIO DE CHICAGO','Culparon a una vaca que no tuvo la culpa 🐄',['Britannica: Chicago fire of 1871','Chicago History Museum'],[
+("¿Sabías que durante más de un siglo se culpó a una vaca de quemar una ciudad?",'ciudad:noche','amplio,cara','caballo 0 -2 1; fuego -5 -7 2; fuego 5 -8 2','mujer -2 1 25 alarma','¿UNA VACA?','shake'),
+("Chicago, mil ochocientos setenta y uno. Todo era de madera y llevaba meses sin llover.",'ciudad:tarde','grua,lado','casa -3 -5; casa 0 -5.4; casa 3 -5; sol 9 -28','obrero 0 1 90 duda camina','1871'),
+("El fuego empezó en el granero de la familia O'Leary.",'interior:noche','cara,cerca','barril -3 -2; fuego 2.4 -2 1; caballo -2 -4 .8','mujer 0 0 0 alarma','EL GRANERO'),
+("La historia decía que su vaca pateó un farol.",'campo:noche','lado,cara','caballo -1 -1 .9; fuego 2 0 .5; casa -6 -8; luna 6 -22','','UN FAROL'),
+("Un periodista reconoció después que se lo había inventado.",'interior:sala','cerca,orbita','mesa 0 -1.6; carta 0 -1.6 .7 @1.9','periodista -1.2 0 30 alivio escribe; policia 1.4 0 -30 sorpresa','INVENTADO'),
+("El incendio duró más de un día y dejó a unas cien mil personas sin hogar.",'ciudad:noche','dron,lejos','fuego -5 -5 2.2; fuego 0 -9 2.8; fuego 5 -5 2.2; humo -3 -11; humo 3 -11','mujer -1 3 180 alarma corre; hombre 1.2 3 180 alarma corre','100.000'),
+("La ciudad se reconstruyó y en poco tiempo levantó los primeros rascacielos.",'calle_nueva:dia','subir,amplio','torre -6 -10; bandera -3 -1; bandera_azul 3 -1','ingeniero -1.4 1 20 alivio señala; obrero 1.4 1 -20 alivio brazos','RASCACIELOS'),
+("En mil novecientos noventa y siete la ciudad absolvió a la vaca. ¿Justicia tardía?",'campo:dia','heroe,amplio','caballo 1.4 -3 1; interrogacion -2.6 -1; arbol -6 -8','','INOCENTE'),
+])
+EP('v44-franklin','1845','LA EXPEDICIÓN PERDIDA','Dos barcos desaparecieron en el hielo 🧊',['Britannica: John Franklin','Parks Canada: Wrecks of Erebus and Terror'],[
+("¿Sabías que ciento veintinueve hombres entraron en el hielo y ninguno volvió?",'nieve:tormenta','amplio,cara','barco 0 -7 1.4; iceberg -7 -8; iceberg 7 -9','capitan 0 1 0 alarma','129 HOMBRES','shake'),
+("En mil ochocientos cuarenta y cinco, John Franklin partió desde Inglaterra.",'playa:dia','grua,lado','barco -5 -9 1.2; barco 4 -14 1.2','capitan 0 0 0 alivio saluda; marinero -2.4 1 20 alivio brazos; mujer 2.4 1 -20 duda saluda','1845'),
+("Buscaba una ruta por el norte entre el Atlántico y el Pacífico.",'interior:sala','cara,cerca','mapa 0 -2 1.2 @3.6; mesa 0 -1.4','capitan -1.5 .8 35 duda señala','EL PASO DEL NOROESTE'),
+("Los dos barcos, el Erebus y el Terror, quedaron atrapados.",'nieve:noche','lado,lejos','barco -4 -5; barco 5 -9; iceberg -9 -7; iceberg 0 -12; iceberg 9 -6; luna 6 -22','','ATRAPADOS'),
+("Pasaron más de un invierno encerrados, con frío y enfermedades.",'interior:noche','cerca,cara','cama -3 -3; fuego 2.8 -2 .4; barril 3.6 -3','marinero -1.2 0 20 duda; marinero 1.2 0 -20 alarma; marinero 0 -1.4 0 duda tumbado','EL INVIERNO'),
+("Al final intentaron escapar caminando sobre la nieve.",'nieve:tormenta','dron,lado','cofre -2 0 .8; barco 4 -12','marinero -1 .6 90 duda camina; capitan .8 .2 90 alarma camina; marinero 2.6 1 90 duda camina','A PIE'),
+("Los barcos no se encontraron hasta más de ciento sesenta años después.",'fondo:dia','amplio,cerca','barco 0 -5 1.2 @-.3; pez 0 -2 .8','','2014 · 2016'),
+("Los inuit habían contado dónde estaban. ¿Por qué nadie les hizo caso?",'nieve:dia','heroe,amplio','interrogacion 2.6 -1; tienda -3 -4','indigena -1.6 0 20 duda señala','LOS INUIT'),
+])
+EP('v45-guerra-corta','1896','LA GUERRA MÁS CORTA','Duró menos que una clase del colegio ⏱️',['Guinness World Records','Britannica: Anglo-Zanzibar War'],[
+("¿Sabías que hubo una guerra que duró menos de cuarenta y cinco minutos?",'playa:dia','amplio,cara','canon -2 -1; castillo 6 -12; barco -6 -14','soldado 0 1 0 sorpresa','¡45 MIN!'),
+("Zanzíbar, mil ochocientos noventa y seis. Murió el sultán.",'ciudad:dia','grua,lado','templo 0 -13; palma -7 -5; palma 7 -6; corona 0 0 1 @2.4','mercader -1.6 1 20 duda; mujer 1.6 1 -20 alarma','1896'),
+("Su primo tomó el trono sin permiso de los británicos.",'interior:sala','cara,cerca','corona 0 -1.4 .8 @3.4; oro -3.4 -2','rey 0 0 0 alivio brazos','SIN PERMISO'),
+("Le dieron un plazo hasta las nueve de la mañana para irse.",'interior:sala','lado,cara','reloj 0 -8 .9; mesa 0 -1.8; carta 0 -1.8 .7 @1.9','capitan -1.3 0 30 normal señala; rey 1.3 0 -30 duda','ULTIMÁTUM'),
+("No se fue. A las nueve y dos empezaron los cañonazos.",'mar:tormenta','baja,amplio','barco -5 -5 1.1; barco 0 -9 1.2; barco 5 -5 1.1; explosion 0 -20 1.6','','9:02','shake'),
+("El palacio ardió y su flota quedó hundida.",'ciudad:tarde','dron,orbita','templo 0 -10 1.2; fuego -3 -7 1.8; fuego 3 -7 1.8; humo 0 -12','soldado -1.4 2 180 normal','EN LLAMAS','shake'),
+("A las nueve y cuarenta, todo había terminado.",'playa:dia','cara,cerca','bandera_blanca 2.2 -1','rey -.6 0 10 alarma brazos','9:40'),
+("Sigue siendo la guerra más corta de la que se tiene registro. ¿Lo sabías?",'playa:tarde','heroe,amplio','barco 0 -14; interrogacion 2.6 -1','capitan -1.6 0 20 alivio saluda','RÉCORD'),
+])
+EP('v46-metro','1863','EL PRIMER METRO','Viajaban bajo tierra entre humo de carbón 🚇',['London Transport Museum','Britannica: London Underground'],[
+("¿Sabías que el primer metro del mundo funcionaba con locomotoras de humo, bajo tierra?",'cueva:sala','amplio,cara','tren 0 -2 1.1 >2,0,0; humo -3 -4 .7','mujer -2.4 1.4 30 alarma','¿CON HUMO?','shake'),
+("Londres, mil ochocientos sesenta y tres. Las calles estaban siempre atascadas.",'ciudad:dia','dron,lado','coche -4 -2 .8; caballo 0 -3 .9; caballo 4 -1 .9','hombre -1.6 2 90 duda camina; noble 1.6 2.4 -90 alarma camina','1863'),
+("La idea fue mover los trenes por debajo de la ciudad.",'interior:sala','cara,cerca','mapa 0 -2 1.2 @3.6; mesa 0 -1.4','ingeniero -1.5 .8 35 alivio señala','BAJO TIERRA'),
+("Cavaron una zanja enorme en las calles y luego la taparon.",'ciudad:tarde','grua,baja','muro -5 -5; muro 5 -5; casa -7 -9; casa 7 -9','obrero -1.6 .6 20 normal escribe; obrero 0 -.6 0 duda; obrero 1.6 .6 -20 normal escribe','LA ZANJA'),
+("El primer día subieron decenas de miles de personas.",'cueva:sala','lado,amplio','tren 0 -5 1.2 >3,0,0','noble -2.6 1 180 alivio brazos; mujer -1 .4 180 sorpresa; hombre .8 1.2 180 alivio saluda; campesino 2.4 .6 180 sorpresa','+30.000'),
+("El humo era tan molesto que costaba respirar.",'cueva:noche','cara,orbita','humo -2 -2 .9; humo 2 -2 .9; tren 0 -5','mujer -1.2 0 20 alarma; noble 1.2 0 -20 duda','TOSE, TOSE'),
+("Años después llegaron los trenes eléctricos.",'bunker:dia','cerca,amplio','tren 0 -3 1.1 >-2,0,0; boton -3 1 .7','ingeniero 2.4 1.4 -30 alivio saluda','ELÉCTRICO'),
+("Hoy millones lo usan cada día. ¿Habrías viajado en el primero?",'calle_nueva:tarde','heroe,amplio','tren 0 -5 .9; interrogacion 2.8 -1','','¿SUBIRÍAS?'),
+])
+EP('v47-laki','1783','EL AÑO DE LA NIEBLA','Un volcán cubrió Europa de niebla 🌫️',['USGS: Laki eruption','Britannica: Laki'],[
+("¿Sabías que un volcán en Islandia cubrió de niebla a media Europa durante meses?",'montana:tormenta','amplio,cara','volcan 0 -15 1.8; humo -6 -9 1.4; humo 6 -9 1.4','campesino 0 1 0 alarma','MESES','shake'),
+("En mil setecientos ochenta y tres se abrió una grieta de muchos kilómetros: el Laki.",'montana:noche','grua,lado','fuego -6 -10 2; fuego -2 -9 2.4; fuego 2 -10 2.2; fuego 6 -9 2; volcan 0 -26 1.4','','1783 ~ LAKI'),
+("Expulsó lava y gases venenosos durante ocho meses.",'cueva:tarde','cerca,baja','fuego -2.4 -3 2; fuego 2.4 -4 2; explosion 0 -7 1.2','','8 MESES'),
+("En Islandia murió gran parte del ganado, y después llegó el hambre.",'campo:tormenta','lado,cara','tumba -3 -3; tumba 3 -4; perro 2.2 0 .8; humo -5 -8','campesino -1 0 20 duda; mujer -2.6 -.6 30 alarma','HAMBRE'),
+("La nube llegó a Europa y el sol se veía rojo.",'ciudad:tarde','subir,amplio','sol 0 -20 2.4 @-3; humo -6 -10; humo 6 -10; casa -5 -5; casa 5 -5','noble -1.3 1 180 sorpresa señala; mujer 1.3 1 180 alarma','SOL ROJO'),
+("Muchos enfermaron al respirarla, y siguió un invierno durísimo.",'nieve:tormenta','dron,cerca','casa -4 -6; casa 4 -7; cama 0 -1 .9','campesino -2 1 20 duda; monje 2 1 -20 alarma','EL INVIERNO'),
+("Benjamin Franklin sospechó que la niebla podía venir de un volcán.",'interior:sala','cara,orbita','mesa 0 -1.8; libro 0 -1.8 .7 @1.9','sabio 0 0 0 duda piensa','FRANKLIN'),
+("Un volcán lejano puede cambiar tu cielo. ¿Lo imaginabas?",'montana:tarde','heroe,lejos','volcan -1 -15 1.6; interrogacion 2.8 -1','','¿LO IMAGINABAS?'),
+])
+EP('v48-wojtek-3d','1943','EL OSO QUE FUE SOLDADO','Cargaba munición y tenía número de soldado 🐻',['Imperial War Museums: Wojtek','Britannica: Wojtek'],[
+("¿Sabías que un oso fue inscrito como soldado en la Segunda Guerra Mundial?",'campo:dia','amplio,cara','elefante 0 -3 .7; bandera -3.4 -1','soldado -2 1 25 sorpresa; soldado 2 1 -25 alivio saluda','¡UN OSO!'),
+("Soldados polacos lo encontraron en Irán cuando era apenas un cachorro.",'desierto:tarde','cara,cerca','mono 1 0 1','soldado -1 0 25 sorpresa','WOJTEK'),
+("Lo criaron con leche y creció junto a ellos.",'interior:noche','lado,cara','mono 1.2 0 1.1; cama -3 -3; fuego 3.6 -3 .4','soldado -1.2 0 30 alivio','EN FAMILIA'),
+("Para poder llevarlo en barco a Italia, lo alistaron oficialmente.",'playa:dia','grua,lado','barco 0 -9 1.3; mono -1.6 1 .9','capitan .8 .6 -20 duda escribe; soldado 2.6 .4 -30 alivio','ALISTADO'),
+("Le dieron nombre, rango y número.",'interior:sala','cerca,cara','mesa 0 -1.8; carta 0 -1.8 .7 @1.9; mono 1.8 .4 .9','capitan -1.4 0 30 normal señala','SOLDADO RASO'),
+("En la batalla de Montecassino ayudó a cargar cajas de munición.",'montana:tormenta','amplio,baja','mono 0 0 1.3; cofre 0 .8 .8 @1; explosion -6 -12; canon 5 -4','soldado -2.6 1 30 sorpresa señala','MONTECASSINO','shake'),
+("Su unidad adoptó como emblema un oso llevando un proyectil.",'interior:sala','cara,orbita','bandera -2.4 -1; bandera 2.4 -1; mono 0 -.6 1.1; bomba 0 1 .6','','EL EMBLEMA'),
+("Terminó sus días en un zoológico de Escocia. ¿Conocías a Wojtek?",'campo:tarde','heroe,amplio','mono 1.8 -1 1.2; arbol -5 -6; interrogacion -2.8 -1','','¿LO CONOCÍAS?'),
+])
+EP('v49-megaola','1958','LA OLA MÁS ALTA','Más alta que un rascacielos 🌊',['USGS: 1958 Lituya Bay tsunami','Smithsonian: Lituya Bay'],[
+("¿Sabías que una vez se levantó una ola más alta que un rascacielos?",'mar:tormenta','amplio,baja','barco 0 -2 .8 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),
+("Fue en la bahía Lituya, en Alaska, en mil novecientos cincuenta y ocho.",'montana:dia','grua,lado','barco -3 -6 .6 >4,0,0; arbol -7 -5; arbol 7 -6','','ALASKA 1958'),
+("Un terremoto hizo caer millones de toneladas de roca al agua.",'montana:tormenta','cerca,amplio','roca -2 -8 3 @8 >0,-8,0; roca 2 -9 4 @11 >0,-11,0; roca 0 -7 2.4 @13 >0,-13,0; explosion 0 -10 1.4','','EL DERRUMBE','shake'),
+("El golpe lanzó el agua hasta la ladera de enfrente.",'mar:tormenta','subir,baja','explosion -5 -14 2; explosion 0 -18 2.4; explosion 5 -14 2','','LA OLA'),
+("Arrancó árboles hasta una altura de más de quinientos metros.",'selva:tormenta','dron,lejos','roca -4 -3; roca 4 -4; explosion 0 -12 2','','SIN ÁRBOLES'),
+("Un padre y su hijo estaban pescando en un barco, y la ola los levantó.",'mar:noche','cara,cerca','barco 0 -1.4 .8 >0,.8,0; luna -5 -22','marinero -1 2.4 0 alarma brazos; nino 1 2.4 0 alarma brazos','PADRE E HIJO','shake'),
+("Increíblemente, sobrevivieron.",'playa:dia','amplio,cara','barco 2 -7 .8; bandera_blanca -3 -2; sol 8 -28','marinero -1 0 15 alivio brazos; nino 1 .4 -15 alivio brazos','¡VIVOS!'),
+("La naturaleza no avisa. ¿Te imaginas verla venir?",'mar:tarde','heroe,amplio','barco 3 -8 .7; interrogacion -2.6 -1','','¿LA IMAGINAS?'),
+])
+EP('v50-internet','1969','EL NACIMIENTO DE INTERNET','El primer mensaje se cortó a la mitad 💻',['UCLA: the first Internet message','Internet Society: brief history'],[
+("¿Sabías que el primer mensaje de internet fue solo dos letras, porque todo se cayó?",'bunker:sala','amplio,cara','boton -3 -1; radio 3 -1','cientifico -1 0 15 sorpresa; cientifica 1.2 0 -15 alarma','L... O...','shake'),
+("Octubre de mil novecientos sesenta y nueve, en una universidad de California.",'calle_nueva:dia','grua,lado','coche -5 -2; palma -7 -4; palma 7 -5','cientifico -1 1.4 90 alivio camina; cientifica 1.2 1.8 -90 alivio camina','1969'),
+("Querían conectar dos computadoras separadas por cientos de kilómetros.",'espacio:espacio','orbita,amplio','tierra 0 -4 1.4 @-.8','','CONECTAR'),
+("Un estudiante empezó a escribir la palabra login.",'interior:noche','cara,cerca','mesa 1.2 -.8; radio 1.2 -.8 .9 @1.45; silla -.6 .4','cientifico -.8 .2 50 duda escribe','LOGIN'),
+("Llegó la ele. Luego la o. Y el sistema se colgó.",'bunker:sala','cerca,baja','explosion 3 -4 .5; boton -3 -1','cientifico 0 0 0 alarma','¡SE CAYÓ!','shake'),
+("Así que lo primero que se envió fue: lo.",'interior:sala','cara,orbita','mesa 2.4 -1; radio 2.4 -1 .8 @1.45','cientifico -.8 0 15 alivio brazos','LO'),
+("Una hora después, ya lo habían arreglado.",'bunker:dia','lado,amplio','radio -3 -1; radio 3 -1','cientifico -1.3 0 20 alivio saluda; cientifica 1.3 0 -20 alivio brazos','ARREGLADO'),
+("De esas dos letras salió todo lo que ves hoy. ¿Cuál fue tu primer mensaje?",'calle_nueva:noche','heroe,amplio','tierra -3 -3 .5 @1; interrogacion 2.6 -1','hombre -1.6 .6 20 alivio saluda','¿Y EL TUYO?'),
+])
