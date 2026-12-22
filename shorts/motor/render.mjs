@@ -27,7 +27,7 @@ if (rest[0] === '--fotos') {
 const out = path.resolve(rest[0] || path.join(dir, 'video.mp4'));
 const HQ = await page.evaluate(() => !!window.__HQ);
 const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-  '-i', path.join(dir, 'audio.wav'), '-c:v', 'libx264', '-preset', 'medium', '-crf', HQ ? '18' : '21', '-pix_fmt', 'yuv420p',
+  '-i', path.join(dir, 'audio.wav'), '-c:v', 'libx264', '-preset', 'medium', '-crf', HQ ? '21' : '21', '-pix_fmt', 'yuv420p',
   '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
 const n = Math.round(TL.total * FPS);
 for (let i = 0; i < n; i++) {

@@ -8,15 +8,15 @@ EP('v41-hammurabi','1754 a.C.','LAS PRIMERAS LEYES','Si tu casa se caía, el con
 ("La piedra se encontró en mil novecientos uno y hoy está en París.",'interior:dia','cerca,amplio','tumba 0 -2 2; bandera_azul -3.6 -3','arqueologo -2 .6 40 alivio señala','HOY EN PARÍS'),
 ("¿Cuál de nuestras leyes crees que sorprenderá en cuatro mil años?",'desierto:noche','heroe,amplio','templo 0 -14; luna 5 -22; interrogacion 2.6 -1','','¿Y LAS TUYAS?'),
 ])
-EP('v42-moho','1928','EL MOHO QUE SALVÓ VIDAS','Un descuido creó la penicilina 🧫',['Premio Nobel de Medicina 1945','Britannica: Alexander Fleming'],[
-("¿Sabías que un descuido en un laboratorio ha salvado millones de vidas?",'interior:dia','amplio,cara','mesa 0 -1.8; bacteria 3 -3 .6','cientifico 0 0 0 sorpresa','UN DESCUIDO'),
-("Londres, mil novecientos veintiocho. Alexander Fleming volvió de sus vacaciones.",'ciudad:dia','grua,lado','coche -7 0 .8; casa -5 -5; reloj 4 -10','cientifico -1 1 90 alivio camina','1928'),
-("Había dejado sin lavar unas placas con bacterias.",'interior:sala','cara,cerca','mesa 0 -1.6; moneda -.9 -1.6 .4 @1.7; moneda .9 -1.6 .4 @1.7; bacteria 0 -3 .5','cientifico -1.8 0 35 duda','SIN LAVAR'),
-("En una había crecido moho, y alrededor las bacterias habían muerto.",'fondo:dia','cerca,amplio','bacteria -2.6 -1 .7; moneda 1.6 0 1.4 @2.4','','EL MOHO'),
-("Algo que producía ese moho las estaba matando.",'interior:noche','cara,baja','mesa 0 -1.8; bacteria 3.4 -2 .4','cientifico 0 0 0 sorpresa señala','LAS MATABA'),
-("Lo llamó penicilina, pero producirla en cantidad era muy difícil.",'interior:sala','lado,cara','barril -3 -2; mesa 2.4 -1.8','cientifico -.8 0 15 duda piensa','PENICILINA'),
-("Años después, Florey, Chain y su equipo lograron fabricarla a gran escala.",'bunker:sala','dron,amplio','barril -3 -1; barril 3 -1','cientifico -1.6 1 20 alivio; cientifica 0 .2 0 alivio escribe; cientifico 1.6 1 -20 alivio saluda','A GRAN ESCALA'),
-("Así nacieron los antibióticos. ¿Lavarías hoy tus platos?",'interior:dia','heroe,amplio','interrogacion 2.6 -1; bacteria -3 -3 .5','cientifico -1.6 0 20 alivio saluda','ANTIBIÓTICOS'),
+EP('v42-mascara-hierro','1698','LA MÁSCARA DE HIERRO','Un preso al que nadie podía ver la cara 🎭',['Britannica: the Man in the Iron Mask','Château de la Bastille: registros'],[
+("¿Sabías que en Francia hubo un preso al que nadie podía verle la cara?",'cueva:noche','amplio,cara','muro -5 -4; muro 5 -4; fuego 3 -2 .5','monje 0 0 0 duda','¿QUIÉN ERA?'),
+("Pasó más de treinta años encerrado, en varias prisiones.",'cueva:sala','cerca,orbita','muro 0 -5 1.3; cama -3 -2','monje 0 .4 0 duda piensa','+30 AÑOS'),
+("En mil seiscientos noventa y ocho lo llevaron a la Bastilla.",'ciudad:noche','grua,baja','castillo 0 -14 1.5; coche -5 -1 .9 >3,0,0; luna 6 -24','soldado -2 1 90 alarma camina; monje 0 1 90 normal camina; soldado 2 1 90 duda camina','1698'),
+("La máscara, en realidad, parece que era de terciopelo negro, no de hierro.",'interior:sala','cara,baja','mesa 0 -1.8','noble -1.4 0 30 duda señala; monje 1.4 0 -30 normal','TERCIOPELO'),
+("El rey Luis catorce quería mantener el secreto.",'interior:sala','amplio,cara','corona 0 -1.6 .8 @3.4; oro -3.4 -2 1.2','rey 0 0 0 duda','EL REY'),
+("Se ha dicho que era un hermano del rey, pero no hay pruebas.",'interior:noche','lado,cara','mesa -3 -2','rey -1.3 0 30 alarma; monje 1.3 0 -30 duda','¿SU HERMANO?','shake'),
+("Muchos historiadores creen que era un criado llamado Eustache Dauger.",'interior:sala','cerca,cara','mesa 0 -1.6; libro 0 -1.6 .8 @1.9','sabio -1.5 0 40 duda escribe','EUSTACHE DAUGER'),
+("El secreto sigue abierto. ¿Tú quién crees que era?",'cueva:tarde','heroe,amplio','muro -5 -6; interrogacion 2.6 -1','monje -1.4 0 20 duda','¿TÚ QUÉ?'),
 ])
 EP('v43-chicago','1871','EL GRAN INCENDIO DE CHICAGO','Culparon a una vaca que no tuvo la culpa 🐄',['Britannica: Chicago fire of 1871','Chicago History Museum'],[
 ("¿Sabías que durante más de un siglo se culpó a una vaca de quemar una ciudad?",'ciudad:noche','amplio,cara','caballo 0 -2 1; fuego -5 -7 2; fuego 5 -8 2','mujer -2 1 25 alarma','¿UNA VACA?','shake'),
@@ -38,15 +38,15 @@ EP('v44-franklin','1845','LA EXPEDICIÓN PERDIDA','Dos barcos desaparecieron en 
 ("Los barcos no se encontraron hasta más de ciento sesenta años después.",'fondo:dia','amplio,cerca','barco 0 -5 1.2 @-.3; pez 0 -2 .8','','2014 · 2016'),
 ("Los inuit habían contado dónde estaban. ¿Por qué nadie les hizo caso?",'nieve:dia','heroe,amplio','interrogacion 2.6 -1; tienda -3 -4','indigena -1.6 0 20 duda señala','LOS INUIT'),
 ])
-EP('v45-guerra-corta','1896','LA GUERRA MÁS CORTA','Duró menos que una clase del colegio ⏱️',['Guinness World Records','Britannica: Anglo-Zanzibar War'],[
-("¿Sabías que hubo una guerra que duró menos de cuarenta y cinco minutos?",'playa:dia','amplio,cara','canon -2 -1; castillo 6 -12; barco -6 -14','soldado 0 1 0 sorpresa','¡45 MIN!'),
-("Zanzíbar, mil ochocientos noventa y seis. Murió el sultán.",'ciudad:dia','grua,lado','templo 0 -13; palma -7 -5; palma 7 -6; corona 0 0 1 @2.4','mercader -1.6 1 20 duda; mujer 1.6 1 -20 alarma','1896'),
-("Su primo tomó el trono sin permiso de los británicos.",'interior:sala','cara,cerca','corona 0 -1.4 .8 @3.4; oro -3.4 -2','rey 0 0 0 alivio brazos','SIN PERMISO'),
-("Le dieron un plazo hasta las nueve de la mañana para irse.",'interior:sala','lado,cara','reloj 0 -8 .9; mesa 0 -1.8; carta 0 -1.8 .7 @1.9','capitan -1.3 0 30 normal señala; rey 1.3 0 -30 duda','ULTIMÁTUM'),
-("No se fue. A las nueve y dos empezaron los cañonazos.",'mar:tormenta','baja,amplio','barco -5 -5 1.1; barco 0 -9 1.2; barco 5 -5 1.1; explosion 0 -20 1.6','','9:02','shake'),
-("El palacio ardió y su flota quedó hundida.",'ciudad:tarde','dron,orbita','templo 0 -10 1.2; fuego -3 -7 1.8; fuego 3 -7 1.8; humo 0 -12','soldado -1.4 2 180 normal','EN LLAMAS','shake'),
-("A las nueve y cuarenta, todo había terminado.",'playa:dia','cara,cerca','bandera_blanca 2.2 -1','rey -.6 0 10 alarma brazos','9:40'),
-("Sigue siendo la guerra más corta de la que se tiene registro. ¿Lo sabías?",'playa:tarde','heroe,amplio','barco 0 -14; interrogacion 2.6 -1','capitan -1.6 0 20 alivio saluda','RÉCORD'),
+EP('v45-cafe','1600','EL CAFÉ PROHIBIDO','Hubo un tiempo en que beberlo era un escándalo ☕',['Britannica: coffee history','National Coffee Association: history of coffee'],[
+("¿Sabías que hubo lugares donde beber café podía meterte en problemas?",'ciudad:tarde','amplio,cara','mesa 0 -.8; cubo 0 -.8 .4 @1.5; humo 0 -.8 .2','mercader -1.6 .2 30 alivio; policia 1.6 .2 -30 alarma señala','PROHIBIDO','shake'),
+("Según la leyenda, un pastor notó que sus cabras no paraban de saltar.",'montana:dia','grua,lado','perro -1.6 0 .9; perro 1.8 -1 .8; arbol -5 -5','campesino 0 0 0 sorpresa','LAS CABRAS'),
+("Lo seguro es que en Yemen ya se bebía hace unos quinientos años.",'desierto:tarde','cerca,dron','tienda -4 -3; palma 5 -5; fuego 0 -1 .5','mercader -1.3 0 30 alivio; monje 1.3 0 -30 alivio','YEMEN'),
+("En La Meca y en Estambul, algunos gobernantes cerraron las cafeterías.",'ciudad:noche','lado,cara','muro -5 -5; muro 5 -5','policia -1.4 1 25 alarma señala; mercader 1.4 1 -25 alarma','CERRADAS'),
+("Pensaban que allí la gente se reunía a conspirar.",'interior:sala','cara,orbita','mesa 0 -1.6; fuego 3.6 -4 .5','mercader -1.6 0 35 normal; noble 0 -1.8 0 duda; obrero 1.6 0 -35 sorpresa señala','CONSPIRAR'),
+("En Europa algunos pidieron al papa que lo prohibiera. Según se cuenta, lo probó y le gustó.",'interior:dia','cara,cerca','mesa 1.6 -.8; cubo 1.6 -.8 .4 @1.5','monje -.8 0 20 alivio','LO PROBÓ'),
+("Las cafeterías se llenaron de escritores, comerciantes y científicos.",'interior:sala','amplio,lado','mesa -2.6 -1.6; mesa 2.6 -1.6','noble -2 0 30 alivio; sabio 0 -1.4 0 sorpresa señala; mujer 2 0 -30 alivio','IDEAS'),
+("Hoy se beben miles de millones de tazas al día. ¿La tuya cómo es?",'ciudad:dia','heroe,amplio','mesa -2.6 -1; cubo -2.6 -1 .5 @1.5; interrogacion 2.6 -1','mujer -1 1 10 alivio saluda','¿Y LA TUYA?'),
 ])
 EP('v46-metro','1863','EL PRIMER METRO','Viajaban bajo tierra entre humo de carbón 🚇',['London Transport Museum','Britannica: London Underground'],[
 ("¿Sabías que el primer metro del mundo funcionaba con locomotoras de humo, bajo tierra?",'cueva:sala','amplio,cara','tren 0 -2 1.1 >2,0,0; humo -3 -4 .7','mujer -2.4 1.4 30 alarma','¿CON HUMO?','shake'),

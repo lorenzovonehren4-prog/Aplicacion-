@@ -8,25 +8,25 @@ EP('v31-klondike','1896','LA FIEBRE DEL ORO','Miles corrieron por oro y pocos se
 ("La mayoría volvió con las manos vacías.",'nieve:noche','cerca,lejos','tienda -3 -3; fuego 0 -1 .6; luna 5 -22','minero 1.2 .4 -20 duda','VACÍOS'),
 ("¿Tú habrías ido por el oro, o habrías puesto una tienda?",'campo:tarde','heroe,amplio','oro -2.6 -1 .9; tienda 3 -3; interrogacion 0 -3','','¿ORO O TIENDA?'),
 ])
-EP('v32-barco-sin-nadie','1872','EL BARCO SIN NADIE','Navegaba solo y con la comida intacta 👻',['Britannica: Mary Celeste','Smithsonian Magazine: Abandoned ship'],[
-("¿Sabías que encontraron un barco navegando solo, sin una sola persona a bordo?",'mar:tormenta','amplio,baja','barco 0 -3 1.4 >2,0,0; nube 0 -16','','SIN NADIE','shake'),
-("Diciembre de mil ochocientos setenta y dos, en el océano Atlántico.",'mar:dia','grua,lado','barco -2 -5 1.2 >5,0,0; sol 8 -30','marinero 0 2 0 sorpresa señala','1872'),
-("El Mary Celeste estaba en buen estado, con comida y agua de sobra.",'interior:sala','lado,cerca','barril -3 -2; barril -1.8 -2.6; cofre 2.6 -1; mesa .6 -1.8','marinero 1.6 .6 -20 sorpresa','TODO EN ORDEN'),
-("Faltaban el capitán, su esposa, su hija pequeña y la tripulación.",'interior:noche','cara,orbita','cama -2.6 -2; silla 2.8 -2','marinero 0 0 0 alarma','¿DÓNDE ESTÁN?'),
-("También faltaba el bote salvavidas.",'mar:noche','cerca,amplio','barco 0 -7 1.3; luna -6 -24','marinero -1 2 180 alarma señala','EL BOTE'),
-("Una teoría dice que temieron una explosión, por los barriles de alcohol que llevaban.",'bunker:sala','cara,baja','barril -2 -1; barril 0 -2 1.1; barril 2 -1; explosion 0 -5 .6','marinero -3 1 40 alarma','¿EXPLOSIÓN?','shake'),
-("Habrían subido al bote, y se habrían alejado demasiado.",'mar:tormenta','dron,lejos','barco 6 -12 1.2 >5,0,-3; barco -1 0 .45','','A LA DERIVA'),
-("Nunca los encontraron. ¿Qué crees tú que pasó?",'playa:noche','heroe,amplio','interrogacion 0 -3 1.6; barco 3 -20; luna -5 -22','','¿QUÉ PASÓ?'),
+EP('v32-braille','1824','EL ALFABETO DE UN NIÑO','Un adolescente ciego cambió millones de vidas ✋',['Britannica: Louis Braille','American Foundation for the Blind'],[
+("¿Sabías que el alfabeto que usan millones de ciegos lo creó un adolescente?",'interior:sala','amplio,cara','mesa 0 -1.6; libro 0 -1.6 .9 @1.9','nino 0 0 0 alivio','UN ADOLESCENTE'),
+("Louis Braille se hirió un ojo de niño, con una herramienta de su padre.",'interior:noche','cerca,cara','mesa -2.6 -1.6; fuego 3.6 -4 .5','nino 0 0 0 alarma; obrero 2.2 -1 -35 alarma','EL ACCIDENTE','shake'),
+("A los cinco años ya no veía nada.",'campo:noche','cerca,lejos','casa -5 -8; luna 5 -22','nino 0 0 0 duda','SIN LUZ'),
+("En su escuela para ciegos, había muy pocos libros, enormes y lentísimos de leer.",'interior:sala','lado,cara','mesa 0 -1.8; libro -.9 -1.8 1.2 @2; libro 1 -1.8 1 @2','nino -1.6 .4 30 duda; nina 1.6 .4 -30 duda','CASI SIN LIBROS'),
+("Conoció un sistema militar de puntos, para leer mensajes en la oscuridad.",'campo:noche','grua,lado','tienda -4 -3; fuego 3 -2 .6','soldado -1.3 0 30 normal señala; nino 1.3 0 -30 sorpresa','PUNTOS'),
+("Lo simplificó a solo seis puntos. Lo terminó con unos quince años.",'interior:noche','cara,baja','mesa 0 -1.6; carta 0 -1.6 .9 @2','nino -1.4 0 40 alivio escribe','6 PUNTOS'),
+("Su escuela tardó años en aceptarlo oficialmente.",'interior:sala','cara,orbita','bandera_azul -3.6 -3; mesa 3 -2','noble 1.4 0 -30 duda; nino -1 .4 30 duda','NO LO QUERÍAN'),
+("Hoy se usa en todo el mundo. ¿Lo habías tocado alguna vez?",'ciudad:dia','heroe,amplio','libro -2.6 -1 1 @2; interrogacion 2.6 -1','nina -1.2 1 15 alivio saluda','¿LO CONOCES?'),
 ])
-EP('v33-tumba-rey','1922','LA TUMBA ESCONDIDA','Un niño rey esperaba hace tres mil años ⚱️',['Britannica: Tutankhamun','Griffith Institute, Oxford'],[
-("¿Sabías que una de las tumbas más famosas del mundo apareció gracias a un escalón?",'desierto:dia','amplio,cara','piramide -9 -20; piramide 8 -24 1.2','arqueologo 0 0 0 sorpresa señala','UN ESCALÓN'),
-("Egipto, mil novecientos veintidós. Howard Carter llevaba años buscando sin éxito.",'desierto:tarde','grua,lado','tienda -5 -4; piramide 6 -18','arqueologo -.8 0 15 duda; obrero 1.6 -.6 -20 duda','1922'),
-("Su patrocinador estaba a punto de dejar de pagar.",'interior:sala','cara,cerca','mesa 0 -1.8; oro 0 -1.8 .5 @1.5','arqueologo -1.4 0 30 alarma; noble 1.4 0 -30 duda','ÚLTIMA OPORTUNIDAD'),
-("Entonces, bajo unas antiguas cabañas, apareció un escalón de piedra.",'desierto:dia','cerca,dron','muro 0 -3 .5; roca -3 -1 .6','arqueologo -1.4 1 40 sorpresa; campesino 1.4 1 -40 sorpresa brazos','¡AQUÍ!','shake'),
-("Al abrir un pequeño hueco, le preguntaron si veía algo.",'cueva:noche','cara,cerca','fuego 2.8 -1 .4','arqueologo 0 0 0 sorpresa','¿VE ALGO?'),
-("Y respondió: sí, cosas maravillosas.",'cueva:sala','orbita,amplio','oro -2.6 -2 1.3; oro 2.6 -2 1.3; cofre 0 -3 1.3; corona 0 -1 .6 @3.4; estatua -5 -5; estatua 5 -5','arqueologo 0 1.4 180 sorpresa brazos','MARAVILLAS'),
-("Era la tumba de Tutankamón, un faraón que murió muy joven.",'cueva:sala','baja,cara','cofre 3 -2 1.2; oro -3 -1','egipcio 0 0 0 normal brazos s','TUTANKAMÓN'),
-("Llevaba más de tres mil años allí. ¿Te atreverías a entrar?",'desierto:noche','heroe,amplio','piramide 0 -18 1.3; luna 5 -22; interrogacion 2.6 -1','','¿ENTRARÍAS?'),
+EP('v33-tesla','1901','LA TORRE DE TESLA','Quiso enviar energía sin cables ⚡',['Britannica: Nikola Tesla','Tesla Science Center at Wardenclyffe'],[
+("¿Sabías que un inventor construyó una torre para enviar señales, y hasta energía, sin cables?",'campo:tormenta','amplio,baja','torre 0 -8 2; nube 0 -12','noble 0 1 0 alivio brazos','SIN CABLES','shake'),
+("Nikola Tesla nació en la actual Croacia y emigró a Estados Unidos.",'mar:tarde','grua,lado','barco 0 -7 1.4 >3,0,0; sol 8 -30','noble 0 1.6 0 alivio saluda','TESLA'),
+("Ayudó a que la corriente alterna llegara a las casas.",'calle_nueva:noche','dron,cerca','casa -5 -5; casa 5 -5','noble -1.4 1 20 alivio señala; mujer 1.4 1 -20 sorpresa','LA ELECTRICIDAD'),
+("En mil novecientos uno empezó su torre de Wardenclyffe, cerca de Nueva York.",'campo:dia','subir,amplio','torre 0 -9 2.2; casa -7 -6','obrero -1.6 1 20 normal señala; ingeniero 1.6 1 -20 duda','1901'),
+("Un banquero la financió, pero después se negó a poner más dinero.",'interior:sala','cara,orbita','mesa 0 -1.8; oro 0 -1.8 .5 @1.5','noble -1.4 0 30 alarma; noble 1.4 0 -30 duda','SIN DINERO'),
+("La torre nunca funcionó como soñaba, y en mil novecientos diecisiete la demolieron.",'campo:tormenta','baja,lejos','torre 0 -9 1.8; explosion 0 -9 1.2; humo -3 -10','noble 0 2 180 alarma','DEMOLIDA','shake'),
+("Tesla murió solo y casi sin dinero, en un hotel.",'interior:noche','cerca,cara','cama 1.4 -1.6; paloma -2 0 .7 @-1','noble -1.2 0 20 duda','SOLO'),
+("Hoy tu teléfono funciona sin cables. ¿Se adelantó demasiado?",'calle_nueva:tarde','heroe,amplio','torre -5 -12; interrogacion 2.6 -1','noble -1.5 0 20 alivio saluda','¿SE ADELANTÓ?'),
 ])
 EP('v34-primer-globo','1783','EL PRIMER VUELO','Los primeros pasajeros fueron tres animales 🎈',['Britannica: Montgolfier brothers','Smithsonian National Air and Space Museum'],[
 ("¿Sabías que los primeros pasajeros de un globo fueron una oveja, un pato y un gallo?",'campo:dia','amplio,cara','globo 0 -5 1.1 @1 >0,2,0; pollo -2 1 .9; paloma 2.4 0 .6 @-1.4; perro 3 -1 .7','','¿UN GALLO?'),
@@ -78,15 +78,15 @@ EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por 
 ("Pero los mandos ordenaron no disparar. La única víctima fue el cerdo.",'playa:tarde','amplio,cara','bandera_blanca 0 -3 1.2','soldado -1.6 0 25 alivio saluda; soldado_azul 1.6 0 -25 alivio saluda','UNA VÍCTIMA'),
 ("Años después, un árbitro dio la isla a Estados Unidos. ¿Qué te parece?",'campo:dia','heroe,amplio','bandera -2.8 -2; interrogacion 2.6 -1; arbol -6 -8','','¿QUÉ TE PARECE?'),
 ])
-EP('v39-emus-3d','1932','LA GUERRA CONTRA LOS EMÚS','Un ejército con ametralladoras perdió contra aves 🐦',['Britannica: Emu War','National Museum of Australia: Emu War'],[
-("¿Sabías que un ejército declaró la guerra a unas aves... y perdió?",'desierto:dia','amplio,cara','pollo -2 -2 2; pollo 1 -3 2.4; pollo 3.2 -1 1.8','soldado 0 1.4 180 sorpresa','¿PERDIERON?'),
-("Australia, mil novecientos treinta y dos. Miles de emús invadían los campos de trigo.",'campo:tarde','dron,lado','pollo -4 -1 1.6 >3,0,0; pollo -1 -4 2 >3,0,0; pollo 2 0 1.7 >3,0,0; pollo 4 -6 2 >3,0,0; pollo -6 -6 1.8 >3,0,0; casa 7 -10','','1932'),
-("Los agricultores pidieron ayuda al gobierno.",'interior:sala','cara,cerca','mesa 0 -1.8; carta 0 -1.8 .8 @1.9','campesino -1.3 0 35 alarma señala; noble 1.3 0 -35 duda','¡AYUDA!'),
-("Enviaron soldados con ametralladoras.",'desierto:dia','grua,baja','canon -2 0; canon 2 -.4; coche -5 -4','soldado -1 1 180 normal; soldado 1.2 1 180 normal señala','SOLDADOS'),
-("Pero los emús corrían muy rápido y se dispersaban.",'desierto:dia','lado,amplio','pollo -3 -2 1.8 >7,0,-2; pollo 0 -3 2 >6,0,1; pollo -5 0 1.6 >8,0,0; humo 5 -6','soldado -1.4 2 180 alarma señala','¡CORREN!','shake'),
-("Después de semanas, habían gastado miles de balas con poco resultado.",'desierto:tarde','cerca,dron','oro -2 0 .5; pollo 3 -3 2','soldado 0 0 0 duda; soldado -2 -1 30 duda tumbado','MILES DE BALAS'),
-("El ejército se retiró.",'campo:tarde','cara,orbita','pollo 2 -2 2.2; bandera_blanca -2.6 -1','soldado 0 0 0 duda','RETIRADA'),
-("Y los emús siguen allí. ¿Quién crees que ganó?",'desierto:tarde','heroe,amplio','pollo -2.2 -2 2.2; pollo 2.4 -3 2; interrogacion 0 -4','','¿QUIÉN GANÓ?'),
+EP('v39-anestesia','1846','EL DÍA QUE SE APAGÓ EL DOLOR','La primera cirugía sin gritos en público 😴',['Massachusetts General Hospital: Ether Dome','Britannica: anesthesia'],[
+("¿Sabías que antes las operaciones se hacían con el paciente despierto?",'interior:noche','amplio,cara','cama 0 -1.6 1.2','cientifico -2 .4 30 duda; hombre 1.6 .4 -20 alarma','DESPIERTO','shake'),
+("Los mejores cirujanos eran los más rápidos.",'interior:sala','cara,cerca','mesa 0 -1.8; reloj 0 -9 .9','cientifico 0 0 0 alarma','CUESTIÓN DE SEGUNDOS'),
+("En mil ochocientos cuarenta y seis, en Boston, un dentista probó algo nuevo.",'ciudad:dia','grua,lado','casa -5 -5; casa 5 -5; coche -7 0 .8','noble -.6 1 90 alivio camina','1846'),
+("William Morton hizo que un paciente respirara éter antes de operarlo.",'bunker:sala','lado,cara','cama 1.6 -2; humo 2 -2 .35','noble -1.6 0 40 normal señala; hombre 2.4 .2 -30 duda','ÉTER'),
+("El cirujano cortó, y el paciente no gritó.",'interior:noche','cerca,baja','cama 0 -1.4 1.2','cientifico -2.2 .4 40 sorpresa; noble 2.2 .4 -40 alivio; periodista 0 -3 0 sorpresa','SIN GRITOS'),
+("Se cuenta que el cirujano dijo: señores, esto no es ningún engaño.",'interior:sala','cara,orbita','bandera -3.6 -4','cientifico 0 0 0 alivio brazos','NO ES ENGAÑO'),
+("La noticia cruzó el océano en pocas semanas.",'mar:dia','dron,lado','barco -2 -5 1.2 >6,0,0','marinero 0 2 0 alivio saluda','AL MUNDO'),
+("Gracias a ese día puedes dormir en un quirófano. ¿Lo habías pensado?",'interior:dia','heroe,amplio','interrogacion 2.6 -1; cama -3 -3','enfermera -1.5 0 15 alivio saluda','¿LO PENSASTE?'),
 ])
 EP('v40-telefono','1876','EL TELÉFONO','Dos inventores llegaron el mismo día ☎️',['Library of Congress: Bell telephone patent','Britannica: Alexander Graham Bell'],[
 ("¿Sabías que dos hombres presentaron papeles para el teléfono el mismo día?",'interior:sala','amplio,cara','radio 0 -1 1 @1.4; mesa 0 -1','noble -2 .4 40 sorpresa; sabio 2 .4 -40 sorpresa','EL MISMO DÍA'),
