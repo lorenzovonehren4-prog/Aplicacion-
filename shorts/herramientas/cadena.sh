@@ -1,4 +1,4 @@
 #!/bin/bash
 # graba todas las tandas en orden; se salta lo ya hecho
 cd /home/user/Aplicacion-/shorts; export NODE_PATH=$(npm root -g) SSL_CERT_FILE=/root/.ccr/ca-bundle.crt
-for f in v11-v20 y02-y03 y06-y07 y08-y09 w31-w40 v21-v30 w41-w50 v31-v40 w01-w10 w11-w20 w21-w30 v41-v50; do [ -f herramientas/fichas3d/$f.py ] && bash herramientas/tanda3d.sh herramientas/fichas3d/$f.py 3; done
+for f in v11-v20 y02-y03 y06-y07 y08-y09 y10-y11 y12-y13 y14-y15 w31-w40 v21-v30 w41-w50 v31-v40 w01-w10 w11-w20 w21-w30 v41-v50; do [ -f herramientas/fichas3d/$f.py ] && bash herramientas/tanda3d.sh herramientas/fichas3d/$f.py 3; done
