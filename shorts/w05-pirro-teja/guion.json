@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que a un rey que había vencido a Roma lo derribó una teja?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Era Pirro, y llevaba elefantes a la guerra.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Ganaba perdiendo tantos hombres, que aún decimos «victoria pírrica».",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Una noche entró en la ciudad de Argos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Su elefante más grande cayó en la puerta, y bloqueó la salida.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "En plena lucha, Pirro atacó a un soldado. Pero su madre miraba desde un tejado.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Cuenta Plutarco que ella le lanzó una teja a la nuca. Pirro cayó, y allí murió.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "¿Quién ganó aquella batalla: el ejército o una madre?",
+  "gap": 0.5
+ }
+]

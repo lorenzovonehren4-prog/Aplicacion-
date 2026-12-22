@@ -11,7 +11,7 @@ const vivos=[]; let tono='#ffffff';
 function dibuja(g,o,e){
   g.setTransform(1,0,0,1,0,0); g.clearRect(0,0,CW,CH); g.setTransform(S,0,0,-S,OX,OY); g.lineJoin=g.lineCap='round';
   const T=o.traje||'uniforme', dir=Math.sin(e.ry)<-.05?-1:1, giro=Math.max(-1,Math.min(1,Math.sin(e.ry)*1.5)), esp=Math.cos(e.ry)<-.25, ropa=o.ropa||'#6a4a2a', r2=o.ropa2||'#b0281e';
-  const piel=mez(o.piel||'#f6c79c','#fff2d8',.42), larga=o.falda||T==='toga', desnuda=['tunica','armadura','toalla'].includes(T);
+  const pc=o.piel||'#f6c79c', piel=mez(pc,'#fff2d8',hex(pc)[1]>185?.42:.1), larga=o.falda||T==='toga', desnuda=['tunica','armadura','toalla'].includes(T);
   const res=Math.sin(e.t*2.6)*.012, G=(...p)=>{ g.beginPath(); p.forEach((q,i)=>i?(q.length===2?g.lineTo(...q):q.length===4?g.quadraticCurveTo(...q):g.bezierCurveTo(...q)):g.moveTo(...q)); };
   const tinta=(w=.062)=>{ g.lineWidth=w; g.strokeStyle=NEG; g.stroke(); };
   const grad=(c,x0,x1,y0,y1)=>{ const l=g.createLinearGradient(x0,y1,x1,y0); l.addColorStop(0,cla(c,.24)); l.addColorStop(.4,c); l.addColorStop(1,osc(c,.42)); return l; };
@@ -62,7 +62,7 @@ function dibuja(g,o,e){
     if(!o.calvo&&SO!=='capucha'){ G([-.8,.12],[-.62+fx,.16,-.5+fx*.6,.34],[-.2+fx,.5,.1+fx,.36],[.34+fx,.44,.5+fx*.6,.3],[.62,.12,.8,.12],[.8,.9],[-.8,.9]); g.closePath(); g.fillStyle=cp; g.fill(); tinta(.045); if(o.flequillo){ for(let i=-2;i<=2;i++){ G([i*.2+fx-.1,.5],[i*.2+fx-.02,.26,i*.2+fx+.1,.5]); g.fillStyle=cp; g.fill(); tinta(.035); } } }
     else if(o.calvo) for(const s of [-1,1]){ elip(s*(R-.02),.0,.1,.24); g.fillStyle=cp; g.fill(); tinta(.04); }
     g.globalAlpha=.3; for(const s of [-1,1]){ elip(s*.36+fx,-.17,.11,.07); g.fillStyle='#e07a4a'; g.fill(); } g.globalAlpha=1;
-    if(o.barba){ G([-.62,.02],[-.42+fx,-.06,-.3+fx,-.14],[0+fx,-.02,.3+fx,-.14],[.42+fx,-.06,.62,.02],[.7,-.8],[-.7,-.8]); g.closePath(); g.fillStyle=o.barba; g.fill(); tinta(.045); }
+    if(o.barba){ G([-.62,.12],[-.5+fx,-.14,-.3+fx,-.2],[fx,-.13,.3+fx,-.2],[.5+fx,-.14,.62,.12],[.7,-.8],[-.7,-.8]); g.closePath(); g.fillStyle=o.barba; g.fill(); tinta(.045); }
     // ojos, cejas y boca según la expresión
     const C=e.cara, parp=((e.t*.37+o.semilla*.13)%1)<.035, sus=C==='sorpresa'||C==='alarma';
     for(const s of [-1,1]){ const x=s*.215+fx, y=.05; if(parp){ G([x-.09,y],[x,y-.04,x+.09,y]); tinta(.045); } else if(C==='alivio'&&o.semilla%2===0){ G([x-.1,y-.02],[x,y+.12,x+.1,y-.02]); tinta(.05); }
@@ -113,7 +113,7 @@ function base(THREE,o){
   let ctx=null, tex=null, clave='';
   const pinta=e=>{ if(!ctx){ const cv=document.createElement('canvas'); cv.width=CW; cv.height=CH; ctx=cv.getContext('2d'); tex=new THREE.CanvasTexture(cv); tex.colorSpace=THREE.SRGBColorSpace; tex.anisotropy=4; mat.map=tex; mat.needsUpdate=true; m.visible=true; }
     e.t=Math.round(e.t*15)/15; const k=JSON.stringify(e); if(k!==clave){ clave=k; dibuja(ctx,o,e); tex.needsUpdate=true; } mat.color.set(tono); };
-  vivos.push({G,pie}); return {G,pinta,pie};
+  const v={G,pie}; vivos.push(v); return {G,pinta:e=>{ v.e={...e}; pinta(e); },pie:(v.re=ry=>v.e&&pinta({...v.e,ry}),pie)};
 }
 const eje=()=>({x:0,y:0,z:0,set(a,b,c){ this.x=a; this.y=b; this.z=c; }});
 const q2=v=>Math.round(v*50)/50;
@@ -131,7 +131,7 @@ const TINTA={
    pinta(e); }; return G; },
  tono(c){ tono=c; },
  // los dibujos miran siempre a cámara
- mira(cam){ for(const v of vivos){ let p=v.G, vis=true; while(p){ if(!p.visible) vis=false; p=p.parent; } if(!vis) continue; if(v.G.rotation.z>1){ v.G.rotation.y=0; v.pie.rotation.y=0; continue; } const x=v.G.position.x, z=v.G.position.z; v.pie.rotation.set(0,Math.atan2(cam.position.x-x,cam.position.z-z)-v.G.rotation.y,0); } } };
+ mira(cam){ for(const v of vivos){ let p=v.G, vis=true; while(p){ if(!p.visible) vis=false; p=p.parent; } if(!vis) continue; if(v.G.rotation.z>1){ v.G.rotation.y=0; v.pie.rotation.y=0; continue; } const x=v.G.position.x, z=v.G.position.z; const a=Math.atan2(cam.position.x-x,cam.position.z-z); if(Math.abs(a)>1.3) v.re(q2(v.G.rotation.y-a)); v.pie.rotation.set(0,a-v.G.rotation.y,0); } } };
 let MASCOTA3D=null; window.TINTA=TINTA;
 TINTA.activa=()=>{ if(MASCOTA3D) return; MASCOTA3D=window.MASCOTA; window.MASCOTA=TINTA; };
 })();

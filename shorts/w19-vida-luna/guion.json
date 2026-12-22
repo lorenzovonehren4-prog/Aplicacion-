@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "Un periódico anunció que en la Luna vivían hombres con alas de murciélago.",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Nueva York, mil ochocientos treinta y cinco. El diario se llamaba The Sun.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Decía que el astrónomo John Herschel tenía un telescopio gigantesco.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Cada día contaba algo mejor: bisontes, unicornios y castores que andaban a dos patas.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Los lectores querían saber cómo seguía aquella historia increíble.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "El problema: Herschel existía, pero no sabía nada.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Todo salió de la imaginación del editor, Richard Adams Locke.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "El periódico ganó miles de lectores. ¿Tú te lo habrías creído?",
+  "gap": 0.5
+ }
+]

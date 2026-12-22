@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "Este hombre tardó más de cincuenta y cuatro años en terminar una maratón.",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Shizo Kanakuri corrió por Japón en los Juegos de Estocolmo de mil novecientos doce.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Hacía más de treinta grados, y muchos corredores abandonaron.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Agotado, paró en casa de una familia, bebió algo y se quedó dormido.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Regresó a Japón sin avisar a nadie, y en Suecia lo dieron por desaparecido.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Décadas después, un periodista lo encontró: era profesor de geografía.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "En mil novecientos sesenta y siete volvió, y cruzó la meta con setenta y cinco años.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "¿Qué dejaste tú sin terminar?",
+  "gap": 0.5
+ }
+]

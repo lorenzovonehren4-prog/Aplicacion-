@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que en la antigua Grecia juzgaron a una estatua por asesinato?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Representaba a Teágenes, campeón olímpico de la isla de Tasos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Cuando murió, un enemigo iba cada noche a azotar su estatua.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Hasta que la estatua se le cayó encima.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Los hijos del muerto la denunciaron. ¿La condena? Tirarla al mar.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Entonces la tierra dejó de dar cosechas, y el oráculo exigió su regreso.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Cuenta Pausanias que unos pescadores la sacaron en sus redes. Y acabaron adorándola como a un dios.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "¿Tú la habrías declarado culpable?",
+  "gap": 0.5
+ }
+]

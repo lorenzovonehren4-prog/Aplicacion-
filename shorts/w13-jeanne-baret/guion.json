@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "La primera mujer que dio la vuelta al mundo tuvo que disfrazarse de hombre.",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Francia, mil setecientos sesenta y seis. Las mujeres tenían prohibido subir a barcos de la Marina.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Jeanne Baret se vendó el pecho, y se presentó como Jean.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Era la ayudante del botánico Commerson, y cargaba con plantas y armas.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "En el barco crecían los rumores.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Según el capitán Bougainville, la descubrieron los habitantes de Tahití.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "No la castigaron. Años después, la Marina le dio una pensión, y la llamó mujer extraordinaria.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Completó la vuelta sin hacer ruido. ¿Conocías su nombre?",
+  "gap": 0.5
+ }
+]

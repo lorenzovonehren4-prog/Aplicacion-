@@ -23,3 +23,15 @@ Idea central: no importa cómo se ve el vídeo, importa de qué trata. Los que c
 - Palabras clave resaltadas en negro o con caja amarilla (p. ej. «POSSIBLE» a los 0:10). Cambio de imagen cada pocos segundos, al ritmo de la frase.
 - Los ejemplos van dentro de maquetas de móvil vertical: avatares tipo Roblox, personajes de dibujos sencillos, escenarios 3D con planos de seguimiento y primeros planos.
 - Cierre (13:50): cinco móviles con Shorts animados y las casillas Nicho, Tema, Guion, Estructuras, Estadísticas, Tuyo.
+
+## Fórmula «ingenio» (22-dic-2026, vídeos de 100 K a 14 M vistos con Gemini)
+Referencias que pasó el dueño: The Instinct That Makes You Crash (14 M), Why Samurai Feared The Flying Thunder (1,9 M), Cortó su disco de sierra (207 K), ¿Por qué disparaba a sus propias armaduras? (129 K).
+1. Primera frase: alguien hace algo que parece absurdo o contraproducente (sin fecha ni presentación).
+2. Lo que está en juego, en una frase.
+3. Alguien se burla, no lo cree o hace lo contrario.
+4. La cosa empeora dos o tres veces, con humor y comparaciones de la vida diaria.
+5. Clímax visual: algo se rompe, cae o explota.
+6. Corte por dentro (diagrama 3D) que enseña el mecanismo; ahí se resuelve el misterio.
+7. Última frase corta que remata; en los nuestros, si encaja, A o B para comentar.
+Unas 140-170 palabras, 50-60 s, un plano nuevo cada 1-3 s, sin narrador en pantalla y con un solo objeto protagonista. En el motor: `INGENIO='yNN'` en la ficha y piezas propias en `herramientas/props/<id>.js` (modelo: y01-otis).
+Calendario: 4 al día del 23-dic al 5-ene; 2 al día hasta el 31-mar.

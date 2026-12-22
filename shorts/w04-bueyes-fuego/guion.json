@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que una ciudad sitiada se salvó con mil bueyes y mucho fuego?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "En la antigua China, al reino de Qi solo le quedaban dos ciudades.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "En una de ellas, Jimo, resistía Tian Dan, rodeado de enemigos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Pintó dragones en más de mil bueyes, y les ató armas a los cuernos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "De noche, les prendió fuego a unos juncos atados a la cola.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Los enemigos despertaron, y vieron monstruos ardiendo que corrían hacia ellos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Según el historiador Sima Qian, Qi recuperó después más de setenta ciudades.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "¿Te parece un plan genial, o cruel?",
+  "gap": 0.5
+ }
+]

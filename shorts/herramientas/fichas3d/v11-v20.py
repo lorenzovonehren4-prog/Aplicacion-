@@ -69,19 +69,19 @@ EP('v17-gagarin','1961','EL PRIMER HOMBRE EN EL ESPACIO','Dio la vuelta a la Tie
 ("Cambió la historia en ciento ocho minutos. ¿Qué habrías mirado primero?",'espacio:espacio','heroe,amplio','tierra 0 -4 1.1 @-.4; interrogacion 2.4 -1','','¿QUÉ MIRARÍAS?'),
 ])
 EP('v18-amelia','1937','AMELIA EARHART','Desapareció sobre el océano y aún la buscan ✈️',['Britannica: Amelia Earhart','Smithsonian National Air and Space Museum: Amelia Earhart'],[
-("¿Sabías que una de las aviadoras más famosas desapareció sin dejar rastro?",'mar:tormenta','amplio,cara','avion 0 -5 1 @3 >4,.5,-4; nube -7 -14','','DESAPARECIÓ','shake'),
-("Amelia Earhart fue la primera mujer en cruzar sola el Atlántico en avión.",'campo:dia','cerca,cara','avion 0 -6 1.1 @.3','aviadora 0 0 0 alivio saluda; periodista -2.2 -1 30; hombre 2.2 -1 -30 sorpresa brazos','AMELIA EARHART'),
+("¿Sabías que una de las aviadoras más famosas desapareció sin dejar rastro?",'mar:tormenta','amplio,cara','bimotor 0 -5 1 @3 >4,.5,-4; nube -7 -14','','DESAPARECIÓ','shake'),
+("Amelia Earhart fue la primera mujer en cruzar sola el Atlántico en avión.",'campo:dia','cerca,cara','bimotor 0 -6 1.1 @.3','aviadora 0 0 0 alivio saluda; periodista -2.2 -1 30; hombre 2.2 -1 -30 sorpresa brazos','AMELIA EARHART'),
 ("En mil novecientos treinta y siete quiso dar la vuelta al mundo.",'interior:sala','lado,cerca','mapa 0 -2 1.2 @3.6; mesa 0 -1.4','aviadora -1.5 .8 35 normal señala; capitan 1.6 .6 -35 duda','1937'),
-("Ya llevaba recorrida la mayor parte del camino, con su navegante Fred Noonan.",'mar:dia','lado,dron','avion 0 -4 1 @2.4 >6,0,0; sol 8 -26; nube -8 -16','','35.000 KM'),
-("Debían aterrizar en una isla diminuta en medio del Pacífico.",'mar:dia','dron,lejos','palma 0 -9 .9; roca 0 -9 2; avion -5 -2 .6 @5 >8,0,-3','','ISLA HOWLAND'),
-("Sus últimos mensajes decían que no veían la isla y que quedaba poco combustible.",'bunker:noche','cara,cerca','radio 0 -1.6 1.3 @1.4; mesa 0 -1.6','marinero -1.8 0 35 alarma; marinero 1.8 0 -35 alarma','SIN COMBUSTIBLE'),
-("La buscaron con barcos y aviones, sin encontrarla.",'mar:noche','amplio,lado','barco -5 -8 1; barco 6 -12; luna -6 -24','marinero 0 2 180 alarma señala','NADA'),
+("Ya llevaba recorrida la mayor parte del camino, con su navegante Fred Noonan.",'mar:dia','lado,dron','bimotor 0 -4 1 @2.4 >6,0,0; sol 8 -26; nube -8 -16','','35.000 KM'),
+("Debían aterrizar en una isla diminuta en medio del Pacífico.",'mar:dia','dron,lejos','palma 0 -9 .9; roca 0 -9 2; bimotor -5 -2 .6 @5 >8,0,-3','','ISLA HOWLAND'),
+("Sus últimos mensajes decían que no veían la isla y que quedaba poco combustible.",'interior:noche','cara,cerca','radio 0 -1.6 1.3 @1.4; mesa 0 -1.6','marinero -1.8 0 35 alarma; marinero 1.8 0 -35 alarma','SIN COMBUSTIBLE'),
+("La buscaron con barcos y aviones, sin encontrarla.",'mar:noche','amplio,lado','vapor -5 -8 1; vapor 6 -12; luna -6 -24','marinero 0 2 180 alarma señala','NADA'),
 ("Muchos creen que cayó al mar. ¿Cuál es tu teoría?",'playa:noche','heroe,amplio','interrogacion 0 -3 1.6; luna 5 -20','','¿TU TEORÍA?'),
 ])
 EP('v19-amundsen','1911','LA CARRERA AL POLO SUR','Dos equipos corrieron al fin del mundo y uno no volvió 🧊',['Britannica: Roald Amundsen','Britannica: Robert Falcon Scott'],[
 ("¿Sabías que dos hombres hicieron una carrera hasta el fin del mundo, y uno no volvió?",'antartida:tormenta','amplio,cara','bandera -3 -3; bandera_azul 3 -3','explorador -1.3 0 25 duda; capitan 1.3 0 -25 duda','LA CARRERA'),
 ("En mil novecientos once, el noruego Amundsen y el británico Scott querían llegar al Polo Sur.",'antartida:dia','grua,lado','tienda -4 -3; tienda 4 -4; barco 0 -20 1.2','explorador -1.6 0 20 normal saluda; capitan 1.6 0 -20 normal saluda','1911'),
-("Amundsen usó perros de trineo y ropa de pieles.",'antartida:dia','lado,cerca','perro -2 -1 >5,0,0; perro -.4 -1.6 >5,0,0; perro -1 .4 >5,0,0','explorador -3.6 0 90 alivio camina','PERROS'),
+("Amundsen usó perros de trineo y ropa de pieles.",'antartida:dia','lado,cerca','perro -.8 -1 >2.2,0,0; perro .3 -1.8 >2.2,0,0; perro .2 .3 >2.2,0,0','explorador -2 0 90 alivio camina','PERROS'),
 ("Scott confió en ponis y motores, que fallaron, y sus hombres arrastraron los trineos.",'antartida:tormenta','lado,cara','caballo -3 -4 1; coche 4 -5 .8; cofre -.2 -.6 1.2','capitan 1.6 .4 90 alarma camina; marinero 2.8 .8 90 duda camina','FALLARON'),
 ("Amundsen llegó primero, el catorce de diciembre.",'antartida:dia','orbita,baja','bandera 1.8 -.6 1.2; perro -2.4 -1','explorador 0 0 0 alivio brazos; explorador -2 1 30 alivio brazos','14 DE DICIEMBRE'),
 ("Un mes después, Scott encontró la bandera noruega.",'antartida:tormenta','cara,amplio','bandera 2.4 -2 1.4','capitan -.6 0 10 alarma; marinero -2.6 -1 30 duda; marinero 1 -2 -10 duda','DEMASIADO TARDE','shake'),

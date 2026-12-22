@@ -20,7 +20,7 @@ EP('v32-braille','1824','EL ALFABETO DE UN NIÑO','Un adolescente ciego cambió 
 ])
 EP('v33-tesla','1901','LA TORRE DE TESLA','Quiso enviar energía sin cables ⚡',['Britannica: Nikola Tesla','Tesla Science Center at Wardenclyffe'],[
 ("¿Sabías que un inventor construyó una torre para enviar señales, y hasta energía, sin cables?",'campo:tormenta','amplio,baja','torre 0 -8 2; nube 0 -12','noble 0 1 0 alivio brazos','SIN CABLES','shake'),
-("Nikola Tesla nació en la actual Croacia y emigró a Estados Unidos.",'mar:tarde','grua,lado','barco 0 -7 1.4 >3,0,0; sol 8 -30','noble 0 1.6 0 alivio saluda','TESLA'),
+("Nikola Tesla nació en la actual Croacia y emigró a Estados Unidos.",'mar:tarde','grua,lado','vapor 0 -7 1.4 >3,0,0; sol 8 -30','noble 0 1.6 0 alivio saluda','TESLA'),
 ("Ayudó a que la corriente alterna llegara a las casas.",'calle_nueva:noche','dron,cerca','casa -5 -5; casa 5 -5','noble -1.4 1 20 alivio señala; mujer 1.4 1 -20 sorpresa','LA ELECTRICIDAD'),
 ("En mil novecientos uno empezó su torre de Wardenclyffe, cerca de Nueva York.",'campo:dia','subir,amplio','torre 0 -9 2.2; casa -7 -6','obrero -1.6 1 20 normal señala; ingeniero 1.6 1 -20 duda','1901'),
 ("Un banquero la financió, pero después se negó a poner más dinero.",'interior:sala','cara,orbita','mesa 0 -1.8; oro 0 -1.8 .5 @1.5','noble -1.4 0 30 alarma; noble 1.4 0 -30 duda','SIN DINERO'),

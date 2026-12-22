@@ -26,12 +26,15 @@ def objs(s):
 def gente(s):
     r=[]
     for it in filter(None,(x.strip() for x in s.split(';'))):
-        a=it.split(); n,x,z=a[0],float(a[1]),float(a[2]); ry=0; cara='normal'; g=''
+        a=it.split(); n,x,z=a[0],float(a[1]),float(a[2]); ry=0; cara='normal'; g=''; y=0; mv=None; via=None
         for t in a[3:]:
             if re.fullmatch(r'-?\d+',t): ry=int(t)
+            elif t[0]=='@': y=float(t[1:])
+            elif t[0]=='>': mv=[float(v) for v in t[1:].split(',')]
+            elif t[0]=='#': via=t[1:]
             elif t in CARAS: cara=t
             else: g=t
-        r.append([n,x,z,round(ry*3.14159/180,3),cara,g])
+        r.append([n,x,z,round(ry*3.14159/180,3),cara,g]+([y,mv,via] if y or mv or via else []))
     return r
 STOP=set('el la los las un una unos unas de del que en y a se su sus por con al lo le les no si más pero como cuando este esta ese esa son fue era ser ha han hay muy ya o e ni desde hasta sobre entre sin para porque donde quien cual sabías'.split())
 def generar(path):
@@ -55,9 +58,9 @@ def generar(path):
                 if w.lower() not in STOP and len(w)>2: hot.append(w.lower())
             pal=[w for w in re.findall(r'\w+',texto.lower()) if w not in STOP and len(w)>4]
             hot+= sorted(pal,key=len,reverse=True)[:2]
-        ep={**({'estilo':'tinta'} if os.environ.get('ESTILO')=='tinta' else {}),'era':era(d),'titulo':titulo,'sub':sub,'hot':'|'.join(sorted(set(hot))),'escenas':escenas}
+        ep={**({'estilo':'tinta'} if not re.match(r'v(0\d|10)-',d) else {}),**({'modo':'ingenio'} if d[:3] in NS.get('INGENIO','').split() else {}),'era':era(d),'titulo':titulo,'sub':sub,'hot':'|'.join(sorted(set(hot))),**({'ab':[z.strip() for z in esc[-1][6][3:].split('|')]} if len(esc[-1])>6 and esc[-1][6].startswith('AB=') else {}),'escenas':escenas}
         open(D+'/ep.js','w').write('window.EP='+json.dumps(ep,ensure_ascii=False)+';\n')
-        open(D+'/escena.html','w').write('<!doctype html><html lang="es"><head><meta charset="utf-8"></head><body>'+''.join(f'<script src="{s}"></script>' for s in ['../motor/three.min.js','../motor/tres.js','../motor/mundo.js','../motor/mascota.js','../motor/tinta.js','ep.js','../motor/auto3d.js'])+'</body></html>')
+        open(D+'/escena.html','w').write('<!doctype html><html lang="es"><head><meta charset="utf-8"></head><body>'+''.join(f'<script src="{s}"></script>' for s in ['../motor/three.min.js','../motor/tres.js','../motor/mundo.js','../motor/mascota.js','../motor/tinta.js','ep.js',*([f'../herramientas/props/{d}.js'] if os.path.exists(os.path.join(SH,'herramientas/props',d+'.js')) else []),'../motor/auto3d.js'])+'</body></html>')
         n=len(esc)
         cues=[['T:s0','riser',.5],[f'T:s{n-1}','bell',.4,{'f':196}],[f'E:s{n-1}','boom',.6]]+[[f'T:s{i}','whoosh',.25] for i in range(1,n)]
         for i,x in enumerate(esc):

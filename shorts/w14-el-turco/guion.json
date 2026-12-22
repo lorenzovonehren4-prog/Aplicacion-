@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "Hace más de doscientos años, un robot jugó al ajedrez contra Napoleón. Y ganó.",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Lo construyó Wolfgang von Kempelen, para sorprender a la emperatriz María Teresa.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Era un muñeco con turbante, sentado ante un mueble lleno de engranajes.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Antes de cada partida abrían las puertas, para demostrar que no había nadie dentro.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Recorrió Europa y América, derrotando a casi todos.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "El secreto era sencillo: había una persona escondida dentro.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Un asiento deslizante le permitía moverse mientras abrían cada puerta.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "El engaño duró más de ochenta años. ¿Tú habrías sospechado?",
+  "gap": 0.5
+ }
+]

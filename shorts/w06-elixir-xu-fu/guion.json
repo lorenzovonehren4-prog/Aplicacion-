@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "¿Sabías que un emperador envió miles de jóvenes al mar, para no morir nunca?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Era Qin Shi Huang, el primero de China. Le aterraba la muerte.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "El mago Xu Fu le habló de unas islas donde vivían inmortales.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "El emperador le dio barcos y, según las crónicas, tres mil chicos y chicas.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Volvió sin elixir. Dijo que un pez gigante cerraba el paso.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "El emperador le dio arqueros. Xu Fu zarpó, y nunca regresó.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Una leyenda dice que Xu Fu se quedó a vivir en Japón.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "¿Fracasó, o fue la mejor huida de la historia?",
+  "gap": 0.5
+ }
+]

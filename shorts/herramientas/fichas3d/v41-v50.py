@@ -72,21 +72,21 @@ EP('v48-wojtek-3d','1943','EL OSO QUE FUE SOLDADO','Cargaba munición y tenía n
 ("¿Sabías que un oso fue inscrito como soldado en la Segunda Guerra Mundial?",'campo:dia','amplio,cara','oso 0 -2.4 1.5; bandera -3.4 -1','soldado -2 1 25 sorpresa; soldado 2 1 -25 alivio saluda','¡UN OSO!'),
 ("Soldados polacos lo encontraron en Irán cuando era apenas un cachorro.",'desierto:tarde','cara,cerca','osito 1.2 0 1','soldado -1 0 25 sorpresa','WOJTEK'),
 ("Lo criaron con leche y creció junto a ellos.",'interior:noche','lado,cara','osito 1.4 0 1.2; cama -3 -3; fuego 3.6 -3 .4','soldado -1.2 0 30 alivio','EN FAMILIA'),
-("Para poder llevarlo en barco a Italia, lo alistaron oficialmente.",'playa:dia','grua,lado','barco 0 -9 1.3; oso -1.6 1 .9','capitan .8 .6 -20 duda escribe; soldado 2.6 .4 -30 alivio','ALISTADO'),
+("Para poder llevarlo en vapor a Italia, lo alistaron oficialmente.",'playa:dia','grua,lado','vapor 0 -9 1.3; oso -1.6 1 .9','capitan .8 .6 -20 duda escribe; soldado 2.6 .4 -30 alivio','ALISTADO'),
 ("Le dieron nombre, rango y número.",'interior:sala','cerca,cara','mesa 0 -1.8; carta 0 -1.8 .7 @1.9; oso 1.8 .4 .9','capitan -1.4 0 30 normal señala','SOLDADO RASO'),
 ("En la batalla de Montecassino ayudó a cargar cajas de munición.",'montana:tormenta','amplio,baja','oso 0 0 1.3; cofre 0 .8 .8 @1; explosion -6 -12; canon 5 -4','soldado -2.6 1 30 sorpresa señala','MONTECASSINO','shake'),
 ("Su unidad adoptó como emblema un oso llevando un proyectil.",'interior:sala','cara,orbita','bandera -2.4 -1; bandera 2.4 -1; oso 0 -.6 1.1; bomba 0 1 .6','','EL EMBLEMA'),
 ("Terminó sus días en un zoológico de Escocia. ¿Conocías a Wojtek?",'campo:tarde','heroe,amplio','oso 1.8 -1 1.2; arbol -5 -6; interrogacion -2.8 -1','','¿LO CONOCÍAS?'),
 ])
 EP('v49-megaola','1958','LA OLA MÁS ALTA','Más alta que un rascacielos 🌊',['USGS: 1958 Lituya Bay tsunami','Smithsonian: Lituya Bay'],[
-("¿Sabías que una vez se levantó una ola más alta que un rascacielos?",'mar:tormenta','amplio,baja','barco 0 -2 .8 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),
-("Fue en la bahía Lituya, en Alaska, en mil novecientos cincuenta y ocho.",'montana:dia','grua,lado','barco -3 -6 .6 >4,0,0; arbol -7 -5; arbol 7 -6','','ALASKA 1958'),
+("¿Sabías que una vez se levantó una ola más alta que un rascacielos?",'mar:tormenta','amplio,baja','vapor 0 -2 .8 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),
+("Fue en la bahía Lituya, en Alaska, en mil novecientos cincuenta y ocho.",'montana:dia','grua,lado','vapor -3 -6 .6 >4,0,0; arbol -7 -5; arbol 7 -6','','ALASKA 1958'),
 ("Un terremoto hizo caer millones de toneladas de roca al agua.",'montana:tormenta','cerca,amplio','roca -2 -8 3 @8 >0,-8,0; roca 2 -9 4 @11 >0,-11,0; roca 0 -7 2.4 @13 >0,-13,0; polvo 0 -10 1','','EL DERRUMBE','shake'),
-("El golpe lanzó el agua hasta la ladera de enfrente.",'mar:tormenta','subir,baja','ola 0 -9 1.2; barco 0 0 .6','','LA OLA'),
+("El golpe lanzó el agua hasta la ladera de enfrente.",'mar:tormenta','subir,baja','ola 0 -9 1.2; vapor 0 0 .6','','LA OLA'),
 ("Arrancó árboles hasta una altura de más de quinientos metros.",'selva:tormenta','dron,lejos','roca -4 -3; roca 4 -4; ola 0 -13 1.2','','SIN ÁRBOLES'),
-("Un padre y su hijo estaban pescando en un barco, y la ola los levantó.",'mar:noche','cara,cerca','barco 0 -1.4 .8 >0,.8,0; luna -5 -22','marinero -1 2.4 0 alarma brazos; nino 1 2.4 0 alarma brazos','PADRE E HIJO','shake'),
-("Increíblemente, sobrevivieron.",'playa:dia','amplio,cara','barco 2 -7 .8; bandera_blanca -3 -2; sol 8 -28','marinero -1 0 15 alivio brazos; nino 1 .4 -15 alivio brazos','¡VIVOS!'),
-("La naturaleza no avisa. ¿Te imaginas verla venir?",'mar:tarde','heroe,amplio','barco 3 -8 .7; interrogacion -2.6 -1','','¿LA IMAGINAS?'),
+("Un padre y su hijo estaban pescando en un barco, y la ola los levantó.",'mar:noche','cara,cerca','vapor 0 -1.4 .8 >0,.8,0; luna -5 -22','marinero -1 2.4 0 alarma brazos; nino 1 2.4 0 alarma brazos','PADRE E HIJO','shake'),
+("Increíblemente, sobrevivieron.",'playa:dia','amplio,cara','vapor 2 -7 .8; bandera_blanca -3 -2; sol 8 -28','marinero -1 0 15 alivio brazos; nino 1 .4 -15 alivio brazos','¡VIVOS!'),
+("La naturaleza no avisa. ¿Te imaginas verla venir?",'mar:tarde','heroe,amplio','vapor 3 -8 .7; interrogacion -2.6 -1','','¿LA IMAGINAS?'),
 ])
 EP('v50-internet','1969','EL NACIMIENTO DE INTERNET','El primer mensaje se cortó a la mitad 💻',['UCLA: the first Internet message','Internet Society: brief history'],[
 ("¿Sabías que el primer mensaje de internet fue solo dos letras, porque todo se cayó?",'bunker:sala','amplio,cara','boton -3 -1; radio 3 -1','cientifico -1 0 15 sorpresa; cientifica 1.2 0 -15 alarma','L... O...','shake'),

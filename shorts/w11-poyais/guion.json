@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "Un hombre vendió tierras de un país que no existía, y cientos viajaron hasta allí.",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "El escocés Gregor MacGregor se presentaba en Londres como príncipe de Poyais.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Tenía mapas, billetes propios y hasta una guía escrita por un explorador inventado.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Unas doscientas cincuenta personas embarcaron con sus ahorros.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Buscaron la gran capital que les habían prometido.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Solo había selva. Más de la mitad murió, casi todos por enfermedades.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "¿Y el príncipe? Se fue a Francia e intentó vender Poyais otra vez.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Nunca fue condenado. ¿Tú habrías comprado un terreno?",
+  "gap": 0.5
+ }
+]

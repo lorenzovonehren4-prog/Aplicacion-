@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "Un avión con sesenta y un pasajeros se quedó sin combustible en pleno vuelo.",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Canadá, mil novecientos ochenta y tres. Un avión nuevo volaba a doce mil metros.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "De pronto, se apagaron los dos motores.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "¿El motivo? Al cargarlo, confundieron las libras con los kilos. Llevaba la mitad.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Por suerte, el comandante era aficionado a los planeadores.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Apuntó a una vieja base militar. Pero la pista ahora era un circuito, y estaba lleno de familias.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Aterrizó sin motores, arrastrando el morro, y todos sobrevivieron.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "¿Volverías a subirte a ese avión?",
+  "gap": 0.5
+ }
+]
