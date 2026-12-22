@@ -16,3 +16,6 @@ shorts/*/timeline.json
 shorts/*/*.mp4
 shorts/*/fotos/
 __pycache__/
+fotos/
+.tmp.mp4
+.err

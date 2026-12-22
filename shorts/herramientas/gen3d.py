@@ -1,0 +1,64 @@
+# Genera carpetas de episodios 3D (motor/auto3d.js). Uso desde shorts/: python3 herramientas/gen3d.py herramientas/fichas3d/<tanda>.py
+# Ficha: EP(id, titulo, sub, titulo_youtube, fuentes, [ (texto, 'set:luz', 'cam1,cam2', objetos, personajes, rótulo, extras), ... ])
+#   objetos:    'nombre x z [escala] [@altura] [>dx,dy,dz]; ...'
+#   personajes: 'tipo x z [giro en grados] [cara] [gesto]; ...'      extras: 'shake'
+import json,os,sys,re
+SH=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
+CARAS={'normal','alarma','duda','alivio','sorpresa'}
+LISTA=[]
+def EP(d,titulo,sub,yt,fuentes,esc): LISTA.append((d,titulo,sub,yt,fuentes,esc))
+def objs(s):
+    r=[]
+    for it in filter(None,(x.strip() for x in s.split(';'))):
+        a=it.split(); n,x,z=a[0],float(a[1]),float(a[2]); e=1; y=0; mv=None
+        for t in a[3:]:
+            if t[0]=='@': y=float(t[1:])
+            elif t[0]=='>': mv=[float(v) for v in t[1:].split(',')]
+            else: e=float(t)
+        r.append([n,x,y,z,e,mv])
+    return r
+def gente(s):
+    r=[]
+    for it in filter(None,(x.strip() for x in s.split(';'))):
+        a=it.split(); n,x,z=a[0],float(a[1]),float(a[2]); ry=0; cara='normal'; g=''
+        for t in a[3:]:
+            if re.fullmatch(r'-?\d+',t): ry=int(t)
+            elif t in CARAS: cara=t
+            else: g=t
+        r.append([n,x,z,round(ry*3.14159/180,3),cara,g])
+    return r
+STOP=set('el la los las un una unos unas de del que en y a se su sus por con al lo le les no si más pero como cuando este esta ese esa son fue era ser ha han hay muy ya o e ni desde hasta sobre entre sin para porque donde quien cual sabías'.split())
+def generar(path):
+    exec(open(path).read(),{'EP':EP})
+    for d,titulo,sub,yt,fuentes,esc in LISTA:
+        D=os.path.join(SH,d); os.makedirs(D,exist_ok=True)
+        guion=[{'id':f's{i}','t':x[0],'gap':.25 if i in(0,len(esc)-1) else .2} for i,x in enumerate(esc)]
+        guion[-1]['gap']=.5
+        try:
+            old={o['id']:o for o in json.load(open(D+'/guion.json'))}
+            for g in guion:
+                if g['id'] in old and old[g['id']]['t']==g['t'] and 'dur' in old[g['id']]: g['dur']=old[g['id']]['dur']
+        except Exception: pass
+        json.dump(guion,open(D+'/guion.json','w'),ensure_ascii=False,indent=1)
+        hot=[]; escenas=[]
+        for i,x in enumerate(esc):
+            texto,sl,cam,ob,ge,big=x[:6]; ex=x[6] if len(x)>6 else ''
+            st,luz=sl.split(':'); c=cam.split(',')
+            escenas.append({'set':st,'luz':luz,'cam':[c[0],c[-1]],'obj':objs(ob),'gente':gente(ge),'big':big,'shake':'shake' in ex})
+            for w in re.findall(r'\w+',(big or '').split('~')[0].replace('<br>',' ')):
+                if w.lower() not in STOP and len(w)>2: hot.append(w.lower())
+            pal=[w for w in re.findall(r'\w+',texto.lower()) if w not in STOP and len(w)>4]
+            hot+= sorted(pal,key=len,reverse=True)[:2]
+        ep={'titulo':titulo,'sub':sub,'hot':'|'.join(sorted(set(hot))),'escenas':escenas}
+        open(D+'/ep.js','w').write('window.EP='+json.dumps(ep,ensure_ascii=False)+';\n')
+        open(D+'/escena.html','w').write('<!doctype html><html lang="es"><head><meta charset="utf-8"></head><body>'+''.join(f'<script src="{s}"></script>' for s in ['../motor/three.min.js','../motor/tres.js','../motor/mundo.js','../motor/mascota.js','ep.js','../motor/auto3d.js'])+'</body></html>')
+        n=len(esc)
+        cues=[['T:s0','riser',.5],[f'T:s{n-1}','bell',.4,{'f':196}],[f'E:s{n-1}','boom',.6]]+[[f'T:s{i}','whoosh',.25] for i in range(1,n)]
+        for i,x in enumerate(esc):
+            if len(x)>6 and 'shake' in x[6]: cues.append([f'T:s{i}','boom',.7])
+        cues.append([f'T:s{n//2}','sting',.5]); cues.append([f'T:s{n-3}','heartbeat',.45])
+        key=['re','mi','la','sol','do'][sum(map(ord,d))%5]
+        json.dump({'duck':.72,'bed':.75,'reverb':.2,'plan':[[0,'END','pad',{'chord':[.5,.6,.9],'key':key}],['T:s1',f'T:s{n//2}','ostinato',{'bpm':100,'amp':.045,'key':key}],[f'T:s{n//2}',f'T:s{n-1}','drums',{'bpm':116,'pat':'BtbtBtbb'}],[f'T:s{n//2}','END','drone',{'gain':.3}]],'cues':cues},open(D+'/pista.json','w'))
+        json.dump({'titulo':yt,'fuentes':fuentes,'gancho':esc[0][0]},open(D+'/meta.json','w'),ensure_ascii=False,indent=1)
+    return [x[0] for x in LISTA]
+if __name__=='__main__': print(' '.join(generar(sys.argv[1])))

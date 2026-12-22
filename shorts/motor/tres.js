@@ -50,7 +50,7 @@ run(cfg){
   segs.forEach(s=>{ const ch=capChunks(s.t), tot=ch.reduce((a,x)=>a+x.length+2,0); let a=0; s.caps=ch.map(x=>{ const o={t0:s.start+s.dur*a/tot,txt:x}; a+=x.length+2; o.t1=s.start+s.dur*a/tot; return o; }); s.caps[s.caps.length-1].t1=s.start+s.dur+.12; });
   const hl=(txt,on)=>txt.split(' ').map((w,i)=>{ const hot=HOT.test(w.replace(/[^\p{L}\p{N}.%]/gu,'').replace(/\.$/,'')); return i===on?`<span class="on">${w}</span>`:hot?`<b>${w}</b>`:w; }).join(' ');
   const R=new THREE.WebGLRenderer({canvas:$('gl'),antialias:true,preserveDrawingBuffer:true});
-  R.setPixelRatio(cfg.calidad?1.6:1); R.setSize(W,H,false); R.outputColorSpace=THREE.SRGBColorSpace; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=cfg.exposicion||1.05;
+  R.setPixelRatio(cfg.ratio||(cfg.calidad?1.6:1)); R.setSize(W,H,false); R.outputColorSpace=THREE.SRGBColorSpace; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=cfg.exposicion||1.05;
   R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFSoftShadowMap;
   // calidad alta: resplandor en las luces (copia reducida y desenfocada en modo «screen»)
   let glow=null; if(cfg.calidad){ const c=document.createElement('canvas'); c.width=270; c.height=480; c.className='ov'; c.style.mixBlendMode='screen'; c.style.opacity=(cfg.brillo??.5); $('gl').insertAdjacentElement('afterend',c); glow=c.getContext('2d'); window.__HQ=true; }

@@ -53,6 +53,20 @@ const MASCOTA={
  persona(THREE,scene,o={}){
   const K=kit(THREE), {M,O,esf,cil}=K, P=cuerpo(THREE,K,{ropa:o.ropa||'#4f6446',pant:o.pant||'#34402f',piel:o.piel}), R=P.R;
   const pelo=O(new THREE.SphereGeometry(R*1.04,28,14,0,Math.PI*2,0,Math.PI*.36),M(o.pelo||'#4a2e18'),.02); pelo.rotation.x=-.28; P.ca.add(pelo);
+  if(o.barba){ const b=O(esf(R*.5,20,14),M(o.barba),.02); b.scale.set(1.05,.85,.6); b.position.set(0,-R*.62,R*.5); P.ca.add(b); }
+  if(o.largo){ const h=O(esf(R*.9,20,14),M(o.pelo||'#4a2e18'),.025); h.scale.set(1.12,1.25,.7); h.position.set(0,-R*.3,-R*.45); P.ca.add(h); }
+  if(o.falda){ const f=O(cil(.42,.82,1.0),M(o.ropa||'#a04a6a'),.035); f.position.y=.58; P.c.add(f); P.pL.visible=P.pR.visible=false; }
+  const S=o.sombrero;
+  if(S==='corona'){ const a=O(cil(R*.62,R*.55,R*.34,20),M('#ffcc22'),.025); a.position.y=R*1.08; P.ca.add(a); for(let i=0;i<6;i++){ const q=O(new THREE.ConeGeometry(R*.11,R*.32,8),M('#ffcc22'),.012); q.position.set(Math.cos(i*1.047)*R*.52,R*1.4,Math.sin(i*1.047)*R*.52); P.ca.add(q); } }
+  if(S==='copa'){ const a=O(cil(R*1.15,R*1.15,.06),M('#161616'),.025), b=O(cil(R*.66,R*.7,R*1.1),M('#161616'),.025); a.position.y=R*.82; b.position.y=R*1.38; P.ca.add(a,b); }
+  if(S==='paja'){ const a=O(cil(R*1.45,R*1.5,.07),M('#e0bc6a'),.03), b=O(cil(R*.6,R*.72,R*.55),M('#e0bc6a'),.025); a.position.y=R*.8; b.position.y=R*1.1; P.ca.add(a,b); }
+  if(S==='casco'){ const a=O(new THREE.SphereGeometry(R*1.12,24,14,0,Math.PI*2,0,Math.PI*.42),M(o.color||'#8a9098'),.035); a.position.y=R*.06; a.rotation.x=-.22; P.ca.add(a); }
+  if(S==='cresta'){ const a=O(new THREE.SphereGeometry(R*1.12,24,14,0,Math.PI*2,0,Math.PI*.4),M('#c8a040'),.035); a.rotation.x=-.2; const c=O(new THREE.TorusGeometry(R*.9,R*.16,8,20,Math.PI),M('#c0261e'),.02); c.rotation.y=Math.PI/2; c.position.y=R*.34; P.ca.add(a,c); }
+  if(S==='nemes'){ const a=O(new THREE.SphereGeometry(R*1.12,24,14,0,Math.PI*2,0,Math.PI*.4),M('#e8b820'),.03); a.rotation.x=-.3; P.ca.add(a); for(const q of [-1,1]){ const l=O(new THREE.BoxGeometry(R*.34,R*1.3,R*.3),M('#2a50a8'),.02); l.position.set(q*R*.95,-R*.3,R*.1); P.ca.add(l); } }
+  if(S==='turbante'){ const a=O(esf(R*1.08,24,16),M(o.color||'#e8e0cc'),.03); a.scale.set(1,.55,1); a.position.y=R*.72; P.ca.add(a); }
+  if(S==='pirata'){ const a=O(cil(R*.5,R*1.3,R*.55,3),M('#1a1410'),.03); a.position.y=R*1.02; a.rotation.y=Math.PI; P.ca.add(a); }
+  if(S==='capucha'){ const a=O(new THREE.SphereGeometry(R*1.16,24,16,0,Math.PI*2,0,Math.PI*.55),M(o.ropa||'#6a4a2a'),.03); a.rotation.x=-.55; P.ca.add(a); }
+  if(S==='esfera'){ const a=new THREE.Mesh(esf(R*1.3,28,20),new THREE.MeshPhongMaterial({color:'#bfe0ff',transparent:true,opacity:.22,shininess:120})); P.ca.add(a); }
   if(o.gorra!==null){ const copa=O(cil(R*1.12,R*.86,R*.36),M(o.gorra||'#43563a'),.035); copa.position.y=R*1.04; const banda=new THREE.Mesh(cil(R*.9,R*.88,R*.18),M('#a81e1e')); banda.position.y=R*.82;
     const vis=O(new THREE.CylinderGeometry(R*.66,R*.66,.05,24,1,false,-Math.PI/2,Math.PI),M('#15100c'),.02); vis.position.set(0,R*.74,R*.62); vis.rotation.x=.16;
     const est=new THREE.Mesh(esf(R*.1,10,8),M('#ffd23a')); est.position.set(0,R*1.02,R*1.02); P.ca.add(copa,banda,vis,est); }
@@ -80,5 +94,6 @@ const MASCOTA={
     if(tipo==='camina'){ const a=Math.sin(t*8); pL.rotation.x=a*.6; pR.rotation.x=-a*.6; bL.rotation.x=-a*.5; bR.rotation.x=a*.5; c.position.y=Math.abs(a)*.08; }
     expr(e,t); };
   g.pose('quieto',0); return g; } };
+MASCOTA.kit=kit;
 window.MASCOTA=MASCOTA;
 })();
