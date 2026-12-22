@@ -7,9 +7,9 @@
  },
  {
   "id": "s1",
-  "t": "Plena Segunda Guerra Mundial. Los submarinos alemanes hundían barco tras barco.",
+  "t": "Plena guerra mundial. Los submarinos alemanes hundían barco tras barco.",
   "gap": 0.2,
-  "dur": 4.586
+  "dur": 4.196
  },
  {
   "id": "s2",
@@ -25,15 +25,15 @@
  },
  {
   "id": "s4",
-  "t": "Un problema: al hielo le das un golpe, y se parte.",
+  "t": "Un problema: de un golpe, el hielo se parte.",
   "gap": 0.2,
-  "dur": 2.636
+  "dur": 2.337
  },
  {
   "id": "s5",
   "t": "Y encima, se derrite.",
   "gap": 0.2,
-  "dur": 1.367
+  "dur": 1.368
  },
  {
   "id": "s6",
@@ -55,15 +55,15 @@
  },
  {
   "id": "s9",
-  "t": "Y al derretirse por fuera, las fibras hacen de abrigo.",
+  "t": "Al derretirse por fuera, las fibras hacen de abrigo.",
   "gap": 0.2,
-  "dur": 2.478
+  "dur": 2.397
  },
  {
   "id": "s10",
-  "t": "Se cuenta que un jefe militar disparó al hielo normal, y saltó en pedazos.",
+  "t": "Se cuenta que un jefe militar disparó al hielo normal: hecho añicos.",
   "gap": 0.2,
-  "dur": 3.553
+  "dur": 3.199
  },
  {
   "id": "s11",
@@ -73,9 +73,9 @@
  },
  {
   "id": "s12",
-  "t": "¿Y qué falló? Que enfriarlo pedía más acero que un barco de acero.",
+  "t": "¿Qué falló? Enfriarlo pedía más acero que un barco de acero.",
   "gap": 0.2,
-  "dur": 3.77
+  "dur": 3.6
  },
  {
   "id": "s13",
@@ -91,8 +91,8 @@
  },
  {
   "id": "s15",
-  "t": "¿Tú subirías? ¿A, con buen abrigo, o B, ni con flotador? Comenta tu letra.",
+  "t": "¿Subirías? ¿A, con buen abrigo, o B, ni con flotador? Comenta tu letra.",
   "gap": 0.5,
-  "dur": 6.035
+  "dur": 5.995
  }
 ]

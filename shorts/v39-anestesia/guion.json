@@ -1,9 +1,8 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que antes las operaciones se hacían con el paciente despierto?",
-  "gap": 0.25,
-  "dur": 3.698
+  "t": "Antes las operaciones se hacían con el paciente despierto.",
+  "gap": 0.25
  },
  {
   "id": "s1",

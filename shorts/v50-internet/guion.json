@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que el primer mensaje de internet fue solo dos letras, porque todo se cayó?",
-  "gap": 0.25,
-  "dur": 3.971
+  "t": "El primer mensaje de internet fue solo dos letras, porque todo se cayó.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Octubre de mil novecientos sesenta y nueve, en una universidad de California.",
-  "gap": 0.2,
-  "dur": 3.58
+  "t": "Pasó en una universidad de California.",
+  "gap": 0.2
  },
  {
   "id": "s2",

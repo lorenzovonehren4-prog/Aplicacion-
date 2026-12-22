@@ -59,8 +59,8 @@ EP('v16-everest','1953','LA CIMA DEL MUNDO','Los primeros en pisar el Everest �
 ("Hoy miles lo han intentado. ¿Tú subirías?",'montana:tarde','heroe,lejos','interrogacion 2.6 -1; bandera -3 -2','explorador -1.4 0 20 normal saluda','¿SUBIRÍAS?'),
 ])
 EP('v17-gagarin','1961','EL PRIMER HOMBRE EN EL ESPACIO','Dio la vuelta a la Tierra en menos de dos horas 🚀',['Britannica: Yuri Gagarin','ESA: Yuri Gagarin'],[
-("¿Sabías que el primer viaje al espacio duró menos de dos horas?",'espacio:espacio','amplio,cerca','tierra 0 -5 1.5 @-1; cohete 2 -1 .5 >-4,1.5,0','','108 MINUTOS'),
-("Doce de abril de mil novecientos sesenta y uno. Yuri Gagarin, piloto soviético, tiene veintisiete años.",'interior:sala','cara,cerca','radio 3 -2; bandera -3.6 -3','astronauta 0 0 0 alivio saluda','YURI GAGARIN'),
+("El primer viaje al espacio duró menos de dos horas.",'espacio:espacio','amplio,cerca','tierra 0 -5 1.5 @-1; cohete 2 -1 .5 >-4,1.5,0','','108 MINUTOS'),
+("Yuri Gagarin, piloto soviético, tiene veintisiete años.",'interior:sala','cara,cerca','radio 3 -2; bandera -3.6 -3','astronauta 0 0 0 alivio saluda','YURI GAGARIN'),
 ("Antes del despegue, gritó: ¡vámonos!",'campo:dia','subir,baja','cohete 0 -5 1.8 >0,10,0; bandera -3.4 -3 1.2; humo -1.6 -4; humo 1.6 -4; fuego 0 -4 1.5','','¡VÁMONOS!','shake'),
 ("Su nave, la Vostok uno, daba la vuelta al planeta a unos veintisiete mil kilómetros por hora.",'espacio:espacio','lado,orbita','tierra 0 -6 1.6 @-1; luna -9 -18 .8','','VOSTOK 1'),
 ("Fue el primer ser humano en ver la Tierra desde el espacio.",'espacio:espacio','cara,amplio','tierra 3.6 -6 1.2 @0','astronauta -.4 0 10 sorpresa','LA VIO'),
@@ -69,7 +69,7 @@ EP('v17-gagarin','1961','EL PRIMER HOMBRE EN EL ESPACIO','Dio la vuelta a la Tie
 ("Cambió la historia en ciento ocho minutos. ¿Qué habrías mirado primero?",'espacio:espacio','heroe,amplio','tierra 0 -4 1.1 @-.4; interrogacion 2.4 -1','','¿QUÉ MIRARÍAS?'),
 ])
 EP('v18-amelia','1937','AMELIA EARHART','Desapareció sobre el océano y aún la buscan ✈️',['Britannica: Amelia Earhart','Smithsonian National Air and Space Museum: Amelia Earhart'],[
-("¿Sabías que una de las aviadoras más famosas desapareció sin dejar rastro?",'mar:tormenta','amplio,cara','bimotor 0 -5 1 @3 >4,.5,-4; nube -7 -14','','DESAPARECIÓ','shake'),
+("Una de las aviadoras más famosas desapareció sin dejar rastro.",'mar:tormenta','amplio,cara','bimotor 0 -5 1 @3 >4,.5,-4; nube -7 -14','','DESAPARECIÓ','shake'),
 ("Amelia Earhart fue la primera mujer en cruzar sola el Atlántico en avión.",'campo:dia','cerca,cara','bimotor 0 -6 1.1 @.3','aviadora 0 0 0 alivio saluda; periodista -2.2 -1 30; hombre 2.2 -1 -30 sorpresa brazos','AMELIA EARHART'),
 ("En mil novecientos treinta y siete quiso dar la vuelta al mundo.",'interior:sala','lado,cerca','mapa 0 -2 1.2 @3.6; mesa 0 -1.4','aviadora -1.5 .8 35 normal señala; capitan 1.6 .6 -35 duda','1937'),
 ("Ya llevaba recorrida la mayor parte del camino, con su navegante Fred Noonan.",'mar:dia','lado,dron','bimotor 0 -4 1 @2.4 >6,0,0; sol 8 -26; nube -8 -16','','35.000 KM'),
@@ -79,7 +79,7 @@ EP('v18-amelia','1937','AMELIA EARHART','Desapareció sobre el océano y aún la
 ("Muchos creen que cayó al mar. ¿Cuál es tu teoría?",'playa:noche','heroe,amplio','interrogacion 0 -3 1.6; luna 5 -20','','¿TU TEORÍA?'),
 ])
 EP('v19-amundsen','1911','LA CARRERA AL POLO SUR','Dos equipos corrieron al fin del mundo y uno no volvió 🧊',['Britannica: Roald Amundsen','Britannica: Robert Falcon Scott'],[
-("¿Sabías que dos hombres hicieron una carrera hasta el fin del mundo, y uno no volvió?",'antartida:tormenta','amplio,cara','bandera -3 -3; bandera_azul 3 -3','explorador -1.3 0 25 duda; capitan 1.3 0 -25 duda','LA CARRERA'),
+("Dos hombres hicieron una carrera hasta el fin del mundo, y uno no volvió.",'antartida:tormenta','amplio,cara','bandera -3 -3; bandera_azul 3 -3','explorador -1.3 0 25 duda; capitan 1.3 0 -25 duda','LA CARRERA'),
 ("En mil novecientos once, el noruego Amundsen y el británico Scott querían llegar al Polo Sur.",'antartida:dia','grua,lado','tienda -4 -3; tienda 4 -4; barco 0 -20 1.2','explorador -1.6 0 20 normal saluda; capitan 1.6 0 -20 normal saluda','1911'),
 ("Amundsen usó perros de trineo y ropa de pieles.",'antartida:dia','lado,cerca','perro -.8 -1 >2.2,0,0; perro .3 -1.8 >2.2,0,0; perro .2 .3 >2.2,0,0','explorador -2 0 90 alivio camina','PERROS'),
 ("Scott confió en ponis y motores, que fallaron, y sus hombres arrastraron los trineos.",'antartida:tormenta','lado,cara','caballo -3 -4 1; coche 4 -5 .8; cofre -.2 -.6 1.2','capitan 1.6 .4 90 alarma camina; marinero 2.8 .8 90 duda camina','FALLARON'),
@@ -89,7 +89,7 @@ EP('v19-amundsen','1911','LA CARRERA AL POLO SUR','Dos equipos corrieron al fin 
 ("Llegar es solo la mitad del viaje. ¿A cuál de los dos admiras más?",'antartida:dia','heroe,amplio','bandera -2.8 -2; bandera_azul 2.8 -2; interrogacion 0 -3','','¿A CUÁL?'),
 ])
 EP('v20-galileo','1610','GALILEO','Miró al cielo y casi le cuesta todo 🔭',['Britannica: Galileo Galilei','Museo Galileo de Florencia'],[
-("¿Sabías que a un hombre lo encerraron en su casa por decir que la Tierra se mueve?",'interior:noche','amplio,cara','telescopio 2.6 -1.4; tierra -3 -2 .5 @.6','sabio -.4 0 0 duda','¡SE MUEVE!'),
+("A un hombre lo encerraron en su casa por decir que la Tierra se mueve.",'interior:noche','amplio,cara','telescopio 2.6 -1.4; tierra -3 -2 .5 @.6','sabio -.4 0 0 duda','¡SE MUEVE!'),
 ("Galileo Galilei mejoró un invento nuevo: el telescopio.",'interior:sala','cara,cerca','telescopio 1.8 -.6 1.1; libro -2.8 -2 1 @1.8; mesa -2.8 -2','sabio -.8 0 15 alivio señala','GALILEO'),
 ("En mil seiscientos diez descubrió cuatro lunas girando alrededor de Júpiter.",'campo:noche','baja,grua','telescopio -1.8 0 1; sol 2 -16 1.2 @-1; luna 5.5 -16 .35 @2; luna -2 -16 .28 @1; luna 3.6 -16 .3 @-1','sabio 1 .6 -150 sorpresa','4 LUNAS'),
 ("No todo giraba alrededor de la Tierra.",'espacio:espacio','orbita,amplio','sol 0 -10 1.4 @-5; tierra 3 -5 .55 @0; luna -4 -6 .5 @-4','','EL SOL AL CENTRO'),

@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que la maratón nació de un hombre que, según la leyenda, murió al terminar de correr?",
-  "gap": 0.25,
-  "dur": 4.585
+  "t": "La maratón nació de un hombre que, según la leyenda, murió al terminar de correr.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Año cuatrocientos noventa antes de Cristo. Los persas desembarcan cerca de Atenas.",
-  "gap": 0.2,
-  "dur": 5.091
+  "t": "Los persas desembarcan cerca de Atenas.",
+  "gap": 0.2
  },
  {
   "id": "s2",

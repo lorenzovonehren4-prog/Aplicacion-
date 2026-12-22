@@ -9,7 +9,7 @@
   "id": "s1",
   "t": "Como una piedra en un lago.",
   "gap": 0.2,
-  "dur": 1.225
+  "dur": 1.222
  },
  {
   "id": "s2",
@@ -43,9 +43,9 @@
  },
  {
   "id": "s7",
-  "t": "Y la primera versión, redonda, se rompió al tocar el agua.",
+  "t": "La primera, redonda, se rompió al tocar el agua.",
   "gap": 0.2,
-  "dur": 3.084
+  "dur": 2.743
  },
  {
   "id": "s8",

@@ -2,7 +2,7 @@ ERA={'w21':'xx','w22':'xx','w23':'xx','w24':'xx','w25':'xx','w26':'xx','w27':'xx
 ALEGRE='w21 w24 w28 w29'
 EP('w21-kanakuri','1912','54 AÑOS PARA LLEGAR','Tardó más de 54 años en acabar una maratón 🏃',['Guinness World Records: longest time to complete a marathon','Olympics.com: Shizo Kanaguri','Tokyo Weekender: Shizo Kanakuri'],[
 ("Este hombre tardó más de cincuenta y cuatro años en terminar una maratón.",'campo:dia','amplio,cara','bandera_blanca -3 -2; bandera_blanca 3 -2','sabio 0 0 0 alivio brazos','54 AÑOS'),
-("Shizo Kanakuri corrió por Japón en los Juegos de Estocolmo de mil novecientos doce.",'ciudad:dia','lado,grua','bandera_azul -3 -4; bandera_blanca 3 -4','hombre 0 .6 90 normal corre; marinero -1.6 -.8 90 normal corre','1912'),
+("Shizo Kanakuri corrió por Japón en los Juegos de Estocolmo.",'ciudad:dia','lado,grua','bandera_azul -3 -4; bandera_blanca 3 -4','hombre 0 .6 90 normal corre; marinero -1.6 -.8 90 normal corre','1912'),
 ("Hacía más de treinta grados, y muchos corredores abandonaron.",'campo:dia','cerca,baja','sol 4 -26 1.3','hombre -1.4 .6 20 alarma; marinero 1.4 -.4 -30 duda','32 °C'),
 ("Agotado, paró en casa de una familia, bebió algo y se quedó dormido.",'interior:tarde','cara,cerca','cama 0 -2.6 1.1; cubo 3 -1.6 .5','hombre 0 .6 0 alivio tumbado; mujer -2.2 -.8 40 sorpresa','ZZZ'),
 ("Regresó a Japón sin avisar a nadie, y en Suecia lo dieron por desaparecido.",'ciudad:noche','orbita,lejos','luna -2 -30; interrogacion 0 -3','policia -1.4 .4 30 duda; periodista 1.4 .4 -30 alarma','DESAPARECIDO','shake'),
@@ -12,7 +12,7 @@ EP('w21-kanakuri','1912','54 AÑOS PARA LLEGAR','Tardó más de 54 años en acab
 ])
 EP('w22-u1206','1945','EL RETRETE FATAL','Un submarino de guerra perdido por un retrete 🚽',['Wikipedia: German submarine U-1206','uboat.net: patrol info for U-1206','Mental Floss: The toilet malfunction that sank a U-boat'],[
 ("Un submarino de guerra se perdió por culpa de su retrete.",'fondo:noche','amplio,lado','submarino 0 -4 1.3','','¿UN RETRETE?'),
-("Abril de mil novecientos cuarenta y cinco. El alemán U mil doscientos seis patrullaba Escocia.",'mar:tormenta','dron,lado','submarino -1 -5 1.2 >3,0,0','','U-1206'),
+("Era alemán, y patrullaba cerca de Escocia.",'mar:tormenta','dron,lado','submarino -1 -5 1.2 >3,0,0','','U-1206'),
 ("Tenía un modelo nuevo, que podía usarse a gran profundidad.",'bunker:sala','cara,cerca','cubo 0 -1.4 1','ingeniero -1.7 .2 35 alivio señala; marinero 1.7 .2 -35 duda','ALTA PRESIÓN'),
 ("Pero había que abrir y cerrar las válvulas en el orden exacto.",'bunker:noche','lado,cara','cubo 2.4 -1 .9; libro 0 -1.6 .8 @2.2','capitan -1 .2 25 duda piensa','EL ORDEN EXACTO'),
 ("Según la versión más conocida, alguien se equivocó, y el mar entró a chorro.",'bunker:noche','cerca,baja','ola 0 -5 .7','marinero -1.5 .5 -20 alarma brazos; capitan 1.5 .5 20 alarma','¡AGUA!','shake'),
@@ -22,7 +22,7 @@ EP('w22-u1206','1945','EL RETRETE FATAL','Un submarino de guerra perdido por un 
 ])
 EP('w23-peigneur','1980','EL LAGO QUE SE VACIÓ','Perforaron un lago… y se fue por el agujero 🌀',['64 Parishes: Lake Peigneur Drilling Accident','Atlas Obscura: Lake Peigneur','Wikipedia: Lake Peigneur'],[
 ("Un lago entero desapareció por un agujero del tamaño de un plato.",'mar:dia','amplio,cara','banera 0 -.6 1.2','','UN AGUJERO'),
-("Luisiana, mil novecientos ochenta. Una petrolera perforaba el fondo del lago Peigneur.",'mar:dia','dron,grua','bandera_eeuu 0 -3 1.2','','1980'),
+("Una petrolera perforaba el fondo del lago Peigneur, en Luisiana.",'mar:dia','dron,grua','bandera_eeuu 0 -3 1.2','','1980'),
 ("Pero debajo había una mina de sal, llena de galerías y de gente trabajando.",'cueva:noche','lado,cara','lampara -2.8 -2 .8; mapa 0 -4 .8 @3','minero 0 .4 0 normal piensa','UNA MINA DEBAJO'),
 ("El taladro la tocó. El agua disolvía la sal, y el agujero crecía sin parar.",'cueva:noche','cerca,baja','ola 0 -7 .8','minero -1.4 .6 -25 alarma; obrero 1.4 .6 25 alarma','EL AGUJERO CRECE','shake'),
 ("Los cincuenta y cinco mineros corrieron hacia la salida.",'cueva:noche','lado,cerca','lampara 3 -3 .8','minero -1.8 .8 90 alarma corre; obrero 0 -.2 90 alarma corre; minero 1.6 -1 90 alarma corre','¡FUERA!'),
@@ -52,7 +52,7 @@ EP('w25-radio','1928','CHICAS QUE BRILLABAN','Brillaban en la oscuridad y nadie 
 ])
 EP('w26-sugihara','1940','EL CÓNSUL','Desobedeció a su país y salvó miles de vidas ✍️',['Yad Vashem: Chiune Sugihara','USHMM Holocaust Encyclopedia: Chiune Sugihara','Jewish Virtual Library: Chiune Sugihara'],[
 ("Con una pluma y tinta, este hombre salvó a miles de personas.",'interior:sala','amplio,cara','mesa 0 -1.5; carta 0 -1.5 .6 @2.2','noble 0 .2 0 normal escribe','UNA PLUMA'),
-("Lituania, mil novecientos cuarenta. Chiune Sugihara era cónsul de Japón.",'ciudad:dia','grua,lado','casa -5 -6; bandera_blanca 3 -3','noble 0 .4 0 normal saluda','1940'),
+("Chiune Sugihara era cónsul de Japón en Lituania.",'ciudad:dia','grua,lado','casa -5 -6; bandera_blanca 3 -3','noble 0 .4 0 normal saluda','1940'),
 ("Su puerta se llenó de refugiados judíos. Necesitaban un visado para huir.",'ciudad:tarde','cara,dron','cofre -3 -1.4 .6','hombre -2 .4 20 alarma; mujer -.6 .8 10 alarma; nino .7 .9 -10 duda; sabio 2 .4 -20 alarma','SIN SALIDA'),
 ("Pidió permiso a Tokio tres veces. Tres veces le dijeron que no.",'interior:noche','cerca,cara','mesa 0 -1.6; carta -.9 -1.6 .5 @2; carta 0 -1.6 .5 @2; carta .9 -1.6 .5 @2','noble 0 .3 0 alarma piensa','NO. NO. NO.','shake'),
 ("Entonces desobedeció, y empezó a escribirlos a mano, sin parar.",'interior:noche','lado,cerca','mesa 0 -1.6; lampara 2.8 -1.8; libro 0 -1.6 .6 @1.8','noble -.8 .2 25 normal escribe','DESOBEDECIÓ'),
@@ -72,7 +72,7 @@ EP('w27-krikaliov','1991','ATRAPADO EN ÓRBITA','Su país desapareció mientras 
 ])
 EP('w28-gimli','1983','AVIÓN SIN GASOLINA','Un avión sin combustible por confundir libras y kilos ✈️',['FAA Lessons Learned: Air Canada C-GAUN','CBC Archives: Gimli Glider emergency','AOPA: The Gimli Glider'],[
 ("Un avión con sesenta y un pasajeros se quedó sin combustible en pleno vuelo.",'mar:dia','amplio,cara','avion 0 -3 1.2 @4','','SIN COMBUSTIBLE'),
-("Canadá, mil novecientos ochenta y tres. Un avión nuevo volaba a doce mil metros.",'campo:dia','grua,lado','avion -3 -8 1 @8 >6,0,0','','1983'),
+("Era nuevo, y volaba sobre Canadá, a doce mil metros.",'campo:dia','grua,lado','avion -3 -8 1 @8 >6,0,0','','1983'),
 ("De pronto, se apagaron los dos motores.",'mar:tarde','cerca,baja','avion 0 -4 1.3 @4.5 >1,-1,0','','SILENCIO','shake'),
 ("¿El motivo? Al cargarlo, confundieron las libras con los kilos. Llevaba la mitad.",'interior:sala','cara,lado','barril -2.8 -1.6 .8; barril 3 -1.6 .45','obrero -1.2 .2 25 sorpresa; ingeniero 1.2 .2 -25 alarma piensa','LIBRAS O KILOS'),
 ("Por suerte, el comandante era aficionado a los planeadores.",'campo:tarde','cara,orbita','avion 0 -10 .8 @7','capitan 0 .2 0 alivio saluda','PLANEADORES'),
@@ -82,7 +82,7 @@ EP('w28-gimli','1983','AVIÓN SIN GASOLINA','Un avión sin combustible por confu
 ])
 EP('w29-caramelos','1948','LLUVIA DE CHOCOLATE','El piloto que bombardeó Berlín con chocolate 🍫',['PBS American Experience: Gail Halvorsen','Smithsonian Magazine: The Berlin Candy Bomber','U.S. Air Force: Candy Bomber'],[
 ("Este piloto bombardeó Berlín… con chocolate.",'ciudad:dia','amplio,cara','paracaidas -2.6 -3 .7 @5 >0,-3,0; paracaidas 2.6 -4 .7 @6 >0,-3,0','capitan 0 0 0 alivio saluda','¿CHOCOLATE?'),
-("Mil novecientos cuarenta y ocho. La ciudad estaba bloqueada, y la comida llegaba por aire.",'ciudad:tormenta','grua,dron','muro 0 -9 .8; barril 2.4 -2 .7','mujer -1.3 .4 15 duda; nino .6 .8 0 duda','BLOQUEADA'),
+("Berlín estaba bloqueada, y la comida llegaba por aire.",'ciudad:tormenta','grua,dron','muro 0 -9 .8; barril 2.4 -2 .7','mujer -1.3 .4 15 duda; nino .6 .8 0 duda','BLOQUEADA'),
 ("Gail Halvorsen vio a unos treinta niños tras la valla del aeropuerto.",'campo:dia','cara,lado','muro 0 -4 .4','nino -1.6 0 20 normal; nina 0 .2 0 alivio saluda; nino 1.6 0 -20 normal','30 NIÑOS'),
 ("Solo llevaba dos chicles. Los partieron, y nadie se peleó.",'campo:tarde','cerca,cara','carta 0 0 .4 @3.4','capitan -1.5 0 35 alivio; nina .4 .4 -25 alivio; nino 1.9 0 -30 alivio','DOS CHICLES'),
 ("Les prometió más. Para reconocerlo, movería las alas.",'campo:dia','orbita,baja','arbol -5 -7','capitan 0 0 0 alivio brazos','LA SEÑAL'),
@@ -92,7 +92,7 @@ EP('w29-caramelos','1948','LLUVIA DE CHOCOLATE','El piloto que bombardeó Berlí
 ])
 EP('w30-la-cosa','1945','EL REGALO ESPÍA','Unos niños le regalaron un micrófono espía 🎁',['CIA: Compromise of the Great Seal','NSA National Cryptologic Museum: Great Seal','Crypto Museum: The Thing'],[
 ("Unos niños le regalaron un micrófono espía a un embajador.",'interior:sala','amplio,cara','moneda 0 -1.4 1 @3.6','nino -1.4 .3 25 alivio; nina 0 .6 0 alivio; noble 1.5 0 -30 sorpresa','UN REGALO'),
-("Moscú, mil novecientos cuarenta y cinco. Era un escudo de Estados Unidos, tallado en madera.",'interior:dia','cerca,orbita','bandera_eeuu -3 -3; bandera 3 -3; moneda 0 -2 1.1 @3.2','noble 0 .4 0 alivio brazos','EL ESCUDO'),
+("Era un escudo de Estados Unidos, tallado en madera.",'interior:dia','cerca,orbita','bandera_eeuu -3 -3; bandera 3 -3; moneda 0 -2 1.1 @3.2','noble 0 .4 0 alivio brazos','EL ESCUDO'),
 ("Lo colgó en su despacho, y nadie sospechó nada.",'interior:sala','cara,lado','moneda 0 -4 1 @4.4; mesa 0 -1.8','noble -1 .2 20 normal escribe','EN LA PARED'),
 ("Pero dentro había un aparato escondido, que transmitía las conversaciones.",'interior:noche','cerca,cara','moneda 0 -2 1.2 @3.4; interrogacion 2.8 -1.6 .7','capitan -1.4 .3 25 normal; noble 1.4 .3 -25 normal','ESCUCHABAN','shake'),
 ("No tenía cables ni pilas. Por eso era casi imposible de encontrar.",'laboratorio:sala','cara,orbita','mesa 0 -1.7; moneda 0 -1.7 .5 @2.2','cientifico -1.4 .2 25 sorpresa; cientifica 1.4 .2 -25 duda piensa','SIN PILAS'),

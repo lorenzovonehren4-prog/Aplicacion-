@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que un niño mordido por un perro rabioso cambió la medicina?",
-  "gap": 0.25,
-  "dur": 3.062
+  "t": "Un niño mordido por un perro rabioso cambió la medicina.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Francia, mil ochocientos ochenta y cinco. Joseph Meister tenía nueve años.",
-  "gap": 0.2,
-  "dur": 5.008
+  "t": "Joseph Meister tenía nueve años.",
+  "gap": 0.2
  },
  {
   "id": "s2",

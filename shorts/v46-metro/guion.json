@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que el primer metro del mundo funcionaba con locomotoras de humo, bajo tierra?",
-  "gap": 0.25,
-  "dur": 4.058
+  "t": "El primer metro del mundo funcionaba con locomotoras de humo, bajo tierra.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Londres, mil ochocientos sesenta y tres. Las calles estaban siempre atascadas.",
-  "gap": 0.2,
-  "dur": 5.065
+  "t": "Las calles de Londres estaban siempre atascadas.",
+  "gap": 0.2
  },
  {
   "id": "s2",

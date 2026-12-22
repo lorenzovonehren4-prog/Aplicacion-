@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que una epidemia encerró a un estudiante en casa, y él cambió la ciencia?",
-  "gap": 0.25,
-  "dur": 4.474
+  "t": "Una epidemia encerró a un estudiante en casa, y él cambió la ciencia.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Inglaterra, mil seiscientos sesenta y cinco. La peste obligó a cerrar la universidad de Cambridge.",
-  "gap": 0.2,
-  "dur": 6.439
+  "t": "La peste obligó a cerrar la universidad de Cambridge.",
+  "gap": 0.2
  },
  {
   "id": "s2",

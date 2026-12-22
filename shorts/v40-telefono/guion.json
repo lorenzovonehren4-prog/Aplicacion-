@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que dos hombres presentaron papeles para el teléfono el mismo día?",
-  "gap": 0.25,
-  "dur": 3.188
+  "t": "Dos hombres presentaron papeles para el teléfono el mismo día.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Catorce de febrero de mil ochocientos setenta y seis, en Estados Unidos.",
-  "gap": 0.2,
-  "dur": 3.71
+  "t": "Se jugaban una patente que valía una fortuna.",
+  "gap": 0.2
  },
  {
   "id": "s2",

@@ -21,7 +21,7 @@ EP('y10-magdeburgo','GUERICKE','LA BOLA IMPOSIBLE','16 caballos contra una bola 
 ])
 EP('y11-freno-aire','WESTINGHOUSE','EL FRENO DE AIRE','Se rompe el freno… y el tren se para solo 🚂',['ASME Landmark 273: Westinghouse Automatic Air Brake','Wabtec: Mission, Stop a Train','ExplorePAHistory: George Westinghouse','Wikipedia: Railway air brake'],[
 ("Se rompe la manguera del freno… y el tren se para solo.",'via:dia','mang,frena','tren_manguera 0 0','','¡SE ROMPIÓ!','shake'),
-("¿No debería quedarse sin frenos?",'via:dia','maq1,maq2','loco_marcha 0 0','_maq -2.6 .5 60 alarma tapa @2.1',''),
+("¿No debería quedarse sin frenos?",'via:dia','maq1,maq2','loco_marcha 0 0','_maq -2.15 .7 25 alarma brazos @1.9',''),
 ("Durante años, para frenar, unos hombres corrían por los techos,",'via:dia','techo1,techo2','tren_carga 0 0','_fren -1.6 0 90 alarma corre @4.95 #salto; _fren2 -6.2 0 90 alarma corre @4.95','LOS GUARDAFRENOS'),
 ("girando una rueda en cada vagón. Con lluvia, y en marcha.",'via:tormenta','rueda1,rueda2','tren_carga 0 0','_fren -1.95 0 90 alarma señala @4.95',''),
 ("Un oficio tranquilo, vamos.",'via:tormenta','techo3,techo3','tren_carga 0 0','_fren2 -2.6 0 0 alarma brazos @4.95 #resbala',''),

@@ -9,7 +9,7 @@ EP('v31-klondike','1896','LA FIEBRE DEL ORO','Miles corrieron por oro y pocos se
 ("¿Tú habrías ido por el oro, o habrías puesto una tienda?",'campo:tarde','heroe,amplio','oro -2.6 -1 .9; tienda 3 -3; interrogacion 0 -3','','¿ORO O TIENDA?'),
 ])
 EP('v32-braille','1824','EL ALFABETO DE UN NIÑO','Un adolescente ciego cambió millones de vidas ✋',['Britannica: Louis Braille','American Foundation for the Blind'],[
-("¿Sabías que el alfabeto que usan millones de ciegos lo creó un adolescente?",'interior:sala','amplio,cara','mesa 0 -1.6; libro 0 -1.6 .9 @1.9','nino 0 0 0 alivio','UN ADOLESCENTE'),
+("El alfabeto que usan millones de ciegos lo creó un adolescente.",'interior:sala','amplio,cara','mesa 0 -1.6; libro 0 -1.6 .9 @1.9','nino 0 0 0 alivio','UN ADOLESCENTE'),
 ("Louis Braille se hirió un ojo de niño, con una herramienta de su padre.",'interior:noche','cerca,cara','mesa -2.6 -1.6; fuego 3.6 -4 .5','nino 0 0 0 alarma; obrero 2.2 -1 -35 alarma','EL ACCIDENTE','shake'),
 ("A los cinco años ya no veía nada.",'campo:noche','cerca,lejos','casa -5 -8; luna 5 -22','nino 0 0 0 duda','SIN LUZ'),
 ("En su escuela para ciegos, había muy pocos libros, enormes y lentísimos de leer.",'interior:sala','lado,cara','mesa 0 -1.8; libro -.9 -1.8 1.2 @2; libro 1 -1.8 1 @2','nino -1.6 .4 30 duda; nina 1.6 .4 -30 duda','CASI SIN LIBROS'),
@@ -19,7 +19,7 @@ EP('v32-braille','1824','EL ALFABETO DE UN NIÑO','Un adolescente ciego cambió 
 ("Hoy se usa en todo el mundo. ¿Lo habías tocado alguna vez?",'ciudad:dia','heroe,amplio','libro -2.6 -1 1 @2; interrogacion 2.6 -1','nina -1.2 1 15 alivio saluda','¿LO CONOCES?'),
 ])
 EP('v33-tesla','1901','LA TORRE DE TESLA','Quiso enviar energía sin cables ⚡',['Britannica: Nikola Tesla','Tesla Science Center at Wardenclyffe'],[
-("¿Sabías que un inventor construyó una torre para enviar señales, y hasta energía, sin cables?",'campo:tormenta','amplio,baja','torre 0 -8 2; nube 0 -12','noble 0 1 0 alivio brazos','SIN CABLES','shake'),
+("Un inventor construyó una torre para enviar señales, y hasta energía, sin cables.",'campo:tormenta','amplio,baja','torre 0 -8 2; nube 0 -12','noble 0 1 0 alivio brazos','SIN CABLES','shake'),
 ("Nikola Tesla nació en la actual Croacia y emigró a Estados Unidos.",'mar:tarde','grua,lado','vapor 0 -7 1.4 >3,0,0; sol 8 -30','noble 0 1.6 0 alivio saluda','TESLA'),
 ("Ayudó a que la corriente alterna llegara a las casas.",'calle_nueva:noche','dron,cerca','casa -5 -5; casa 5 -5','noble -1.4 1 20 alivio señala; mujer 1.4 1 -20 sorpresa','LA ELECTRICIDAD'),
 ("En mil novecientos uno empezó su torre de Wardenclyffe, cerca de Nueva York.",'campo:dia','subir,amplio','torre 0 -9 2.2; casa -7 -6','obrero -1.6 1 20 normal señala; ingeniero 1.6 1 -20 duda','1901'),
@@ -29,8 +29,8 @@ EP('v33-tesla','1901','LA TORRE DE TESLA','Quiso enviar energía sin cables ⚡'
 ("Hoy tu teléfono funciona sin cables. ¿Se adelantó demasiado?",'calle_nueva:tarde','heroe,amplio','torre -5 -12; interrogacion 2.6 -1','noble -1.5 0 20 alivio saluda','¿SE ADELANTÓ?'),
 ])
 EP('v34-primer-globo','1783','EL PRIMER VUELO','Los primeros pasajeros fueron tres animales 🎈',['Britannica: Montgolfier brothers','Smithsonian National Air and Space Museum'],[
-("¿Sabías que los primeros pasajeros de un globo fueron una oveja, un pato y un gallo?",'campo:dia','amplio,cara','globo 0 -5 1.1 @1 >0,2,0; pollo -2 1 .9; pato 2.4 0 .7 @-1.6; oveja 3 -1 .7','','¿UN GALLO?'),
-("Francia, mil setecientos ochenta y tres. Los hermanos Montgolfier experimentaban con aire caliente.",'interior:sala','cara,cerca','globo 2.4 -2 .4 @.2; mesa -2.6 -2; fuego 0 -3 .5','noble -1.4 0 30 alivio; noble 1.4 0 -30 sorpresa señala','1783'),
+("Los primeros pasajeros de un globo fueron una oveja, un pato y un gallo.",'campo:dia','amplio,cara','globo 0 -5 1.1 @1 >0,2,0; pollo -2 1 .9; pato 2.4 0 .7 @-1.6; oveja 3 -1 .7','','¿UN GALLO?'),
+("Los hermanos Montgolfier experimentaban con aire caliente.",'interior:sala','cara,cerca','globo 2.4 -2 .4 @.2; mesa -2.6 -2; fuego 0 -3 .5','noble -1.4 0 30 alivio; noble 1.4 0 -30 sorpresa señala','1783'),
 ("El aire caliente pesa menos, y empuja la tela hacia arriba.",'campo:tarde','cerca,subir','fuego 0 -3 1; globo 0 -3 1.2 @0 >0,3,0','noble -2.6 1 30 sorpresa señala','AIRE CALIENTE'),
 ("Nadie sabía si se podía respirar allá arriba. Por eso probaron con animales.",'campo:dia','lado,cara','pollo -1.6 0 1; oveja 1.6 0 1; globo 0 -10 1','cientifico -3 1 30 duda','LA PRUEBA'),
 ("Volaron unos minutos ante el rey, y aterrizaron vivos.",'ciudad:dia','dron,amplio','globo 0 -4 1 @5 >0,-4,0; castillo 0 -20','rey -2.4 1 180 sorpresa; reina 2.4 1 180 sorpresa brazos','¡VIVOS!'),
@@ -39,8 +39,8 @@ EP('v34-primer-globo','1783','EL PRIMER VUELO','Los primeros pasajeros fueron tr
 ("¿Tú te habrías subido a ese primer globo?",'campo:tarde','heroe,amplio','globo 2.4 -6 .9 @1; interrogacion -2.6 -1','','¿SUBIRÍAS?'),
 ])
 EP('v35-atenas-1896','1896','LOS PRIMEROS JUEGOS MODERNOS','Un aguador ganó la prueba más difícil 🥇',['Britannica: Spyridon Louis','Comité Olímpico Internacional: Atenas 1896'],[
-("¿Sabías que la primera maratón olímpica la ganó un hombre que repartía agua?",'campo:dia','amplio,cara','templo 0 -13 1.2; cubo 2.2 .4 1','campesino 0 0 0 alivio brazos','UN AGUADOR'),
-("Atenas, mil ochocientos noventa y seis. Volvían los Juegos Olímpicos después de siglos.",'ciudad:dia','grua,lado','templo 0 -15 1.4; bandera_azul -4 -3; bandera_blanca 4 -3','hombre -1.6 1 20 alivio brazos; mujer 1.6 1 -20 alivio brazos; noble 0 -1 0 normal','1896'),
+("La primera maratón olímpica la ganó un hombre que repartía agua.",'campo:dia','amplio,cara','templo 0 -13 1.2; cubo 2.2 .4 1','campesino 0 0 0 alivio brazos','UN AGUADOR'),
+("En Atenas volvían los Juegos Olímpicos, después de siglos.",'ciudad:dia','grua,lado','templo 0 -15 1.4; bandera_azul -4 -3; bandera_blanca 4 -3','hombre -1.6 1 20 alivio brazos; mujer 1.6 1 -20 alivio brazos; noble 0 -1 0 normal','1896'),
 ("Grecia todavía no había ganado ninguna carrera importante.",'ciudad:tarde','cara,cerca','casa -5 -5; casa 5 -5','hombre -1.2 0 30 duda; noble 1.2 0 -30 duda','SIN ORO'),
 ("Spiridon Louis salió sin ser favorito.",'campo:dia','lado,dron','arbol -6 -6; arbol 6 -7','campesino 1.6 1 90 normal corre; soldado_azul -.4 1.4 90 normal corre; marinero -2.2 .8 90 duda corre','SPIRIDON LOUIS'),
 ("Se dice que por el camino paró a tomar un vaso de vino.",'campo:tarde','cara,orbita','mesa -2.4 -1; barril 3 -1; cubo -2.4 -1 .4 @1.5','campesino 0 0 0 alivio saluda','¿VINO?'),
@@ -49,7 +49,7 @@ EP('v35-atenas-1896','1896','LOS PRIMEROS JUEGOS MODERNOS','Un aguador ganó la 
 ("Se convirtió en leyenda nacional. ¿Qué harías con esa fama?",'ciudad:tarde','heroe,amplio','templo 0 -15; corona 0 -2 1 @2.4; interrogacion 2.8 -1','campesino -1.6 0 15 alivio saluda','¿Y TÚ?'),
 ])
 EP('v36-viruela','1520','LA ENFERMEDAD QUE CONQUISTÓ','Un enemigo invisible venció a un imperio 🦠',['Britannica: smallpox','National Library of Medicine: Columbian exchange'],[
-("¿Sabías que el arma más mortal de la conquista de América era invisible?",'selva:tarde','amplio,cara','bacteria 0 -1 1','indigena -2 1 30 alarma','INVISIBLE'),
+("El arma más mortal de la conquista de América era invisible.",'selva:tarde','amplio,cara','bacteria 0 -1 1','indigena -2 1 30 alarma','INVISIBLE'),
 ("Era la viruela, una enfermedad que no existía en el continente.",'interior:noche','cerca,cara','bacteria 0 0 .9; fuego 4 -4 .4','','VIRUELA'),
 ("En Europa llevaba siglos circulando, y muchos adultos ya la habían superado.",'ciudad:dia','grua,lado','casa -5 -6; casa 5 -6; bacteria 0 -6 .6','marinero -1.4 1 25 normal; soldado 1.4 1 -25 normal','DEFENSAS'),
 ("En América nadie tenía defensas contra ella.",'selva:dia','cara,cerca','palma -5 -4; bacteria 3.4 -3 .5','indigena 0 0 0 alarma; indigena -2 -.6 30 duda tumbado; indigena 2 -.6 -30 alarma','SIN DEFENSAS'),
@@ -59,8 +59,8 @@ EP('v36-viruela','1520','LA ENFERMEDAD QUE CONQUISTÓ','Un enemigo invisible ven
 ("Es la única enfermedad humana que hemos eliminado. ¿Lo sabías?",'espacio:espacio','heroe,amplio','tierra 0 -4 1.1 @-.4; interrogacion 2.4 -1','','LA ÚNICA'),
 ])
 EP('v37-sastre','1912','EL SASTRE VOLADOR','Saltó de la torre Eiffel con un paracaídas casero 🪂',['Britannica: Franz Reichelt','BBC History Extra: the flying tailor'],[
-("¿Sabías que un sastre creó un traje paracaídas y decidió probarlo él mismo?",'ciudad:dia','amplio,cara','torre_eiffel .4 -36 1.5; paracaidas -2 -1.6 .55','noble 0 0 0 alivio brazos','UN SASTRE'),
-("París, mil novecientos doce. Los aviones eran nuevos y muy peligrosos.",'campo:dia','grua,lado','biplano -2 -9 .75 @5.4 >5,1,0; torre_eiffel -5 -34 1.3','mujer -1.6 1 20 alarma señala; hombre 1.6 1 -20 sorpresa','1912'),
+("Un sastre creó un traje paracaídas y decidió probarlo él mismo.",'ciudad:dia','amplio,cara','torre_eiffel .4 -36 1.5; paracaidas -2 -1.6 .55','noble 0 0 0 alivio brazos','UN SASTRE'),
+("Los aviones eran nuevos y muy peligrosos.",'campo:dia','grua,lado','biplano -2 -9 .75 @5.4 >5,1,0; torre_eiffel -5 -34 1.3','mujer -1.6 1 20 alarma señala; hombre 1.6 1 -20 sorpresa','1912'),
 ("Franz Reichelt quería salvar a los pilotos con un traje que se abriera en el aire.",'interior:sala','cara,cerca','mesa 0 -1.8; libro 0 -1.8 .7 @1.9; silla -3 -1','noble -1.3 0 30 duda piensa','LA IDEA'),
 ("Las pruebas con muñecos habían fallado.",'interior:noche','lado,cerca','mesa -3 -3; muneco 1.9 -.6 1; muneco -1.9 -1.6 .9','noble 0 0 20 alarma','FALLARON'),
 ("Aun así, pidió permiso para lanzar un muñeco desde la torre Eiffel.",'ciudad:tormenta','baja,subir','torre_eiffel 0 -36 1.8','policia 1.8 1 180 duda; noble -1.4 1 180 alivio señala','LA TORRE'),
@@ -69,8 +69,8 @@ EP('v37-sastre','1912','EL SASTRE VOLADOR','Saltó de la torre Eiffel con un par
 ("Las ideas valientes también necesitan pruebas. ¿Tú lo habrías detenido?",'ciudad:noche','heroe,amplio','torre_eiffel .8 -36 1.6; interrogacion -2.1 -1 .8; luna -3 -30','','¿LO PARABAS?'),
 ])
 EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por un cerdo 🐷',['National Park Service: The Pig War','HistoryLink: San Juan Island Pig War'],[
-("¿Sabías que dos potencias estuvieron a punto de ir a la guerra por un cerdo?",'campo:dia','amplio,cara','cerdo 0 0 1.3; bandera -3 -2; bandera_azul 3 -2','','¿UN CERDO?'),
-("Mil ochocientos cincuenta y nueve. La isla de San Juan la reclamaban Estados Unidos y Gran Bretaña.",'playa:dia','grua,lado','bandera -3 -3; bandera_azul 3 -3; barco 0 -16','campesino -1.6 1 20 duda; noble 1.6 1 -20 duda','1859'),
+("Dos potencias estuvieron a punto de ir a la guerra por un cerdo.",'campo:dia','amplio,cara','cerdo 0 0 1.3; bandera -3 -2; bandera_azul 3 -2','','¿UN CERDO?'),
+("La isla de San Juan la reclamaban Estados Unidos y Gran Bretaña.",'playa:dia','grua,lado','bandera -3 -3; bandera_azul 3 -3; barco 0 -16','campesino -1.6 1 20 duda; noble 1.6 1 -20 duda','1859'),
 ("Un granjero estadounidense encontró un cerdo comiéndose sus patatas.",'campo:tarde','cara,cerca','casa -6 -6; cerdo 1.3 0 1','campesino -1.3 0 35 alarma señala','SUS PATATAS'),
 ("Se enfadó, y le disparó.",'campo:tormenta','lado,cerca','cerdo 2.4 -1 1','campesino -1 0 60 alarma','¡PUM!','shake'),
 ("El cerdo era de un empleado de una compañía británica.",'interior:sala','cara,orbita','mesa 0 -1.8','noble 1.2 0 -30 alarma señala; campesino -1.2 0 30 duda','ERA BRITÁNICO'),
@@ -79,7 +79,7 @@ EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por 
 ("Años después, un árbitro dio la isla a Estados Unidos. ¿Qué te parece?",'campo:dia','heroe,amplio','bandera -2.8 -2; interrogacion 2.6 -1; arbol -6 -8','','¿QUÉ TE PARECE?'),
 ])
 EP('v39-anestesia','1846','EL DÍA QUE SE APAGÓ EL DOLOR','La primera cirugía sin gritos en público 😴',['Massachusetts General Hospital: Ether Dome','Britannica: anesthesia'],[
-("¿Sabías que antes las operaciones se hacían con el paciente despierto?",'interior:noche','amplio,cara','cama 0 -1.6 1.2','cientifico -2 .4 30 duda; hombre 1.6 .4 -20 alarma','DESPIERTO','shake'),
+("Antes las operaciones se hacían con el paciente despierto.",'interior:noche','amplio,cara','cama 0 -1.6 1.2','cientifico -2 .4 30 duda; hombre 1.6 .4 -20 alarma','DESPIERTO','shake'),
 ("Los mejores cirujanos eran los más rápidos.",'interior:sala','cara,cerca','mesa 0 -1.8; reloj 0 -9 .9','cientifico 0 0 0 alarma','CUESTIÓN DE SEGUNDOS'),
 ("En mil ochocientos cuarenta y seis, en Boston, un dentista probó algo nuevo.",'ciudad:dia','grua,lado','casa -5 -5; casa 5 -5; coche -7 0 .8','noble -.6 1 90 alivio camina','1846'),
 ("William Morton hizo que un paciente respirara éter antes de operarlo.",'bunker:sala','lado,cara','cama 1.6 -2; humo 2 -2 .35','noble -1.6 0 40 normal señala; hombre 2.4 .2 -30 duda','ÉTER'),
@@ -89,8 +89,8 @@ EP('v39-anestesia','1846','EL DÍA QUE SE APAGÓ EL DOLOR','La primera cirugía 
 ("Gracias a ese día puedes dormir en un quirófano. ¿Lo habías pensado?",'interior:dia','heroe,amplio','interrogacion 2.6 -1; cama -3 -3','enfermera -1.5 0 15 alivio saluda','¿LO PENSASTE?'),
 ])
 EP('v40-telefono','1876','EL TELÉFONO','Dos inventores llegaron el mismo día ☎️',['Library of Congress: Bell telephone patent','Britannica: Alexander Graham Bell'],[
-("¿Sabías que dos hombres presentaron papeles para el teléfono el mismo día?",'interior:sala','amplio,cara','radio 0 -1 1 @1.4; mesa 0 -1','noble -2 .4 40 sorpresa; sabio 2 .4 -40 sorpresa','EL MISMO DÍA'),
-("Catorce de febrero de mil ochocientos setenta y seis, en Estados Unidos.",'ciudad:dia','grua,lado','casa -5 -5; casa 5 -5; coche -7 0 .8','noble -1 1 90 alarma corre; sabio 1.4 1.4 90 alarma corre','1876'),
+("Dos hombres presentaron papeles para el teléfono el mismo día.",'interior:sala','amplio,cara','radio 0 -1 1 @1.4; mesa 0 -1','noble -2 .4 40 sorpresa; sabio 2 .4 -40 sorpresa','EL MISMO DÍA'),
+("Se jugaban una patente que valía una fortuna.",'ciudad:dia','grua,lado','casa -5 -5; casa 5 -5; coche -7 0 .8','noble -1 1 90 alarma corre; sabio 1.4 1.4 90 alarma corre','1876'),
 ("Alexander Graham Bell y Elisha Gray trabajaban en ideas muy parecidas.",'interior:noche','cara,cerca','mesa -2.6 -1.6; mesa 2.6 -1.6; radio -2.6 -1.6 .5 @1.45; radio 2.6 -1.6 .5 @1.45','noble -1.2 0 15 duda; sabio 1.2 0 -15 duda','BELL Y GRAY'),
 ("Se concedió la patente a Bell, y empezó una batalla legal.",'interior:sala','lado,cara','mesa 0 -1.8; carta 0 -1.8 .7 @1.9; bandera 3.6 -4','noble -1.3 0 20 alivio brazos; sabio 1.6 0 -30 alarma','LA PATENTE','shake'),
 ("Poco después, Bell logró transmitir su voz a otra habitación.",'interior:noche','cerca,cara','radio 1.8 -.6 1 @1.4; mesa 1.8 -.6','noble -1 0 30 alivio señala','FUNCIONA'),

@@ -35,3 +35,11 @@ Referencias que pasó el dueño: The Instinct That Makes You Crash (14 M), Why S
 7. Última frase corta que remata; en los nuestros, si encaja, A o B para comentar.
 Unas 140-170 palabras, 50-60 s, un plano nuevo cada 1-3 s, sin narrador en pantalla y con un solo objeto protagonista. En el motor: `INGENIO='yNN'` en la ficha y piezas propias en `herramientas/props/<id>.js` (modelo: y01-otis).
 Calendario: 4 al día del 23-dic al 5-ene; 2 al día hasta el 31-mar.
+
+## Estudio de retención n.º 1 (22-dic-2026, 41 vídeos de YouTube Analytics, audienceWatchRatio)
+Mediana del público que sigue mirando (más de 1 = repeticiones): seg. 1 → 1,25 · 3 → 1,17 · 5 → 1,06 · **8 → 0,75** · 12 → 0,62 · 20 → 0,52 · final → 0,30.
+- La mayor fuga está entre los segundos 5 y 8: justo al acabar «¿Sabías que…?» y empezar «Fue en 1807, en tal sitio». Es una coincidencia fuerte, no una prueba; se comprueba comparando los vídeos v11-v16 (entrada antigua) con los siguientes.
+- Los mejores (La mina del holandés 116 %, Phineas Gage 105 %, Gran Muralla 98 %, Cannas 85 %, Violet Jessop 84 %) son de peligro, supervivencia o mito desmentido. Los peores (Nintendo, Leonardo, vuelo 739, Halifax) son datos o descripciones.
+- Las vistas casi no dependen todavía de la retención: muchos se quedan en unas 1.000. Meta para pasar ese techo: seg. 8 por encima de 1,0 y media por encima del 90 %.
+Cambios desde v17: se quita «¿Sabías que», la primera frase ya es la acción, y la segunda no lleva fecha (va sólo en el rótulo).
+Cómo repetirlo: YOUTUBE_QUERY_ANALYTICS con metrics=audienceWatchRatio, dimensions=elapsedVideoTimeRatio, filters=video==ID.

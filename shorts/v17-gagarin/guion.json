@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que el primer viaje al espacio duró menos de dos horas?",
-  "gap": 0.25,
-  "dur": 3.416
+  "t": "El primer viaje al espacio duró menos de dos horas.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Doce de abril de mil novecientos sesenta y uno. Yuri Gagarin, piloto soviético, tiene veintisiete años.",
-  "gap": 0.2,
-  "dur": 7.292
+  "t": "Yuri Gagarin, piloto soviético, tiene veintisiete años.",
+  "gap": 0.2
  },
  {
   "id": "s2",

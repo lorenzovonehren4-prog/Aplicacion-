@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que un sastre creó un traje paracaídas y decidió probarlo él mismo?",
-  "gap": 0.25,
-  "dur": 4.27
+  "t": "Un sastre creó un traje paracaídas y decidió probarlo él mismo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "París, mil novecientos doce. Los aviones eran nuevos y muy peligrosos.",
-  "gap": 0.2,
-  "dur": 5.217
+  "t": "Los aviones eran nuevos y muy peligrosos.",
+  "gap": 0.2
  },
  {
   "id": "s2",

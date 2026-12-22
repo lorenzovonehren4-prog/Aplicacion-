@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que durante más de un siglo se culpó a una vaca de quemar una ciudad?",
-  "gap": 0.25,
-  "dur": 3.995
+  "t": "Durante más de un siglo se culpó a una vaca de quemar una ciudad.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Chicago, mil ochocientos setenta y uno. Todo era de madera y llevaba meses sin llover.",
-  "gap": 0.2,
-  "dur": 5.77
+  "t": "Todo era de madera y llevaba meses sin llover.",
+  "gap": 0.2
  },
  {
   "id": "s2",

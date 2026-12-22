@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que un lago puede matar en silencio a cientos de personas en una sola noche?",
-  "gap": 0.25,
-  "dur": 4.424
+  "t": "Un lago puede matar en silencio a cientos de personas en una sola noche.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Camerún, agosto de mil novecientos ochenta y seis. El lago Nyos estaba en calma.",
-  "gap": 0.2,
-  "dur": 5.556
+  "t": "El lago Nyos, en Camerún, estaba en calma.",
+  "gap": 0.2
  },
  {
   "id": "s2",

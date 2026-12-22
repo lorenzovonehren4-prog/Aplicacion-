@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que dos potencias estuvieron a punto de ir a la guerra por un cerdo?",
-  "gap": 0.25,
-  "dur": 3.248
+  "t": "Dos potencias estuvieron a punto de ir a la guerra por un cerdo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Mil ochocientos cincuenta y nueve. La isla de San Juan la reclamaban Estados Unidos y Gran Bretaña.",
-  "gap": 0.2,
-  "dur": 5.641
+  "t": "La isla de San Juan la reclamaban Estados Unidos y Gran Bretaña.",
+  "gap": 0.2
  },
  {
   "id": "s2",

@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que mientras un volcán estallaba, un hombre navegó directo hacia él?",
-  "gap": 0.25,
-  "dur": 3.339
+  "t": "Mientras un volcán estallaba, un hombre navegó directo hacia él.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Año setenta y nueve. El Vesubio empezó a lanzar una columna enorme de ceniza.",
-  "gap": 0.2,
-  "dur": 4.548
+  "t": "El Vesubio empezó a lanzar una columna enorme de ceniza.",
+  "gap": 0.2
  },
  {
   "id": "s2",

@@ -22,7 +22,7 @@ EP('w12-blas-de-lezo','1741','LA MEDALLA MENTIROSA','Inglaterra celebró una vic
 ])
 EP('w13-jeanne-baret','1766','LA MARINERA SECRETA','Dio la vuelta al mundo disfrazada de hombre 🌍',['Royal Museums Greenwich: Jeanne Baret','Australian National Maritime Museum: Jeanne Baret','Encyclopedia.com: Baret, Jeanne'],[
 ("La primera mujer que dio la vuelta al mundo tuvo que disfrazarse de hombre.",'mar:dia','amplio,cara','tierra 0 -9 1 @2','','DISFRAZADA'),
-("Francia, mil setecientos sesenta y seis. Las mujeres tenían prohibido subir a barcos de la Marina.",'playa:dia','grua,lado','barco 0 -14 1.3; bandera_blanca -3 -2','capitan -1.4 0 30 normal; mujer 1.4 0 -30 duda','PROHIBIDO'),
+("Las mujeres tenían prohibido subir a barcos de la Marina.",'playa:dia','grua,lado','barco 0 -14 1.3; bandera_blanca -3 -2','capitan -1.4 0 30 normal; mujer 1.4 0 -30 duda','PROHIBIDO'),
 ("Jeanne Baret se vendó el pecho, y se presentó como Jean.",'interior:noche','cara,cerca','cama 2.6 -3 .8; cofre -2.8 -2 .7','marinero 0 0 0 alarma','«JEAN»'),
 ("Era la ayudante del botánico Commerson, y cargaba con plantas y armas.",'selva:dia','lado,cara','cofre 2.8 -1.6 .7; libro -2.8 -1.4 .6 @.3','cientifico -1.2 0 30 alivio señala; marinero 1.2 .4 -30 normal','LA AYUDANTE'),
 ("En el barco crecían los rumores.",'mar:noche','lejos,dron','barco 0 -5 1.4 >3,0,0; luna 4 -26','','RUMORES'),
@@ -82,7 +82,7 @@ EP('w18-ninos-vacuna','1803','LA VACUNA VIAJÓ EN NIÑOS','22 niños llevaron la
 ])
 EP('w19-vida-luna','1835','EL BULO DE LA LUNA','El periódico que vio hombres murciélago en la Luna 🦇',['Library of Congress: The Great Moon Hoax','Smithsonian Libraries: Great Moon Hoax 1835','JSTOR Daily: How The Sun Conned the World','Mental Floss: Beavers and Bat People'],[
 ("Un periódico anunció que en la Luna vivían hombres con alas de murciélago.",'luna:espacio','amplio,cara','tierra 3 -16 .8 @5; cabra -2.6 -1.4 .9','hombre 0 -.4 0 alivio brazos','¿EN LA LUNA?'),
-("Nueva York, mil ochocientos treinta y cinco. El diario se llamaba The Sun.",'ciudad:dia','grua,lado','coche -4 -6 .9; carta 0 -1 .9 @4','periodista 0 0 0 alivio brazos; mujer 2 .6 -30 sorpresa','1835'),
+("El diario se llamaba The Sun.",'ciudad:dia','grua,lado','coche -4 -6 .9; carta 0 -1 .9 @4','periodista 0 0 0 alivio brazos; mujer 2 .6 -30 sorpresa','1835'),
 ("Decía que el astrónomo John Herschel tenía un telescopio gigantesco.",'campo:noche','cara,subir','telescopio 1.6 -2 1.7; luna -4 -24','sabio -1.4 0 40 sorpresa señala','HERSCHEL'),
 ("Cada día contaba algo mejor: bisontes, unicornios y castores que andaban a dos patas.",'luna:espacio','lado,cerca','vaca -2.2 -1.4 1; caballo 2 -2 1; osito 0 .4 1','','UN ZOO LUNAR'),
 ("Los lectores querían saber cómo seguía aquella historia increíble.",'ciudad:tarde','lado,cara','mesa 3 -2 .8; carta 3 -2 .7 @2','hombre -2 .4 90 alivio; mujer -.6 .2 90 sorpresa; nino .8 .4 90 alivio','¡MÁS, MÁS!'),

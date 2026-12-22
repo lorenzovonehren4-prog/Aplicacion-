@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que los primeros pasajeros de un globo fueron una oveja, un pato y un gallo?",
-  "gap": 0.25,
-  "dur": 4.011
+  "t": "Los primeros pasajeros de un globo fueron una oveja, un pato y un gallo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Francia, mil setecientos ochenta y tres. Los hermanos Montgolfier experimentaban con aire caliente.",
-  "gap": 0.2,
-  "dur": 5.899
+  "t": "Los hermanos Montgolfier experimentaban con aire caliente.",
+  "gap": 0.2
  },
  {
   "id": "s2",

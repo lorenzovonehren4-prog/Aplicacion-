@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que la primera maratón olímpica la ganó un hombre que repartía agua?",
-  "gap": 0.25,
-  "dur": 4.008
+  "t": "La primera maratón olímpica la ganó un hombre que repartía agua.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Atenas, mil ochocientos noventa y seis. Volvían los Juegos Olímpicos después de siglos.",
-  "gap": 0.2,
-  "dur": 6.027
+  "t": "En Atenas volvían los Juegos Olímpicos, después de siglos.",
+  "gap": 0.2
  },
  {
   "id": "s2",

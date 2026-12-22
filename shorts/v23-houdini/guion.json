@@ -1,15 +1,13 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que un hombre se hacía encerrar boca abajo en un tanque de agua, para escapar?",
-  "gap": 0.25,
-  "dur": 4.564
+  "t": "Un hombre se hacía encerrar boca abajo en un tanque de agua, para escapar.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Se llamaba Harry Houdini, y fue el escapista más famoso del mundo.",
-  "gap": 0.2,
-  "dur": 3.965
+  "t": "Era Harry Houdini, el escapista más famoso del mundo.",
+  "gap": 0.2
  },
  {
   "id": "s2",
