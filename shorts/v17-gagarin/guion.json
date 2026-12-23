@@ -2,47 +2,49 @@
  {
   "id": "s0",
   "t": "El primer viaje al espacio duró menos de dos horas.",
-  "gap": 0.25
+  "gap": 0.292,
+  "dur": 3.27
  },
  {
   "id": "s1",
   "t": "Yuri Gagarin, piloto soviético, tiene veintisiete años.",
-  "gap": 0.2
+  "gap": 0.359,
+  "dur": 3.518
  },
  {
   "id": "s2",
   "t": "Antes del despegue, gritó: ¡vámonos!",
-  "gap": 0.2,
-  "dur": 2.723
+  "gap": 0.356,
+  "dur": 2.404
  },
  {
   "id": "s3",
   "t": "Su nave, la Vostok uno, daba la vuelta al planeta a unos veintisiete mil kilómetros por hora.",
-  "gap": 0.2,
-  "dur": 5.772
+  "gap": 0.402,
+  "dur": 5.513
  },
  {
   "id": "s4",
   "t": "Fue el primer ser humano en ver la Tierra desde el espacio.",
-  "gap": 0.2,
-  "dur": 2.932
+  "gap": 0.374,
+  "dur": 2.752
  },
  {
   "id": "s5",
   "t": "No pilotaba: casi todo se controlaba desde abajo.",
-  "gap": 0.2,
-  "dur": 3.161
+  "gap": 0.42,
+  "dur": 2.75
  },
  {
   "id": "s6",
   "t": "Al final saltó de la cápsula y aterrizó en paracaídas, en un campo.",
-  "gap": 0.2,
-  "dur": 3.987
+  "gap": 0.42,
+  "dur": 3.568
  },
  {
   "id": "s7",
   "t": "Cambió la historia en ciento ocho minutos. ¿Qué habrías mirado primero?",
   "gap": 0.5,
-  "dur": 4.734
+  "dur": 4.415
  }
 ]
