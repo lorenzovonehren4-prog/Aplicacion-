@@ -64,3 +64,20 @@ Skills nuevas en `.claude/skills/`: `viral-youtube-shorts` y `viral-hooks` (vyra
 - Cada vídeo con investigación, fuentes y un ángulo propio.
 - En salud: narrador que informa y cita la fuente, nunca un «doctor» que da consejo.
 Fuentes: tubefilter.com (13-jul-2026), techcrunch.com (20-jul-2026), vidiq.com, y para las cifras 1of10.com, contentmatch.io y everpop.app.
+
+## Movimiento: lo aprendido de 5 herramientas de animación con Claude (23-dic-2026)
+
+Revisadas a partir de las capturas del dueño. Licencias: HyperFrames (Apache 2.0) y ClaudeAnimationBase (MIT) se pueden usar; Lemo-Opuscar tiene código MIT pero guías CC BY-NC; **OneTake es sólo para uso no comercial: no usar en el canal**. «Collage B-Roll» no se localizó. No se copia código ni personajes: las ideas (principios clásicos de animación) están programadas en `motor/auto3d.js`.
+
+Ya lo hace el motor solo:
+- **Anticipación y rebote** en cada gesto: el personaje retrocede un poco, se pasa y se asienta. Cada brazo y cada personaje van con un pequeño retraso, nunca a la vez.
+- **Reacción de susto:** cara normal, se encoge, se estira y entonces cambia la cara.
+- **Cortes en movimiento:** la cámara no frena antes del corte; empuja hacia dentro al salir y sigue empujando al entrar.
+
+Al escribir cada historia:
+- **Una sola cosa por plano.** Primero la causa, después la reacción. Dos cosas a la vez = el espectador sólo ve una.
+- **En cada plano tiene que cambiar algo** entre el primer y el último fotograma.
+- **Acción rápida, significado lento:** el golpe dura poco, pero lo que significa se deja ver.
+- **El sujeto ocupa al menos un tercio** de la altura en los momentos clave.
+- **Un silencio corto antes del giro:** el primer sonido después es el más importante del vídeo.
+- **El final repite la imagen del principio,** pero cambiada.
