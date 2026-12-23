@@ -46,7 +46,7 @@ def generar(path):
         try:
             old={o['id']:o for o in json.load(open(D+'/guion.json'))}
             for g in guion:
-                if g['id'] in old and old[g['id']]['t']==g['t'] and 'dur' in old[g['id']]: g['dur']=old[g['id']]['dur']
+                if g['id'] in old and old[g['id']]['t']==g['t'] and 'dur' in old[g['id']]: g.update(dur=old[g['id']]['dur'], gap=old[g['id']].get('gap', g['gap']))
         except Exception: pass
         json.dump(guion,open(D+'/guion.json','w'),ensure_ascii=False,indent=1)
         hot=[]; escenas=[]

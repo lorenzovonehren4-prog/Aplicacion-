@@ -43,3 +43,9 @@ Mediana del público que sigue mirando (más de 1 = repeticiones): seg. 1 → 1,
 - Las vistas casi no dependen todavía de la retención: muchos se quedan en unas 1.000. Meta para pasar ese techo: seg. 8 por encima de 1,0 y media por encima del 90 %.
 Cambios desde v17: se quita «¿Sabías que», la primera frase ya es la acción, y la segunda no lleva fecha (va sólo en el rótulo).
 Cómo repetirlo: YOUTUBE_QUERY_ANALYTICS con metrics=audienceWatchRatio, dimensions=elapsedVideoTimeRatio, filters=video==ID.
+
+## Voz (23-dic-2026, lo pidió el dueño: voz, pausas y tono influyen mucho)
+- Voz actuada con `motor/voz_actuada.py` (Gemini TTS gratis, voz Puck): una sola toma del guion entero, cortada por frases, con las pausas de la interpretación en `gap`. En Otis el tono varía entre frases 2,6 semitonos frente a 1,1 de la voz anterior.
+- Toda toma pasa por `motor/revisar_voz.py` (transcribe y compara cada frase). Los modelos 3.8 leían las instrucciones en voz alta: no usarlos con este formato.
+- `herramientas/tanda3d.sh` lo hace solo; sin cuota o si falla, usa la voz de Edge y lo dice en el registro («voz Edge»).
+- Para comparar en el estudio semanal: v11-v16 llevan la voz anterior.
