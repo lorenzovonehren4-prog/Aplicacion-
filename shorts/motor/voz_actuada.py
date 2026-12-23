@@ -2,14 +2,14 @@
 # Pide el guion entero en UNA toma (así el tono es continuo), la corta por frases y deja las pausas en "gap".
 # La clave se lee de /root/.config/watch/.env (GEMINI_API_KEY); nunca se escribe en el repositorio.
 import json, sys, os, base64, io, re, subprocess, time, urllib.request, numpy as np, soundfile as sf
-VOZ = os.environ.get('VOZ_G', 'Puck'); MODELOS = os.environ.get('MODELO_G', 'gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts').split(',')
+VOZ = os.environ.get('VOZ_G', 'Puck'); MODELOS = os.environ.get('MODELO_G', 'gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts,gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts').split(',')
 CPS = float(os.environ.get('CPS', 17.5))  # letras por segundo de voz que buscamos
 ESTILO = ("Lee en español latino neutro, como el narrador de un vídeo corto viral de historia: voz joven, cercana y con chispa. "
  "Empieza con intriga y energía; baja la voz y ve más lento en el peligro; suelta las sorpresas de golpe; haz una pausa breve antes de cada revelación, "
  "y termina retando al oyente con una sonrisa. Ritmo ágil. Haz una pausa clara entre párrafos.")
 def pedir(txt, modelo):
     k = [l.split('=', 1)[1].strip() for l in open('/root/.config/watch/.env') if l.startswith('GEMINI_API_KEY=')][0]
-    b = {"contents": [{"parts": [{"text": ESTILO + "\n\n" + txt}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOZ}}}}}
+    b = {"contents": [{"parts": [{"text": txt if "3.8" in modelo else ESTILO + "\n\n" + txt}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOZ}}}}}
     r = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent', json.dumps(b).encode(), {'x-goog-api-key': k, 'Content-Type': 'application/json'})
     p = json.loads(urllib.request.urlopen(r, timeout=110).read())['candidates'][0]['content']['parts'][0]['inlineData']; raw = base64.b64decode(p['data'])
     if raw[:4] == b'RIFF': return sf.read(io.BytesIO(raw))
@@ -46,7 +46,9 @@ if __name__ == '__main__':
     else:
         for m in [MODELOS[0]] * 3 + MODELOS[1:]:
             try: a, sr = pedir('\n\n'.join(T), m); print(d, m); break
-            except Exception as e: print(m, repr(e)[:120], getattr(e, 'read', lambda: b'')()[:0]); time.sleep(3)
+            except Exception as e:
+                if '429' in repr(e) and m == MODELOS[0]: MODELOS[0] = MODELOS[1]
+                print(m, repr(e)[:120], getattr(e, 'read', lambda: b'')()[:0]); time.sleep(3)
         else: raise SystemExit('sin voz actuada: cuota o red')
     X, esp = cortar(a, sr, T); peor = max(abs(np.log(((q - p) / sr) / e)) for (p, q), e in zip(X, esp))
     v = min(1.45, max(1, CPS / (sum(len(t) for t in T) / sum((q - p) / sr for p, q in X))))
