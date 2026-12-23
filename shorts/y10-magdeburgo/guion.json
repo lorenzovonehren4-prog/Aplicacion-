@@ -2,76 +2,91 @@
  {
   "id": "s0",
   "t": "Dieciséis caballos tiran de una bola vacía para abrirla. Y no pueden.",
-  "dur": 4.741
+  "gap": 0.355,
+  "dur": 4.442
  },
  {
   "id": "s1",
   "t": "Eran dos medias esferas de cobre. Sin cerrojo ni pegamento.",
-  "dur": 4.313
+  "gap": 0.251,
+  "dur": 3.654
  },
  {
   "id": "s2",
   "t": "El alcalde de Magdeburgo, Otto von Guericke, quería fabricar… nada.",
-  "dur": 4.481
+  "gap": 0.264,
+  "dur": 4.101
  },
  {
   "id": "s3",
   "t": "Un hueco sin aire. Muchos sabios decían que era imposible.",
-  "dur": 4.162
+  "gap": 0.303,
+  "dur": 3.744
  },
  {
   "id": "s4",
   "t": "Primero, probó a vaciar un barril de agua. El aire se coló por la madera.",
-  "dur": 5.021
+  "gap": 0.282,
+  "dur": 3.967
  },
  {
   "id": "s5",
   "t": "Después, una esfera de cobre. ¡Crac! Se arrugó, como una lata pisada.",
-  "dur": 6.215
+  "gap": 0.264,
+  "dur": 4.328
  },
  {
   "id": "s6",
   "t": "Así que hizo dos mitades más gruesas, y sacó el aire.",
-  "dur": 3.299
+  "gap": 0.234,
+  "dur": 2.735
  },
  {
   "id": "s7",
   "t": "En mil seiscientos cincuenta y siete, enganchó los caballos. Ocho por lado.",
-  "dur": 5.235
+  "gap": 0.217,
+  "dur": 3.861
  },
  {
   "id": "s8",
   "t": "Tiraban, resoplaban… ¡y nada!",
-  "dur": 2.205
+  "gap": 0.277,
+  "dur": 2.402
  },
  {
   "id": "s9",
   "t": "¿El secreto? El aire siempre empuja. Con aire dentro, se compensa.",
-  "dur": 5.93
+  "gap": 0.234,
+  "dur": 4.058
  },
  {
   "id": "s10",
   "t": "Pero si la vacías, dentro ya casi nada empuja.",
-  "dur": 2.884
+  "gap": 0.243,
+  "dur": 2.575
  },
  {
   "id": "s11",
   "t": "Y fuera, el aire aprieta con unas dos toneladas.",
-  "dur": 3.111
+  "gap": 0.26,
+  "dur": 2.709
  },
  {
   "id": "s12",
   "t": "Luego abrió la válvula. El aire volvió a entrar…",
-  "dur": 3.547
+  "gap": 0.295,
+  "dur": 2.358
  },
  {
   "id": "s13",
   "t": "y entonces, hasta un niño podía separarlas.",
-  "dur": 2.911
+  "gap": 0.282,
+  "dur": 2.063
  },
  {
   "id": "s14",
   "t": "¿Qué le engancharías? ¿A, un tractor, o B, dos elefantes? Comenta tu letra.",
-  "dur": 6.821
+  "gap": 0.5,
+  "dur": 4.574
  }
 ]
