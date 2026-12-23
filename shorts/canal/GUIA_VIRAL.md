@@ -44,8 +44,23 @@ Mediana del público que sigue mirando (más de 1 = repeticiones): seg. 1 → 1,
 Cambios desde v17: se quita «¿Sabías que», la primera frase ya es la acción, y la segunda no lleva fecha (va sólo en el rótulo).
 Cómo repetirlo: YOUTUBE_QUERY_ANALYTICS con metrics=audienceWatchRatio, dimensions=elapsedVideoTimeRatio, filters=video==ID.
 
-## Voz (23-dic-2026, lo pidió el dueño: voz, pausas y tono influyen mucho)
-- Voz actuada con `motor/voz_actuada.py` (Gemini TTS gratis, voz Puck): una sola toma del guion entero, cortada por frases, con las pausas de la interpretación en `gap`. En Otis el tono varía entre frases 2,6 semitonos frente a 1,1 de la voz anterior.
-- Toda toma pasa por `motor/revisar_voz.py` (transcribe y compara cada frase). Los modelos 3.8 leían las instrucciones en voz alta: no usarlos con este formato.
-- `herramientas/tanda3d.sh` lo hace solo; sin cuota o si falla, usa la voz de Edge y lo dice en el registro («voz Edge»).
-- Para comparar en el estudio semanal: v11-v16 llevan la voz anterior.
+## Voz (23-dic-2026, elegida por el dueño)
+- **Dúo: ella (voz D, Leda) y él (voz A, Puck) se turnan frase a frase**: `motor/voz_duo.py`. Con `--el`, sólo la voz A.
+- La voz que no gustó (gemini-2.5-flash, Puck) medía 113 Hz de tono, con pausas de 0,2 s; la del vídeo favorito (y03-davy), 203 Hz y 0,42 s. Grave, plana y sin pausas no engancha.
+- Toda toma pasa por `motor/revisar_voz.py`. Sin cupo NO se graba con otra voz: se espera (cupo gratis diario, se renueva a las 3:00 de Lima).
+
+## Investigación de skills y reglas (23-dic-2026)
+Skills nuevas en `.claude/skills/`: `viral-youtube-shorts` y `viral-hooks` (vyralcontent, licencia MIT, sólo textos). Sus cifras y las de los blogs no son oficiales y no coinciden entre sí: sirven de orientación, y manda la comparación con la mediana de nuestro canal.
+**Qué coincide con nuestros datos y se aplica desde el lunes 28-dic:**
+1. Primera frase de 5 a 10 palabras (las nuestras suelen pasar de 12). Una sola idea, con verbo fuerte.
+2. Gancho triple en el primer fotograma: acción a medias, frase y rótulo de 3 a 5 palabras diciendo lo mismo. Debe entenderse sin sonido.
+3. Giro o peligro nuevo entre los segundos 5 y 8: ahí es donde más gente perdemos.
+4. Un plano nuevo cada 2-3 s y el truco resuelto antes del último cuarto.
+5. Final en bucle: la última imagen y la última frase enlazan con la primera. Se prueba frente al final A/B.
+6. Duración de 35 a 45 s como prueba, frente a los 50-60 s actuales.
+**Dato a mirar cada semana:** «vistos frente a descartados» en Studio. Los blogs ponen el listón bueno en torno al 70 %; no hay cifra oficial.
+**Reglas de YouTube (julio de 2026, según prensa y blogs; la página oficial no se pudo abrir desde aquí):** no se monetiza el contenido genérico, repetitivo o hecho en serie con plantilla, el manipulador, ni los personajes de IA que se presentan como expertos en salud, finanzas o leyes. Usar IA o voz sintética no está prohibido. Para nosotros:
+- Variar escenarios, estructura, títulos y final; no publicar vídeos casi iguales.
+- Cada vídeo con investigación, fuentes y un ángulo propio.
+- En salud: narrador que informa y cita la fuente, nunca un «doctor» que da consejo.
+Fuentes: tubefilter.com (13-jul-2026), techcrunch.com (20-jul-2026), vidiq.com, y para las cifras 1of10.com, contentmatch.io y everpop.app.

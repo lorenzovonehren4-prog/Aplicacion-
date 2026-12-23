@@ -19,3 +19,6 @@ Datos: dos fuentes por historia; lo dudoso va como «se cuenta».
 - **Domingo:** se investigan los shorts de historia más vistos y se escriben 8 propuestas en `canal/INVESTIGACION.md`.
 - **Lunes:** se parte de esas propuestas (y de los cambios que haya pedido el dueño). Si el archivo no existe o tiene más de 7 días, investigar antes de escribir.
 - Se toman el tema, la estructura y el ritmo, y se mejoran: dato mejor comprobado, truco enseñado por dentro, primera frase más fuerte. Nunca se copian guiones, frases, personajes, imágenes ni audio de otros canales.
+
+## Pruebas desde el lunes 28-dic-2026
+De cada 8 historias: 4 con la receta tal cual y 4 con cambios (primera frase de 5 a 10 palabras, giro entre los segundos 5 y 8, 35-45 s y final en bucle). Se marca en la ficha cuál es cuál para comparar. Antes de grabar, pasar la lista `viral-youtube-shorts/assets/shorts-vvsa-checklist.md`.
