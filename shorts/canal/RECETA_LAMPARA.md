@@ -25,3 +25,5 @@ De cada 8 historias: 4 con la receta tal cual y 4 con cambios (primera frase de 
 
 
 **Antes de escribir (desde el 23-dic-2026):** leer en `GUIA_VIRAL.md` las secciones «Movimiento» y «claude-animated-shorts».
+
+**Prueba B desde el 23-dic-2026:** las 4 historias con cambios siguen «La fórmula» de `INVESTIGACION.md` (burla, explicación al 70 % y final de golpe, sin A/B). Sustituye a lo de «primera frase de 5 a 10 palabras», que no se cumple en los más vistos.
