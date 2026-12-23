@@ -2,48 +2,49 @@
  {
   "id": "s0",
   "t": "Una de las aviadoras más famosas desapareció sin dejar rastro.",
-  "gap": 0.25
+  "gap": 0.188,
+  "dur": 4.493
  },
  {
   "id": "s1",
   "t": "Amelia Earhart fue la primera mujer en cruzar sola el Atlántico en avión.",
-  "gap": 0.2,
-  "dur": 3.341
+  "gap": 0.276,
+  "dur": 4.178
  },
  {
   "id": "s2",
   "t": "En mil novecientos treinta y siete quiso dar la vuelta al mundo.",
-  "gap": 0.2,
-  "dur": 2.819
+  "gap": 0.248,
+  "dur": 3.248
  },
  {
   "id": "s3",
   "t": "Ya llevaba recorrida la mayor parte del camino, con su navegante Fred Noonan.",
-  "gap": 0.2,
-  "dur": 3.731
+  "gap": 0.292,
+  "dur": 3.958
  },
  {
   "id": "s4",
   "t": "Debían aterrizar en una isla diminuta en medio del Pacífico.",
-  "gap": 0.2,
-  "dur": 2.87
+  "gap": 0.308,
+  "dur": 3.265
  },
  {
   "id": "s5",
   "t": "Sus últimos mensajes decían que no veían la isla y que quedaba poco combustible.",
-  "gap": 0.2,
-  "dur": 3.797
+  "gap": 0.344,
+  "dur": 4.328
  },
  {
   "id": "s6",
   "t": "La buscaron con barcos y aviones, sin encontrarla.",
-  "gap": 0.2,
-  "dur": 2.572
+  "gap": 0.364,
+  "dur": 3.167
  },
  {
   "id": "s7",
   "t": "Muchos creen que cayó al mar. ¿Cuál es tu teoría?",
   "gap": 0.5,
-  "dur": 2.16
+  "dur": 3.546
  }
 ]
