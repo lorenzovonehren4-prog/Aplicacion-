@@ -1,7 +1,7 @@
 # Serie «Perú hoy» (23-dic-2026), pedida por el dueño: dengue (2), sistema eléctrico (2) y huaicos. Datos con fecha: revisar antes de reutilizar.
 ERA={k:'xx' for k in 'y16 y17 y18 y19 y20'.split()}
 INGENIO='y16 y17 y18 y19 y20'
-EP('y16-dengue-balde','HOY','EL BALDE SECO','Secó el balde. Y el DENGUE salió igual 🦟',['CDC: Life Cycle of Aedes Mosquitoes','OPS/OMS: Dengue','Minsa (gob.pe): Identificación y eliminación de criaderos','CDC-Minsa, casos notificados al 18 de diciembre de 2026'],[
+EP('y16-dengue-balde','HOY','EL BALDE SECO','Secó el balde. Y el DENGUE salió igual 🦟',['CDC: Life Cycle of Aedes Mosquitoes','OPS/OMS: Dengue','Minsa (gob.pe): Identificación y eliminación de criaderos','CDC Perú (Minsa): casos notificados al 18 de diciembre de 2026'],[
 ("Vació el balde, lo dejó seco meses. Y de ahí salieron zancudos.",'patio:dia','medio,medio2','balde 1.2 .6; enjambre 1.2 .4','_seno -1.3 .6 25 sorpresa brazos','¡SECO!'),
 ("Zancudos que pueden pasarte el dengue.",'patio:tarde','prim,medio2','zancudo_g 0 .3 .66','','DENGUE'),
 ("En Perú van más de ciento ochenta mil casos este año.",'patio:dia','medio,medio2','','_seno -1.5 .3 20 alarma; _don .1 -.4 0 alarma; _joven 1.6 .3 -20 duda','+180.000'),
@@ -58,7 +58,7 @@ EP('y19-luz-equilibrio','HOY','APAGAR PARA SALVAR','Apagan zonas enteras A PROP�
 ("Después, la luz vuelve por partes.",'campo:noche','largo,largo2','b_vuelve 0 0 1','',''),
 ("Tú decides: ¿qué no apagarías nunca? ¿A, hospitales, o B, el agua? Comenta tu letra.",'interior:sala','final,final','foco_ok 1.6 1 1','_tec -.4 1.2 0 duda piensa','TÚ DECIDES','AB=Hospitales|Bombas de agua'),
 ])
-EP('y20-huaico','HOY','CIEN CAMIONES','Suena a CAMIONES, pero no hay carretera 🏔️',['Gob.pe: ¿Qué hacer ante inundaciones y huaicos?','Andina: qué son alud, aluvión, inundación y huaico','Diario Correo: Senamhi, lluvias en la costa para el verano de 2027'],[
+EP('y20-huaico','HOY','CIEN CAMIONES','Suena a CAMIONES, pero no hay carretera 🏔️',['Gob.pe: ¿Qué hacer ante inundaciones y huaicos?','Infobae Perú (2026): riesgos de las lluvias y cómo protegerse de huaicos','El Comercio (dic-2026): Senamhi anuncia lluvias en la costa por El Niño'],[
 ("Suena como muchos camiones a toda velocidad. Pero ahí no hay carretera.",'quebrada:tormenta','valle,valle2','camiones 0 0','_don -1.6 3.6 170 sorpresa; _joven 1.4 3.8 190 duda','¿CAMIONES?'),
 ("Es un huaico. Y si lo oyes, ya viene.",'quebrada:tormenta','valle,valle2','huaico_llega 0 0','','¡HUAICO!','shake'),
 ("No es sólo agua: es barro, piedras, y troncos, todo junto.",'quebrada:tormenta','valle2,valle','huaico 0 0','',''),
