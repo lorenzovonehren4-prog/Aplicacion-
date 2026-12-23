@@ -34,18 +34,18 @@ Los peores del mismo canal (< 0,2 M): títulos que no dicen nada («Ay no», «�
 
 ## Guion del piloto: y21-dodge
 1. Con el incendio a sus espaldas, encendió otro fuego justo delante de sus pies.
-2. Es mil novecientos cuarenta y nueve, en Montana. Wag Dodge manda a quince bomberos paracaidistas.
+2. Es mil novecientos cuarenta y nueve, en Montana. Wag Dodge manda a quince hombres contra un incendio.
 3. El viento cambia, y las llamas les cortan el paso.
 4. Corren cuesta arriba. Pero el fuego sube más rápido que ellos.
 5. Entonces el jefe se para en seco, saca una cerilla, y quema la hierba.
 6. Les hace señas: ¡aquí, conmigo! Nadie lo entiende. Todos siguen corriendo.
 7. Él se mete en su propio fuego, y se tumba boca abajo en la ceniza.
-8. Un minuto después, el incendio le pasa por encima.
+8. Y el incendio le pasa por encima.
 9. ¿Por qué? Porque el fuego come, y en ese círculo ya no quedaba nada que comer.
 10. Es como barrer las migas antes de que lleguen las hormigas.
 11. Las llamas rodearon la ceniza, y siguieron de largo.
-12. Trece de sus compañeros no lo lograron. Otros dos se salvaron por una grieta entre las rocas.
+12. Trece de sus compañeros no lo lograron. Otros dos se salvaron por un hueco entre las rocas de la cima.
 13. Hoy, aquel fuego que nadie entendió se enseña a los bomberos forestales.
-14. Y Dodge se levantó, casi sin una quemadura, del fuego que él mismo encendió.
+14. Y Dodge se levantó vivo, del fuego que él mismo encendió.
 Comentario fijado: «¿Te habrías metido en su fuego, o habrías seguido corriendo?»
-Comprobar antes de grabar: número exacto de la cuadrilla, tiempo bajo el fuego, por dónde escaparon Rumsey y Sallee, y si salió sin quemaduras.
+Comprobado: eran 16 (15 paracaidistas, Dodge incluido, y el guarda Jim Harrison); 13 muertos y 3 supervivientes; Rumsey y Sallee salieron por la cresta. Sin confirmar, por eso no se dice: cuántos minutos estuvo Dodge en la ceniza y si salió ileso.
