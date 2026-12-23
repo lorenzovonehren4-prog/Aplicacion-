@@ -19,3 +19,4 @@ __pycache__/
 fotos/
 .tmp.mp4
 .err
+.tramos/
