@@ -75,7 +75,7 @@ run(cfg){
     R.render(scene,cam);
     if(glow){ glow.filter='brightness(.8) contrast(2.1) blur(7px)'; glow.drawImage($('gl'),0,0,270,480); }
     const near=t-s.ini; $('flash').style.opacity=(i>0&&near<.2?(1-near/.2)*(cfg.tinta?.16:.35):0).toFixed(3);
-    $('dark').style.opacity=(t>TL.total-.6)?k01(t,TL.total-.6,TL.total).toFixed(3):(t<.15?(1-t/.15).toFixed(3):0);
+    $('dark').style.opacity=cfg.tinta?0:(t>TL.total-.6)?k01(t,TL.total-.6,TL.total).toFixed(3):(t<.15?(1-t/.15).toFixed(3):0);
     $('grain').style.transform=`translate(${(Math.floor(t*12)%3)*-4}px,${(Math.floor(t*12)%2)*-4}px) scale(2.02)`; $('grain').style.transformOrigin='0 0';
     const ti=$('title'); let tOn=null; for(const x of (cfg.titles||[])) if(t>=x[0]&&t<x[1]) tOn=x;
     if(tOn){ ti.style.display='block'; ti.innerHTML=cfg.tinta?tOn[2].replace(/^([^<]*)/,'<div>$1</div>'):tOn[2]; ti.style.fontSize=(tOn[3]||150)+'px'; pop(ti,t,tOn[0],2,.18); } else ti.style.display='none';
