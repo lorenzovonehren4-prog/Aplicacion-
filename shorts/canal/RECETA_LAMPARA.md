@@ -14,3 +14,8 @@ Imagen: estilo tinta, objeto protagonista grande construido a medida, luz con co
 Voz: actuada (`motor/voz_actuada.py`), comprobada frase a frase.
 Temas que encajan: inventos y trucos que salvaron vidas, engaños de guerra, construcciones imposibles, accidentes que cambiaron una norma. No repetir los de `canal/temas_usados.txt`, y añadir ahí los nuevos.
 Datos: dos fuentes por historia; lo dudoso va como «se cuenta».
+
+## De dónde salen las historias (rutina semanal)
+- **Domingo:** se investigan los shorts de historia más vistos y se escriben 8 propuestas en `canal/INVESTIGACION.md`.
+- **Lunes:** se parte de esas propuestas (y de los cambios que haya pedido el dueño). Si el archivo no existe o tiene más de 7 días, investigar antes de escribir.
+- Se toman el tema, la estructura y el ritmo, y se mejoran: dato mejor comprobado, truco enseñado por dentro, primera frase más fuerte. Nunca se copian guiones, frases, personajes, imágenes ni audio de otros canales.
