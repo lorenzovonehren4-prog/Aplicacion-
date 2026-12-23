@@ -2,73 +2,73 @@
  {
   "id": "s0",
   "t": "Le bajó la fiebre, y todos se alegraron. Ahí empezó el peligro.",
-  "gap": 0.206,
-  "dur": 4.265
+  "gap": 0.34,
+  "dur": 3.963
  },
  {
   "id": "s1",
   "t": "Así engaña el dengue.",
-  "gap": 0.193,
-  "dur": 1.296
+  "gap": 0.2,
+  "dur": 1.414
  },
  {
   "id": "s2",
   "t": "Empieza de golpe: fiebre alta, dolor detrás de los ojos, y en todo el cuerpo.",
-  "gap": 0.21,
-  "dur": 4.394
+  "gap": 0.2,
+  "dur": 4.578
  },
  {
   "id": "s3",
   "t": "La mayoría mejora. Pero en algunos, cuando la fiebre se va, llega lo grave.",
-  "gap": 0.186,
-  "dur": 4.189
+  "gap": 0.2,
+  "dur": 4.591
  },
  {
   "id": "s4",
   "t": "¿Qué pasa dentro? Los vasos se vuelven un colador, y el líquido se escapa.",
-  "gap": 0.22,
-  "dur": 4.138
+  "gap": 0.34,
+  "dur": 4.492
  },
  {
   "id": "s5",
   "t": "Las señales salen uno o dos días después de la fiebre.",
-  "gap": 0.223,
-  "dur": 2.642
+  "gap": 0.2,
+  "dur": 2.515
  },
  {
   "id": "s6",
   "t": "Dolor fuerte de barriga. Vómitos que no paran.",
-  "gap": 0.186,
-  "dur": 2.596
+  "gap": 0.2,
+  "dur": 2.847
  },
  {
   "id": "s7",
   "t": "Sangre en la nariz o las encías. Y muchísimo cansancio.",
-  "gap": 0.203,
-  "dur": 3.349
+  "gap": 0.2,
+  "dur": 3.157
  },
  {
   "id": "s8",
   "t": "Con una sola, ve ya al centro de salud. No esperes a mañana.",
-  "gap": 0.186,
-  "dur": 3.66
+  "gap": 0.2,
+  "dur": 3.776
  },
  {
   "id": "s9",
   "t": "¿Y para la fiebre? Ni ibuprofeno ni aspirina: pueden hacerte sangrar más.",
-  "gap": 0.173,
-  "dur": 4.449
+  "gap": 0.34,
+  "dur": 4.565
  },
  {
   "id": "s10",
   "t": "Pregunta al médico: suelen indicar paracetamol, descanso, y mucho líquido.",
-  "gap": 0.213,
-  "dur": 4.043
+  "gap": 0.2,
+  "dur": 4.467
  },
  {
   "id": "s11",
   "t": "¿Lo sabías? ¿A, sí, o B, recién me entero? Comenta tu letra, y pásalo a tu familia.",
   "gap": 0.5,
-  "dur": 5.138
+  "dur": 5.843
  }
 ]
