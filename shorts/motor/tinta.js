@@ -64,7 +64,7 @@ function dibuja(g,o,e){
     g.globalAlpha=.3; for(const s of [-1,1]){ elip(s*.36+fx,-.17,.11,.07); g.fillStyle='#e07a4a'; g.fill(); } g.globalAlpha=1;
     if(o.barba){ G([-.62,.12],[-.5+fx,-.14,-.3+fx,-.2],[fx,-.13,.3+fx,-.2],[.5+fx,-.14,.62,.12],[.7,-.8],[-.7,-.8]); g.closePath(); g.fillStyle=o.barba; g.fill(); tinta(.045); }
     // ojos, cejas y boca según la expresión
-    const C=e.cara, parp=((e.t*.37+o.semilla*.13)%1)<.035, sus=C==='sorpresa'||C==='alarma';
+    const C=e.cara, pz=(e.t+o.semilla*.73)%2.8, parp=pz<.11||(pz>.95&&pz<1.06), sus=C==='sorpresa'||C==='alarma';
     for(const s of [-1,1]){ const x=s*.215+fx, y=.05; if(parp){ G([x-.09,y],[x,y-.04,x+.09,y]); tinta(.045); } else if(C==='alivio'&&o.semilla%2===0){ G([x-.1,y-.02],[x,y+.12,x+.1,y-.02]); tinta(.05); }
       else { const h=sus?.17:.125, w=sus?.125:.082; if(sus){ elip(x,y,w,h); g.fillStyle='#fffaf0'; g.fill(); tinta(.036); elip(x+giro*.03,y,.055,.075); g.fillStyle=NEG; g.fill(); } else { elip(x,y,w,h); g.fillStyle=NEG; g.fill(); } elip(x+.025,y+.045,.024,.03); g.fillStyle='#fff'; g.fill();
         if(C==='duda'){ g.beginPath(); g.rect(x-.14,y+.03,.28,.2); g.fillStyle=piel; g.fill(); G([x-.12,y+.035],[x+.12,y+.035]); tinta(.04); } }

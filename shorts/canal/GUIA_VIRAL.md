@@ -81,3 +81,16 @@ Al escribir cada historia:
 - **El sujeto ocupa al menos un tercio** de la altura en los momentos clave.
 - **Un silencio corto antes del giro:** el primer sonido después es el más importante del vídeo.
 - **El final repite la imagen del principio,** pero cambiada.
+
+### claude-animated-shorts (mromidev, MIT): medido por su autor en 20 shorts virales
+
+Misma técnica que la nuestra (dibujos 2D en un mundo 3D con three.js). Son medidas del autor de la skill, no nuestras. Repositorio: github.com/mromidev/claude-animated-shorts.
+
+Ya en el motor: parpadeo cada 0,9-1,9 s (antes, cada 2,7), leve inclinación de cámara que cambia de lado en cada encuadre, y cámara que nunca se queda quieta.
+
+Al escribir:
+- **Estructura:** hecho absurdo en una frase → año y lugar → 3 o 4 golpes, cada uno mayor → el momento en que se rompe → frase seca doble («Por suerte… / Por desgracia…») → **una** idea explicada con algo de casa (un columpio, un balde) → la regla que dejó → remate que vuelve al principio.
+- **La imagen llega con la palabra o justo antes** (0-3 fotogramas), nunca después.
+- **No contar lo que ya se ve.**
+- **Unos 6 movimientos de cámara cada 10 s**, suaves; el temblor, sólo en golpes y muy corto.
+- **Trampas:** una cuerda sola detrás de una persona parece un ahorcado; un objeto cortado por el borde parece una mancha; las banderas tienen que ser las de la época.

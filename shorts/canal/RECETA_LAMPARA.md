@@ -22,3 +22,6 @@ Datos: dos fuentes por historia; lo dudoso va como «se cuenta».
 
 ## Pruebas desde el lunes 28-dic-2026
 De cada 8 historias: 4 con la receta tal cual y 4 con cambios (primera frase de 5 a 10 palabras, giro entre los segundos 5 y 8, 35-45 s y final en bucle). Se marca en la ficha cuál es cuál para comparar. Antes de grabar, pasar la lista `viral-youtube-shorts/assets/shorts-vvsa-checklist.md`.
+
+
+**Antes de escribir (desde el 23-dic-2026):** leer en `GUIA_VIRAL.md` las secciones «Movimiento» y «claude-animated-shorts».
