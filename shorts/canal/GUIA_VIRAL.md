@@ -94,3 +94,5 @@ Al escribir:
 - **No contar lo que ya se ve.**
 - **Unos 6 movimientos de cámara cada 10 s**, suaves; el temblor, sólo en golpes y muy corto.
 - **Trampas:** una cuerda sola detrás de una persona parece un ahorcado; un objeto cortado por el borde parece una mancha; las banderas tienen que ser las de la época.
+
+**Ya revisadas, no volver a mirarlas:** youtube-agent-skill (instalada como `yt-*`, idéntica a la última versión el 23-dic-2026) y «video-explicativo-animado» (Drive; dibujo plano más simple que el nuestro y sin licencia: no copiar código). De esta última, zonas que tapa la app en vertical: 160 px arriba, 340 abajo y 140 a la derecha; nada importante ahí. El volumen final ya sale a −14 LUFS desde `render.mjs` (medir el mp4, no `audio.wav`).
