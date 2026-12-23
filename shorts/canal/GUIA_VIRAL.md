@@ -96,3 +96,7 @@ Al escribir:
 - **Trampas:** una cuerda sola detrás de una persona parece un ahorcado; un objeto cortado por el borde parece una mancha; las banderas tienen que ser las de la época.
 
 **Ya revisadas, no volver a mirarlas:** youtube-agent-skill (instalada como `yt-*`, idéntica a la última versión el 23-dic-2026) y «video-explicativo-animado» (Drive; dibujo plano más simple que el nuestro y sin licencia: no copiar código). De esta última, zonas que tapa la app en vertical: 160 px arriba, 340 abajo y 140 a la derecha; nada importante ahí. El volumen final ya sale a −14 LUFS desde `render.mjs` (medir el mp4, no `audio.wav`).
+
+## Música al corte (de «Reels Factory», 23-dic-2026)
+La captura mostraba un editor que corta al ritmo de la música. Aquí se hace al revés, porque manda la voz: `motor/sonido.py` (`rejilla`) estira el compás unas centésimas entre corte y corte, y cada cambio de escena cae en un golpe fuerte. Automático en todo audio que se mezcle desde ahora. Pendiente de medir si mejora la retención.
+Revisados y no instalados: `aslanzubairaev/reels-factory` (graba a una persona hablando; no es seguro que sea el de la captura) y `Ootto-AI/claude-content-skills` (reels de Instagram).

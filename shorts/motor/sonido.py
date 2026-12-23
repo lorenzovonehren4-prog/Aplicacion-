@@ -105,22 +105,32 @@ def pad(dd, notes, amp=.06):
     for f in notes:
         for det in (-.15, .15): x += signal.sawtooth(2 * np.pi * (f + det) * k + rng.uniform(0, 6))
     return lp(x, 1400) * env(n, .6, .6) / len(notes) * amp * 4
-def ostinato(dd, root, bpm, amp=.06, seq=(1, 1, 1.5, 1, 1.2, 1, 1.5, 1.335)):
-    n = int(dd * SR); out = np.zeros(n); step = 60 / bpm / 2; i = 0; at = 0
-    while at < dd - .05:
+def rejilla(dd, bpm, cortes=()):
+    """Tiempos (inicio, duración, nº dentro del compás): entre corte y corte el compás se estira un poco para que cada corte caiga en un golpe fuerte."""
+    base = 60 / bpm / 2; pts = [0]
+    for c in sorted(cortes):
+        if c - pts[-1] >= 2 * base and c < dd: pts.append(c)
+    out = []
+    for a, b in zip(pts, pts[1:]):
+        m = max(1, round((b - a) / base)); out += [(a + j * (b - a) / m, (b - a) / m, j) for j in range(m)]
+    at, j = pts[-1], 0
+    while at < dd - .05: out.append((at, base, j)); at += base; j += 1
+    return out
+def ostinato(dd, root, bpm, amp=.06, seq=(1, 1, 1.5, 1, 1.2, 1, 1.5, 1.335), cortes=()):
+    n = int(dd * SR); out = np.zeros(n)
+    for at, step, i in rejilla(dd, bpm, cortes):
         m = int(step * .95 * SR); k = np.arange(m) / SR; f = root * seq[i % len(seq)]
-        x = lp(signal.sawtooth(2 * np.pi * f * k) + .5 * signal.sawtooth(2 * np.pi * f * 2.003 * k), 2200) * np.exp(-k / (step * .6)); p = int(at * SR); out[p:p + m] += x[:n - p]; at += step; i += 1
+        x = lp(signal.sawtooth(2 * np.pi * f * k) + .5 * signal.sawtooth(2 * np.pi * f * 2.003 * k), 2200) * np.exp(-k / (step * .6)); p = int(at * SR); out[p:p + m] += x[:n - p]
     return out * amp
-def drums(dd, bpm, pattern):
-    n = int(dd * SR); out = np.zeros(n); step = 60 / bpm / 2; at = 0; i = 0
-    while at < dd - .05:
+def drums(dd, bpm, pattern, cortes=()):
+    n = int(dd * SR); out = np.zeros(n)
+    for at, step, i in rejilla(dd, bpm, cortes):
         p = pattern[i % len(pattern)]; x = None
         if p == 'B': x = tom(55, .8) * .55
         elif p == 'b': x = tom(62, .5) * .32
         elif p == 't': x = tom(110, .25, .5) * .22
         elif p == 's': x = (hp(rng.standard_normal(int(.18 * SR)), 1500) * np.exp(-np.arange(int(.18 * SR)) / SR / .04)) * .25
         if x is not None: q = int(at * SR); out[q:q + len(x)] += x[:n - q]
-        at += step; i += 1
     return out
 def noise_bed(dd, kind):
     n = int(dd * SR); k = np.arange(n) / SR
@@ -174,13 +184,17 @@ def noise_bed(dd, kind):
     return np.zeros(n)
 music = np.zeros(N); fx = np.zeros(N); amb = np.zeros(N); voice = np.zeros(N)
 NOTE = {'re': 73.42, 'mi': 82.41, 'fa': 87.31, 'sol': 98.0, 'la': 110.0, 'do': 65.41}
+# los cortes de imagen caen a mitad de la pausa entre frases (igual que «ini» en auto3d.js)
+CORTES = [(x['start'] + x['dur'] + y['start']) / 2 for x, y in zip(g, g[1:])]
 for a, b, kind, o in P.get('plan', []):
-    t0, t1 = tm(a), tm(b); dd = t1 - t0
+    t0, t1 = tm(a), tm(b)
+    if kind in ('ostinato', 'drums'): t0, t1 = (min(CORTES + [t], key=lambda c: (abs(c - t) > .4 or c == t, abs(c - t))) for t in (t0, t1))
+    dd = t1 - t0; rel = [c - t0 for c in CORTES if t0 < c < t1]
     if dd <= 0: continue
     root = NOTE.get(o.get('key', 're'), 73.42); gn = o.get('gain', 1)
     if kind == 'pad': put(music, pad(dd + .4, [root * r for r in o.get('chord', [.5, 1, 1.2])], o.get('amp', .06)), t0, gn)
-    elif kind == 'ostinato': put(music, ostinato(dd, root * o.get('oct', 1), o.get('bpm', 104), o.get('amp', .06)), t0, gn)
-    elif kind == 'drums': put(music, drums(dd, o.get('bpm', 104), o.get('pat', 'B0t0b0tt')), t0, o.get('inten', .8) * gn)
+    elif kind == 'ostinato': put(music, ostinato(dd, root * o.get('oct', 1), o.get('bpm', 104), o.get('amp', .06), cortes=rel), t0, gn)
+    elif kind == 'drums': put(music, drums(dd, o.get('bpm', 104), o.get('pat', 'B0t0b0tt'), rel), t0, o.get('inten', .8) * gn)
     else: put(amb, noise_bed(dd + .3, kind), t0, gn)
 for cue in P.get('cues', []):
     at, name, gn = tm(cue[0]), cue[1], (cue[2] if len(cue) > 2 else 1); o = cue[3] if len(cue) > 3 else {}
