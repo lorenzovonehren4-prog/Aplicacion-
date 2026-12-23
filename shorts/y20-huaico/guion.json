@@ -2,73 +2,73 @@
  {
   "id": "s0",
   "t": "Suena como muchos camiones a toda velocidad. Pero ahí no hay carretera.",
-  "gap": 0.311,
-  "dur": 3.976
+  "gap": 0.34,
+  "dur": 3.942
  },
  {
   "id": "s1",
   "t": "Es un huaico. Y si lo oyes, ya viene.",
-  "gap": 0.354,
-  "dur": 2.914
+  "gap": 0.2,
+  "dur": 3.098
  },
  {
   "id": "s2",
   "t": "No es sólo agua: es barro, piedras, y troncos, todo junto.",
-  "gap": 0.368,
-  "dur": 3.558
+  "gap": 0.2,
+  "dur": 3.88
  },
  {
   "id": "s3",
   "t": "¿De dónde sale? La lluvia cae arriba, en la montaña. Abajo puede estar seco.",
-  "gap": 0.261,
-  "dur": 4.396
+  "gap": 0.34,
+  "dur": 4.57
  },
  {
   "id": "s4",
   "t": "El agua arranca la tierra, y crece y crece mientras baja.",
-  "gap": 0.278,
-  "dur": 3.048
+  "gap": 0.2,
+  "dur": 2.809
  },
  {
   "id": "s5",
   "t": "El barro pesa más que el agua. Por eso puede cargar rocas enormes.",
-  "gap": 0.294,
-  "dur": 3.413
+  "gap": 0.2,
+  "dur": 3.523
  },
  {
   "id": "s6",
   "t": "Y este verano, Senamhi advierte lluvias muy fuertes en la costa, por El Niño.",
-  "gap": 0.234,
-  "dur": 3.985
+  "gap": 0.2,
+  "dur": 4.021
  },
  {
   "id": "s7",
   "t": "Las señales: el agua se pone turbia, sube de golpe, y retumba.",
-  "gap": 0.181,
-  "dur": 3.651
+  "gap": 0.2,
+  "dur": 3.881
  },
  {
   "id": "s8",
   "t": "¿Qué haces? Aléjate de la quebrada, y sube a una zona alta.",
-  "gap": 0.167,
-  "dur": 3.468
+  "gap": 0.34,
+  "dur": 3.385
  },
  {
   "id": "s9",
   "t": "No cruces. No manejes por ahí. Y no te quedes grabando.",
-  "gap": 0.164,
-  "dur": 3.069
+  "gap": 0.2,
+  "dur": 3.205
  },
  {
   "id": "s10",
   "t": "Hoy mismo, en familia: ¿por dónde subimos, y dónde nos juntamos?",
-  "gap": 0.1,
-  "dur": 3.767
+  "gap": 0.34,
+  "dur": 3.836
  },
  {
   "id": "s11",
   "t": "¿Ya tienes tu ruta? ¿A, sí, o B, la busco hoy? Comenta tu letra.",
   "gap": 0.5,
-  "dur": 4.328
+  "dur": 4.889
  }
 ]

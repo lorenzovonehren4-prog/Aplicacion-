@@ -2,73 +2,73 @@
  {
   "id": "s0",
   "t": "¿Van a cortar la luz el primero de enero? Eso no es lo que anunciaron.",
-  "gap": 0.19,
-  "dur": 3.999
+  "gap": 0.34,
+  "dur": 4.023
  },
  {
   "id": "s1",
   "t": "Anunciaron otra cosa: declarar en emergencia el sistema eléctrico.",
-  "gap": 0.249,
-  "dur": 3.975
+  "gap": 0.2,
+  "dur": 3.6
  },
  {
   "id": "s2",
   "t": "¿Por qué? El calor de El Niño: todos prenden el ventilador a la vez.",
-  "gap": 0.264,
-  "dur": 3.938
+  "gap": 0.34,
+  "dur": 4.196
  },
  {
   "id": "s3",
   "t": "El consumo subió entre diez y catorce por ciento. En algunas zonas, hasta veinte.",
-  "gap": 0.245,
-  "dur": 4.529
+  "gap": 0.2,
+  "dur": 4.455
  },
  {
   "id": "s4",
   "t": "¿Y dentro del cable? Más corriente, más calor.",
-  "gap": 0.218,
-  "dur": 2.874
+  "gap": 0.34,
+  "dur": 3.559
  },
  {
   "id": "s5",
   "t": "Si se pasa, una protección lo desconecta. Y tu cuadra queda a oscuras.",
-  "gap": 0.253,
-  "dur": 3.97
+  "gap": 0.2,
+  "dur": 4.262
  },
  {
   "id": "s6",
   "t": "La emergencia busca evitar eso: comprar más energía, y usar generadores.",
-  "gap": 0.233,
-  "dur": 4.401
+  "gap": 0.2,
+  "dur": 4.511
  },
  {
   "id": "s7",
   "t": "Duraría cuatro o cinco meses.",
-  "gap": 0.249,
-  "dur": 1.754
+  "gap": 0.2,
+  "dur": 1.682
  },
  {
   "id": "s8",
   "t": "Al veintitrés de diciembre, no encontramos ningún calendario de cortes por esta emergencia.",
-  "gap": 0.268,
-  "dur": 4.442
+  "gap": 0.2,
+  "dur": 4.603
  },
  {
   "id": "s9",
   "t": "¿Puede haber fallas? Sí. Ten a la mano una linterna, y el celular cargado.",
-  "gap": 0.288,
-  "dur": 4.516
+  "gap": 0.34,
+  "dur": 4.128
  },
  {
   "id": "s10",
   "t": "¿Te llegó una lista de cortes? Mira antes la página de tu empresa de luz.",
-  "gap": 0.225,
-  "dur": 3.741
+  "gap": 0.34,
+  "dur": 3.868
  },
  {
   "id": "s11",
   "t": "Si hay que ahorrar, ¿qué apagas? ¿A, el aire, o B, la tele? Comenta tu letra.",
   "gap": 0.5,
-  "dur": 5.592
+  "dur": 5.614
  }
 ]

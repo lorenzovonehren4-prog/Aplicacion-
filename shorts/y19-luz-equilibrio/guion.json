@@ -2,79 +2,79 @@
  {
   "id": "s0",
   "t": "Apagaron zonas enteras a propósito, para salvar la luz del resto.",
-  "gap": 0.42,
-  "dur": 4.039
+  "gap": 0.34,
+  "dur": 3.638
  },
  {
   "id": "s1",
   "t": "Perú, agosto de dos mil veinticinco. Falla una subestación en Ica.",
-  "gap": 0.328,
-  "dur": 4.129
+  "gap": 0.2,
+  "dur": 4.003
  },
  {
   "id": "s2",
   "t": "Más de ciento noventa mil usuarios del sur, sin luz.",
-  "gap": 0.36,
-  "dur": 3.418
+  "gap": 0.2,
+  "dur": 3.049
  },
  {
   "id": "s3",
   "t": "¿Cómo puede un solo punto apagar tanto?",
-  "gap": 0.42,
-  "dur": 2.125
+  "gap": 0.34,
+  "dur": 2.191
  },
  {
   "id": "s4",
   "t": "La luz casi no se guarda: se fabrica justo cuando la usas.",
-  "gap": 0.18,
-  "dur": 3.124
+  "gap": 0.2,
+  "dur": 3.232
  },
  {
   "id": "s5",
   "t": "Es un sube y baja: a un lado, las centrales. Al otro, todos nosotros.",
-  "gap": 0.356,
-  "dur": 4.344
+  "gap": 0.2,
+  "dur": 4.075
  },
  {
   "id": "s6",
   "t": "Parejo, el sistema late sesenta veces por segundo.",
-  "gap": 0.18,
-  "dur": 2.643
+  "gap": 0.2,
+  "dur": 2.864
  },
  {
   "id": "s7",
   "t": "Si falta energía de golpe, el ritmo cae.",
-  "gap": 0.152,
-  "dur": 2.297
+  "gap": 0.2,
+  "dur": 2.22
  },
  {
   "id": "s8",
   "t": "Y si cae mucho, las máquinas pueden dañarse.",
-  "gap": 0.336,
-  "dur": 2.149
+  "gap": 0.2,
+  "dur": 2.493
  },
  {
   "id": "s9",
   "t": "Entonces, un sistema automático apaga zonas enteras. En un instante.",
-  "gap": 0.408,
-  "dur": 4.048
+  "gap": 0.2,
+  "dur": 4.206
  },
  {
   "id": "s10",
   "t": "Suena a locura. Pero pierdes una parte, para no perderlo todo.",
-  "gap": 0.42,
-  "dur": 3.344
+  "gap": 0.2,
+  "dur": 3.748
  },
  {
   "id": "s11",
   "t": "Después, la luz vuelve por partes.",
-  "gap": 0.42,
-  "dur": 1.746
+  "gap": 0.2,
+  "dur": 1.806
  },
  {
   "id": "s12",
   "t": "Tú decides: ¿qué no apagarías nunca? ¿A, hospitales, o B, el agua? Comenta tu letra.",
   "gap": 0.5,
-  "dur": 5.585
+  "dur": 6.265
  }
 ]

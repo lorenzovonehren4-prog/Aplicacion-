@@ -2,73 +2,73 @@
  {
   "id": "s0",
   "t": "Vació el balde, lo dejó seco meses. Y de ahí salieron zancudos.",
-  "gap": 0.178,
-  "dur": 4.71
+  "gap": 0.34,
+  "dur": 4.348
  },
  {
   "id": "s1",
   "t": "Zancudos que pueden pasarte el dengue.",
-  "gap": 0.166,
-  "dur": 1.971
+  "gap": 0.2,
+  "dur": 1.724
  },
  {
   "id": "s2",
   "t": "En Perú van más de ciento ochenta mil casos este año.",
-  "gap": 0.162,
-  "dur": 2.958
+  "gap": 0.2,
+  "dur": 2.727
  },
  {
   "id": "s3",
   "t": "¿Quién pica? Sólo la hembra: necesita sangre para sus huevos.",
-  "gap": 0.131,
-  "dur": 3.413
+  "gap": 0.34,
+  "dur": 3.709
  },
  {
   "id": "s4",
   "t": "Y no espera a la noche. Pica sobre todo de día.",
-  "gap": 0.166,
-  "dur": 2.531
+  "gap": 0.2,
+  "dur": 2.877
  },
  {
   "id": "s5",
   "t": "¿El truco? Pega sus huevos en la pared del balde, sobre el agua.",
-  "gap": 0.112,
-  "dur": 3.503
+  "gap": 0.34,
+  "dur": 3.633
  },
  {
   "id": "s6",
   "t": "Secos, pueden aguantar hasta ocho meses.",
-  "gap": 0.131,
-  "dur": 2.418
+  "gap": 0.2,
+  "dur": 2.402
  },
  {
   "id": "s7",
   "t": "Vuelve el agua, y despiertan.",
-  "gap": 0.112,
-  "dur": 1.612
+  "gap": 0.2,
+  "dur": 1.811
  },
  {
   "id": "s8",
   "t": "En una semana y poco, ya vuelan.",
-  "gap": 0.1,
-  "dur": 1.953
+  "gap": 0.2,
+  "dur": 1.719
  },
  {
   "id": "s9",
   "t": "Por eso, vaciar no basta. Hay que escobillar las paredes, y tapar.",
-  "gap": 0.1,
-  "dur": 3.769
+  "gap": 0.2,
+  "dur": 4.074
  },
  {
   "id": "s10",
   "t": "Cada semana: baldes, tanques, floreros, y llantas.",
-  "gap": 0.147,
-  "dur": 3.212
+  "gap": 0.2,
+  "dur": 3.535
  },
  {
   "id": "s11",
   "t": "¿Tú cada cuánto los lavas? ¿A, cada semana, o B, ni me acordaba? Comenta tu letra.",
   "gap": 0.5,
-  "dur": 4.721
+  "dur": 5.946
  }
 ]
