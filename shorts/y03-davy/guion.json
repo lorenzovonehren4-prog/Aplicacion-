@@ -2,97 +2,97 @@
  {
   "id": "s0",
   "t": "Bajó a una mina llena de gas explosivo, con una llama encendida.",
-  "gap": 0.25,
-  "dur": 3.08
+  "gap": 0.42,
+  "dur": 3.712
  },
  {
   "id": "s1",
   "t": "Una chispa podía volarlo todo.",
-  "gap": 0.2,
-  "dur": 1.512
+  "gap": 0.42,
+  "dur": 2.068
  },
  {
   "id": "s2",
   "t": "En mil ochocientos doce, una explosión en la mina inglesa de Felling mató a noventa y dos personas.",
-  "gap": 0.2,
-  "dur": 4.662
+  "gap": 0.42,
+  "dur": 5.055
  },
  {
   "id": "s3",
   "t": "¿Y con qué se alumbraban? Con velas.",
-  "gap": 0.2,
-  "dur": 2.564
+  "gap": 0.389,
+  "dur": 2.196
  },
  {
   "id": "s4",
   "t": "O con una rueda que soltaba chispas. Sí, chispas.",
-  "gap": 0.2,
-  "dur": 3.669
+  "gap": 0.42,
+  "dur": 3.264
  },
  {
   "id": "s5",
   "t": "Peor: un hombre envuelto en trapos mojados gateaba con una vela en un palo, para quemar el gas.",
-  "gap": 0.2,
-  "dur": 4.486
+  "gap": 0.363,
+  "dur": 5.275
  },
  {
   "id": "s6",
   "t": "¡Bum! Lo llamaban el penitente.",
-  "gap": 0.2,
-  "dur": 2.348
+  "gap": 0.42,
+  "dur": 2.235
  },
  {
   "id": "s7",
   "t": "Pidieron ayuda a un químico famoso: Humphry Davy.",
-  "gap": 0.2,
-  "dur": 2.275
+  "gap": 0.42,
+  "dur": 2.485
  },
  {
   "id": "s8",
   "t": "Su idea: dejar la llama encendida, y rodearla con una malla de alambre.",
-  "gap": 0.2,
-  "dur": 3.569
+  "gap": 0.42,
+  "dur": 3.606
  },
  {
   "id": "s9",
   "t": "¿Una lámpara con agujeros, contra el gas? Sonaba a chiste.",
-  "gap": 0.2,
-  "dur": 3.899
+  "gap": 0.42,
+  "dur": 3.792
  },
  {
   "id": "s10",
   "t": "Enero de mil ochocientos dieciséis: la bajan a la mina, y nada explota.",
-  "gap": 0.2,
-  "dur": 3.552
+  "gap": 0.42,
+  "dur": 4.385
  },
  {
   "id": "s11",
   "t": "¿El truco? El gas entra por los agujeros, y arde dentro.",
-  "gap": 0.2,
-  "dur": 3.686
+  "gap": 0.42,
+  "dur": 3.195
  },
  {
   "id": "s12",
   "t": "Pero al salir, el metal le roba el calor: afuera ya no enciende nada.",
-  "gap": 0.2,
-  "dur": 3.392
+  "gap": 0.42,
+  "dur": 3.932
  },
  {
   "id": "s13",
   "t": "Y encima avisaba: con gas, la llama crecía y se ponía azul.",
-  "gap": 0.2,
-  "dur": 3.343
+  "gap": 0.42,
+  "dur": 3.54
  },
  {
   "id": "s14",
   "t": "No era perfecta: con corrientes fuertes podía fallar.",
-  "gap": 0.2,
-  "dur": 2.633
+  "gap": 0.42,
+  "dur": 2.714
  },
  {
   "id": "s15",
   "t": "¿Tú con qué bajarías? ¿A, con la lámpara, o B, a oscuras? Comenta tu letra.",
   "gap": 0.5,
-  "dur": 6.191
+  "dur": 5.162
  }
 ]
