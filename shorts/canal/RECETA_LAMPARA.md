@@ -1,0 +1,16 @@
+# Receta «lámpara» — el vídeo favorito del dueño (y03-davy, 23-dic-2026)
+Copiar el estilo, nunca la historia. Modelo: `herramientas/fichas3d/y02-y03.py` (ficha) y `herramientas/props/y03-davy.js` (decorados y objetos).
+14 a 16 frases, 55 a 63 s, unas 150 palabras:
+1. **Acción imposible, ya empezada** («Bajó a una mina llena de gas explosivo, con una llama encendida»). Sin saludo, sin fecha, sin «¿sabías que».
+2. **El peligro en una frase corta** («Una chispa podía volarlo todo»).
+3. **El hecho real que lo prueba**, con fecha y cifra comprobadas.
+4. **Lo absurdo de antes**: dos o tres soluciones que daban risa o miedo, con un golpe de sonido («¡Bum! Lo llamaban el penitente»).
+5. **Aparece quien lo resuelve** y su idea, que suena a chiste.
+6. **La prueba**: funciona.
+7. **El truco por dentro**: corte del objeto, dos o tres planos, una causa por frase, con flechas y colores.
+8. **Honestidad**: en qué fallaba.
+9. **Pregunta con A o B** y «Comenta tu letra».
+Imagen: estilo tinta, objeto protagonista grande construido a medida, luz con contraste (oscuro + una fuente cálida), dos planos por frase, rótulo amarillo de una o dos palabras.
+Voz: actuada (`motor/voz_actuada.py`), comprobada frase a frase.
+Temas que encajan: inventos y trucos que salvaron vidas, engaños de guerra, construcciones imposibles, accidentes que cambiaron una norma. No repetir los de `canal/temas_usados.txt`, y añadir ahí los nuevos.
+Datos: dos fuentes por historia; lo dudoso va como «se cuenta».

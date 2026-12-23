@@ -1,0 +1,21 @@
+# Encargo: 10 fichas de shorts de historia (español neutro, canal de historia)
+Escribe UN solo archivo (el que te indique el encargo) en /home/user/Aplicacion-/shorts/herramientas/fichas3d/. No toques ningún otro archivo, no uses git, no generes audio ni renders.
+Lee antes: shorts/canal/GUIA_VIRAL.md y, como modelo de formato, shorts/herramientas/fichas3d/v31-v40.py. Temas ya usados (no repetir ninguno, ni con otro nombre): canal/temas_usados.txt
+Principio del archivo: `ERA={'wNN':'antigua|medieval|japon|moderna|xix|xx',...}` (moderna = siglos XV-XVIII) y `ALEGRE='wNN wNN'` (los de tono ligero). Luego 10 llamadas EP(...).
+EP('wNN-slug','TITULO CORTO (año o nombre, max 10 caracteres)','SUBTITULO (max 22)','Título de YouTube con gancho (max 60) + 1 emoji',['fuente 1','fuente 2'],[ 8 escenas ])
+Escena: ('frase narrada','set:luz','cam1,cam2','obj x z [escala] [@altura] [>dx,dy,dz]; ...','personaje x z [giro] [cara] [gesto]; ...','ROTULO','shake' opcional)
+- luz: dia tarde noche tormenta sala(interiores) espacio. cam: amplio cara orbita grua baja dron lado heroe lejos cerca subir (dos distintas por escena).
+- set: ciudad campo mar playa desierto nieve selva montana interior antartida luna hielo laboratorio bunker cueva fondo espacio calle_nueva
+- obj y personajes: sólo los de los modelos y los que acepte el validador (lista P y PRE en motor/auto3d.js).
+- cara: normal alarma duda alivio sorpresa. gesto: saluda señala brazos piensa escribe camina corre tumbado.
+- Personajes en x de -2.2 a 2.2 y z de -1 a 1; separados al menos 1.3; objetos grandes detrás (z<-5), pequeños al lado. Escena vertical: lo importante cerca de x=0. Las ciudades son un callejón de 7 de ancho: torres o templos en z=-30 con x cerca de 0.
+Guion: 75-95 palabras en total. Frase 1 = gancho que se entiende solo, con el dato más raro; tensión y un giro hacia la escena 6-7; última frase = pregunta corta que haga comentar. Frases cortas; números y años escritos con letras en la narración (cifras en el rótulo). Rótulo de 1 a 3 palabras.
+Rigor: comprueba cada historia con WebSearch en al menos dos fuentes fiables; pon en `fuentes` sólo las que hayas consultado. Si algo es leyenda, dilo en la narración («se cuenta», «según la leyenda»). Nada de líderes vivos ni opinión política. Sin anacronismos: `avion` es un reactor moderno; `biplano` es para 1903-1930; `coche`, `tren`, `radio` sólo en su época. Lo dibujado debe corresponder a la frase.
+Termina con: cd /home/user/Aplicacion-/shorts && python3 herramientas/validar3d.py <tu archivo> → debe decir «10 ok».
+Informe final: máximo 10 líneas con la lista id–tema y cualquier dato que no hayas podido confirmar.
+
+# SERIE «¿A o B?» (sólo si tu encargo lo pide)
+Cada historia REAL ocupa DOS fichas seguidas: parte 1 (id impar) y parte 2 (id par). Elige historias en las que una persona tuvo que decidir algo muy difícil y el desenlace sorprende.
+- Parte 1: 75-90 palabras. Cuenta hasta el momento exacto de la decisión, sin revelar qué pasó. Escena 8: frase narrada tipo «¿Qué harías tú? ¿A, …, o B, …? Comenta tu letra y mira la parte dos.»; rótulo '¿QUÉ HARÍAS?'; y el séptimo campo es 'AB=opción A|opción B' (cada opción de máximo 24 caracteres, ambas razonables).
+- Parte 2: 70-90 palabras. Frase 1 recuerda la situación y la duda en una sola frase, de modo que se entienda sin haber visto la 1; luego qué se decidió de verdad, consecuencias y giro; termina con pregunta corta. Título de YouTube acabado en «(Parte 2)» y el de la 1 en «¿A o B?».
+- Slugs: wNN-tema-1 y wMM-tema-2. Nada sobre autolesiones ni suicidio; nada gráfico.
