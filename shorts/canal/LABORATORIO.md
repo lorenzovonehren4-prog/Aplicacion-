@@ -1,0 +1,31 @@
+# Laboratorio: algo mejor cada semana
+Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas usado y aprendido algo mejor».
+
+## Reglas
+1. **Una prueba por semana**, en 4 de las 8 historias; las otras 4 siguen igual. Si se cambian varias cosas a la vez no se sabe cuál funcionó.
+2. Se escribe **antes** qué se espera que mejore y con qué dato se mide (retención media, % que sigue a los 8 s, vistas a los 7 días).
+3. Se compara a la misma edad (7 días publicados). Con menos de 5 vídeos o 300 vistas por grupo se apunta «sin datos todavía» y se sigue juntando; no se inventa un ganador.
+4. Veredicto: **se queda** (pasa a `RECETA_LAMPARA.md`), **fuera** o **repetir**.
+5. Los arreglos evidentes (algo mal dibujado, un sonido molesto) se aplican a todos sin prueba y se apuntan como «mejora fija».
+6. Todo gratis. Nada se instala sin leerlo entero y ver su licencia.
+7. Si una semana no se aprendió nada útil, se dice.
+
+## Diario
+| Semana | Qué se probó | De dónde salió | Qué se espera | Resultado |
+|---|---|---|---|---|
+| 28-dic-2026 | La fórmula de los más vistos: acción absurda, burla, explicación al 70 %, final de golpe sin A/B | Escucha de 10 shorts (`INVESTIGACION.md`) | Más gente después del segundo 8 | pendiente |
+
+## Mejoras fijas (sin medir)
+- 23-dic-2026: voz a dúo (la eligió el dueño); gestos con impulso y parpadeo; cámara que no frena en los cortes; golpes de música en cada cambio de escena.
+
+## Ideas en espera (elegir una por semana; añadir las que salgan el domingo)
+1. Primer fotograma: empezar por el momento de más peligro, frente a empezar por la acción normal.
+2. Duración: 40 s frente a 60 s con la misma historia.
+3. Silencio de medio segundo justo antes del golpe final.
+4. Un mismo personaje que se burla en todos los vídeos, para que el canal se reconozca.
+5. Final que enlaza con la primera frase, frente a final cortado.
+6. Pregunta en comentario fijado frente a pregunta hablada.
+7. Título con el acto absurdo frente a título con pregunta.
+8. Rótulos: sólo 3 por vídeo, frente a uno por escena.
+9. Primer plano de la cara en la burla.
+10. Hora de publicación: 12:30 frente a 19:30 con vídeos parecidos.

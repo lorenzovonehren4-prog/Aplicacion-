@@ -11,7 +11,7 @@ Copiar el estilo, nunca la historia. Modelo: `herramientas/fichas3d/y02-y03.py` 
 8. **Honestidad**: en qué fallaba.
 9. **Pregunta con A o B** y «Comenta tu letra».
 Imagen: estilo tinta, objeto protagonista grande construido a medida, luz con contraste (oscuro + una fuente cálida), dos planos por frase, rótulo amarillo de una o dos palabras.
-Voz: actuada (`motor/voz_actuada.py`), comprobada frase a frase.
+Voz: a dúo (`motor/voz_duo.py`), comprobada frase a frase.
 Temas que encajan: inventos y trucos que salvaron vidas, engaños de guerra, construcciones imposibles, accidentes que cambiaron una norma. No repetir los de `canal/temas_usados.txt`, y añadir ahí los nuevos.
 Datos: dos fuentes por historia; lo dudoso va como «se cuenta».
 
@@ -20,10 +20,7 @@ Datos: dos fuentes por historia; lo dudoso va como «se cuenta».
 - **Lunes:** se parte de esas propuestas (y de los cambios que haya pedido el dueño). Si el archivo no existe o tiene más de 7 días, investigar antes de escribir.
 - Se toman el tema, la estructura y el ritmo, y se mejoran: dato mejor comprobado, truco enseñado por dentro, primera frase más fuerte. Nunca se copian guiones, frases, personajes, imágenes ni audio de otros canales.
 
-## Pruebas desde el lunes 28-dic-2026
-De cada 8 historias: 4 con la receta tal cual y 4 con cambios (primera frase de 5 a 10 palabras, giro entre los segundos 5 y 8, 35-45 s y final en bucle). Se marca en la ficha cuál es cuál para comparar. Antes de grabar, pasar la lista `viral-youtube-shorts/assets/shorts-vvsa-checklist.md`.
+## Pruebas de cada semana
+De cada 8 historias, 4 siguen esta receta tal cual y 4 llevan **la única prueba de la semana**, que se elige y se apunta en `LABORATORIO.md`. En la ficha se marca cuál es cuál. La del 28-dic-2026 es «La fórmula» de `INVESTIGACION.md`. Antes de grabar, pasar la lista `viral-youtube-shorts/assets/shorts-vvsa-checklist.md`.
 
-
-**Antes de escribir (desde el 23-dic-2026):** leer en `GUIA_VIRAL.md` las secciones «Movimiento» y «claude-animated-shorts».
-
-**Prueba B desde el 23-dic-2026:** las 4 historias con cambios siguen «La fórmula» de `INVESTIGACION.md` (burla, explicación al 70 % y final de golpe, sin A/B). Sustituye a lo de «primera frase de 5 a 10 palabras», que no se cumple en los más vistos.
+**Antes de escribir:** leer en `GUIA_VIRAL.md` las secciones «Movimiento» y «claude-animated-shorts».
