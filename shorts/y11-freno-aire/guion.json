@@ -2,91 +2,91 @@
  {
   "id": "s0",
   "t": "Se rompe la manguera del freno… y el tren se para solo.",
-  "gap": 0.25,
-  "dur": 2.65
+  "gap": 0.37,
+  "dur": 3.788
  },
  {
   "id": "s1",
   "t": "¿No debería quedarse sin frenos?",
-  "gap": 0.2,
-  "dur": 1.502
+  "gap": 0.301,
+  "dur": 1.456
  },
  {
   "id": "s2",
   "t": "Durante años, para frenar, unos hombres corrían por los techos,",
-  "gap": 0.2,
-  "dur": 3.143
+  "gap": 0.155,
+  "dur": 3.445
  },
  {
   "id": "s3",
   "t": "girando una rueda en cada vagón. Con lluvia, y en marcha.",
-  "gap": 0.2,
-  "dur": 3.686
+  "gap": 0.282,
+  "dur": 3.838
  },
  {
   "id": "s4",
   "t": "Un oficio tranquilo, vamos.",
-  "gap": 0.2,
-  "dur": 1.678
+  "gap": 0.31,
+  "dur": 1.533
  },
  {
   "id": "s5",
   "t": "En mil ochocientos sesenta y nueve, George Westinghouse propuso frenar con aire.",
-  "gap": 0.2,
-  "dur": 3.695
+  "gap": 0.301,
+  "dur": 3.781
  },
  {
   "id": "s6",
   "t": "Se cuenta que, en el primer viaje, había un carro cruzado en la vía. Paró a unos pasos.",
-  "gap": 0.2,
-  "dur": 5.306
+  "gap": 0.377,
+  "dur": 5.329
  },
  {
   "id": "s7",
   "t": "Pero tenía trampa. Para apretar las ruedas, había que mandar aire por un tubo.",
-  "gap": 0.2,
-  "dur": 4.457
+  "gap": 0.316,
+  "dur": 4.183
  },
  {
   "id": "s8",
   "t": "¿Y si el tubo se rompía? Adiós, frenos.",
-  "gap": 0.2,
-  "dur": 3.247
+  "gap": 0.364,
+  "dur": 2.691
  },
  {
   "id": "s9",
   "t": "Tres años después, le dio la vuelta: cada vagón, con su propio depósito de aire.",
-  "gap": 0.2,
-  "dur": 4.264
+  "gap": 0.297,
+  "dur": 4.485
  },
  {
   "id": "s10",
   "t": "El tubo va siempre lleno, y mientras empuja, una válvula deja las ruedas libres.",
-  "gap": 0.2,
-  "dur": 3.935
+  "gap": 0.31,
+  "dur": 4.133
  },
  {
   "id": "s11",
   "t": "Si el aire se escapa, la válvula baja, y el depósito aprieta el freno.",
-  "gap": 0.2,
-  "dur": 3.699
+  "gap": 0.313,
+  "dur": 3.785
  },
  {
   "id": "s12",
   "t": "¿Manguera rota? Frena. ¿Vagón suelto? También frena.",
-  "gap": 0.2,
-  "dur": 5.197
+  "gap": 0.332,
+  "dur": 3.424
  },
  {
   "id": "s13",
   "t": "Más de un siglo después, los trenes aún usan esa idea.",
-  "gap": 0.2,
-  "dur": 2.833
+  "gap": 0.37,
+  "dur": 3.507
  },
  {
   "id": "s14",
   "t": "¿Qué trabajo eliges? ¿A, maquinista, o B, correr por los techos? Comenta tu letra.",
   "gap": 0.5,
-  "dur": 6.422
+  "dur": 5.29
  }
 ]
