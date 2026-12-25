@@ -2,49 +2,57 @@
  {
   "id": "s0",
   "t": "Un inventor construyó una torre para enviar señales, y hasta energía, sin cables.",
-  "gap": 0.34,
-  "dur": 5.397
+  "gap": 0.3,
+  "dur": 5.223,
+  "voz": "P"
  },
  {
   "id": "s1",
   "t": "Nikola Tesla nació en la actual Croacia y emigró a Estados Unidos.",
   "gap": 0.2,
-  "dur": 4.137
+  "dur": 4.177,
+  "voz": "M"
  },
  {
   "id": "s2",
   "t": "Ayudó a que la corriente alterna llegara a las casas.",
   "gap": 0.2,
-  "dur": 2.806
+  "dur": 3.26,
+  "voz": "M"
  },
  {
   "id": "s3",
   "t": "En mil novecientos uno empezó su torre de Wardenclyffe, cerca de Nueva York.",
   "gap": 0.2,
-  "dur": 3.387
+  "dur": 4.821,
+  "voz": "M"
  },
  {
   "id": "s4",
   "t": "Un banquero la financió, pero después se negó a poner más dinero.",
-  "gap": 0.2,
-  "dur": 2.86
+  "gap": 0.3,
+  "dur": 4.123,
+  "voz": "M"
  },
  {
   "id": "s5",
   "t": "La torre nunca funcionó como soñaba, y en mil novecientos diecisiete la demolieron.",
-  "gap": 0.2,
-  "dur": 3.901
+  "gap": 0.3,
+  "dur": 5.36,
+  "voz": "P"
  },
  {
   "id": "s6",
   "t": "Tesla murió solo y casi sin dinero, en un hotel.",
   "gap": 0.2,
-  "dur": 2.716
+  "dur": 3.042,
+  "voz": "M"
  },
  {
   "id": "s7",
   "t": "Hoy tu teléfono funciona sin cables. ¿Se adelantó demasiado?",
   "gap": 0.5,
-  "dur": 3.437
+  "dur": 3.796,
+  "voz": "M"
  }
 ]

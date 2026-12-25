@@ -2,47 +2,57 @@
  {
   "id": "s0",
   "t": "Dos potencias estuvieron a punto de ir a la guerra por un cerdo.",
-  "gap": 0.25
+  "gap": 0.3,
+  "dur": 3.605,
+  "voz": "C"
  },
  {
   "id": "s1",
   "t": "La isla de San Juan la reclamaban Estados Unidos y Gran Bretaña.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.655,
+  "voz": "C"
  },
  {
   "id": "s2",
   "t": "Un granjero estadounidense encontró un cerdo comiéndose sus patatas.",
   "gap": 0.2,
-  "dur": 3.37
+  "dur": 3.882,
+  "voz": "C"
  },
  {
   "id": "s3",
   "t": "Se enfadó, y le disparó.",
   "gap": 0.2,
-  "dur": 1.483
+  "dur": 1.37,
+  "voz": "C"
  },
  {
   "id": "s4",
   "t": "El cerdo era de un empleado de una compañía británica.",
-  "gap": 0.2,
-  "dur": 2.593
+  "gap": 0.3,
+  "dur": 3.076,
+  "voz": "C"
  },
  {
   "id": "s5",
   "t": "Los dos países enviaron soldados y barcos de guerra.",
-  "gap": 0.2,
-  "dur": 2.473
+  "gap": 0.3,
+  "dur": 2.768,
+  "voz": "N"
  },
  {
   "id": "s6",
   "t": "Pero los mandos ordenaron no disparar. La única víctima fue el cerdo.",
   "gap": 0.2,
-  "dur": 4.207
+  "dur": 3.938,
+  "voz": "C"
  },
  {
   "id": "s7",
   "t": "Años después, un árbitro dio la isla a Estados Unidos. ¿Qué te parece?",
   "gap": 0.5,
-  "dur": 4.393
+  "dur": 4.0,
+  "voz": "C"
  }
 ]

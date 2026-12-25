@@ -2,48 +2,57 @@
  {
   "id": "s0",
   "t": "El alfabeto que usan millones de ciegos lo creó un adolescente.",
-  "gap": 0.25
+  "gap": 0.3,
+  "dur": 4.003,
+  "voz": "M"
  },
  {
   "id": "s1",
   "t": "Louis Braille se hirió un ojo de niño, con una herramienta de su padre.",
   "gap": 0.2,
-  "dur": 3.251
+  "dur": 4.493,
+  "voz": "M"
  },
  {
   "id": "s2",
   "t": "A los cinco años ya no veía nada.",
   "gap": 0.2,
-  "dur": 1.67
+  "dur": 2.088,
+  "voz": "M"
  },
  {
   "id": "s3",
   "t": "En su escuela para ciegos, había muy pocos libros, enormes y lentísimos de leer.",
   "gap": 0.2,
-  "dur": 4.2
+  "dur": 5.369,
+  "voz": "M"
  },
  {
   "id": "s4",
   "t": "Conoció un sistema militar de puntos, para leer mensajes en la oscuridad.",
-  "gap": 0.2,
-  "dur": 3.537
+  "gap": 0.3,
+  "dur": 4.53,
+  "voz": "M"
  },
  {
   "id": "s5",
   "t": "Lo simplificó a solo seis puntos. Lo terminó con unos quince años.",
-  "gap": 0.2,
-  "dur": 4.321
+  "gap": 0.3,
+  "dur": 3.762,
+  "voz": "E"
  },
  {
   "id": "s6",
   "t": "Su escuela tardó años en aceptarlo oficialmente.",
-  "gap": 0.2,
-  "dur": 2.402
+  "gap": 0.3,
+  "dur": 3.048,
+  "voz": "M"
  },
  {
   "id": "s7",
   "t": "Hoy se usa en todo el mundo. ¿Lo habías tocado alguna vez?",
   "gap": 0.5,
-  "dur": 3.709
+  "dur": 3.327,
+  "voz": "E"
  }
 ]

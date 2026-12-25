@@ -2,47 +2,57 @@
  {
   "id": "s0",
   "t": "Dos hombres presentaron papeles para el teléfono el mismo día.",
-  "gap": 0.25
+  "gap": 0.3,
+  "dur": 3.373,
+  "voz": "E"
  },
  {
   "id": "s1",
   "t": "Se jugaban una patente que valía una fortuna.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.484,
+  "voz": "E"
  },
  {
   "id": "s2",
   "t": "Alexander Graham Bell y Elisha Gray trabajaban en ideas muy parecidas.",
   "gap": 0.2,
-  "dur": 3.406
+  "dur": 4.005,
+  "voz": "E"
  },
  {
   "id": "s3",
   "t": "Se concedió la patente a Bell, y empezó una batalla legal.",
   "gap": 0.2,
-  "dur": 2.86
+  "dur": 3.318,
+  "voz": "E"
  },
  {
   "id": "s4",
   "t": "Poco después, Bell logró transmitir su voz a otra habitación.",
-  "gap": 0.2,
-  "dur": 3.074
+  "gap": 0.3,
+  "dur": 3.488,
+  "voz": "E"
  },
  {
   "id": "s5",
   "t": "Dijo: señor Watson, venga aquí, quiero verlo.",
-  "gap": 0.2,
-  "dur": 3.096
+  "gap": 0.3,
+  "dur": 3.383,
+  "voz": "P"
  },
  {
   "id": "s6",
   "t": "Años antes, un italiano llamado Antonio Meucci ya había creado un aparato parecido.",
   "gap": 0.2,
-  "dur": 4.32
+  "dur": 4.738,
+  "voz": "E"
  },
  {
   "id": "s7",
   "t": "¿Quién crees que merece llamarse su inventor?",
   "gap": 0.5,
-  "dur": 1.863
+  "dur": 2.209,
+  "voz": "E"
  }
 ]

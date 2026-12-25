@@ -2,49 +2,57 @@
  {
   "id": "s0",
   "t": "La primera maratón olímpica la ganó un hombre que repartía agua.",
-  "gap": 0.34,
-  "dur": 3.969
+  "gap": 0.3,
+  "dur": 3.383,
+  "voz": "E"
  },
  {
   "id": "s1",
   "t": "En Atenas volvían los Juegos Olímpicos, después de siglos.",
   "gap": 0.2,
-  "dur": 2.974
+  "dur": 3.32,
+  "voz": "E"
  },
  {
   "id": "s2",
   "t": "Grecia todavía no había ganado ninguna carrera importante.",
   "gap": 0.2,
-  "dur": 2.924
+  "dur": 3.222,
+  "voz": "E"
  },
  {
   "id": "s3",
   "t": "Spiridon Louis salió sin ser favorito.",
   "gap": 0.2,
-  "dur": 2.307
+  "dur": 2.164,
+  "voz": "E"
  },
  {
   "id": "s4",
   "t": "Se dice que por el camino paró a tomar un vaso de vino.",
-  "gap": 0.2,
-  "dur": 2.497
+  "gap": 0.3,
+  "dur": 2.804,
+  "voz": "E"
  },
  {
   "id": "s5",
   "t": "Fue superando rivales, y entró primero al estadio.",
   "gap": 0.2,
-  "dur": 2.955
+  "dur": 3.378,
+  "voz": "D"
  },
  {
   "id": "s6",
   "t": "La gente enloqueció, y los príncipes corrieron a su lado.",
-  "gap": 0.2,
-  "dur": 2.975
+  "gap": 0.3,
+  "dur": 3.411,
+  "voz": "D"
  },
  {
   "id": "s7",
   "t": "Se convirtió en leyenda nacional. ¿Qué harías con esa fama?",
   "gap": 0.5,
-  "dur": 3.345
+  "dur": 3.378,
+  "voz": "E"
  }
 ]

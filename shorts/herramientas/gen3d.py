@@ -57,11 +57,20 @@ def generar(path):
         D=os.path.join(SH,d); os.makedirs(D,exist_ok=True)
         guion=[{'id':f's{i}','t':x[0],'gap':.25 if i in(0,len(esc)-1) else .2} for i,x in enumerate(esc)]
         guion[-1]['gap']=.5
+        # dirección de audio escrita en la ficha: VOCES={'y21':'MMPN…'} (una letra por frase), PAUSAS={'y21':{4:.7}} (segundos tras esa frase, 0 = la primera), SONIDOS={'y21':{4:[('cerilla','llama')]}} (palabra de la frase, muestra de motor/muestras)
+        k=d.split('-')[0]; VO=NS.get('VOCES',{}).get(k,''); PA=NS.get('PAUSAS',{}).get(k,{}); SO=NS.get('SONIDOS',{}).get(k)
+        if VO and len(VO)!=len(esc): sys.exit(f'VOCES {k}: {len(VO)} letras para {len(esc)} frases')
+        for i,g in enumerate(guion):
+            if VO: g['v']=VO[i]
+            if i in PA: g['pausa']=PA[i]
+            if SO is not None: g['son']=[list(z) for z in SO.get(i,[])]
         try:
             old={o['id']:o for o in json.load(open(D+'/guion.json'))}
             for g in guion:
                 if g['id'] in old and old[g['id']]['t']==g['t'] and 'dur' in old[g['id']]: g.update(dur=old[g['id']]['dur'], gap=old[g['id']].get('gap', g['gap']), **({'voz':old[g['id']]['voz']} if 'voz' in old[g['id']] else {}))
         except Exception: pass
+        for g in guion:
+            if 'pausa' in g: g['gap']=g['pausa']
         json.dump(guion,open(D+'/guion.json','w'),ensure_ascii=False,indent=1)
         hot=[]; escenas=[]
         for i,x in enumerate(esc):

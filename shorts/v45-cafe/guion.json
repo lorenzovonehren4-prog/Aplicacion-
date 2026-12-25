@@ -2,48 +2,57 @@
  {
   "id": "s0",
   "t": "Hubo lugares donde beber café podía meterte en problemas.",
-  "gap": 0.25
+  "gap": 0.3,
+  "dur": 3.486,
+  "voz": "A"
  },
  {
   "id": "s1",
   "t": "Según la leyenda, un pastor notó que sus cabras no paraban de saltar.",
   "gap": 0.2,
-  "dur": 4.17
+  "dur": 4.311,
+  "voz": "A"
  },
  {
   "id": "s2",
   "t": "Lo seguro es que en Yemen ya se bebía hace unos quinientos años.",
   "gap": 0.2,
-  "dur": 3.549
+  "dur": 3.985,
+  "voz": "A"
  },
  {
   "id": "s3",
   "t": "En La Meca y en Estambul, algunos gobernantes cerraron las cafeterías.",
   "gap": 0.2,
-  "dur": 4.261
+  "dur": 4.378,
+  "voz": "A"
  },
  {
   "id": "s4",
   "t": "Pensaban que allí la gente se reunía a conspirar.",
-  "gap": 0.2,
-  "dur": 2.687
+  "gap": 0.3,
+  "dur": 3.065,
+  "voz": "A"
  },
  {
   "id": "s5",
   "t": "En Europa algunos pidieron al papa que lo prohibiera. Según se cuenta, lo probó y le gustó.",
-  "gap": 0.2,
-  "dur": 6.0
+  "gap": 0.3,
+  "dur": 5.2,
+  "voz": "C"
  },
  {
   "id": "s6",
   "t": "Las cafeterías se llenaron de escritores, comerciantes y científicos.",
   "gap": 0.2,
-  "dur": 4.04
+  "dur": 4.324,
+  "voz": "A"
  },
  {
   "id": "s7",
   "t": "Hoy se beben miles de millones de tazas al día. ¿La tuya cómo es?",
   "gap": 0.5,
-  "dur": 4.625
+  "dur": 4.05,
+  "voz": "A"
  }
 ]

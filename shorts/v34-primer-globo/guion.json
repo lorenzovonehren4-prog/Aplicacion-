@@ -2,47 +2,57 @@
  {
   "id": "s0",
   "t": "Los primeros pasajeros de un globo fueron una oveja, un pato y un gallo.",
-  "gap": 0.25
+  "gap": 0.3,
+  "dur": 4.119,
+  "voz": "C"
  },
  {
   "id": "s1",
   "t": "Los hermanos Montgolfier experimentaban con aire caliente.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.319,
+  "voz": "C"
  },
  {
   "id": "s2",
   "t": "El aire caliente pesa menos, y empuja la tela hacia arriba.",
   "gap": 0.2,
-  "dur": 2.981
+  "dur": 3.381,
+  "voz": "C"
  },
  {
   "id": "s3",
   "t": "Nadie sabía si se podía respirar allá arriba. Por eso probaron con animales.",
-  "gap": 0.2,
-  "dur": 4.644
+  "gap": 0.3,
+  "dur": 4.326,
+  "voz": "C"
  },
  {
   "id": "s4",
   "t": "Volaron unos minutos ante el rey, y aterrizaron vivos.",
-  "gap": 0.2,
-  "dur": 2.854
+  "gap": 0.3,
+  "dur": 3.102,
+  "voz": "D"
  },
  {
   "id": "s5",
   "t": "Dos meses después, subieron dos personas.",
   "gap": 0.2,
-  "dur": 2.341
+  "dur": 2.363,
+  "voz": "C"
  },
  {
   "id": "s6",
   "t": "Por primera vez, alguien vio la ciudad desde el cielo.",
   "gap": 0.2,
-  "dur": 2.548
+  "dur": 3.075,
+  "voz": "C"
  },
  {
   "id": "s7",
   "t": "¿Tú te habrías subido a ese primer globo?",
   "gap": 0.5,
-  "dur": 1.677
+  "dur": 2.14,
+  "voz": "C"
  }
 ]

@@ -207,6 +207,12 @@ if P.get('muestras', True) and os.path.exists(f'{MU}/lista.json'):
     for s in g:
         if s.get('voz') == 'N' and antes != 'N' and not usados.get('noticias'): HECHOS.append((max(0, s['start'] - .12), 'noticias')); usados['noticias'] = 1; ult = s['start']
         antes = s.get('voz'); t_ = s['t']; H = []
+        if 'son' in s:  # sonidos elegidos a mano en la ficha
+            for w_, n_ in s['son']:
+                p_ = t_.lower().find(w_.lower())
+                if p_ < 0 or n_ not in LM: print('SONIDO MAL', s['id'], w_, n_); continue
+                HECHOS.append((max(0, s['start'] + s['dur'] * p_ / max(1, len(t_)) * .97 - .05), n_))
+            continue
         for n_, m_ in LM.items():
             q = re.search(m_['re'], t_, re.I) if m_['re'] else None
             if q: H.append((s['start'] + s['dur'] * (q.start() / max(1, len(t_))) * .97, n_))

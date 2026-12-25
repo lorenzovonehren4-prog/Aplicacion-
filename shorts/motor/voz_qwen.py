@@ -29,7 +29,7 @@ def pausas(a, tope=.42):
         if q[i] and j - i > tope * 100: m = int(tope * 50) * h; x = np.concatenate([x[:m], x[-m:]])
         out.append(x); i = j
     x = np.concatenate(out); f = int(.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); return x
-def huella(d, g): E = elenco(d, len(g)); return E, hashlib.md5(' '.join(s['t'] for s in g).encode()).hexdigest() + '-' + ''.join(E)
+def huella(d, g): E = [s['v'] if s.get('v') in VOCES else e for s, e in zip(g, elenco(d, len(g)))]; return E, hashlib.md5(' '.join(s['t'] for s in g).encode()).hexdigest() + '-' + ''.join(E)
 def hecha(d):
     g = json.load(open(f'{d}/guion.json')); f = f'{d}/voz/.qwen'; return os.path.exists(f) and open(f).read().strip() == huella(d, g)[1] and all('dur' in s for s in g)
 def main(L):
@@ -63,7 +63,8 @@ def main(L):
             nota, a, r, c = B[i]; v = min(1.22, max(.95, CPS[E[i]] / c)); a = np.tanh(a * (.11 / max(1e-4, np.sqrt(np.mean(a ** 2)))) * 1.05); f = f"{d}/voz/{s['id']}.wav"; sf.write(f + '.t.wav', a, SR)
             subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', f + '.t.wav', '-af', f'atempo={v:.3f}', '-ac', '1', '-ar', str(SR), f], check=True); os.remove(f + '.t.wav')
             b, q = sf.read(f); s['dur'] = round(len(b) / q, 3); s['voz'] = E[i]
-            if i + 1 < len(g): s['gap'] = .3 if '?' in s['t'] or i == 0 or E[i] != E[i + 1] else .2
+            if 'pausa' in s: s['gap'] = s['pausa']
+            elif i + 1 < len(g): s['gap'] = .3 if '?' in s['t'] or i == 0 or E[i] != E[i + 1] else .2
         json.dump(g, open(f'{d}/guion.json', 'w'), ensure_ascii=False, indent=1); mal = [i for i in B if B[i][0] < .7]
         if not mal: open(sello, 'w').write(H)
         print('MAL' if mal else 'ok', d, ''.join(E), round(sum(s['dur'] + s.get('gap', 0) for s in g), 1), 's | peor', round(min(x[2] for x in B.values()), 2), mal, '| tardó', round(time.time() - t0), flush=True)

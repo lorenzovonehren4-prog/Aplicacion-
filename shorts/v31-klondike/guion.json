@@ -2,49 +2,57 @@
  {
   "id": "s0",
   "t": "¿Sabías que cien mil personas salieron a buscar oro, y muy pocas se hicieron ricas?",
-  "gap": 0.25,
-  "dur": 4.684
+  "gap": 0.3,
+  "dur": 4.601,
+  "voz": "J"
  },
  {
   "id": "s1",
   "t": "En mil ochocientos noventa y seis encontraron oro en el Klondike, en Canadá.",
-  "gap": 0.2,
-  "dur": 4.32
+  "gap": 0.3,
+  "dur": 4.205,
+  "voz": "J"
  },
  {
   "id": "s2",
   "t": "La noticia corrió, y miles lo dejaron todo.",
-  "gap": 0.2,
-  "dur": 2.813
+  "gap": 0.3,
+  "dur": 2.46,
+  "voz": "N"
  },
  {
   "id": "s3",
   "t": "Para llegar había que cruzar montañas heladas, cargando cientos de kilos de provisiones.",
   "gap": 0.2,
-  "dur": 5.036
+  "dur": 4.877,
+  "voz": "J"
  },
  {
   "id": "s4",
   "t": "Cuando muchos llegaron, los mejores terrenos ya tenían dueño.",
   "gap": 0.2,
-  "dur": 3.491
+  "dur": 3.394,
+  "voz": "J"
  },
  {
   "id": "s5",
   "t": "Los que más ganaron fueron a menudo quienes vendían comida y herramientas.",
   "gap": 0.2,
-  "dur": 4.014
+  "dur": 3.714,
+  "voz": "J"
  },
  {
   "id": "s6",
   "t": "La mayoría volvió con las manos vacías.",
   "gap": 0.2,
-  "dur": 2.282
+  "dur": 2.184,
+  "voz": "J"
  },
  {
   "id": "s7",
   "t": "¿Tú habrías ido por el oro, o habrías puesto una tienda?",
   "gap": 0.5,
-  "dur": 3.046
+  "dur": 3.116,
+  "voz": "J"
  }
 ]

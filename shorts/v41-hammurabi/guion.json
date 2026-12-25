@@ -2,49 +2,57 @@
  {
   "id": "s0",
   "t": "¿Sabías que hace casi cuatro mil años, si una casa se caía, el constructor podía pagarlo con su vida?",
-  "gap": 0.25,
-  "dur": 6.216
+  "gap": 0.3,
+  "dur": 6.52,
+  "voz": "P"
  },
  {
   "id": "s1",
   "t": "Ocurría en Babilonia, en el reinado de Hammurabi.",
   "gap": 0.2,
-  "dur": 2.855
+  "dur": 3.078,
+  "voz": "A"
  },
  {
   "id": "s2",
   "t": "El rey mandó grabar cerca de doscientas ochenta leyes en una gran piedra.",
-  "gap": 0.2,
-  "dur": 4.072
+  "gap": 0.3,
+  "dur": 4.512,
+  "voz": "A"
  },
  {
   "id": "s3",
   "t": "Muchas seguían la idea de ojo por ojo, diente por diente.",
-  "gap": 0.2,
-  "dur": 3.197
+  "gap": 0.3,
+  "dur": 3.678,
+  "voz": "P"
  },
  {
   "id": "s4",
   "t": "Pero el castigo cambiaba según quién fueras: rico, pobre o esclavo.",
   "gap": 0.2,
-  "dur": 4.082
+  "dur": 4.189,
+  "voz": "A"
  },
  {
   "id": "s5",
   "t": "También había reglas sobre salarios, deudas y familia.",
   "gap": 0.2,
-  "dur": 3.175
+  "dur": 3.377,
+  "voz": "A"
  },
  {
   "id": "s6",
   "t": "La piedra se encontró en mil novecientos uno y hoy está en París.",
   "gap": 0.2,
-  "dur": 3.624
+  "dur": 4.07,
+  "voz": "A"
  },
  {
   "id": "s7",
   "t": "¿Cuál de nuestras leyes crees que sorprenderá en cuatro mil años?",
   "gap": 0.5,
-  "dur": 3.187
+  "dur": 4.043,
+  "voz": "A"
  }
 ]
