@@ -2,47 +2,49 @@
  {
   "id": "s0",
   "t": "La maratón nació de un hombre que, según la leyenda, murió al terminar de correr.",
-  "gap": 0.25
+  "gap": 0.34,
+  "dur": 4.809
  },
  {
   "id": "s1",
   "t": "Los persas desembarcan cerca de Atenas.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.251
  },
  {
   "id": "s2",
   "t": "Los atenienses, mucho menos numerosos, les hicieron frente en Maratón.",
   "gap": 0.2,
-  "dur": 3.794
+  "dur": 3.929
  },
  {
   "id": "s3",
   "t": "Y contra todo pronóstico, ganaron.",
   "gap": 0.2,
-  "dur": 1.958
+  "dur": 2.012
  },
  {
   "id": "s4",
   "t": "Un mensajero corrió hasta la ciudad para dar la noticia.",
   "gap": 0.2,
-  "dur": 2.615
+  "dur": 2.757
  },
  {
   "id": "s5",
   "t": "Llegó, dijo: hemos vencido, y cayó muerto.",
   "gap": 0.2,
-  "dur": 3.07
+  "dur": 2.623
  },
  {
   "id": "s6",
   "t": "Esa escena se escribió siglos después, así que probablemente es leyenda.",
   "gap": 0.2,
-  "dur": 3.616
+  "dur": 4.252
  },
  {
   "id": "s7",
   "t": "Aun así, hoy millones corren esos cuarenta y dos kilómetros. ¿Tú podrías?",
   "gap": 0.5,
-  "dur": 4.597
+  "dur": 4.611
  }
 ]
