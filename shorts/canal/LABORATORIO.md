@@ -31,3 +31,5 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 8. Rótulos: sólo 3 por vídeo, frente a uno por escena.
 9. Primer plano de la cara en la burla.
 10. Hora de publicación: 12:30 frente a 19:30 con vídeos parecidos.
+11. «¿Podría UN(A) … moderno(a) cambiar …?»: lo hace @HypotheticallyVid (visto el 25-dic-2026, lo mandó el dueño). De sus 38 shorts, uno tiene 6,8 M y el segundo 0,27 M; casi todos los demás, entre 30.000 y 100.000. Sus tres mejores: el truco de una rebaja falsa, un F-16 en Pearl Harbor y agua de grifo cara. Para nosotros: una versión propia con historia de verdad (p. ej. batalla real + un solo invento de otra época), diciendo claro qué es hipótesis.
+12. El truco escondido en algo que todos compran (precios, rebajas), contado con su origen histórico. Mismo canal: su vídeo de 6,8 M va de eso.
