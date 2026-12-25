@@ -7,7 +7,7 @@ Escena: ('frase narrada','set:luz','cam1,cam2','obj x z [escala] [@altura] [>dx,
 - luz: dia tarde noche tormenta sala(interiores) espacio. cam: amplio cara orbita grua baja dron lado heroe lejos cerca subir (dos distintas por escena).
 - set: ciudad campo mar playa desierto nieve selva montana interior antartida luna hielo laboratorio bunker cueva fondo espacio calle_nueva
 - obj y personajes: sólo los de los modelos y los que acepte el validador (lista P y PRE en motor/auto3d.js).
-- cara: normal alarma duda alivio sorpresa. gesto: saluda señala brazos piensa escribe camina corre tumbado.
+- cara: normal alarma duda alivio sorpresa **enojo burla risa triste miedo** (exageradas; usar al menos dos por historia, y siempre `burla` o `risa` cuando alguien se burla). gesto: saluda señala brazos piensa escribe camina corre tumbado.
 - Personajes en x de -2.2 a 2.2 y z de -1 a 1; separados al menos 1.3; objetos grandes detrás (z<-5), pequeños al lado. Escena vertical: lo importante cerca de x=0. Las ciudades son un callejón de 7 de ancho: torres o templos en z=-30 con x cerca de 0.
 Guion: 75-95 palabras en total. Frase 1 = gancho que se entiende solo, con el dato más raro; tensión y un giro hacia la escena 6-7; última frase = pregunta corta que haga comentar. Frases cortas; números y años escritos con letras en la narración (cifras en el rótulo). Rótulo de 1 a 3 palabras.
 Rigor: comprueba cada historia con WebSearch en al menos dos fuentes fiables; pon en `fuentes` sólo las que hayas consultado. Si algo es leyenda, dilo en la narración («se cuenta», «según la leyenda»). Nada de líderes vivos ni opinión política. Sin anacronismos: `avion` es un reactor moderno; `biplano` es para 1903-1930; `coche`, `tren`, `radio` sólo en su época. Lo dibujado debe corresponder a la frase.
@@ -19,3 +19,6 @@ Cada historia REAL ocupa DOS fichas seguidas: parte 1 (id impar) y parte 2 (id p
 - Parte 1: 75-90 palabras. Cuenta hasta el momento exacto de la decisión, sin revelar qué pasó. Escena 8: frase narrada tipo «¿Qué harías tú? ¿A, …, o B, …? Comenta tu letra y mira la parte dos.»; rótulo '¿QUÉ HARÍAS?'; y el séptimo campo es 'AB=opción A|opción B' (cada opción de máximo 24 caracteres, ambas razonables).
 - Parte 2: 70-90 palabras. Frase 1 recuerda la situación y la duda en una sola frase, de modo que se entienda sin haber visto la 1; luego qué se decidió de verdad, consecuencias y giro; termina con pregunta corta. Título de YouTube acabado en «(Parte 2)» y el de la 1 en «¿A o B?».
 - Slugs: wNN-tema-1 y wMM-tema-2. Nada sobre autolesiones ni suicidio; nada gráfico.
+
+## Mapa animado (25-dic-2026)
+Para un viaje, una invasión o «¿dónde fue?»: set `mapamundi:dia`, sin objetos ni personajes, y en el séptimo campo `MAPA=lon,lat,Nombre>lon,lat,Nombre*France,Peru` (los países pintados van con su nombre en inglés, como en `motor/mundo.js`). La ruta se dibuja sola y la cámara la sigue. Un punto intermedio sin nombre curva la ruta; con un solo punto, señala un lugar. Como mucho uno por vídeo, nunca en la primera ni en la última escena. Las fronteras son las de hoy: no decir que son las de la época, y no pintar territorios en disputa.

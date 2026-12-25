@@ -31,7 +31,7 @@ EP('v43-chicago','1871','EL GRAN INCENDIO DE CHICAGO','Culparon a una vaca que n
 EP('v44-franklin','1845','LA EXPEDICIÓN PERDIDA','Dos barcos desaparecieron en el hielo 🧊',['Britannica: John Franklin','Parks Canada: Wrecks of Erebus and Terror'],[
 ("Ciento veintinueve hombres entraron en el hielo y ninguno volvió.",'nieve:tormenta','amplio,cara','barco 0 -7 1.4; iceberg -7 -8; iceberg 7 -9','capitan 0 1 0 alarma','129 HOMBRES','shake'),
 ("En mil ochocientos cuarenta y cinco, John Franklin partió desde Inglaterra.",'playa:dia','grua,lado','barco -5 -9 1.2; barco 4 -14 1.2','capitan 0 0 0 alivio saluda; marinero -2.4 1 20 alivio brazos; mujer 2.4 1 -20 duda saluda','1845'),
-("Buscaba una ruta por el norte entre el Atlántico y el Pacífico.",'interior:sala','cara,cerca','mapa 0 -2 1.2 @3.6; mesa 0 -1.4','capitan -1.5 .8 35 duda señala','EL PASO DEL NOROESTE'),
+("Buscaba una ruta por el norte entre el Atlántico y el Pacífico.",'mapamundi:dia','cara,cerca','','','EL PASO DEL NOROESTE','MAPA=-50,60,Atlántico>-80,73.9>-115,70>-168,65.5,Pacífico*Canada'),
 ("Los dos barcos, el Erebus y el Terror, quedaron atrapados.",'nieve:noche','lado,lejos','barco -4 -5; barco 5 -9; iceberg -9 -7; iceberg 0 -12; iceberg 9 -6; luna 6 -22','','ATRAPADOS'),
 ("Pasaron más de un invierno encerrados, con frío y enfermedades.",'interior:noche','cerca,cara','cama -3 -3; fuego 2.8 -2 .4; barril 3.6 -3','marinero -1.2 0 20 duda; marinero 1.2 0 -20 alarma; marinero 0 -1.4 0 duda tumbado','EL INVIERNO'),
 ("Al final intentaron escapar caminando sobre la nieve.",'nieve:tormenta','dron,lado','cofre -2 0 .8; barco 4 -12','marinero -1 .6 90 duda camina; capitan .8 .2 90 alarma camina; marinero 2.6 1 90 duda camina','A PIE'),

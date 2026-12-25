@@ -4,7 +4,21 @@
 #   personajes: 'tipo x z [giro en grados] [cara] [gesto]; ...'      extras: 'shake'
 import json,os,sys,re
 SH=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
-CARAS={'normal','alarma','duda','alivio','sorpresa'}
+CARAS={'normal','alarma','duda','alivio','sorpresa','enojo','burla','risa','triste','miedo'}
+# lee 'MAPA=lon,lat,Nombre>lon,lat,Nombre*France,Italy' (países que se pintan, con su nombre en inglés de motor/mundo.js)
+def mapa(ex):
+    m=re.search(r'MAPA=(.*)',ex)
+    if not m: return None
+    p,_,c=m[1].partition('*'); L=[x.split(',') for x in p.split('>')]
+    return {'puntos':[[float(a[0]),float(a[1]),a[2].strip() if len(a)>2 else ''] for a in L],'paises':[x.strip() for x in c.split(',') if x.strip()]}
+# caras según lo que se narra, para las fichas escritas antes de tener las nuevas: (palabras, cara de la ficha, cara nueva)
+MATIZ=[(r'\b(se burl|burla|se r[ií]e\b|se ríen\b|se rio\b|se rió\b|se rieron\b|se reían?\b|ríen\b|risa|carcajad)','alivio','risa'),(r'\b(furios|enfad|enoj|indign|insult|amenaz)','alarma','enojo'),(r'\b(miedo|terror|pánico|aterr(?!iz)|horror)','alarma','miedo'),(r'\b(llor|triste|muri[óe]|muere|mueren|entierr)','duda','triste')]
+def matiza(texto,gg):
+    for rx,de,a in MATIZ:
+        if re.search(rx,texto.lower()):
+            for x in gg:
+                if x[4]==de: x[4]=a
+    return gg
 LISTA=[]; NS={}
 ERAS={'antigua':'v01 v02 v03 v10 v11 v26 v28 v41','medieval':'v07 v12','japon':'v21','moderna':'v04 v06 v13 v20 v25 v34 v36 v42 v45 v47','xix':'v08 v15 v22 v24 v31 v32 v35 v38 v39 v40 v43 v44 v46'}
 ALEGRES='v03 v05 v16 v17 v22 v27 v32 v34 v35 v38 v39 v40 v45 v48 v50'.split()
@@ -53,7 +67,7 @@ def generar(path):
         for i,x in enumerate(esc):
             texto,sl,cam,ob,ge,big=x[:6]; ex=x[6] if len(x)>6 else ''
             st,luz=sl.split(':'); c=cam.split(',')
-            escenas.append({'set':st,'luz':luz,'cam':[c[0],c[-1]],'obj':objs(ob),'gente':gente(ge),'big':big,'shake':'shake' in ex})
+            escenas.append({'set':st,'luz':luz,'cam':[c[0],c[-1]],'obj':objs(ob),'gente':matiza(texto,gente(ge)),'big':big,'shake':'shake' in ex,**({'mapa':mapa(ex)} if mapa(ex) else {})})
             for w in re.findall(r'\w+',(big or '').split('~')[0].replace('<br>',' ')):
                 if w.lower() not in STOP and len(w)>2: hot.append(w.lower())
             pal=[w for w in re.findall(r'\w+',texto.lower()) if w not in STOP and len(w)>4]

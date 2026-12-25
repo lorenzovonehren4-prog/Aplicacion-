@@ -22,6 +22,8 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 
 - 25-dic-2026: color limpio (sin sepia, sombras azuladas) y cámara que barre de un encuadre al otro, con fundido de 0,24 s entre escenas, en vez de cortes secos. Sale de comparar nuestros fotogramas con los de claude-animated-shorts.
 
+- 25-dic-2026: cinco caras exageradas (enojo, burla, risa, triste, miedo) y mapa de papel con ruta animada. Idea de un reel de @nsaraev.hq que mandó el dueño; el código es nuestro.
+
 ## Ideas en espera (elegir una por semana; añadir las que salgan el domingo)
 1. Primer fotograma: empezar por el momento de más peligro, frente a empezar por la acción normal.
 2. Duración: 40 s frente a 60 s con la misma historia.

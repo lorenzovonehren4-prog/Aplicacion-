@@ -45,7 +45,7 @@ EP('w15-guerra-pasteles','1838','LA GUERRA DE LOS PASTELES','Francia atacó Méx
 ("Un pastelero francés aseguraba que unos oficiales mexicanos destrozaron su local, sin pagar.",'interior:noche','cara,cerca','mesa 2 -2 .8; silla -2.6 -1 .9','noble -1.2 0 30 alarma brazos; soldado 1.4 .2 60 alivio','SIN PAGAR','shake'),
 ("Otros franceses también reclamaban daños.",'interior:sala','lado,cara','mesa 0 -1.6; carta 0 -1.6 .8 @2.2','noble -1.8 .4 35 alarma señala; mujer 1.8 .4 -35 alarma','MÁS QUEJAS'),
 ("Francia pidió seiscientos mil pesos por todo, y México se negó.",'interior:sala','cerca,orbita','oro 0 -1 .9; bandera_azul -3.8 -4; bandera_verde 3.8 -4','capitan -1.8 .2 40 normal señala; noble 1.8 .2 -40 duda','600 000 PESOS'),
-("En mil ochocientos treinta y ocho, los barcos franceses bloquearon Veracruz.",'mar:tormenta','dron,amplio','barco -5 -6; barco 0 -9; barco 5 -6','','1838','shake'),
+("En mil ochocientos treinta y ocho, los barcos franceses bloquearon Veracruz.",'mapamundi:dia','dron,amplio','','','1838','MAPA=-4.5,48.4,Francia>-96.13,19.2,Veracruz*France,Mexico'),
 ("El general Santa Anna perdió una pierna por un cañonazo.",'playa:tarde','baja,cara','canon -3 -2 .9; polvo 3.4 -7 .6; bandera_verde 2.8 -2','capitan 0 0 0 alarma','EL CAÑONAZO','shake'),
 ("Años después, ya presidente, hizo enterrar su pierna con honores de Estado.",'campo:tarde','lejos,cara','tumba 0 -2 1.1; canon -4 -3 .7','capitan 2 .2 -30 duda; soldado -2 .2 30 normal','EL FUNERAL'),
 ("México acabó aceptando pagar. ¿Qué te parece más raro, la guerra o el funeral?",'ciudad:tarde','heroe,amplio','tumba -2.7 -1.4 .8; mesa 3 -2 .7; interrogacion 0 -3','','¿MÁS RARO?'),
@@ -56,7 +56,7 @@ EP('w16-longitud','1761','EL RELOJ QUE SALVÓ BARCOS','Un carpintero venció a l
 ("El Parlamento británico ofreció una fortuna: hasta veinte mil libras.",'interior:sala','cara,cerca','oro 0 -.6 1; bandera_azul -3.8 -4','noble -2 0 40 alivio señala; noble 2 0 -40 normal','20 000 LIBRAS'),
 ("Muchos sabios buscaban la respuesta en el cielo.",'campo:noche','grua,cara','telescopio 1.8 -.6 1.1; luna -4 -24','cientifico -1 0 40 duda piensa','EL CIELO'),
 ("John Harrison la buscó en un reloj, y le dedicó décadas.",'interior:noche','cerca,lado','mesa 0 -1.8; reloj .8 -1.8 .22 @1.45; lampara 3.2 -2.4 .9','obrero -1.4 0 40 duda escribe','UN RELOJ'),
-("En la prueba hasta Jamaica, su reloj se atrasó solo unos cinco segundos.",'playa:dia','orbita,cara','barco 0 -16; reloj 2.4 -1 .3','capitan -1.2 0 20 sorpresa brazos','5 SEGUNDOS'),
+("En la prueba hasta Jamaica, su reloj se atrasó solo unos cinco segundos.",'mapamundi:dia','orbita,cara','','','5 SEGUNDOS','MAPA=-1.1,50.8,Inglaterra>-76.8,17.95,Jamaica*United Kingdom,Jamaica'),
 ("Pero dudaron de él, y no le daban el premio completo. Tuvo que intervenir el rey.",'interior:sala','cara,orbita','carta 0 -2 .8 @4','rey 1.4 0 -30 normal señala; obrero -1.4 0 30 alivio','EL REY'),
 ("Cobró siendo ya un anciano. ¿Te parece justo?",'mar:tarde','heroe,amplio','barco -3 -12; interrogacion 2.6 -1','','¿ES JUSTO?'),
 ])

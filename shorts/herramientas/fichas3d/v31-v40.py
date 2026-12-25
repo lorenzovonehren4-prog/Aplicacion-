@@ -85,7 +85,7 @@ EP('v39-anestesia','1846','EL DÍA QUE SE APAGÓ EL DOLOR','La primera cirugía 
 ("William Morton hizo que un paciente respirara éter antes de operarlo.",'bunker:sala','lado,cara','cama 1.6 -2; humo 2 -2 .35','noble -1.6 0 40 normal señala; hombre 2.4 .2 -30 duda','ÉTER'),
 ("El cirujano cortó, y el paciente no gritó.",'interior:noche','cerca,baja','cama 0 -1.4 1.2','cientifico -2.2 .4 40 sorpresa; noble 2.2 .4 -40 alivio; periodista 0 -3 0 sorpresa','SIN GRITOS'),
 ("Se cuenta que el cirujano dijo: señores, esto no es ningún engaño.",'interior:sala','cara,orbita','bandera -3.6 -4','cientifico 0 0 0 alivio brazos','NO ES ENGAÑO'),
-("La noticia cruzó el océano en pocas semanas.",'mar:dia','dron,lado','barco -2 -5 1.2 >6,0,0','marinero 0 2 0 alivio saluda','AL MUNDO'),
+("La noticia cruzó el océano en pocas semanas.",'mapamundi:dia','dron,lado','','','AL MUNDO','MAPA=-71.06,42.36,Boston>-0.12,51.5,Londres*United States of America,United Kingdom'),
 ("Gracias a ese día puedes dormir en un quirófano. ¿Lo habías pensado?",'interior:dia','heroe,amplio','interrogacion 2.6 -1; cama -3 -3','enfermera -1.5 0 15 alivio saluda','¿LO PENSASTE?'),
 ])
 EP('v40-telefono','1876','EL TELÉFONO','Dos inventores llegaron el mismo día ☎️',['Library of Congress: Bell telephone patent','Britannica: Alexander Graham Bell'],[

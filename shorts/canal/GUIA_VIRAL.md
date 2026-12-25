@@ -103,6 +103,8 @@ Usa la misma skill, con dos ideas que faltaban aquí:
 
 Primera revisión: el color era lo peor. Tres capas marrones a la vez (filtro sepia, borde café y luz amarilla) tapaban el azul del cielo.
 
+**De @nsaraev.hq (25-dic-2026):** cuatro skills de stickman y mapas tipo Vox. Se tomaron las caras exageradas y el mapa animado, hechos en nuestro motor. `doorlessai/stickman-video-director` (MIT) no se pudo abrir desde aquí.
+
 **Ya revisadas, no volver a mirarlas:** youtube-agent-skill (instalada como `yt-*`, idéntica a la última versión el 23-dic-2026) y «video-explicativo-animado» (Drive; dibujo plano más simple que el nuestro y sin licencia: no copiar código). De esta última, zonas que tapa la app en vertical: 160 px arriba, 340 abajo y 140 a la derecha; nada importante ahí. El volumen final ya sale a −14 LUFS desde `render.mjs` (medir el mp4, no `audio.wav`).
 
 ## Música al corte (de «Reels Factory», 23-dic-2026)
