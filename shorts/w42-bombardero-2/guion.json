@@ -2,41 +2,49 @@
  {
   "id": "s0",
   "t": "Un piloto alemán tenía a tiro un bombardero destrozado: ¿derribarlo o dejarlo escapar?",
-  "gap": 0.25
+  "gap": 0.34,
+  "dur": 5.253
  },
  {
   "id": "s1",
   "t": "No disparó. Se puso a su lado.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.178
  },
  {
   "id": "s2",
   "t": "Lo acompañó hasta el mar, lejos de los cañones alemanes.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.067
  },
  {
   "id": "s3",
   "t": "Después saludó al piloto, Charlie Brown, y dio la vuelta.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.712
  },
  {
   "id": "s4",
   "t": "El bombardero llegó a Inglaterra. Stigler calló ante sus jefes: podía costarle la vida.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.404
  },
  {
   "id": "s5",
   "t": "Décadas más tarde, Brown puso un anuncio para buscarlo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.813
  },
  {
   "id": "s6",
   "t": "En mil novecientos noventa llegó una carta: era él. Fueron amigos hasta morir, el mismo año.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 6.001
  },
  {
   "id": "s7",
   "t": "¿Tú habrías buscado a tu enemigo?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 1.467
  }
 ]
