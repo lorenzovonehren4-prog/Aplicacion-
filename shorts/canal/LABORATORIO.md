@@ -60,3 +60,8 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 - Sonidos: 51 muestras CC0 en `motor/muestras/` (origen en `LICENCIA.md`). `lista.json` dice qué palabra dispara cada una; máximo dos por frase. Al escribir una ficha nueva, mirar la línea «sonidos» que imprime `motor/sonido.py` y corregir las que no peguen con la escena.
 - Cierre en tres golpes: escena, objeto en grande, y Cronos entra con la pregunta.
 - A medir: retención frente a los vídeos de una sola voz.
+
+### 25 dic 2026 · Diez agentes, un viral cada uno (y21-y30)
+
+- Prueba adelantada («La fórmula»): y21-y25 terminan cerrando la escena, sin pregunta (la pregunta va en el comentario fijado); y26-y30 terminan con A o B. Lo demás, igual: voces, pausas y sonidos dirigidos en la ficha.
+- Se espera: que y21-y25 se vean hasta el final un poco más y y26-y30 tengan más comentarios. Mirar los segundos finales de la curva y los comentarios por cada mil vistas.
