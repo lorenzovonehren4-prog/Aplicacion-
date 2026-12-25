@@ -7,14 +7,18 @@ CPS = 17.0
 ESTILO = ("Actúa como narradora joven latina de vídeos virales, con voz aguda, muy expresiva y rápida, casi sin aliento, como quien cuenta un secreto increíble a un amigo. "
  "Exagera mucho las subidas y bajadas del tono. Susurra la frase del peligro, suelta las sorpresas de golpe y haz una pausa dramática antes de cada revelación. Haz una pausa clara entre párrafos.")
 QUIEN = {'ella': [('gemini-2.5-flash-preview-tts', 'Leda', 'estilo')] * 4,
-         'el': [('gemini-3.8-flash-tts', 'Puck', 'etiqueta')] * 4}
-# El dueño pidió variar (25-dic-2026): la mitad a dúo, un cuarto sólo él y un cuarto sólo ella. Sale del nombre (las dos partes de una serie, igual); "voz" en meta.json (duo, el, ella) manda.
+         'el': [('gemini-3.8-flash-tts', 'Puck', 'etiqueta')] * 4,
+         'e': [('gemini-3.8-flash-lite-tts', 'Fenrir', 'etiqueta')] * 3 + [('gemini-3.1-flash-tts-preview', 'Fenrir', 'etiqueta')],
+         'g': [('gemini-3.8-flash-lite-tts', 'Charon', 'etiqueta')] * 3 + [('gemini-3.1-flash-tts-preview', 'Charon', 'etiqueta')]}
+# reparto: voz D (ella, Leda), A (el, Puck), E (e, Fenrir), G (g, Charon); unas veces una sola y otras dos que se turnan
+REPARTO = ('ella+el', 'e', 'ella+g', 'el', 'ella+e', 'g', 'el+g', 'ella')
+# El dueño pidió variar (25-dic-2026): jugar con cuatro voces, unas veces una y otras dos (REPARTO). Sale del nombre (las dos partes de una serie, igual); "voz" en meta.json (p. ej. "ella+g") manda.
 def elenco(d):
     n = os.path.basename(os.path.normpath(d)); m = {}
     try: m = json.load(open(f'{d}/meta.json'))
     except Exception: pass
     base = re.sub(r'^[a-z]+\d+-', '', re.sub(r'-[12]$', '', n))
-    return m.get('voz') or ('duo', 'el', 'duo', 'ella')[int(hashlib.md5(base.encode()).hexdigest(), 16) % 4]
+    return m.get('voz') or REPARTO[int(hashlib.md5(base.encode()).hexdigest(), 16) % len(REPARTO)]
 def etiqueta(i, t):
     if i == 0: return '[excited] '
     if '?' in t: return '[curious] '
@@ -31,14 +35,17 @@ def pedir(T, modelo, voz, modo):
 def toma(d, T, q):
     h = hashlib.md5(' '.join(T).encode()).hexdigest()[:10]; f = f'{d}/voz/toma_{q}_{h}.wav'
     if not os.path.exists(f):
+        # sin cupo de esta voz hace menos de 3 horas: no se vuelve a pedir
+        sc = f'/tmp/voz_sin_cupo_{q}'
+        if os.path.exists(sc) and time.time() - os.path.getmtime(sc) < 10800: raise SystemExit(f'sin voz de {q}: sin cupo')
         for m in QUIEN[q]:
             try: a, sr = pedir(T, *m); cortar(a, sr, T); sf.write(f, a, sr); print(d, q, m[0]); break
             except (Exception, SystemExit) as e: print(q, m[0], repr(e)[:60], ' '.join(re.findall(r'PerDay|PerMinute|retryDelay": "\w+', e.read().decode() if hasattr(e, 'read') else ''))[:80]); time.sleep(20)
-        else: raise SystemExit(f'sin voz de {q}: cuota o red')
+        else: open(sc, 'w').close(); raise SystemExit(f'sin voz de {q}: cuota o red')
     a, sr = sf.read(f); X, esp = cortar(a, sr, T); v = min(1.45, max(1, CPS / (sum(map(len, T)) / sum((q2 - p) / sr for p, q2 in X))))
     print(q, 'velocidad x%.2f peor corte %.2f' % (v, max(abs(np.log(((b - p) / sr) / e)) for (p, b), e in zip(X, esp)))); return a, sr, X, v
 if __name__ == '__main__':
-    d = sys.argv[1]; EL = 'el' if '--el' in sys.argv else 'ella' if '--ella' in sys.argv else elenco(d); VOCES = ('ella', 'el') if EL == 'duo' else (EL,); g = json.load(open(f'{d}/guion.json')); T = [s['t'] for s in g]; os.makedirs(f'{d}/voz', exist_ok=True)
+    d = sys.argv[1]; EL = 'el' if '--el' in sys.argv else 'ella' if '--ella' in sys.argv else elenco(d); VOCES = EL.split('+'); g = json.load(open(f'{d}/guion.json')); T = [s['t'] for s in g]; os.makedirs(f'{d}/voz', exist_ok=True)
     K = {q: toma(d, T, q) for q in VOCES}
     for i, s in enumerate(g):
         a, sr, X, v = K[VOCES[i % len(VOCES)]]; p, q = X[i]; f = f"{d}/voz/{s['id']}.wav"; x = a[max(0, p - int(.03 * sr)):q + int(.07 * sr)]
