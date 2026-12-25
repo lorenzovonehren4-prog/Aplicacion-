@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "El primer humano que salió al espacio no podía volver a entrar.",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "Marzo de mil novecientos sesenta y cinco. Alexéi Leonov despega.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Flota doce minutos, unido por un cable.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Pero en el vacío, su traje se infla como un globo.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Está tan rígido que no logra entrar por la esclusa.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "En unos cinco minutos quedará a oscuras.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Puede soltar oxígeno por una válvula, pero es peligroso.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "¿Qué harías tú? ¿A, avisar a la Tierra, o B, abrir la válvula? Comenta tu letra y mira la parte dos.",
+  "gap": 0.5
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "Un rey amenaza con lanzar a un niño con una catapulta.",
+  "gap": 0.34,
+  "dur": 2.692
+ },
+ {
+  "id": "s1",
+  "t": "Inglaterra, año mil ciento cincuenta y dos: el rey Esteban asedia un castillo.",
+  "gap": 0.2,
+  "dur": 3.873
+ },
+ {
+  "id": "s2",
+  "t": "Su dueño, Juan Marshal, pide una tregua.",
+  "gap": 0.2,
+  "dur": 2.672
+ },
+ {
+  "id": "s3",
+  "t": "Como garantía entrega a su hijo Guillermo, de unos cinco años.",
+  "gap": 0.2,
+  "dur": 2.767
+ },
+ {
+  "id": "s4",
+  "t": "Pero usa la tregua para meter comida y soldados.",
+  "gap": 0.2,
+  "dur": 4.037
+ },
+ {
+  "id": "s5",
+  "t": "El rey, furioso, exige la rendición, o el niño morirá.",
+  "gap": 0.2,
+  "dur": 3.064
+ },
+ {
+  "id": "s6",
+  "t": "Todo depende de su padre.",
+  "gap": 0.2,
+  "dur": 1.819
+ },
+ {
+  "id": "s7",
+  "t": "¿Qué harías tú? ¿A, rendir el castillo, o B, resistir? Comenta tu letra y mira la parte dos.",
+  "gap": 0.5,
+  "dur": 5.655
+ }
+]

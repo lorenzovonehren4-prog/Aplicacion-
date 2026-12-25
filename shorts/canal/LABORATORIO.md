@@ -18,6 +18,8 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 ## Mejoras fijas (sin medir)
 - 23-dic-2026: voz a dúo (la eligió el dueño); gestos con impulso y parpadeo; cámara que no frena en los cortes; golpes de música en cada cambio de escena.
 
+- 25-dic-2026: acabado de cine (`motor/cine.js`), de una lista de 15 técnicas que mandó el dueño: enfoque de cámara, sombras de contacto, rayos de luz, desgaste, viento en hierba y hojas, árboles con ramas, palmeras nuevas, agua con reflejos y color más vivo. Se carga solo en todo episodio nuevo; `cine:false` en el episodio lo apaga. Tarda más en grabar: 30 s de vídeo en 6 min.
+
 ## Ideas en espera (elegir una por semana; añadir las que salgan el domingo)
 1. Primer fotograma: empezar por el momento de más peligro, frente a empezar por la acción normal.
 2. Duración: 40 s frente a 60 s con la misma historia.

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "Con el barco roto por un tifón y náufragos en el mar, ¿obedecer y volver, o seguir buscando?",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "El capitán Henry Plage siguió buscando.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "Sus marineros saltaban al agua, atados con cuerdas.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Otros disparaban para alejar a los tiburones.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Pasó cincuenta y una horas así, pese a las órdenes de regresar.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Salvó a cincuenta y cinco hombres.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "El almirante subió a bordo. No lo castigó: le entregó una medalla.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "¿Habrías desobedecido tú?",
+  "gap": 0.5
+ }
+]

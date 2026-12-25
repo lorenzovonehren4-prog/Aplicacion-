@@ -60,7 +60,7 @@ run(cfg){
   R.setPixelRatio(cfg.ratio||(cfg.calidad?1.6:1)); R.setSize(W,H,false); R.outputColorSpace=THREE.SRGBColorSpace; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=cfg.exposicion||1.05;
   R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFSoftShadowMap;
   // calidad alta: resplandor en las luces (copia reducida y desenfocada en modo «screen»)
-  let glow=null; if(cfg.calidad){ const c=document.createElement('canvas'); c.width=270; c.height=480; c.className='ov'; c.style.mixBlendMode='screen'; c.style.opacity=(cfg.brillo??.5); $('gl').insertAdjacentElement('afterend',c); glow=c.getContext('2d'); window.__HQ=true; $('gl').style.filter='saturate(1.14) contrast(1.04)'; $('vig').style.opacity=.45; $('grain').style.opacity=.03; if(cfg.tinta){ $('gl').style.filter='sepia(.26) saturate(1.32) contrast(1.05)'; $('vig').style.opacity=.8; $('grain').style.opacity=.05; } }
+  let glow=null; if(cfg.calidad){ const c=document.createElement('canvas'); c.width=270; c.height=480; c.className='ov'; c.style.mixBlendMode='screen'; c.style.opacity=(cfg.brillo??.5); $('gl').insertAdjacentElement('afterend',c); glow=c.getContext('2d'); window.__HQ=true; $('gl').style.filter='saturate(1.14) contrast(1.04)'; $('vig').style.opacity=.45; $('grain').style.opacity=.03; if(cfg.tinta){ $('gl').style.filter=cfg.pase?'sepia(.13) saturate(1.26) contrast(1.03)':'sepia(.26) saturate(1.32) contrast(1.05)'; $('vig').style.opacity=.8; $('grain').style.opacity=.05; } }
   const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(cfg.fov||40,W/H,.1,4000);
   const hud=$('hud').getContext('2d');
   const ctx={THREE,R,scene,cam,hud,W,H,TL,segs};
@@ -72,7 +72,7 @@ run(cfg){
     const sh=cfg.temblor?cfg.temblor(t):0;
     tomas[i](t-s.ini,t,s);
     if(sh){ cam.position.x+=(rnd(Math.floor(t*30))-.5)*sh; cam.position.y+=(rnd(Math.floor(t*30)+7)-.5)*sh; }
-    R.render(scene,cam);
+    if(cfg.pase){ window.CINE.T.value=t; (cfg._p=cfg._p||window.CINE.pase(THREE,R,W,H))(scene,cam,cfg.pase(t,i)); } else R.render(scene,cam);
     if(glow){ glow.filter='brightness(.8) contrast(2.1) blur(7px)'; glow.drawImage($('gl'),0,0,270,480); }
     const near=t-s.ini; $('flash').style.opacity=(i>0&&near<.2?(1-near/.2)*(cfg.tinta?.16:.35):0).toFixed(3);
     $('dark').style.opacity=cfg.tinta?0:(t>TL.total-.6)?k01(t,TL.total-.6,TL.total).toFixed(3):(t<.15?(1-t/.15).toFixed(3):0);
