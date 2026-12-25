@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "Los kayaks de Nansen se alejan en el Ártico. ¿Nadar en agua helada, o quedarse?",
+  "gap": 0.34,
+  "dur": 4.423
+ },
+ {
+  "id": "s1",
+  "t": "Le dio su reloj a Johansen, se quitó algo de ropa, y saltó.",
+  "gap": 0.2,
+  "dur": 2.844
+ },
+ {
+  "id": "s2",
+  "t": "El frío lo iba dejando sin fuerzas.",
+  "gap": 0.2,
+  "dur": 2.11
+ },
+ {
+  "id": "s3",
+  "t": "Alcanzó los kayaks, y logró subir, agotado.",
+  "gap": 0.2,
+  "dur": 2.457
+ },
+ {
+  "id": "s4",
+  "t": "Aquella noche cenaron dos aves, que él mismo había cazado.",
+  "gap": 0.2,
+  "dur": 3.427
+ },
+ {
+  "id": "s5",
+  "t": "Días después encontró por casualidad a otro explorador: el inglés Jackson.",
+  "gap": 0.2,
+  "dur": 4.096
+ },
+ {
+  "id": "s6",
+  "t": "Y su barco, el Fram, salió del hielo el mismo día que él llegó a Noruega.",
+  "gap": 0.2,
+  "dur": 4.068
+ },
+ {
+  "id": "s7",
+  "t": "¿Tú habrías saltado?",
+  "gap": 0.5,
+  "dur": 0.753
+ }
+]
