@@ -25,3 +25,10 @@ Para un viaje, una invasión o «¿dónde fue?»: set `mapamundi:dia`, sin objet
 
 ## Escenas de mar (25-dic-2026)
 Con personajes, el motor pone solo una cubierta de barco bajo sus pies; si la frase dice que están en el agua («al agua», «náufragos», «nadaba», «ahogaba»), los mete en el agua. Con «tiburones» en la frase, `pez` se dibuja como aleta.
+
+## Sitios, posturas y objetos en la mano (automático)
+
+- `interior` ya no es siempre el mismo cuarto: `motor/cuartos.js` elige hospital, tribunal, trono, taberna, camarote, taller, oficina, dormitorio, estudio, granero o salón **según las palabras de la frase**, los objetos y los personajes. Si sale el que no toca, cambia una palabra de la frase o añade la regla en `CUARTOS.tema`. (Antigua y Japón conservan su interior propio.)
+- `ciudad` alterna callejón y plaza (`motor/lugares.js`): mercado y fuente (medieval/moderna), templo y columnas (antigua), comercios con escaparate (xix/xx). Un objeto grande al fondo (z < -10, tamaño ≥ .9) abre hueco en la plaza para que se vea.
+- `campo` tiene colinas con contorno, camino, valla y robles; las nubes son nítidas.
+- Los personajes se inclinan hacia quien tienen al lado (o se apartan si la cara es de miedo) y, si no llevan gesto, cruzan los brazos, explican con la mano o sostienen su objeto (bastón, cetro, lanza, fusil, horca, pico, martillo, libro, libreta, tablilla, frasco, plano, bolsa o catalejo). Con cara triste o de susto, las manos van libres.

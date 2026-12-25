@@ -38,8 +38,8 @@ float cau(vec2 p){ float t=uT*.55, c=0.; mat2 r=mat2(.8,-.6,.6,.8); for(int i=0;
  // pase final sobre la imagen ya dibujada
  pase(THREE,R,W,H){ const rt=R.getPixelRatio(), w=Math.round(W*rt), h=Math.round(H*rt);
   const tx=new THREE.WebGLRenderTarget(w,h,{samples:4,depthTexture:new THREE.DepthTexture(w,h,THREE.UnsignedIntType)}); tx.isXRRenderTarget=true; tx.texture.colorSpace=THREE.SRGBColorSpace; tx.texture.internalFormat='RGBA8';
-  const u={tC:{value:tx.texture},tD:{value:tx.depthTexture},uN:{value:.1},uF:{value:4000},foco:{value:14},px:{value:new THREE.Vector2(1/w,1/h)},uT:T,luz:{value:new THREE.Vector4(.2,1.15,0,0)},cl:{value:new THREE.Color('#ffe2a0')},fov:{value:1},uO:{value:1},uB:{value:1}};
-  const mt=new THREE.ShaderMaterial({uniforms:u,depthTest:false,depthWrite:false,toneMapped:false,vertexShader:'varying vec2 v; void main(){ v=uv; gl_Position=vec4(position.xy,0.,1.); }',fragmentShader:`varying vec2 v; uniform sampler2D tC,tD; uniform float uN,uF,foco,uT,fov,uO,uB; uniform vec2 px; uniform vec4 luz; uniform vec3 cl;
+  const u={tC:{value:tx.texture},tD:{value:tx.depthTexture},uN:{value:.1},uF:{value:4000},foco:{value:14},px:{value:new THREE.Vector2(1/w,1/h)},uT:T,luz:{value:new THREE.Vector4(.2,1.15,0,0)},cl:{value:new THREE.Color('#ffe2a0')},fov:{value:1},uO:{value:1},uB:{value:1},uI:{value:0}};
+  const mt=new THREE.ShaderMaterial({uniforms:u,depthTest:false,depthWrite:false,toneMapped:false,vertexShader:'varying vec2 v; void main(){ v=uv; gl_Position=vec4(position.xy,0.,1.); }',fragmentShader:`varying vec2 v; uniform sampler2D tC,tD; uniform float uN,uF,foco,uT,fov,uO,uB,uI; uniform vec2 px; uniform vec4 luz; uniform vec3 cl;
 float Z(vec2 p){ float d=texture2D(tD,p).x; return uN*uF/(uF-d*(uF-uN)); }
 float ig(vec2 p){ return fract(52.9829189*fract(dot(p,vec2(.06711056,.00583715)))); }
 float n1(float x){ float i=floor(x), f=fract(x); f=f*f*(3.-2.*f); return mix(fract(sin(i*91.7)*4375.5),fract(sin((i+1.)*91.7)*4375.5),f); }
@@ -47,13 +47,14 @@ float coc(float z){ return clamp((z-foco-5.)/34.,0.,1.)*6.5*uB+clamp((foco*.42-z
 void main(){ float z=Z(v), r=coc(z), g=ig(gl_FragCoord.xy)*6.283; vec3 c=texture2D(tC,v).rgb;
  if(r>.6){ vec3 s=c; float t=1.; for(int i=0;i<18;i++){ float fi=float(i)+.5, a=fi*2.39996+g*.25, q=sqrt(fi/18.)*r*1.25; vec2 p=v+vec2(cos(a),sin(a))*q*px; float w=smoothstep(q*.35,q*.8+.5,coc(Z(p))); vec3 k=texture2D(tC,p).rgb; w*=1.+2.*smoothstep(.8,1.,dot(k,vec3(.333))); s+=k*w; t+=w; } c=s/t; }
  if(uO>0.&&z<70.){ float o=0., R=clamp(.55*fov/z,.004,.06); for(int i=0;i<12;i++){ float fi=float(i)+.5, a=fi*2.39996+g, q=sqrt(fi/12.)*R; vec2 dv=vec2(cos(a),sin(a)*px.y/px.x)*q; float d1=z-Z(v+dv), d2=z-Z(v-dv); float s=d1+d2; o+=smoothstep(.03,.35,s)*(1.-smoothstep(.8,1.8,max(abs(d1),abs(d2)))); } c*=1.-uO*.62*clamp(o/12.*1.7,0.,1.)*(1.-smoothstep(35.,70.,z))*vec3(.85,1.,1.1); }
+ if(uI>0.&&z<95.){ float w=1./z, e=0.; vec2 a=px*1.7; for(int i=0;i<4;i++){ vec2 d=i==0?vec2(a.x,0.):i==1?vec2(0.,a.y):i==2?a*.72:vec2(a.x,-a.y)*.72; e=max(e,abs(1./Z(v+d)+1./Z(v-d)-2.*w)/w); } c=mix(c,vec3(.075,.04,.035),uI*smoothstep(.05,.13,e)*(1.-smoothstep(2.,5.5,r))*(1.-smoothstep(50.,95.,z))); }
  if(luz.z>0.){ vec2 d=v-luz.xy; d.y*=1.78; float a=atan(d.x,-d.y), f=n1(a*9.+uT*.07)*.6+n1(a*23.-uT*.11)*.4; f=smoothstep(.42,.9,f)*smoothstep(2.3,.3,length(d)); c+=cl*f*luz.z*smoothstep(4.,45.,z+luz.w); }
  float l=dot(c,vec3(.299,.587,.114)); c=mix(c*vec3(.93,1.,1.07),c*vec3(1.05,1.01,.94),smoothstep(.12,.75,l)); c=mix(c,c*c*(3.-2.*c),.22); c=mix(vec3(l),c,1.06);
  gl_FragColor=vec4(clamp(c,0.,1.),1.); }`});
   const es=new THREE.Scene(), q=new THREE.Mesh(new THREE.PlaneGeometry(2,2),mt), oc=new THREE.OrthographicCamera(-1,1,1,-1,0,1); q.frustumCulled=false; es.add(q); const dir=new THREE.Vector3();
-  return (scene,cam,o={})=>{ cam.getWorldDirection(dir); u.foco.value=o.foco||Math.max(4,Math.min(30,Math.abs(cam.position.z)/Math.max(.25,Math.abs(dir.z)))); u.uN.value=cam.near; u.uF.value=cam.far; u.fov.value=.5/Math.tan(cam.fov*Math.PI/360); u.uO.value=o.ao??1; u.uB.value=o.dof??1; u.luz.value.set(...(o.rayos||[.2,1.15,0,0])); if(o.color) u.cl.value.set(o.color);
+  return (scene,cam,o={})=>{ cam.getWorldDirection(dir); u.foco.value=o.foco||Math.max(4,Math.min(30,Math.abs(cam.position.z)/Math.max(.25,Math.abs(dir.z)))); u.uN.value=cam.near; u.uF.value=cam.far; u.fov.value=.5/Math.tan(cam.fov*Math.PI/360); u.uO.value=o.ao??1; u.uB.value=o.dof??1; u.uI.value=o.tinta||0; u.luz.value.set(...(o.rayos||[.2,1.15,0,0])); if(o.color) u.cl.value.set(o.color);
    // rótulos sin profundidad: se dibujan al final, nítidos
-   const fuera=[]; scene.traverseVisible(m=>{ if(m.isSprite&&!m.material.depthTest) fuera.push(m); }); fuera.forEach(m=>m.visible=false);
+   const fuera=[]; scene.traverseVisible(m=>{ if((m.isSprite||m.userData.encima)&&!m.material.depthTest) fuera.push(m); }); fuera.forEach(m=>m.visible=false);
    R.setRenderTarget(tx); R.clear(); R.render(scene,cam); R.setRenderTarget(null); R.render(es,oc);
    if(fuera.length){ fuera.forEach(m=>{ m.visible=true; m.layers.set(1); }); const b=scene.background, a=R.autoClear, l=cam.layers.mask, s=R.shadowMap.autoUpdate; scene.background=null; R.autoClear=false; R.shadowMap.autoUpdate=false; cam.layers.set(1); R.render(scene,cam); cam.layers.mask=l; scene.background=b; R.autoClear=a; R.shadowMap.autoUpdate=s; } }; } };
 window.CINE=CINE;
