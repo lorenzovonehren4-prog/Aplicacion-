@@ -91,12 +91,12 @@ EP('w29-caramelos','1948','LLUVIA DE CHOCOLATE','El piloto que bombardeó Berlí
 ("¿Qué dulce habrías lanzado tú?",'campo:tarde','heroe,amplio','interrogacion 0 -3; paracaidas 3 -5 .8 @4','nino -1.8 0 20 alivio saluda; nina 1.8 0 -20 alivio','¿CUÁL?'),
 ])
 EP('w30-la-cosa','1945','EL REGALO ESPÍA','Unos niños le regalaron un micrófono espía 🎁',['CIA: Compromise of the Great Seal','NSA National Cryptologic Museum: Great Seal','Crypto Museum: The Thing'],[
-("Unos niños le regalaron un micrófono espía a un embajador.",'interior:sala','amplio,cara','moneda 0 -1.4 1 @3.6','nino -1.4 .3 25 alivio; nina 0 .6 0 alivio; noble 1.5 0 -30 sorpresa','UN REGALO'),
-("Era un escudo de Estados Unidos, tallado en madera.",'interior:dia','cerca,orbita','bandera_eeuu -3 -3; bandera 3 -3; moneda 0 -2 1.1 @3.2','noble 0 .4 0 alivio brazos','EL ESCUDO'),
-("Lo colgó en su despacho, y nadie sospechó nada.",'interior:sala','cara,lado','moneda 0 -4 1 @4.4; mesa 0 -1.8','noble -1 .2 20 normal escribe','EN LA PARED'),
-("Pero dentro había un aparato escondido, que transmitía las conversaciones.",'interior:noche','cerca,cara','moneda 0 -2 1.2 @3.4; interrogacion 2.8 -1.6 .7','capitan -1.4 .3 25 normal; noble 1.4 .3 -25 normal','ESCUCHABAN','shake'),
-("No tenía cables ni pilas. Por eso era casi imposible de encontrar.",'laboratorio:sala','cara,orbita','mesa 0 -1.7; moneda 0 -1.7 .5 @2.2','cientifico -1.4 .2 25 sorpresa; cientifica 1.4 .2 -25 duda piensa','SIN PILAS'),
+("Unos niños le regalaron un micrófono espía a un embajador.",'interior:sala','amplio,cara','sello 0 -1.4 1 @3.6','nino -1.4 .3 25 alivio; nina 0 .6 0 alivio; noble 1.5 0 -30 sorpresa','UN REGALO'),
+("Era un escudo de Estados Unidos, tallado en madera.",'interior:dia','cerca,orbita','bandera_eeuu -3 -3; bandera 3 -3; sello 0 -2 1.1 @3.2','noble 0 .4 0 alivio brazos','EL ESCUDO'),
+("Lo colgó en su despacho, y nadie sospechó nada.",'interior:sala','cara,lado','sello 0 -4 1 @4.4; mesa 0 -1.8','noble -1 .2 20 normal escribe','EN LA PARED'),
+("Pero dentro había un aparato escondido, que transmitía las conversaciones.",'interior:noche','cerca,cara','sello 0 -2 1.2 @3.4; interrogacion 2.8 -1.6 .7','capitan -1.4 .3 25 normal; noble 1.4 .3 -25 normal','ESCUCHABAN','shake'),
+("No tenía cables ni pilas. Por eso era casi imposible de encontrar.",'laboratorio:sala','cara,orbita','mesa 0 -1.7; sello 0 -1.7 .5 @2.2','cientifico -1.4 .2 25 sorpresa; cientifica 1.4 .2 -25 duda piensa','SIN PILAS'),
 ("Solo despertaba cuando los espías le enviaban ondas de radio desde fuera.",'calle_nueva:noche','lado,baja','coche -3 -4 .9; radio 0 -1 .8','periodista -1.3 .2 25 normal; hombre 1.3 .2 -25 normal señala','ONDAS DE RADIO'),
-("Funcionó siete años. Pasaron varios embajadores, y nadie lo supo hasta mil novecientos cincuenta y dos.",'interior:sala','baja,cara','moneda 0 -1.6 1.2 @3.4','soldado -1.5 .2 25 alarma señala; noble 1.5 .2 -25 alarma','7 AÑOS'),
-("Lo llamaron La Cosa. ¿Tú habrías desconfiado de unos niños?",'interior:noche','heroe,amplio','moneda -2.4 -2 .9 @3; interrogacion 2.4 -1.6 .9','','¿SOSPECHABAS?'),
+("Funcionó siete años. Pasaron varios embajadores, y nadie lo supo hasta mil novecientos cincuenta y dos.",'interior:sala','baja,cara','sello 0 -1.6 1.2 @3.4','soldado -1.5 .2 25 alarma señala; noble 1.5 .2 -25 alarma','7 AÑOS'),
+("Lo llamaron La Cosa. ¿Tú habrías desconfiado de unos niños?",'interior:noche','heroe,amplio','sello -2.4 -2 .9 @3; interrogacion 2.4 -1.6 .9','','¿SOSPECHABAS?'),
 ])
