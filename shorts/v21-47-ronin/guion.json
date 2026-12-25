@@ -2,49 +2,49 @@
  {
   "id": "s0",
   "t": "¿Sabías que cuarenta y siete guerreros esperaron casi dos años para vengar a su señor?",
-  "gap": 0.25,
-  "dur": 4.613
+  "gap": 0.34,
+  "dur": 5.066
  },
  {
   "id": "s1",
   "t": "Japón, mil setecientos uno. El señor Asano atacó a un alto funcionario dentro del palacio.",
   "gap": 0.2,
-  "dur": 6.41
+  "dur": 5.693
  },
  {
   "id": "s2",
   "t": "Como castigo, lo obligaron a quitarse la vida, y sus samuráis quedaron sin amo.",
   "gap": 0.2,
-  "dur": 4.76
+  "dur": 4.36
  },
  {
   "id": "s3",
   "t": "Su líder, Oishi, fingió olvidarlo todo y llevar una vida desordenada.",
   "gap": 0.2,
-  "dur": 4.463
+  "dur": 3.765
  },
  {
   "id": "s4",
   "t": "Una noche de invierno atacaron juntos la mansión de su enemigo.",
   "gap": 0.2,
-  "dur": 3.387
+  "dur": 3.31
  },
  {
   "id": "s5",
   "t": "Cumplieron su venganza y luego se entregaron.",
   "gap": 0.2,
-  "dur": 2.316
+  "dur": 2.368
  },
  {
   "id": "s6",
   "t": "Les ordenaron morir como samuráis, y casi todos lo hicieron el mismo día.",
   "gap": 0.2,
-  "dur": 4.423
+  "dur": 3.969
  },
  {
   "id": "s7",
   "t": "Japón todavía los recuerda cada año. ¿Lealtad o locura?",
   "gap": 0.5,
-  "dur": 4.202
+  "dur": 4.348
  }
 ]
