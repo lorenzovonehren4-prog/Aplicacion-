@@ -46,6 +46,8 @@ Cómo repetirlo: YOUTUBE_QUERY_ANALYTICS con metrics=audienceWatchRatio, dimensi
 
 ## Voz (23-dic-2026, elegida por el dueño)
 - **Dúo: ella (voz D, Leda) y él (voz A, Puck) se turnan frase a frase**: `motor/voz_duo.py`. Con `--el`, sólo la voz A.
+- **Las voces varían** (pedido del dueño, 25-dic-2026): la mitad de los episodios a dúo, un cuarto sólo él y un cuarto sólo ella; lo reparte `elenco()` por el nombre, y las dos partes de una serie llevan la misma. `"voz"` en `meta.json` (duo, el, ella) manda. En una prueba del LABORATORIO, los dos grupos deben llevar las mismas voces, para no mezclar causas.
+- Voces nuevas en muestra, a la espera de que el dueño elija: E Fenrir, F Aoede, G Charon, H Sulafat (`gemini-3.8-flash-lite-tts`, que tiene cupo aparte).
 - La voz que no gustó (gemini-2.5-flash, Puck) medía 113 Hz de tono, con pausas de 0,2 s; la del vídeo favorito (y03-davy), 203 Hz y 0,42 s. Grave, plana y sin pausas no engancha.
 - Toda toma pasa por `motor/revisar_voz.py`. Sin cupo NO se graba con otra voz: se espera (cupo gratis diario, se renueva a las 3:00 de Lima).
 

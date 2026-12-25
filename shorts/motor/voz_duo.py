@@ -8,6 +8,13 @@ ESTILO = ("Actúa como narradora joven latina de vídeos virales, con voz aguda,
  "Exagera mucho las subidas y bajadas del tono. Susurra la frase del peligro, suelta las sorpresas de golpe y haz una pausa dramática antes de cada revelación. Haz una pausa clara entre párrafos.")
 QUIEN = {'ella': [('gemini-2.5-flash-preview-tts', 'Leda', 'estilo')] * 4,
          'el': [('gemini-3.8-flash-tts', 'Puck', 'etiqueta')] * 4}
+# El dueño pidió variar (25-dic-2026): la mitad a dúo, un cuarto sólo él y un cuarto sólo ella. Sale del nombre (las dos partes de una serie, igual); "voz" en meta.json (duo, el, ella) manda.
+def elenco(d):
+    n = os.path.basename(os.path.normpath(d)); m = {}
+    try: m = json.load(open(f'{d}/meta.json'))
+    except Exception: pass
+    base = re.sub(r'^[a-z]+\d+-', '', re.sub(r'-[12]$', '', n))
+    return m.get('voz') or ('duo', 'el', 'duo', 'ella')[int(hashlib.md5(base.encode()).hexdigest(), 16) % 4]
 def etiqueta(i, t):
     if i == 0: return '[excited] '
     if '?' in t: return '[curious] '
@@ -31,12 +38,12 @@ def toma(d, T, q):
     a, sr = sf.read(f); X, esp = cortar(a, sr, T); v = min(1.45, max(1, CPS / (sum(map(len, T)) / sum((q2 - p) / sr for p, q2 in X))))
     print(q, 'velocidad x%.2f peor corte %.2f' % (v, max(abs(np.log(((b - p) / sr) / e)) for (p, b), e in zip(X, esp)))); return a, sr, X, v
 if __name__ == '__main__':
-    d = sys.argv[1]; SOLO_EL = '--el' in sys.argv; g = json.load(open(f'{d}/guion.json')); T = [s['t'] for s in g]; os.makedirs(f'{d}/voz', exist_ok=True)
-    K = {q: toma(d, T, q) for q in (('el',) if SOLO_EL else ('ella', 'el'))}
+    d = sys.argv[1]; EL = 'el' if '--el' in sys.argv else 'ella' if '--ella' in sys.argv else elenco(d); VOCES = ('ella', 'el') if EL == 'duo' else (EL,); g = json.load(open(f'{d}/guion.json')); T = [s['t'] for s in g]; os.makedirs(f'{d}/voz', exist_ok=True)
+    K = {q: toma(d, T, q) for q in VOCES}
     for i, s in enumerate(g):
-        a, sr, X, v = K['ella' if i % 2 == 0 and not SOLO_EL else 'el']; p, q = X[i]; f = f"{d}/voz/{s['id']}.wav"; x = a[max(0, p - int(.03 * sr)):q + int(.07 * sr)]
+        a, sr, X, v = K[VOCES[i % len(VOCES)]]; p, q = X[i]; f = f"{d}/voz/{s['id']}.wav"; x = a[max(0, p - int(.03 * sr)):q + int(.07 * sr)]
         x = x * (.11 / max(1e-4, np.sqrt(np.mean(x ** 2)))); x = np.tanh(x * 1.05); sf.write(f + '.t.wav', x, sr)
         subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', f + '.t.wav', '-af', f'atempo={v:.3f}', '-ac', '1', '-ar', '24000', f], check=True); os.remove(f + '.t.wav')
         b, r2 = sf.read(f); s['dur'] = round(len(b) / r2, 3)
         if i + 1 < len(g): s['gap'] = .34 if '?' in s['t'] or i == 0 else .2
-    json.dump(g, open(f'{d}/guion.json', 'w'), ensure_ascii=False, indent=1); print(d, 'duo', round(sum(s['dur'] + s.get('gap', 0) for s in g), 1), 's')
+    json.dump(g, open(f'{d}/guion.json', 'w'), ensure_ascii=False, indent=1); print(d, EL, round(sum(s['dur'] + s.get('gap', 0) for s in g), 1), 's')

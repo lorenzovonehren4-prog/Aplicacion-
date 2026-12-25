@@ -11,7 +11,7 @@ Copiar el estilo, nunca la historia. Modelo: `herramientas/fichas3d/y02-y03.py` 
 8. **Honestidad**: en qué fallaba.
 9. **Pregunta con A o B** y «Comenta tu letra».
 Imagen: estilo tinta, objeto protagonista grande construido a medida, luz con contraste (oscuro + una fuente cálida), dos planos por frase, rótulo amarillo de una o dos palabras.
-Voz: a dúo (`motor/voz_duo.py`), comprobada frase a frase.
+Voz: `motor/voz_duo.py`, que varía entre dúo, sólo él y sólo ella; comprobada frase a frase.
 Temas que encajan: inventos y trucos que salvaron vidas, engaños de guerra, construcciones imposibles, accidentes que cambiaron una norma. No repetir los de `canal/temas_usados.txt`, y añadir ahí los nuevos.
 Datos: dos fuentes por historia; lo dudoso va como «se cuenta».
 
