@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "Alejandro Magno, muy enfermo, duda: ¿su médico quiere curarlo, o envenenarlo?",
+  "gap": 0.34,
+  "dur": 5.917
+ },
+ {
+  "id": "s1",
+  "t": "Tiene la copa delante, y en la mano, la carta que acusa a Filipo.",
+  "gap": 0.2,
+  "dur": 3.12
+ },
+ {
+  "id": "s2",
+  "t": "Según los autores antiguos, le entregó la carta al médico.",
+  "gap": 0.2,
+  "dur": 3.006
+ },
+ {
+  "id": "s3",
+  "t": "Y mientras Filipo la leía, Alejandro bebió hasta el fondo.",
+  "gap": 0.2,
+  "dur": 3.548
+ },
+ {
+  "id": "s4",
+  "t": "Al principio empeoró: perdió la voz, y casi el sentido.",
+  "gap": 0.2,
+  "dur": 3.142
+ },
+ {
+  "id": "s5",
+  "t": "Parecía veneno. Pero pocos días después se levantó, y saludó a sus soldados.",
+  "gap": 0.2,
+  "dur": 4.451
+ },
+ {
+  "id": "s6",
+  "t": "La carta se equivocaba. Ese mismo año derrotó al rey persa en Issos.",
+  "gap": 0.2,
+  "dur": 4.145
+ },
+ {
+  "id": "s7",
+  "t": "¿Tú confiarías tanto en un amigo?",
+  "gap": 0.5,
+  "dur": 1.437
+ }
+]
