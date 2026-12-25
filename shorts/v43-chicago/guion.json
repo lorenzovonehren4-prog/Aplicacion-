@@ -2,47 +2,57 @@
  {
   "id": "s0",
   "t": "Durante más de un siglo se culpó a una vaca de quemar una ciudad.",
-  "gap": 0.25
+  "gap": 0.3,
+  "dur": 4.101,
+  "voz": "M"
  },
  {
   "id": "s1",
   "t": "Todo era de madera y llevaba meses sin llover.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.958,
+  "voz": "M"
  },
  {
   "id": "s2",
   "t": "El fuego empezó en el granero de la familia O'Leary.",
   "gap": 0.2,
-  "dur": 2.673
+  "dur": 3.056,
+  "voz": "M"
  },
  {
   "id": "s3",
   "t": "La historia decía que su vaca pateó un farol.",
-  "gap": 0.2,
-  "dur": 2.392
+  "gap": 0.3,
+  "dur": 2.86,
+  "voz": "M"
  },
  {
   "id": "s4",
   "t": "Un periodista reconoció después que se lo había inventado.",
-  "gap": 0.2,
-  "dur": 3.074
+  "gap": 0.3,
+  "dur": 2.838,
+  "voz": "N"
  },
  {
   "id": "s5",
   "t": "El incendio duró más de un día y dejó a unas cien mil personas sin hogar.",
-  "gap": 0.2,
-  "dur": 4.048
+  "gap": 0.3,
+  "dur": 4.712,
+  "voz": "P"
  },
  {
   "id": "s6",
   "t": "La ciudad se reconstruyó y en poco tiempo levantó los primeros rascacielos.",
   "gap": 0.2,
-  "dur": 4.277
+  "dur": 4.748,
+  "voz": "M"
  },
  {
   "id": "s7",
   "t": "En mil novecientos noventa y siete la ciudad absolvió a la vaca. ¿Justicia tardía?",
   "gap": 0.5,
-  "dur": 5.275
+  "dur": 5.189,
+  "voz": "M"
  }
 ]
