@@ -24,6 +24,8 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 
 - 25-dic-2026: cinco caras exageradas (enojo, burla, risa, triste, miedo) y mapa de papel con ruta animada. Idea de un reel de @nsaraev.hq que mandó el dueño; el código es nuestro.
 
+- 25-dic-2026: puesta en escena (`motor/plano.js`), los dos puntos flojos frente a la referencia: primerísimo plano de la cara que más siente en la segunda mitad de las escenas alternas, marcos desenfocados en primer término (hojas, pino, cortina, cabo, roca, rejas, farol; farol, cortina y rejas nunca en épocas antiguas), interiores con pared de color vivo y luz de ventana o lámpara, y marcas de cómic (!, ?, #!) al empezar la reacción. Comparar su retención con la de los grabados antes.
+
 ## Ideas en espera (elegir una por semana; añadir las que salgan el domingo)
 1. Primer fotograma: empezar por el momento de más peligro, frente a empezar por la acción normal.
 2. Duración: 40 s frente a 60 s con la misma historia.
