@@ -2,48 +2,49 @@
  {
   "id": "s0",
   "t": "Durante décadas varias mujeres aseguraron ser una princesa desaparecida.",
-  "gap": 0.25
+  "gap": 0.34,
+  "dur": 4.452
  },
  {
   "id": "s1",
   "t": "Era Anastasia, hija del último zar de Rusia.",
   "gap": 0.2,
-  "dur": 2.562
+  "dur": 2.904
  },
  {
   "id": "s2",
   "t": "Tras la revolución, la familia fue encerrada lejos de la capital.",
   "gap": 0.2,
-  "dur": 3.168
+  "dur": 3.425
  },
  {
   "id": "s3",
   "t": "En julio de mil novecientos dieciocho fueron ejecutados.",
   "gap": 0.2,
-  "dur": 2.712
+  "dur": 2.654
  },
  {
   "id": "s4",
   "t": "Como no aparecieron todos los cuerpos, surgió el rumor de que ella escapó.",
   "gap": 0.2,
-  "dur": 3.577
+  "dur": 4.081
  },
  {
   "id": "s5",
   "t": "La más famosa, Anna Anderson, insistió toda su vida.",
   "gap": 0.2,
-  "dur": 2.982
+  "dur": 3.182
  },
  {
   "id": "s6",
   "t": "Años después, el ADN demostró que no era ella, y se identificaron los restos de la familia.",
   "gap": 0.2,
-  "dur": 4.61
+  "dur": 5.466
  },
  {
   "id": "s7",
   "t": "El misterio quedó resuelto. ¿Tú lo habrías creído?",
   "gap": 0.5,
-  "dur": 3.227
+  "dur": 2.735
  }
 ]
