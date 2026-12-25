@@ -9,7 +9,7 @@ const CUARTOS={ tema(f,e,era,i){ f=(f||'').toLowerCase(); const mod=era==='xx';
  if(va(e,'rey','reina','papa')||/emperatriz|emperador|palacio/.test(f)) return 'trono';
  if(/caf[eé]|se reun|cerveza|banquete|cenas?\b|comida|pastel|taberna|vino\b/.test(f)) return 'taberna';
  if(va(e,'marinero')||va(e,'capitan')&&!mod||/a bordo|camarote/.test(f)) return 'camarote';
- if(/herramient|constru|aparato|taller|engranaj|robot|reloj|aire caliente|partida|inventó|máquina|teléfono|invent[oó]r/.test(f)||hay(e,'reloj','radio','globo','telescopio','rueda')) return mod&&hay(e,'radio')?'oficina':'taller';
+ if(/herramient|sastre|\btraje|paraca[ií]das|pruebas con|prototipo|constru|aparato|taller|engranaj|robot|reloj|aire caliente|partida|inventó|máquina|teléfono|invent[oó]r/.test(f)||hay(e,'reloj','radio','globo','telescopio','rueda')) return mod&&hay(e,'radio')?'oficina':'taller';
  if(hay(e,'cama')) return 'dormitorio';
  if(mod&&va(e,'noble','cientifico','periodista','capitan','ingeniero','soldado')||/despacho|banquer|embajador|visado|permiso|firm/.test(f)) return 'oficina';
  if(hay(e,'libro','carta','mapa')||va(e,'monje','sabio')) return 'estudio';
