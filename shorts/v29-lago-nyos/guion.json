@@ -2,47 +2,49 @@
  {
   "id": "s0",
   "t": "Un lago puede matar en silencio a cientos de personas en una sola noche.",
-  "gap": 0.25
+  "gap": 0.34,
+  "dur": 4.305
  },
  {
   "id": "s1",
   "t": "El lago Nyos, en Camerún, estaba en calma.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.485
  },
  {
   "id": "s2",
   "t": "En el fondo se había acumulado dióxido de carbono durante muchos años.",
   "gap": 0.2,
-  "dur": 3.912
+  "dur": 3.881
  },
  {
   "id": "s3",
   "t": "Algo lo perturbó, quizá un derrumbe, y el gas salió de golpe.",
   "gap": 0.2,
-  "dur": 3.879
+  "dur": 3.878
  },
  {
   "id": "s4",
   "t": "Como pesa más que el aire, bajó por los valles sin verse.",
   "gap": 0.2,
-  "dur": 3.336
+  "dur": 2.975
  },
  {
   "id": "s5",
   "t": "Murieron más de mil setecientas personas y miles de animales.",
   "gap": 0.2,
-  "dur": 3.418
+  "dur": 2.653
  },
  {
   "id": "s6",
   "t": "Hoy hay tubos que sacan el gas poco a poco.",
   "gap": 0.2,
-  "dur": 2.323
+  "dur": 2.469
  },
  {
   "id": "s7",
   "t": "La naturaleza guarda sorpresas. ¿Conocías este fenómeno?",
   "gap": 0.5,
-  "dur": 4.299
+  "dur": 2.796
  }
 ]
