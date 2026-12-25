@@ -1,0 +1,311 @@
+{
+"noticias": {
+"de": "news-intro-01",
+"s": 2.4,
+"v": 0.5,
+"re": "",
+"max": 1
+},
+"reloj": {
+"de": "metronome-ticking-01",
+"s": 1.6,
+"v": 0.6,
+"re": "\\brelojes?\\b|cinco segundos"
+},
+"puerta": {
+"de": "door-creak-01",
+"s": 1.4,
+"v": 0.6,
+"re": "\\bpuertas?\\b|despacho"
+},
+"reja": {
+"de": "iron-gate-01",
+"s": 1.5,
+"v": 0.6,
+"re": "\\bpreso\\b|encerrad|prisi|bastilla|atrapad"
+},
+"ola": {
+"de": "flood-water-rush-01",
+"s": 2.2,
+"v": 0.7,
+"re": "\\bolas?\\b|entr. a chorro|remolino|\\blago\\b|inund"
+},
+"mar": {
+"de": "river-ambience-05",
+"s": 2.0,
+"v": 0.5,
+"re": "\\bmar\\b|oc.ano|\\b(una|la|su) flota\\b|\\bbarcos?\\b|submarino|nav.os"
+},
+"remo": {
+"de": "rowing-oar-stroke-01",
+"s": 1.4,
+"v": 0.6,
+"re": "\\bbotes?\\b|zarp|embarc"
+},
+"viento": {
+"de": "blizzard-wind-01",
+"s": 2.2,
+"v": 0.6,
+"re": "tormenta|tif.n|\\bviento|\\bnieve|\\bhelad|invierno"
+},
+"hielo": {
+"de": "ice-crack-01",
+"s": 1.2,
+"v": 0.7,
+"re": "\\bhielo\\b"
+},
+"llama": {
+"de": "fire-electric-whoosh-flame-36",
+"s": 1.4,
+"v": 0.6,
+"re": "llamas|prendi|\\bard(i|í)|incendio|antorcha|\\bfuego\\b|quemar|humo"
+},
+"avion": {
+"de": "airplane-engine-01",
+"s": 2.0,
+"v": 0.5,
+"re": "\\bavi.n|\\bpiloto|aeropuerto|bombarde"
+},
+"tren": {
+"de": "subway-train-01",
+"s": 2.0,
+"v": 0.5,
+"re": "\\btren(es)?\\b|\\bmetro\\b|locomotora"
+},
+"cohete": {
+"de": "jet-engine-01",
+"s": 2.0,
+"v": 0.5,
+"re": "despeg|estaci.n|c.psula"
+},
+"moneda": {
+"de": "coin-dropped-on-wooden-table-01",
+"s": 1.0,
+"v": 0.7,
+"re": "\\boro\\b|dinero|fortuna|libras|pesos\\b|premio|multa|d.lares|ahorros|\\bpagar\\b"
+},
+"papel": {
+"de": "paper-fabric-crumple-36",
+"s": 1.0,
+"v": 0.7,
+"re": "papeles|patente|peri.dico|\\bmapas?\\b|mensaje"
+},
+"pluma": {
+"de": "marker-writing-01",
+"s": 1.2,
+"v": 0.7,
+"re": "escribi|firm|\\bpluma|pincel|alfabeto|\\bleyes\\b"
+},
+"telefono": {
+"de": "service-bell-01",
+"s": 1.2,
+"v": 0.45,
+"re": "tel.fono"
+},
+"cadena": {
+"de": "chainmail-01",
+"s": 1.1,
+"v": 0.6,
+"re": "grilletes|\\barmas\\b|esclavo"
+},
+"espada": {
+"de": "steel-spike-scrape-01",
+"s": 1.0,
+"v": 0.6,
+"re": "batalla|\\blucha|ej.rcitos?|\\bguerra\\b"
+},
+"flecha": {
+"de": "arrow-flyby-01",
+"s": 0.9,
+"v": 0.7,
+"re": "arqueros|flecha"
+},
+"disparo": {
+"de": "shotgun-01",
+"s": 1.4,
+"v": 0.6,
+"re": "dispar|ametrallad"
+},
+"boom": {
+"de": "cinematic-boom-01",
+"s": 2.0,
+"v": 0.7,
+"re": "terremoto|explosi|ca.onazo|volc.n|\\bestrell(ó|aron)|\\bcay. en la puerta"
+},
+"martillo": {
+"de": "hammer-01",
+"s": 1.2,
+"v": 0.6,
+"re": "carpintero|construy|constructor|levantaron|\\btaller"
+},
+"sierra": {
+"de": "hand-saw-01",
+"s": 1.2,
+"v": 0.55,
+"re": "madera"
+},
+"pala": {
+"de": "shovel-digging-earth-01",
+"s": 1.3,
+"v": 0.6,
+"re": "cavar|zanja|\\benterrar|perforaba|taladro|\\bmina\\b"
+},
+"roca": {
+"de": "rock-crumbling-01",
+"s": 1.5,
+"v": 0.65,
+"re": "\\broca|piedra|grieta|estatua|muralla|\\bteja\\b"
+},
+"cristal": {
+"de": "glass-shatter-01",
+"s": 1.2,
+"v": 0.6,
+"re": "cristal|romperse|se rompi"
+},
+"copa": {
+"de": "glass-clink-01",
+"s": 0.8,
+"v": 0.6,
+"re": "vaso de vino|cerveza|banquete|\\bcenas|\\bboda\\b|\\bbaile\\b"
+},
+"beber": {
+"de": "bottle-pour-01",
+"s": 1.4,
+"v": 0.55,
+"re": "\\bbeb(er|e|i)|\\bcaf.\\b|elixir|\\bleche\\b"
+},
+"morder": {
+"de": "apple-bite-01",
+"s": 0.8,
+"v": 0.7,
+"re": "comi.ndose|patatas|chicle|chocolate|dulces|caramelo|pasteles"
+},
+"publico": {
+"de": "crowd-cheer-43",
+"s": 2.2,
+"v": 0.55,
+"re": "p.blico|la gente enloqueci|cruz. la meta|entr. primero|se salvaron"
+},
+"murmullo": {
+"de": "busy-market-crowd-murmur-walla-01",
+"s": 2.0,
+"v": 0.5,
+"re": "\\bmiles de personas|la gente|cafeter.as|rumores|tripulaci"
+},
+"risa": {
+"de": "crowd-laughter-22",
+"s": 1.6,
+"v": 0.45,
+"re": "\\bse r[ií](e|ó)|\\bburla|buf.n"
+},
+"marcha": {
+"de": "marching-footsteps-01",
+"s": 1.8,
+"v": 0.6,
+"re": "soldados|\\btropas|\\bflota inglesa|samur"
+},
+"rey": {
+"de": "trumpet-fanfare-05",
+"s": 1.6,
+"v": 0.45,
+"re": "\\brey\\b|emperador|\\breina\\b|emperatriz|pr.ncipe",
+"max": 1
+},
+"campana": {
+"de": "temple-bell-01",
+"s": 2.0,
+"v": 0.5,
+"re": "\\bor.culo|\\bpapa\\b|\\bdios\\b|muri. solo|\\btumba\\b"
+},
+"latido": {
+"de": "horror-heartbeat-34",
+"s": 1.6,
+"v": 0.7,
+"re": "\\bmiedo|terror|peligro|\\bmuerte\\b"
+},
+"susurro": {
+"de": "horror-wind-whisper-04",
+"s": 2.0,
+"v": 0.55,
+"re": "secreto|sospech|escondid|misterio|leyenda(?! nacional)|esp.a"
+},
+"giro": {
+"de": "dun-dun-dun-01",
+"s": 1.9,
+"v": 0.5,
+"re": "se lo hab.a inventado|pa.s que no exist.a|nunca ocurri",
+"max": 1
+},
+"noche": {
+"de": "night-ambience-01",
+"s": 2.0,
+"v": 0.55,
+"re": "\\bnoche\\b|oscuridad|a oscuras"
+},
+"radio": {
+"de": "radio-carrier-lock-01",
+"s": 1.2,
+"v": 0.5,
+"re": "ondas de radio|micr.fono|transmit|aparato escondido"
+},
+"rata": {
+"de": "rat-squeak-01",
+"s": 0.9,
+"v": 0.5,
+"re": "\\brata|\\bpeste\\b"
+},
+"cuervo": {
+"de": "crow-call-sequence-01",
+"s": 1.6,
+"v": 0.45,
+"re": "murci.lago|\\bcad.ver"
+},
+"bandera": {
+"de": "scroll-unroll-01",
+"s": 1.0,
+"v": 0.6,
+"re": "\\breceta|firmad|visado"
+},
+"error": {
+"de": "feedback-error-01",
+"s": 0.9,
+"v": 0.5,
+"re": "se colg.|el sistema|se apagaron|fall. el"
+},
+"teclas": {
+"de": "mouse-scroll-wheel-01",
+"s": 0.8,
+"v": 0.5,
+"re": "computadoras|internet|login"
+},
+"foto": {
+"de": "office-camera-08",
+"s": 0.8,
+"v": 0.6,
+"re": "\\bfoto|medallas?\\b"
+},
+"idea": {
+"de": "feedback-achievement-39",
+"s": 1.2,
+"v": 0.4,
+"re": "(?<!nunca )funcionó\\b(?! siete)|la idea fue|se concedi"
+},
+"aplauso": {
+"de": "crowd-applause-01",
+"s": 2.0,
+"v": 0.5,
+"re": "aplaud|homenaje|leyenda nacional|con honores"
+},
+"quemador": {
+"de": "flamethrower-01",
+"s": 1.6,
+"v": 0.45,
+"re": "aire caliente|globo fueron|primer globo"
+},
+"aire": {
+"de": "air-hiss-01",
+"s": 1.2,
+"v": 0.5,
+"re": "se infla|inflado|v.lvula|\\bgas\\b|.ter\\b"
+}
+}

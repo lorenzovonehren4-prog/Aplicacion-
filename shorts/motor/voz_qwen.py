@@ -1,0 +1,56 @@
+# Narración gratis y sin cupo con Qwen3-TTS (Apache-2.0, permite uso comercial): /root/voz-qwen/q/bin/python motor/voz_qwen.py <carpeta> [...]
+# Las voces del canal se diseñaron con palabras y se guardan en motor/voces/ (voz + texto); aquí se imitan para que suenen igual en todos los vídeos.
+# Reparto (canal/reparto_voces.json): una letra por frase. M misterio, E energía, P épico, N noticias, D deportes, A abuelo, C comediante.
+# Cada frase se transcribe y se repite si no dice lo escrito. Se instala con herramientas/voz_instala.sh
+import json, sys, os, re, time, difflib, hashlib, subprocess, unicodedata, numpy as np, soundfile as sf
+from scipy import signal
+AQ = os.path.dirname(os.path.abspath(__file__)); DIR = os.environ.get('VOZ_QWEN', '/root/voz-qwen'); SR = 24000
+CPS = {'M': 15.8, 'E': 17.5, 'P': 15.5, 'N': 17.5, 'D': 17.5, 'A': 16.0, 'C': 17.5}  # letras por segundo que buscamos
+VOCES = json.load(open(f'{AQ}/voces/voces.json')); REPARTO = json.load(open(f'{AQ}/../canal/reparto_voces.json'))
+def elenco(d, n):
+    k = os.path.basename(os.path.normpath(d)).split('-')[0]; r = REPARTO.get(k) or ('EM', 'PM', 'CE', 'AM', 'EP')[int(hashlib.md5(d.encode()).hexdigest(), 16) % 5]
+    # sin reparto escrito: la segunda voz sólo entra en el giro (penúltima frase) y en la apertura épica
+    if len(r) == 2: r = ''.join(r[1] if i == n - 2 else r[0] for i in range(n))
+    return [x if x in VOCES else 'E' for x in (r + r[-1] * n)[:n]]
+def norm(t): return re.sub(r'[^a-z0-9 ]', '', unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode())
+def pausas(a, tope=.42):
+    # recorta los silencios del principio y del final y acorta los de dentro
+    h = SR // 100; e = np.array([np.sqrt(np.mean(a[i:i + h] ** 2)) for i in range(0, len(a) - h, h)]); q = e < max(.003, np.percentile(e, 90) * .045); v = np.where(~q)[0]
+    if not len(v): return a
+    out = []; i = max(0, v[0] - 3); fin = min(len(q), v[-1] + 7)
+    while i < fin:
+        j = i
+        while j < fin and q[j] == q[i]: j += 1
+        x = a[i * h:j * h]
+        if q[i] and j - i > tope * 100: m = int(tope * 50) * h; x = np.concatenate([x[:m], x[-m:]])
+        out.append(x); i = j
+    x = np.concatenate(out); f = int(.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); return x
+def main(L):
+    import torch; torch.set_num_threads(int(os.environ.get('HILOS', 4)))
+    from qwen_tts import Qwen3TTSModel; from faster_whisper import WhisperModel
+    m = Qwen3TTSModel.from_pretrained(f'{DIR}/base', device_map='cpu', dtype=torch.float32); W = WhisperModel('base', device='cpu', compute_type='int8', cpu_threads=4); K = {}
+    def clon(q):
+        if q not in K: K[q] = m.create_voice_clone_prompt(ref_audio=f'{AQ}/voces/{q}.flac', ref_text=VOCES[q]['texto'])[0]
+        return K[q]
+    def dice(a, t): return difflib.SequenceMatcher(None, norm(t), norm(' '.join(x.text for x in W.transcribe(signal.resample_poly(a, 2, 3).astype('float32'), language='es', beam_size=1)[0]))).ratio()
+    for d in L:
+        t0 = time.time(); g = json.load(open(f'{d}/guion.json')); E = elenco(d, len(g)); H = hashlib.md5(' '.join(s['t'] for s in g).encode()).hexdigest() + '-' + ''.join(E); sello = f'{d}/voz/.qwen'
+        if os.path.exists(sello) and open(sello).read().strip() == H and all('dur' in s for s in g): print('ya', d, flush=True); continue
+        os.makedirs(f'{d}/voz', exist_ok=True); B = {}; falta = list(range(len(g)))
+        for intento in range(4):
+            if not falta: break
+            torch.manual_seed(100 + intento * 17); T = [g[i]['t'] for i in falta]
+            w, sr = m.generate_voice_clone(text=T, language=['Spanish'] * len(T), voice_clone_prompt=[clon(E[i]) for i in falta], max_new_tokens=int(max(map(len, T)) / 8 * 12.5) + 40)
+            for i, a in zip(falta, w):
+                a = pausas(np.asarray(a, dtype='float64')); t = g[i]['t']; r = dice(a, t); c = len(t) / (len(a) / SR); nota = r - (.15 if c < 8.5 or c > 27 else 0)
+                if i not in B or nota > B[i][0]: B[i] = (nota, a, r, c)
+            falta = [i for i in falta if B[i][0] < .86]
+        for i, s in enumerate(g):
+            nota, a, r, c = B[i]; v = min(1.22, max(.95, CPS[E[i]] / c)); a = np.tanh(a * (.11 / max(1e-4, np.sqrt(np.mean(a ** 2)))) * 1.05); f = f"{d}/voz/{s['id']}.wav"; sf.write(f + '.t.wav', a, SR)
+            subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', f + '.t.wav', '-af', f'atempo={v:.3f}', '-ac', '1', '-ar', str(SR), f], check=True); os.remove(f + '.t.wav')
+            b, q = sf.read(f); s['dur'] = round(len(b) / q, 3); s['voz'] = E[i]
+            if i + 1 < len(g): s['gap'] = .3 if '?' in s['t'] or i == 0 or E[i] != E[i + 1] else .2
+        json.dump(g, open(f'{d}/guion.json', 'w'), ensure_ascii=False, indent=1); mal = [i for i in B if B[i][0] < .7]
+        if not mal: open(sello, 'w').write(H)
+        print('MAL' if mal else 'ok', d, ''.join(E), round(sum(s['dur'] + s.get('gap', 0) for s in g), 1), 's | peor', round(min(x[2] for x in B.values()), 2), mal, '| tardó', round(time.time() - t0), flush=True)
+if __name__ == '__main__': main(sys.argv[1:])

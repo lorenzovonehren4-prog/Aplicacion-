@@ -1,0 +1,30 @@
+{
+ "M": {
+  "nombre": "misterio",
+  "texto": "Durante más de un siglo se culpó a una vaca de quemar una ciudad entera. Todos lo creyeron... hasta que un periodista confesó algo increíble: ¡se lo había inventado!"
+ },
+ "E": {
+  "nombre": "energía",
+  "texto": "Durante más de un siglo se culpó a una vaca de quemar una ciudad entera. Todos lo creyeron... hasta que un periodista confesó algo increíble: ¡se lo había inventado!"
+ },
+ "P": {
+  "nombre": "épico",
+  "texto": "Durante más de un siglo se culpó a una vaca de quemar una ciudad entera. Todos lo creyeron... hasta que un periodista confesó algo increíble: ¡se lo había inventado!"
+ },
+ "N": {
+  "nombre": "noticias",
+  "texto": "Interrumpimos la programación para una noticia de última hora. La ciudad entera está en llamas, y nadie sabe todavía cómo empezó. ¡Atención! Nos informan que hay un sospechoso."
+ },
+ "D": {
+  "nombre": "deportes",
+  "texto": "¡Y ahí viene, señoras y señores! Nadie daba nada por él, pero sigue corriendo, los pasa a todos... ¡y entra primero al estadio! ¡Increíble, el público se vuelve loco!"
+ },
+ "A": {
+  "nombre": "abuelo",
+  "texto": "Acércate, que esta historia casi nadie la cuenta. Hace mucho, mucho tiempo, un hombre guardó un secreto... y cuando por fin lo dijo, ya era demasiado tarde."
+ },
+ "C": {
+  "nombre": "comediante",
+  "texto": "A ver, a ver... ¿me estás diciendo que perdieron una guerra contra unos pájaros? ¡Contra pájaros! Con ametralladoras y todo. Y espera, que lo peor viene ahora."
+ }
+}

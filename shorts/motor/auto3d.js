@@ -318,6 +318,11 @@ TRES.run({ fundido:CIN?.24:0, pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz,
     if(abre&&CO){ if(S.ins===undefined){ const pl=CORTES.plan(S,segs[i].t,dur,i).find(p=>p.t==='objeto'), a=pl?clamp(pl.a,1.3,Math.max(1.3,dur-2.2)):0; S.ins=pl&&dur>3.4?{t:'objeto',o:pl.o,a,b:a+1.15,l:1}:null; } const p=S.ins; if(p){ if(k>=p.a&&k<p.b){ cronos.visible=false; CO(cam,p,k,S,e,i); return; } S.gente.forEach(m=>m.p.visible=true); S.objs.forEach(o=>{ o.w.visible=true; o.w.scale.setScalar(o.s); }); } }
     if(abre){ const w=eout(k01(k,0,1.2)), z=eio(k01(k,1.2,dur)); cam.position.set(lerp(-3.4,0,w)+z*1.1,lerp(6.4,3.6,w),lerp(24,15.6,w)-z*1.8); cam.lookAt(lerp(0,.55,z),2.7,0); return; }
     if(cierre&&E.ab){ const z=eio(k01(k,0,dur)); cam.position.set(lerp(-.6,.3,z),4.6,lerp(17,15,z)); cam.lookAt(0,4.7,2); return; }
+    if(cierre&&CO){ // cierre en dos o tres golpes: primero la escena (la conclusión) y Cronos entra justo con la pregunta
+      if(S.qi===undefined){ const f=segs[i].t, x=f.indexOf('¿')/f.length*dur*.97, y=f.lastIndexOf('¿')/f.length*dur*.97; S.qp=CORTES.plan(S,f,dur,i).find(p=>p.t==='objeto'&&p.a<x); S.qi=(S.gente.length||S.qp)&&x>1.1&&x<dur-.9?x:0; S.q2=y>S.qi+1?y:S.qi+Math.max(1.3,(dur-S.qi)*.55); }
+      if(k<S.qi){ cronos.visible=false; const g=S.gente.length&&(!S.qp||k<S.qi*.5); CO(cam,g?{t:'grupo',a:0,b:S.qi*(S.qp?.5:1),l:1}:{t:'objeto',o:S.qp.o,a:S.gente.length?S.qi*.5:0,b:S.qi,l:-1},k,S,e,i); return; }
+      S.gente.forEach(m=>m.p.visible=true); S.objs.forEach(o=>{ o.w.visible=true; o.w.scale.setScalar(o.s); }); const c=k<S.q2, a=c?S.qi:S.q2, z=eio(k01(k,a,Math.max(a+1.2,dur))), g=eout(k01(k,a,a+.3)); cronos.position.y+=S.qi&&c?Math.sin(g*Math.PI)*.4:0; cam.fov=46+(a?5*(1-g):0); cam.updateProjectionMatrix();
+      if(c){ cam.position.set(lerp(-1,-.3,z),lerp(3.7,3.4,z),lerp(16,14.2,z)); cam.lookAt(0,2.6,2); } else { cam.position.set(lerp(.7,.3,z),3.1,lerp(12,11.2,z)); cam.lookAt(.2,2.35,4); } return; }
     if(cierre){ const z=eio(k01(k,0,dur)); cam.position.set(lerp(-1,.4,z),lerp(3.8,3.3,z),lerp(17,13,z)); cam.lookAt(0,2.6,2); return; }
     if(S.plan){ const p=S.plan.find(p=>k<p.b)||S.plan[S.plan.length-1]; S.toma=p; if(S.marca) S.marca(k,t,p.t==='grupo'); cam.fov=46+(p.a?5*Math.pow(1-k01(k,p.a,p.a+.28),2):0); cam.updateProjectionMatrix(); CO(cam,p,k,S,e,i); return; }
     if(S.marca) S.marca(k,t,n===0);

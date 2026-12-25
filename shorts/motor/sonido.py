@@ -200,6 +200,21 @@ for cue in P.get('cues', []):
     at, name, gn = tm(cue[0]), cue[1], (cue[2] if len(cue) > 2 else 1); o = cue[3] if len(cue) > 3 else {}
     put(fx, SFX[name](o), at, gn)
 import os
+# sonidos reales (CC0, motor/muestras): suenan en la palabra que los nombra. Como mucho dos por frase y cada uno dos veces por vídeo, nunca pegados.
+MU = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'muestras'); usados, ult = {}, -9; HECHOS = []
+if P.get('muestras', True) and os.path.exists(f'{MU}/lista.json'):
+    LM = json.load(open(f'{MU}/lista.json')); antes = ''
+    for s in g:
+        if s.get('voz') == 'N' and antes != 'N' and not usados.get('noticias'): HECHOS.append((max(0, s['start'] - .12), 'noticias')); usados['noticias'] = 1; ult = s['start']
+        antes = s.get('voz'); t_ = s['t']; H = []
+        for n_, m_ in LM.items():
+            q = re.search(m_['re'], t_, re.I) if m_['re'] else None
+            if q: H.append((s['start'] + s['dur'] * (q.start() / max(1, len(t_))) * .97, n_))
+        k_ = 0
+        for at, n_ in sorted(H):
+            if k_ < 2 and usados.get(n_, 0) < LM[n_].get('max', 2) and at - ult > 1.1: HECHOS.append((max(0, at - .05), n_)); usados[n_] = usados.get(n_, 0) + 1; ult = at; k_ += 1
+    for at, n_ in HECHOS: x_, r_ = sf.read(f'{MU}/{n_}.ogg'); put(fx, x_, at, LM[n_]['v'] * 1.5)
+    print('sonidos', ' '.join(f'{n_}@{at:.1f}' for at, n_ in HECHOS))
 # cortes dentro de la frase (render.mjs --tomas): un soplo muy corto, y un toque cuando aparece el objeto que nombra la voz
 if os.path.exists(f'{d}/tomas.json'):
     for c in json.load(open(f'{d}/tomas.json')):
