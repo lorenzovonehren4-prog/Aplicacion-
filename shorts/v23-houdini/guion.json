@@ -2,47 +2,49 @@
  {
   "id": "s0",
   "t": "Un hombre se hacía encerrar boca abajo en un tanque de agua, para escapar.",
-  "gap": 0.25
+  "gap": 0.34,
+  "dur": 4.059
  },
  {
   "id": "s1",
   "t": "Era Harry Houdini, el escapista más famoso del mundo.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.944
  },
  {
   "id": "s2",
   "t": "Nació en Hungría y creció en Estados Unidos, muy pobre.",
   "gap": 0.2,
-  "dur": 3.112
+  "dur": 3.52
  },
  {
   "id": "s3",
   "t": "Se liberaba de esposas, camisas de fuerza y cajas cerradas.",
   "gap": 0.2,
-  "dur": 3.712
+  "dur": 3.326
  },
  {
   "id": "s4",
   "t": "Su secreto era entrenamiento, flexibilidad y mucha preparación.",
   "gap": 0.2,
-  "dur": 3.691
+  "dur": 4.05
  },
  {
   "id": "s5",
   "t": "En su truco más famoso, tenía que aguantar la respiración mientras se soltaba.",
   "gap": 0.2,
-  "dur": 4.47
+  "dur": 4.193
  },
  {
   "id": "s6",
   "t": "Murió en mil novecientos veintiséis, por una apendicitis, poco después de recibir unos golpes en el abdomen.",
   "gap": 0.2,
-  "dur": 6.33
+  "dur": 6.378
  },
  {
   "id": "s7",
   "t": "Su esposa intentó contactarlo durante diez años. ¿Tú crees que respondió?",
   "gap": 0.5,
-  "dur": 4.956
+  "dur": 4.076
  }
 ]
