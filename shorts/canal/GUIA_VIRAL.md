@@ -96,6 +96,13 @@ Al escribir:
 - **Unos 6 movimientos de cámara cada 10 s**, suaves; el temblor, sólo en golpes y muy corto.
 - **Trampas:** una cuerda sola detrás de una persona parece un ahorcado; un objeto cortado por el borde parece una mancha; las banderas tienen que ser las de la época.
 
+### Medir y poner nota (del reel de @ashharrisprod que mandó el dueño, 25-dic-2026)
+Usa la misma skill, con dos ideas que faltaban aquí:
+- **Medir, no opinar.** Cortes secos: los de referencia tienen 0 o 1 por vídeo (medida del autor); los nuestros, entre 5 y 8 en 30 s y 19 en y03-davy (detector de ffmpeg, umbral 0,3; cuenta aproximada).
+- **Nota de 0 a 10 al lado de la referencia**, antes de dar por buena una tanda: color, luz, contorno, texturas, personajes, profundidad y composición. Se pone un fotograma nuestro junto a uno de referencia, se arregla lo que saque menos de 6 y se repite. Lo que falle se arregla en el motor, no en un solo vídeo.
+
+Primera revisión: el color era lo peor. Tres capas marrones a la vez (filtro sepia, borde café y luz amarilla) tapaban el azul del cielo.
+
 **Ya revisadas, no volver a mirarlas:** youtube-agent-skill (instalada como `yt-*`, idéntica a la última versión el 23-dic-2026) y «video-explicativo-animado» (Drive; dibujo plano más simple que el nuestro y sin licencia: no copiar código). De esta última, zonas que tapa la app en vertical: 160 px arriba, 340 abajo y 140 a la derecha; nada importante ahí. El volumen final ya sale a −14 LUFS desde `render.mjs` (medir el mp4, no `audio.wav`).
 
 ## Música al corte (de «Reels Factory», 23-dic-2026)

@@ -29,7 +29,7 @@ body.tinta #cap .on,body.tinta #cap b{color:#fff;font-weight:400;transform:none}
 body.tinta #big,body.tinta #title{font-family:Lilita,sans-serif;letter-spacing:2px;-webkit-text-stroke:0;text-shadow:none;color:#1a0f06;top:190px!important}
 body.tinta #big>div,body.tinta #title>div{display:inline-block;background:linear-gradient(#ffdf3a,#f8c412);border:13px solid #1a0f06;border-radius:38px;padding:14px 46px 20px;line-height:1.02;box-shadow:0 10px 0 rgba(26,15,6,.55)}
 body.tinta #big small,body.tinta #title small{font-family:Lilita,sans-serif;font-weight:400;color:#fff;font-size:54px;letter-spacing:2px;-webkit-text-stroke:14px #150b05;paint-order:stroke fill;margin-top:22px;line-height:1.1}
-body.tinta #vig{background:radial-gradient(ellipse at 50% 46%,rgba(60,26,6,0) 42%,rgba(44,18,4,.72) 100%)}
+body.tinta #vig{background:radial-gradient(ellipse at 50% 46%,rgba(22,14,48,0) 50%,rgba(22,14,48,.5) 100%)}
 #hud{position:absolute;left:0;top:0;width:${W}px;height:${H}px}`;
 const st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
 document.body.innerHTML=`<canvas id="gl" width="${W}" height="${H}"></canvas><canvas id="hud" class="ov" width="${W}" height="${H}"></canvas>
@@ -60,7 +60,9 @@ run(cfg){
   R.setPixelRatio(cfg.ratio||(cfg.calidad?1.6:1)); R.setSize(W,H,false); R.outputColorSpace=THREE.SRGBColorSpace; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=cfg.exposicion||1.05;
   R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFSoftShadowMap;
   // calidad alta: resplandor en las luces (copia reducida y desenfocada en modo «screen»)
-  let glow=null; if(cfg.calidad){ const c=document.createElement('canvas'); c.width=270; c.height=480; c.className='ov'; c.style.mixBlendMode='screen'; c.style.opacity=(cfg.brillo??.5); $('gl').insertAdjacentElement('afterend',c); glow=c.getContext('2d'); window.__HQ=true; $('gl').style.filter='saturate(1.14) contrast(1.04)'; $('vig').style.opacity=.45; $('grain').style.opacity=.03; if(cfg.tinta){ $('gl').style.filter=cfg.pase?'sepia(.13) saturate(1.26) contrast(1.03)':'sepia(.26) saturate(1.32) contrast(1.05)'; $('vig').style.opacity=.8; $('grain').style.opacity=.05; } }
+  let glow=null; if(cfg.calidad){ const c=document.createElement('canvas'); c.width=270; c.height=480; c.className='ov'; c.style.mixBlendMode='screen'; c.style.opacity=(cfg.brillo??.5); $('gl').insertAdjacentElement('afterend',c); glow=c.getContext('2d'); window.__HQ=true; $('gl').style.filter='saturate(1.14) contrast(1.04)'; $('vig').style.opacity=.45; $('grain').style.opacity=.03; if(cfg.tinta){ $('gl').style.filter=cfg.pase?'saturate(1.2) contrast(1.04)':'sepia(.26) saturate(1.32) contrast(1.05)'; $('vig').style.opacity=.8; $('grain').style.opacity=.05; } }
+  // fundido corto entre escenas (cfg.fundido segundos): la escena anterior sigue viva y se disuelve sobre la nueva
+  let pre=null; if(cfg.fundido){ const c=document.createElement('canvas'); c.width=W; c.height=H; c.className='ov'; $('vig').insertAdjacentElement('beforebegin',c); c.style.filter=$('gl').style.filter; c.style.opacity=0; pre=c; }
   const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(cfg.fov||40,W/H,.1,4000);
   const hud=$('hud').getContext('2d');
   const ctx={THREE,R,scene,cam,hud,W,H,TL,segs};
@@ -70,11 +72,13 @@ run(cfg){
     let i=0; for(let j=0;j<segs.length;j++) if(t>=segs[j].ini) i=j; const s=segs[i];
     hud.setTransform(1,0,0,1,0,0); hud.clearRect(0,0,W,H);
     const sh=cfg.temblor?cfg.temblor(t):0;
+    const pinta=()=>{ if(cfg.pase){ window.CINE.T.value=t; (cfg._p=cfg._p||window.CINE.pase(THREE,R,W,H))(scene,cam,cfg.pase(t,i)); } else R.render(scene,cam); };
+    if(pre){ const f=(t-s.ini)/cfg.fundido; if(i&&f<1){ const p=segs[i-1]; tomas[i-1](t-p.ini,t,p); if(cfg.pase){ window.CINE.T.value=t; (cfg._p=cfg._p||window.CINE.pase(THREE,R,W,H))(scene,cam,cfg.pase(t,i-1)); } else R.render(scene,cam); pre.getContext('2d').drawImage($('gl'),0,0,W,H); pre.style.opacity=(1-eio(clamp(f,0,1))).toFixed(3); } else pre.style.opacity=0; }
     tomas[i](t-s.ini,t,s);
     if(sh){ cam.position.x+=(rnd(Math.floor(t*30))-.5)*sh; cam.position.y+=(rnd(Math.floor(t*30)+7)-.5)*sh; }
-    if(cfg.pase){ window.CINE.T.value=t; (cfg._p=cfg._p||window.CINE.pase(THREE,R,W,H))(scene,cam,cfg.pase(t,i)); } else R.render(scene,cam);
+    pinta();
     if(glow){ glow.filter='brightness(.8) contrast(2.1) blur(7px)'; glow.drawImage($('gl'),0,0,270,480); }
-    const near=t-s.ini; $('flash').style.opacity=(i>0&&near<.2?(1-near/.2)*(cfg.tinta?.16:.35):0).toFixed(3);
+    const near=t-s.ini; $('flash').style.opacity=(i>0&&near<.2?(1-near/.2)*(cfg.fundido?0:cfg.tinta?.16:.35):0).toFixed(3);
     $('dark').style.opacity=cfg.tinta?0:(t>TL.total-.6)?k01(t,TL.total-.6,TL.total).toFixed(3):(t<.15?(1-t/.15).toFixed(3):0);
     $('grain').style.transform=`translate(${(Math.floor(t*12)%3)*-4}px,${(Math.floor(t*12)%2)*-4}px) scale(2.02)`; $('grain').style.transformOrigin='0 0';
     const ti=$('title'); let tOn=null; for(const x of (cfg.titles||[])) if(t>=x[0]&&t<x[1]) tOn=x;

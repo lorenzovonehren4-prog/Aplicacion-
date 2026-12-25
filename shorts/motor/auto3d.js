@@ -13,7 +13,7 @@ const bigs=[]; E.escenas.forEach((e,i)=>{ if(e.big){ const [a,b]=e.big.split('~'
 if(E.ab){ const i=segs.length-1, c=(l,x,col)=>`<span style="display:flex;align-items:center;gap:26px;margin:0 auto 26px;width:820px;box-sizing:border-box;background:#fff6e0;border:13px solid #1a0f06;border-radius:38px;padding:16px 26px;font-size:70px;line-height:1.02;text-align:left;box-shadow:0 10px 0 rgba(26,15,6,.55)"><b style="background:${col};color:#fff;border-radius:22px;min-width:118px;text-align:center;font-size:100px;font-weight:400;-webkit-text-stroke:12px #1a0f06;paint-order:stroke fill">${l}</b>${x}</span>`;
   bigs.pop(); bigs.push([ini[i]+.2,TL.total-.1,`<div style="font-size:88px">${E.escenas[i].big}</div><i style="display:block;font-style:normal;margin-top:34px">${c('A',E.ab[0],'#2f7ad0')}${c('B',E.ab[1],'#d0382c')}</i>`,190]); }
 const hot=new RegExp('^('+E.hot+')$','i');
-TRES.run({ pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz, cer=CERRADO.includes(e.set)||e.luz==='sala'; if(String(e.set).startsWith('corte')) return {ao:.8,dof:0,rayos:null}; return { ao:cer?.7:.9, dof:cer?.6:1, rayos:e.set==='espacio'||e.set==='luna'?null:cer?[.12,1.12,.13,14]:L==='tarde'?[.9,1.05,.27,0]:L==='dia'?[.12,1.12,.17,0]:L==='noche'?[.8,1.1,.09,0]:null, color:L==='noche'?'#a8c0ff':L==='tarde'?'#ffb870':'#ffe6b0' }; }), tinta:TIN, calidad:true, ratio:1.25, brillo:.3, exposicion:1.08, fov:46, hot, bigs,
+TRES.run({ fundido:CIN?.24:0, pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz, cer=CERRADO.includes(e.set)||e.luz==='sala'; if(String(e.set).startsWith('corte')) return {ao:.8,dof:0,rayos:null}; return { ao:cer?.7:.9, dof:cer?.6:1, rayos:e.set==='espacio'||e.set==='luna'?null:cer?[.12,1.12,.13,14]:L==='tarde'?[.9,1.05,.27,0]:L==='dia'?[.12,1.12,.17,0]:L==='noche'?[.8,1.1,.09,0]:null, color:L==='noche'?'#a8c0ff':L==='tarde'?'#ffb870':'#ffe6b0' }; }), tinta:TIN, calidad:true, ratio:1.25, brillo:.3, exposicion:1.08, fov:46, hot, bigs,
  titles:ING?[]:[[0.1,Math.min(4.3,E.escenas.length>1?ini[1]+.2:4.3),`${E.titulo}<small>${E.sub}</small>`,(E.titulo.length>10?140:190)*(TIN?.78:1)]],
  temblor:t=>{ let v=0; E.escenas.forEach((e,i)=>{ if(e.shake&&t>=ini[i]&&t<ini[i]+1.4) v=.8*(1-(t-ini[i])/1.4); }); return v; },
  setup({THREE,scene,cam}){
@@ -30,8 +30,8 @@ TRES.run({ pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz, cer=CERRADO.includ
     tormenta:{cielo:cielo('#232a38','#46546a','#8a98a8'),niebla:'#66727f',hemi:['#c8d2de','#4a4648',1.1],sol:['#ffe8cc',1.15,[10,18,14]]},
     sala:{cielo:cielo('#2a1c14','#4a3022','#6a4630'),niebla:'#3a281c',hemi:['#ffe2b8','#4a3020',1.15],sol:['#ffd098',1.5,[10,18,14]]},
     espacio:{cielo:cielo('#01020a','#050a1c','#0a1230'),niebla:null,hemi:['#506090','#101018',.6],sol:['#fff2dc',2.4,[30,10,24]]} };
-  if(TIN){ LUZ.dia.cielo=cielo('#8fa8b0','#e4cfa4','#f6e2b8'); LUZ.dia.niebla='#ecd6ac'; LUZ.dia.sol=['#ffe6b8',2.1,[12,30,16]]; LUZ.dia.hemi=['#fff0d8','#a8845c',1.95]; LUZ.tormenta.cielo=cielo('#4a4a4c','#8a7e6c','#c0ac8c'); LUZ.tormenta.niebla='#a8967a'; LUZ.tormenta.hemi=['#f0e4d0','#7a6450',1.7]; LUZ.tarde.hemi=['#ffd8c0','#8a5a48',1.5]; LUZ.noche.hemi=['#b4bce0','#5a4a48',1.35]; LUZ.tarde.sol=['#ffa858',2.3,[-10,20,16]]; LUZ.sala.hemi=['#ffe8c4','#5a3a22',1.3]; }
-  const TONO={dia:'#fff4e2',tarde:'#ffdcb4',noche:'#c6bcd0',tormenta:'#e0d6c8',sala:'#ffecd0',espacio:'#e8e8f4'};
+  if(TIN){ LUZ.dia.cielo=cielo('#3f86d8','#86c2f0','#dff0fa'); LUZ.dia.niebla='#c8e0f2'; LUZ.dia.sol=['#ffe9c0',2.3,[12,30,16]]; LUZ.dia.hemi=['#f4f2ff','#8f88b0',1.75]; LUZ.tormenta.cielo=cielo('#2c3a5c','#5c7296','#a4b6cc'); LUZ.tormenta.niebla='#8498b4'; LUZ.tormenta.hemi=['#dfe8ff','#5c6088',1.7]; LUZ.tarde.hemi=['#ffd4c8','#77548c',1.5]; LUZ.noche.hemi=['#a8b8f4','#4a4680',1.5]; LUZ.tarde.sol=['#ffa858',2.3,[-10,20,16]]; LUZ.sala.hemi=['#ffeeda','#5c4a78',1.6]; }
+  const TONO={dia:'#fffaf4',tarde:'#ffe0c8',noche:'#c8ccf0',tormenta:'#dfe6f4',sala:'#fff2e4',espacio:'#e8e8f4'};
   const hemi=new THREE.HemisphereLight('#fff','#666',1); scene.add(hemi);
   const sol=new THREE.DirectionalLight('#fff',1.5); sol.castShadow=true; sol.shadow.mapSize.set(1536,1536); Object.assign(sol.shadow.camera,{left:-28,right:28,top:28,bottom:-28,far:120}); sol.shadow.bias=-.0005; scene.add(sol); scene.add(sol.target);
   const contra=new THREE.DirectionalLight('#7ab8ff',.55); contra.position.set(-12,9,-14); scene.add(contra);
@@ -243,7 +243,7 @@ TRES.run({ pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz, cer=CERRADO.includ
   const GRANDE=['torre','castillo','templo','piramide','muro','puente','volcan','pagoda','barco','estela'];
   let VIAS={}; if(window.PROPS){ const X=window.PROPS({THREE,M,O,bx,put,cil,esf,cap,basic,halo,lienzo,cartel,suelo,TAB,PAPEL,P,rnd,clamp,lerp,k01,eio,eout,ini,segs}); Object.assign(P,X.obj||{}); Object.assign(SETS,X.sets||{}); Object.assign(PRE,X.gente||{}); Object.assign(CAMS,X.cams||{}); VIAS=X.vias||{}; }
   const escenas=E.escenas.map((e,i)=>{ const g=new THREE.Group(); g.userData.anim=[]; scene.add(g); const st=e.set==='bunker'&&['antigua','medieval','moderna','xix'].includes(ERA)?'laboratorio':TIN&&e.set==='ciudad'&&ERA!=='japon'&&!MEXICA?'calle':e.set; g.userData.calle=st==='calle'; (SETS[st]||SETS.campo)(g,i);
-    if(e.luz==='noche'&&!['espacio','interior','laboratorio','bunker','luna','cueva','fondo'].includes(e.set)) estrellas(g,420,75); if((e.luz==='dia'||e.luz==='tarde')&&!['interior','bunker','laboratorio','cueva','fondo','espacio','luna'].includes(e.set)) nubes(g,e.luz==='tarde'?'#ffd0b8':'#ffffff'); if(e.luz==='tormenta'){ nubes(g,TIN?'#6e6458':'#4a525e',14); particulas(g,'#bfd8ff',.1,900,-14); }
+    if(e.luz==='noche'&&!['espacio','interior','laboratorio','bunker','luna','cueva','fondo'].includes(e.set)) estrellas(g,420,75); if((e.luz==='dia'||e.luz==='tarde')&&!['interior','bunker','laboratorio','cueva','fondo','espacio','luna'].includes(e.set)) nubes(g,e.luz==='tarde'?'#ffd0b8':'#ffffff'); if(e.luz==='tormenta'){ nubes(g,TIN?'#6a7a98':'#4a525e',14); particulas(g,'#bfd8ff',.1,900,-14); }
     const objs=e.obj.map(([n,x,y,z,s,mv],j)=>{ const f=P[n]; if(!f) return null; if(st==='calle'){ if(n==='casa') return null; if(GRANDE.includes(n)&&z>-24&&z<-3){ x*=.25; z=-32; s*=1.7; } else if(z>-24) x=clamp(x,-2.4,2.4); } const o=f(); const w=new THREE.Group(); w.add(o); w.position.set(x,y,z); w.scale.setScalar(s); g.add(w); return {w,a:o.userData.anim,x,y,z,mv}; }).filter(Boolean);
     const gente=e.gente.map(([tipo,x,z,ry,cara,gesto,y=0,mv,via],j)=>{ const p=persona(tipo,i*5+j); const base=(PRE[tipo]||{}).s||1; p.position.set(x,0,z); p.rotation.y=ry; g.add(p); return {p,x,z,y,mv,via,cara,gesto,base,j}; });
     if(CIN){ g.traverse(o=>{ if(o!==g&&typeof o.userData.anim==='function'&&!objs.some(b=>b.a===o.userData.anim)) g.userData.anim.push(o.userData.anim); }); if(!CERRADO.includes(e.set)&&e.luz!=='tormenta') particulas(g,e.luz==='noche'?'#ffe9a0':'#fff2cc',.09,70,-.25,22,9); }
@@ -252,6 +252,7 @@ TRES.run({ pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz, cer=CERRADO.includ
   const gesto=x=>x<=0?0:x<.13?-.16*Math.sin(x/.13*Math.PI/2):x<.34?lerp(-.16,1.13,eio((x-.13)/.21)):1+.13*Math.exp(-(x-.34)*9)*Math.cos((x-.34)*17);
   // la cámara llega al corte en movimiento, no frenada
   const viaje=q=>.62*q+.38*eio(q);
+  let NF; // encuadre forzado mientras la cámara barre de uno a otro
   const tomas=escenas.map((S,i)=>(k,t)=>{ if(TIN) TINTA.tono(TONO[S.e.luz]||'#ffffff');
     escenas.forEach((o,j)=>o.g.visible=(j===i));
     const e=S.e, L=LUZ[e.luz]||LUZ.dia, dur=fin(i)-ini[i];
@@ -275,7 +276,7 @@ TRES.run({ pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz, cer=CERRADO.includ
     if(abre){ const q=eout(k01(k,1.5,1.95)); cronos.position.set(lerp(6.5,1.72,q),0,5.2); cronos.rotation.y=-.32; cronos.pose(k<3?'saluda':'señala',t); cronos.position.y=Math.sin(q*Math.PI)*.5; }
     if(cierre){ cronos.position.set(.2,0,5.6); cronos.rotation.y=0; cronos.pose('pregunta',t); }
     // cámara: dos encuadres por frase
-    const n=k<dur*.52?0:1, c=n?e.cam[1]:e.cam[0], q=viaje(n?k01(k,dur*.52,dur):k01(k,0,dur*.52));
+    const n=NF??(k<dur*.52?0:1), c=n?e.cam[1]:e.cam[0], q=viaje(n?k01(k,dur*.52,dur):k01(k,0,dur*.52));
     if(abre){ const w=eout(k01(k,0,1.2)), z=eio(k01(k,1.2,dur)); cam.position.set(lerp(-3.4,0,w)+z*1.1,lerp(6.4,3.6,w),lerp(24,15.6,w)-z*1.8); cam.lookAt(lerp(0,.55,z),2.7,0); return; }
     if(cierre&&E.ab){ const z=eio(k01(k,0,dur)); cam.position.set(lerp(-.6,.3,z),4.6,lerp(17,15,z)); cam.lookAt(0,4.7,2); return; }
     if(cierre){ const z=eio(k01(k,0,dur)); cam.position.set(lerp(-1,.4,z),lerp(3.8,3.3,z),lerp(17,13,z)); cam.lookAt(0,2.6,2); return; }
@@ -283,6 +284,9 @@ TRES.run({ pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz, cer=CERRADO.includ
     if(C==='orbita'){ const a=lerp(-.55,.5,q)*(i%2?1:-1); cam.position.set(Math.sin(a)*18,5.6,Math.cos(a)*18); cam.lookAt(0,2.6,-1); }
     else { cam.position.set(lerp(C[0][0],C[1][0],q),lerp(C[0][1],C[1][1],q),lerp(C[0][2],C[1][2],q)); cam.lookAt(C[2][0],C[2][1],C[2][2]); }
   });
-  return !TIN?tomas:tomas.map((f,i)=>(k,t)=>{ f(k,t); if(escenas[i].g.userData.calle&&i&&i<tomas.length-1){ cam.position.z=Math.min(cam.position.z,16); const o=new THREE.Vector3(); cam.getWorldDirection(o); const d=cam.position.z+1, tx=cam.position.x+o.x/-o.z*d, ty=cam.position.y+o.y/-o.z*d; cam.position.x=clamp(cam.position.x*.42,-2.6,2.6); cam.position.y=Math.min(cam.position.y,11); cam.lookAt(tx,ty,-1); } if(['interior','laboratorio','bunker'].includes(E.escenas[i].set)&&cam.position.z>17){ cam.position.multiplyScalar(17/cam.position.z); cam.lookAt(0,2.6,-1); } if(i&&i<tomas.length-1&&E.escenas[i].set!=='corte'){ const d=fin(i)-ini[i], n=k<d*.52?0:1, q=n?k01(k,d*.52,d):k01(k,0,d*.52); cam.rotateZ(((i+n)%2?1:-1)*lerp(.012,.045,q)); } TINTA.mira(cam); });
+  const LISTA=!TIN?tomas:tomas.map((f,i)=>(k,t)=>{ f(k,t); if(escenas[i].g.userData.calle&&i&&i<tomas.length-1){ cam.position.z=Math.min(cam.position.z,16); const o=new THREE.Vector3(); cam.getWorldDirection(o); const d=cam.position.z+1, tx=cam.position.x+o.x/-o.z*d, ty=cam.position.y+o.y/-o.z*d; cam.position.x=clamp(cam.position.x*.42,-2.6,2.6); cam.position.y=Math.min(cam.position.y,11); cam.lookAt(tx,ty,-1); } if(['interior','laboratorio','bunker'].includes(E.escenas[i].set)&&cam.position.z>17){ cam.position.multiplyScalar(17/cam.position.z); cam.lookAt(0,2.6,-1); } if(i&&i<tomas.length-1&&E.escenas[i].set!=='corte'){ const d=fin(i)-ini[i], n=NF??(k<d*.52?0:1), q=n?k01(k,d*.52,d):k01(k,0,d*.52); cam.rotateZ(((i+n)%2?1:-1)*lerp(.012,.045,q)); } TINTA.mira(cam); });
+  // en vez de cortar a mitad de la frase, la cámara barre de un encuadre al otro
+  return !CIN?LISTA:LISTA.map((f,i)=>(k,t)=>{ const m=(fin(i)-ini[i])*.52, B=.2; if((i===0||i===LISTA.length-1)&&!ING||Math.abs(k-m)>=B){ f(k,t); return; }
+    NF=0; f(k,t); const p=cam.position.clone(), q=cam.quaternion.clone(); NF=1; f(k,t); NF=undefined; const x=eio(k01(k,m-B,m+B)); cam.position.lerpVectors(p,cam.position.clone(),x); cam.quaternion.copy(q.slerp(cam.quaternion.clone(),x)); if(TIN) TINTA.mira(cam); });
  }});
 })();
