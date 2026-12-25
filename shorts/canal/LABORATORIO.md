@@ -52,3 +52,11 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 
 - Al mirar las referencias seguidas se ve que cada corte enseña una idea distinta; lo nuestro dejaba una frase de 5 s casi en la misma toma y con medio cuadro de suelo.
 - Ahora hay un corte cada ~1,5 s y el objeto sale cuando se nombra. Primer vídeo: `v35-atenas-1896`. A medir: retención en los segundos 3-10 frente a los anteriores.
+
+### 25 dic 2026 · Voces por historia y sonidos reales
+
+- Voces: diez propias, diseñadas con Qwen3-TTS (licencia Apache 2.0, vale para vídeos con ingresos). No copian a nadie. El dueño aprobó misterio, energía y épico, y descartó la de mujer; las demás se le enviaron el 25 dic y falta su opinión.
+- Medir siempre el tono con `librosa.pyin`: las primeras tomas de noticias, deportes y abuelo salieron entre 280 y 360 Hz (agudas para un hombre). Se arregló pidiendo «barítono, voz muy grave» al principio de la descripción.
+- Sonidos: 51 muestras CC0 en `motor/muestras/` (origen en `LICENCIA.md`). `lista.json` dice qué palabra dispara cada una; máximo dos por frase. Al escribir una ficha nueva, mirar la línea «sonidos» que imprime `motor/sonido.py` y corregir las que no peguen con la escena.
+- Cierre en tres golpes: escena, objeto en grande, y Cronos entra con la pregunta.
+- A medir: retención frente a los vídeos de una sola voz.

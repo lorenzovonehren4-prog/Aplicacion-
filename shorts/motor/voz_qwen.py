@@ -1,11 +1,11 @@
 # Narración gratis y sin cupo con Qwen3-TTS (Apache-2.0, permite uso comercial): /root/voz-qwen/q/bin/python motor/voz_qwen.py <carpeta> [...]
 # Las voces del canal se diseñaron con palabras y se guardan en motor/voces/ (voz + texto); aquí se imitan para que suenen igual en todos los vídeos.
-# Reparto (canal/reparto_voces.json): una letra por frase. M misterio, E energía, P épico, N noticias, D deportes, A abuelo, C comediante.
+# Reparto (canal/reparto_voces.json): una letra por frase. M misterio, E energía, P épico, N noticias, D deportes, A abuelo, C comediante, S terror, B tráiler, J tiktok.
 # Cada frase se transcribe y se repite si no dice lo escrito. Se instala con herramientas/voz_instala.sh
 import json, sys, os, re, time, difflib, hashlib, subprocess, unicodedata, numpy as np, soundfile as sf
 from scipy import signal
 AQ = os.path.dirname(os.path.abspath(__file__)); DIR = os.environ.get('VOZ_QWEN', '/root/voz-qwen'); SR = 24000
-CPS = {'M': 15.8, 'E': 17.5, 'P': 15.5, 'N': 17.5, 'D': 17.5, 'A': 16.0, 'C': 17.5}  # letras por segundo que buscamos
+CPS = {'M': 15.8, 'E': 17.5, 'P': 15.5, 'N': 17.5, 'D': 17.5, 'A': 16.0, 'C': 17.5, 'S': 15.0, 'B': 14.8, 'J': 18.0}  # letras por segundo que buscamos
 VOCES = json.load(open(f'{AQ}/voces/voces.json')); REPARTO = json.load(open(f'{AQ}/../canal/reparto_voces.json'))
 def elenco(d, n):
     k = os.path.basename(os.path.normpath(d)).split('-')[0]; r = REPARTO.get(k) or ('EM', 'PM', 'CE', 'AM', 'EP')[int(hashlib.md5(d.encode()).hexdigest(), 16) % 5]

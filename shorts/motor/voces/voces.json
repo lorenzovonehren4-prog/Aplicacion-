@@ -26,5 +26,17 @@
  "C": {
   "nombre": "comediante",
   "texto": "A ver, a ver... ¿me estás diciendo que perdieron una guerra contra unos pájaros? ¡Contra pájaros! Con ametralladoras y todo. Y espera, que lo peor viene ahora."
+ },
+ "S": {
+  "nombre": "terror",
+  "texto": "No hagas ruido. Aquella noche, la puerta se abrió sola... y dentro no había nadie. O eso creían. Porque algo, muy despacio, empezó a respirar."
+ },
+ "B": {
+  "nombre": "tráiler",
+  "texto": "Un solo hombre. Un ejército entero. Y una decisión que cambiaría la historia para siempre. Nadie lo vio venir... y nadie pudo detenerlo."
+ },
+ "J": {
+  "nombre": "tiktok",
+  "texto": "Espera, espera, no te vayas, porque esto es una locura. Este hombre hizo algo que nadie en el mundo se había atrevido a hacer. ¡Y le salió bien! Mira."
  }
 }

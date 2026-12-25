@@ -11,7 +11,7 @@ Copiar el estilo, nunca la historia. Modelo: `herramientas/fichas3d/y02-y03.py` 
 8. **Honestidad**: en qué fallaba.
 9. **Pregunta con A o B** y «Comenta tu letra».
 Imagen: estilo tinta, objeto protagonista grande construido a medida, luz con contraste (oscuro + una fuente cálida), dos planos por frase, rótulo amarillo de una o dos palabras.
-Voz: `motor/voz_duo.py`, que reparte cuatro voces (una sola o dos que se turnan); comprobada frase a frase.
+Voz: `motor/voz_qwen.py` (gratis, local, sin cupo). La lista de voces está en `motor/voces/voces.json`; en `canal/reparto_voces.json` se escribe una letra por frase, elegida por lo que cuenta la historia (noticias → N, misterio → M o S, épico → P o B, humor → C o J, deporte → D, antiguo → A). Mezclar dos o tres, nunca al azar. Ella misma comprueba cada frase.
 Temas que encajan: inventos y trucos que salvaron vidas, engaños de guerra, construcciones imposibles, accidentes que cambiaron una norma. No repetir los de `canal/temas_usados.txt`, y añadir ahí los nuevos.
 Datos: dos fuentes por historia; lo dudoso va como «se cuenta».
 
