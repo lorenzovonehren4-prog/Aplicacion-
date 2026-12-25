@@ -47,3 +47,8 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 - Diferencias que se veían al ponerlos al lado: todos los interiores eran el mismo cuarto, texturas sucias, fondos sin línea, personajes rígidos y rótulos demasiado grandes.
 - Cambios: 13 tipos de cuarto elegidos por la frase, plaza y campo nuevos, línea negra también en los fondos (se calcula con la profundidad en `cine.js`), menos suciedad y desenfoque, rótulos un 20 % más pequeños, cuerpos que se inclinan y objetos en la mano.
 - Falta medir: si sube el porcentaje de gente que se queda, comparar con los de la vuelta anterior.
+
+### 25 dic 2026 · Montaje al ritmo de la voz
+
+- Al mirar las referencias seguidas se ve que cada corte enseña una idea distinta; lo nuestro dejaba una frase de 5 s casi en la misma toma y con medio cuadro de suelo.
+- Ahora hay un corte cada ~1,5 s y el objeto sale cuando se nombra. Primer vídeo: `v35-atenas-1896`. A medir: retención en los segundos 3-10 frente a los anteriores.

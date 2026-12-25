@@ -32,3 +32,12 @@ Con personajes, el motor pone solo una cubierta de barco bajo sus pies; si la fr
 - `ciudad` alterna callejón y plaza (`motor/lugares.js`): mercado y fuente (medieval/moderna), templo y columnas (antigua), comercios con escaparate (xix/xx). Un objeto grande al fondo (z < -10, tamaño ≥ .9) abre hueco en la plaza para que se vea.
 - `campo` tiene colinas con contorno, camino, valla y robles; las nubes son nítidas.
 - Los personajes se inclinan hacia quien tienen al lado (o se apartan si la cara es de miedo) y, si no llevan gesto, cruzan los brazos, explican con la mano o sostienen su objeto (bastón, cetro, lanza, fusil, horca, pico, martillo, libro, libreta, tablilla, frasco, plano, bolsa o catalejo). Con cara triste o de susto, las manos van libres.
+
+## Montaje automático (`motor/cortes.js`)
+
+- Cada frase se reparte en 2-4 tomas (una cada ~1,5 s): grupo, **plano detalle del objeto en el momento en que la voz lo nombra**, cara y contrapicado. En la primera frase el detalle entra a partir de 1,3 s.
+- Por eso, **pon en la escena el objeto que nombra la frase**. Las palabras que lo activan están en `VOZ` (si falta una, añádela). Sin coincidencia se enseña el primer objeto con interés; los de relleno (`NO`) no salen solos.
+- Los objetos se ven enormes: si uno es feo de cerca, hay que redibujarlo en `motor/objetos.js` o `motor/animales.js`.
+- Animales en tinta: caballo, alce, vaca, buey (la `vaca` de Japón), perro, cabra, cerdo, oveja, oso, osito, rata, elefante, pato, pollo y paloma. Caminan si llevan movimiento (`>x,y,z`).
+- Nuevos: `grada` (estadio con público), `relojito` (reloj de mesa), `sello` (escudo de madera), `tumba` con flores.
+- `tanda3d.sh` escribe `tomas.json` y `sonido.py` pone un soplo en cada corte y un toque cuando aparece el objeto.

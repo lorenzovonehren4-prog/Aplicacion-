@@ -19,6 +19,7 @@ async function abrir(b = browser) {
   await page.evaluate(() => window.ready); return page;
 }
 const page = await abrir();
+if (rest[0] === '--tomas') { fs.writeFileSync(path.join(dir, 'tomas.json'), JSON.stringify(await page.evaluate(() => window.__TOMAS || []))); await browser.close(); process.exit(0); }
 if (rest[0] === '--cortes') { fs.writeFileSync(path.join(dir, 'cortes.json'), JSON.stringify(await page.evaluate(() => window.__CORTES || []))); await browser.close(); process.exit(0); }
 if (rest[0] === '--fotos') {
   fs.mkdirSync(path.join(dir, 'fotos'), { recursive: true });

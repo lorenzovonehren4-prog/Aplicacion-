@@ -55,7 +55,7 @@ EP('w16-longitud','1761','EL RELOJ QUE SALVÓ BARCOS','Un carpintero venció a l
 ("En alta mar, nadie sabía bien cuánto había avanzado hacia el este o el oeste.",'mar:noche','lado,lejos','barco -2 -8 1.2 >5,0,0; luna 4 -26','','PERDIDOS'),
 ("El Parlamento británico ofreció una fortuna: hasta veinte mil libras.",'interior:sala','cara,cerca','oro 0 -.6 1; bandera_azul -3.8 -4','noble -2 0 40 alivio señala; noble 2 0 -40 normal','20 000 LIBRAS'),
 ("Muchos sabios buscaban la respuesta en el cielo.",'campo:noche','grua,cara','telescopio 1.8 -.6 1.1; luna -4 -24','cientifico -1 0 40 duda piensa','EL CIELO'),
-("John Harrison la buscó en un reloj, y le dedicó décadas.",'interior:noche','cerca,lado','mesa 0 -1.8; reloj .8 -1.8 .22 @1.45; lampara 3.2 -2.4 .9','obrero -1.4 0 40 duda escribe','UN RELOJ'),
+("John Harrison la buscó en un reloj, y le dedicó décadas.",'interior:noche','cerca,lado','mesa 0 -1.8; relojito .8 -1.7 .45 @1.42; lampara 3.2 -2.4 .9','obrero -1.4 0 40 duda escribe','UN RELOJ'),
 ("En la prueba hasta Jamaica, su reloj se atrasó solo unos cinco segundos.",'mapamundi:dia','orbita,cara','','','5 SEGUNDOS','MAPA=-1.1,50.8,Inglaterra>-76.8,17.95,Jamaica*United Kingdom,Jamaica'),
 ("Pero dudaron de él, y no le daban el premio completo. Tuvo que intervenir el rey.",'interior:sala','cara,orbita','carta 0 -2 .8 @4','rey 1.4 0 -30 normal señala; obrero -1.4 0 30 alivio','EL REY'),
 ("Cobró siendo ya un anciano. ¿Te parece justo?",'mar:tarde','heroe,amplio','barco -3 -12; interrogacion 2.6 -1','','¿ES JUSTO?'),
@@ -96,7 +96,7 @@ EP('w20-tycho-brahe','1566','EL ASTRÓNOMO SIN NARIZ','El genio de la nariz de m
 ("El rey le dio una isla entera para estudiar el cielo.",'playa:dia','grua,dron','castillo 0 -13 1.1; bandera 3.4 -4','rey -1.6 0 30 alivio señala; noble 1.4 0 -30 sorpresa','UNA ISLA'),
 ("Midió las estrellas como nadie, sin telescopio.",'campo:noche','subir,cara','torre 4 -14 1; luna -4 -24; mesa 2.2 -1.6 .7; libro 2.2 -1.6 .6 @1.4','noble -.8 0 30 alivio señala','SIN TELESCOPIO'),
 ("En sus cenas había un bufón debajo de la mesa.",'interior:sala','cerca,cara','mesa 0 -1.4; silla 3 -2 .9','noble -2 .2 40 alivio; hombre 0 0 0 alivio saluda','EL BUFÓN'),
-("Y dicen que su alce domesticado bebió demasiada cerveza, y cayó por las escaleras.",'interior:noche','lado,cara','caballo .6 -1.4 1; barril -2.8 -1.4 .9; cubo 3 0 .6','','EL ALCE'),
+("Y dicen que su alce domesticado bebió demasiada cerveza, y cayó por las escaleras.",'interior:noche','lado,cara','alce .4 -1.2 .95; barril -2.8 -1.4 .9; cubo 3 0 .6','','EL ALCE'),
 ("Él murió días después de un banquete. Según Kepler, aguantó sin ir al baño por educación.",'interior:sala','cara,cerca','mesa 0 -1.8; cubo 1.8 -1 .5','noble -.8 .2 10 alarma','POR EDUCACIÓN'),
 ("Con sus datos, Kepler descifró los planetas. ¿Qué te sorprende más?",'espacio:espacio','heroe,amplio','tierra -2.6 -5 .9; interrogacion 2.6 -1','','¿CUÁL ELIGES?'),
 ])

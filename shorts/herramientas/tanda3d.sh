@@ -13,6 +13,6 @@ uno(){ d=$1; i=$2
   if [ "$(cat $d/voz/.actuada 2>/dev/null)" != "$h" ]; then
     if python3 motor/voz_duo.py $d > $d/voz.log 2>&1 && HF_HUB_DISABLE_XET=1 python3 motor/revisar_voz.py $d >> $d/voz.log 2>&1; then echo $h > $d/voz/.actuada; echo "voz $d"
     else echo "espera voz $d"; return; fi; fi
-  python3 motor/sonido.py $d >/dev/null 2>&1; guarda $d 'Voz lista'
+  node motor/render.mjs $d --tomas >/dev/null 2>&1; python3 motor/sonido.py $d >/dev/null 2>&1; guarda $d 'Voz lista'
   node motor/render.mjs $d $d/.tmp.mp4 >/dev/null 2>$d/.err && mv $d/.tmp.mp4 $d/$d.mp4 && { rm -f $d/.err; guarda $d "Vídeo grabado"; echo "ok $d"; } || echo "MAL $d: $(head -c 300 $d/.err)"; }
 i=0; for d in ${SOLO:-$EPS}; do while [ $(jobs -rp | wc -l) -ge $P ]; do wait -n; done; uno $d $i & i=$((i+1)); done; wait; echo FIN

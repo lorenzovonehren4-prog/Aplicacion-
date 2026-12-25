@@ -44,7 +44,7 @@ EP('v35-atenas-1896','1896','LOS PRIMEROS JUEGOS MODERNOS','Un aguador ganó la 
 ("Grecia todavía no había ganado ninguna carrera importante.",'ciudad:tarde','cara,cerca','casa -5 -5; casa 5 -5','hombre -1.2 0 30 duda; noble 1.2 0 -30 duda','SIN ORO'),
 ("Spiridon Louis salió sin ser favorito.",'campo:dia','lado,dron','arbol -6 -6; arbol 6 -7','campesino 1.6 1 90 normal corre; soldado_azul -.4 1.4 90 normal corre; marinero -2.2 .8 90 duda corre','SPIRIDON LOUIS'),
 ("Se dice que por el camino paró a tomar un vaso de vino.",'campo:tarde','cara,orbita','mesa -2.4 -1; barril 3 -1; cubo -2.4 -1 .4 @1.5','campesino 0 0 0 alivio saluda','¿VINO?'),
-("Fue superando rivales, y entró primero al estadio.",'desierto:dia','baja,amplio','muro -5 -8 1.3; muro 5 -8 1.3; bandera_azul 0 -6 1.2','campesino 0 .6 0 alivio corre','¡PRIMERO!','shake'),
+("Fue superando rivales, y entró primero al estadio.",'campo:dia','baja,cara','grada 0 -8 1; bandera_azul -3 -3; bandera_blanca 3 -3','campesino 0 .6 0 risa brazos','¡PRIMERO!','shake'),
 ("La gente enloqueció, y los príncipes corrieron a su lado.",'ciudad:dia','amplio,cara','bandera_azul -3 -2; bandera_azul 3 -2','campesino 0 0 0 alivio brazos; rey -2 .4 30 alivio brazos; mujer 2 .4 -30 alivio brazos','HÉROE'),
 ("Se convirtió en leyenda nacional. ¿Qué harías con esa fama?",'ciudad:tarde','heroe,amplio','templo 0 -15; corona 0 -2 1 @2.4; interrogacion 2.8 -1','campesino -1.6 0 15 alivio saluda','¿Y TÚ?'),
 ])
@@ -80,7 +80,7 @@ EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por 
 ])
 EP('v39-anestesia','1846','EL DÍA QUE SE APAGÓ EL DOLOR','La primera cirugía sin gritos en público 😴',['Massachusetts General Hospital: Ether Dome','Britannica: anesthesia'],[
 ("Antes las operaciones se hacían con el paciente despierto.",'interior:noche','amplio,cara','cama 0 -1.6 1.2','cientifico -2 .4 30 duda; hombre 1.6 .4 -20 alarma','DESPIERTO','shake'),
-("Los mejores cirujanos eran los más rápidos.",'interior:sala','cara,cerca','mesa 0 -1.8; reloj 0 -9 .9','cientifico 0 0 0 alarma','CUESTIÓN DE SEGUNDOS'),
+("Los mejores cirujanos eran los más rápidos.",'interior:sala','cara,cerca','mesa 0 -1.8; relojito 1 -1.8 .5 @1.42','cientifico 0 0 0 alarma','CUESTIÓN DE SEGUNDOS'),
 ("En mil ochocientos cuarenta y seis, en Boston, un dentista probó algo nuevo.",'ciudad:dia','grua,lado','casa -5 -5; casa 5 -5; coche -7 0 .8','noble -.6 1 90 alivio camina','1846'),
 ("William Morton hizo que un paciente respirara éter antes de operarlo.",'bunker:sala','lado,cara','cama 1.6 -2; humo 2 -2 .35','noble -1.6 0 40 normal señala; hombre 2.4 .2 -30 duda','ÉTER'),
 ("El cirujano cortó, y el paciente no gritó.",'interior:noche','cerca,baja','cama 0 -1.4 1.2','cientifico -2.2 .4 40 sorpresa; noble 2.2 .4 -40 alivio; periodista 0 -3 0 sorpresa','SIN GRITOS'),

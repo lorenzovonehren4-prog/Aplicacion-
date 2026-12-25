@@ -200,6 +200,11 @@ for cue in P.get('cues', []):
     at, name, gn = tm(cue[0]), cue[1], (cue[2] if len(cue) > 2 else 1); o = cue[3] if len(cue) > 3 else {}
     put(fx, SFX[name](o), at, gn)
 import os
+# cortes dentro de la frase (render.mjs --tomas): un soplo muy corto, y un toque cuando aparece el objeto que nombra la voz
+if os.path.exists(f'{d}/tomas.json'):
+    for c in json.load(open(f'{d}/tomas.json')):
+        put(fx, whoosh(.2), c['t'] - .1, .3)
+        if c['o']: put(fx, tom(92, .16, .16), c['t'] + .02, .3)
 if os.path.exists(f'{d}/cortes.json') and P.get('cortes', True):
     for ct in json.load(open(f'{d}/cortes.json')): put(fx, whoosh(.32), ct - .2, .45); put(fx, tom(48, .35, .2), ct, .35)
 for s in g:
