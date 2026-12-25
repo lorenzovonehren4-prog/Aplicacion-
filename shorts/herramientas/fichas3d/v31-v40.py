@@ -65,7 +65,7 @@ EP('v37-sastre','1912','EL SASTRE VOLADOR','Saltó de la torre Eiffel con un par
 ("Las pruebas con muñecos habían fallado.",'interior:noche','lado,cerca','mesa -3 -3; muneco 1.9 -.6 1; muneco -1.9 -1.6 .9','noble 0 0 20 alarma','FALLARON'),
 ("Aun así, pidió permiso para lanzar un muñeco desde la torre Eiffel.",'ciudad:tormenta','baja,subir','torre_eiffel 0 -36 1.8','policia 1.8 1 180 duda; noble -1.4 1 180 alivio señala','LA TORRE'),
 ("Pero a última hora dijo que saltaría él, a pesar de las advertencias.",'ciudad:tarde','cara,orbita','torre_eiffel -.6 -36 1.7','noble 0 0 0 alivio saluda; policia -2.2 -.6 30 alarma; periodista 2.2 -.6 -30 alarma brazos','SALTARÉ YO'),
-("El traje no se abrió, y murió en el acto.",'ciudad:tormenta','cerca,lejos','torre_eiffel 0 -36 1.8; nube -3 -12','periodista -1.6 1 180 alarma señala; mujer 1.6 1 180 alarma','NO SE ABRIÓ','shake'),
+("El traje no se abrió, y murió en el acto.",'campo:tormenta','aire,aire','torre_eiffel .8 -22 1.3; rafagas 0 0','noble 0 0 0 miedo cae','NO SE ABRIÓ','shake'),
 ("Las ideas valientes también necesitan pruebas. ¿Tú lo habrías detenido?",'ciudad:noche','heroe,amplio','torre_eiffel .8 -36 1.6; interrogacion -2.1 -1 .8; luna -3 -30','','¿LO PARABAS?'),
 ])
 EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por un cerdo 🐷',['National Park Service: The Pig War','HistoryLink: San Juan Island Pig War'],[

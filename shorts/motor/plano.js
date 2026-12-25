@@ -31,11 +31,11 @@ const PLANO={ on:true,
      const alt=n==='hierba'?-vh/2+s*550/W:n==='cortina'||n==='cabo'||n==='roca'||n==='rejas'||n==='farol'?0:vh/2-s*550/W, af=Math.sin(t*1.3)*.008; if(['cortina','cabo','roca','rejas','farol'].includes(n)) m.scale.y=vh/(1100/W)*1.04;
      v.set(lado*(vw/2-s*200/W+vw*(.0+der*.07*lado*(i%2?1:-1)+af)),alt+af,-D).applyQuaternion(cam.quaternion); m.position.copy(cam.position).add(v); }; };
   // ---- marcas de cómic sobre la cabeza ----
-  const marca=(g,ge)=>{ const q=ge.find(o=>o.gesto!=='tumbado'&&['sorpresa','alarma','duda','enojo','miedo'].includes(o.cara)); if(!q) return null; const s=q.cara==='duda'?'?':q.cara==='enojo'?'#!':'!', c=cartel(s,{size:150,font:'150px Lilita',col:q.cara==='enojo'?'#ff5a3a':'#ffd62e',sc:'#170d07',alto:1.25}); const e=c.scale.clone(); g.add(c);
+  const marca=(g,ge)=>{ const q=ge.find(o=>!['tumbado','cae'].includes(o.gesto)&&['sorpresa','alarma','duda','enojo','miedo'].includes(o.cara)); if(!q) return null; const s=q.cara==='duda'?'?':q.cara==='enojo'?'#!':'!', c=cartel(s,{size:150,font:'150px Lilita',col:q.cara==='enojo'?'#ff5a3a':'#ffd62e',sc:'#170d07',alto:1.25}); const e=c.scale.clone(); g.add(c);
    return (k,t,ver)=>{ const a=k01(k,.28,.46), b=1-k01(k,1.35,1.55), z=ver?eout(a)*(1+.5*Math.sin(a*Math.PI))*b:0; c.visible=z>.01; if(!c.visible) return; c.scale.set(e.x*z,e.y*z,1); c.position.set(q.p.position.x+.5,q.p.position.y+PLANO.CAB*q.base+1.05+Math.sin(t*14)*.03*b,q.p.position.z+.1); }; };
   // ---- primerísimo plano de la cara que más siente ----
   const FUERTE=['enojo','miedo','sorpresa','alarma','triste','burla','risa'];
-  const elige=ge=>ge.filter(o=>FUERTE.includes(o.cara)&&!['tumbado','camina','corre'].includes(o.gesto)&&!o.mv&&!o.via).sort((a,b)=>FUERTE.indexOf(a.cara)-FUERTE.indexOf(b.cara))[0];
+  const elige=ge=>ge.filter(o=>FUERTE.includes(o.cara)&&!['tumbado','camina','corre','cae','salta'].includes(o.gesto)&&!o.mv&&!o.via).sort((a,b)=>FUERTE.indexOf(a.cara)-FUERTE.indexOf(b.cara))[0];
   const ojos=(cam,o,q,i)=>{ const y=o.p.position.y+PLANO.CAB*o.base, x=o.p.position.x, z=o.p.position.z, l=i%2?1:-1; cam.position.set(x+l*lerp(.9,.35,q),y+lerp(.1,-.15,q),z+lerp(4.6,3.5,q)*o.base); cam.lookAt(x,y-.2,z); };
   return {cuarto,marco,marca,elige,ojos}; } };
 PLANO.CAB=2.45;
