@@ -2,41 +2,57 @@
  {
   "id": "s0",
   "t": "Unos niños le regalaron un micrófono espía a un embajador.",
-  "gap": 0.25
+  "gap": 0.3,
+  "dur": 3.748,
+  "voz": "P"
  },
  {
   "id": "s1",
   "t": "Era un escudo de Estados Unidos, tallado en madera.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.24,
+  "voz": "M"
  },
  {
   "id": "s2",
   "t": "Lo colgó en su despacho, y nadie sospechó nada.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 2.992,
+  "voz": "M"
  },
  {
   "id": "s3",
   "t": "Pero dentro había un aparato escondido, que transmitía las conversaciones.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.512,
+  "voz": "M"
  },
  {
   "id": "s4",
   "t": "No tenía cables ni pilas. Por eso era casi imposible de encontrar.",
-  "gap": 0.2
+  "gap": 0.3,
+  "dur": 4.19,
+  "voz": "M"
  },
  {
   "id": "s5",
   "t": "Solo despertaba cuando los espías le enviaban ondas de radio desde fuera.",
-  "gap": 0.2
+  "gap": 0.3,
+  "dur": 4.713,
+  "voz": "P"
  },
  {
   "id": "s6",
   "t": "Funcionó siete años. Pasaron varios embajadores, y nadie lo supo hasta mil novecientos cincuenta y dos.",
-  "gap": 0.2
+  "gap": 0.3,
+  "dur": 5.882,
+  "voz": "N"
  },
  {
   "id": "s7",
   "t": "Lo llamaron La Cosa. ¿Tú habrías desconfiado de unos niños?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 3.732,
+  "voz": "M"
  }
 ]
