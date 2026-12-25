@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s0",
+  "t": "Le Gentil perdió su cita con Venus. ¿Volver a casa, o esperar ocho años?",
+  "gap": 0.34,
+  "dur": 4.642
+ },
+ {
+  "id": "s1",
+  "t": "Se quedó. Recorrió islas, dibujó mapas y estudió los vientos.",
+  "gap": 0.2,
+  "dur": 4.066
+ },
+ {
+  "id": "s2",
+  "t": "Después levantó un observatorio en Pondicherry, en la India.",
+  "gap": 0.2,
+  "dur": 3.431
+ },
+ {
+  "id": "s3",
+  "t": "Y llegó el gran día de mil setecientos sesenta y nueve.",
+  "gap": 0.2,
+  "dur": 2.753
+ },
+ {
+  "id": "s4",
+  "t": "Una nube tapó el Sol durante todo el paso.",
+  "gap": 0.2,
+  "dur": 2.499
+ },
+ {
+  "id": "s5",
+  "t": "Tardó más de dos años en volver a Francia.",
+  "gap": 0.2,
+  "dur": 2.002
+ },
+ {
+  "id": "s6",
+  "t": "Allí lo daban por muerto: sus parientes se repartían su herencia, y otro ocupaba su puesto.",
+  "gap": 0.2,
+  "dur": 4.957
+ },
+ {
+  "id": "s7",
+  "t": "Recuperó su puesto, y se casó. ¿Tú habrías esperado?",
+  "gap": 0.5,
+  "dur": 3.045
+ }
+]
