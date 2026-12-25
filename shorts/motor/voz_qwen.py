@@ -12,7 +12,11 @@ def elenco(d, n):
     # sin reparto escrito: la segunda voz sólo entra en el giro (penúltima frase) y en la apertura épica
     if len(r) == 2: r = ''.join(r[1] if i == n - 2 else r[0] for i in range(n))
     return [x if x in VOCES else 'E' for x in (r + r[-1] * n)[:n]]
-def norm(t): return re.sub(r'[^a-z0-9 ]', '', unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode())
+def cifras(t):  # «1997» → «mil novecientos noventa y siete», para comparar con lo escrito
+    from num2words import num2words
+    t = re.sub(r'(?<=\d)[.,\s](?=\d{3}\b)', '', t); t = re.sub(r'(\d)\s*%', r'\1 por ciento', t)
+    return re.sub(r'\d+', lambda q: ' ' + num2words(int(q.group()), lang='es') + ' ', t)
+def norm(t): t = re.sub(r'\s+', ' ', cifras(t)).strip(); return re.sub(r'[^a-z0-9 ]', '', unicodedata.normalize('NFD', t.lower()).encode('ascii', 'ignore').decode())
 def pausas(a, tope=.42):
     # recorta los silencios del principio y del final y acorta los de dentro
     h = SR // 100; e = np.array([np.sqrt(np.mean(a[i:i + h] ** 2)) for i in range(0, len(a) - h, h)]); q = e < max(.003, np.percentile(e, 90) * .045); v = np.where(~q)[0]
@@ -25,26 +29,36 @@ def pausas(a, tope=.42):
         if q[i] and j - i > tope * 100: m = int(tope * 50) * h; x = np.concatenate([x[:m], x[-m:]])
         out.append(x); i = j
     x = np.concatenate(out); f = int(.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); return x
+def huella(d, g): E = elenco(d, len(g)); return E, hashlib.md5(' '.join(s['t'] for s in g).encode()).hexdigest() + '-' + ''.join(E)
+def hecha(d):
+    g = json.load(open(f'{d}/guion.json')); f = f'{d}/voz/.qwen'; return os.path.exists(f) and open(f).read().strip() == huella(d, g)[1] and all('dur' in s for s in g)
 def main(L):
+    for d in L:
+        if hecha(d): print('ya', d, flush=True)
+    L = [d for d in L if not hecha(d)]
+    if not L: return
     import torch; torch.set_num_threads(int(os.environ.get('HILOS', 4)))
     from qwen_tts import Qwen3TTSModel; from faster_whisper import WhisperModel
-    m = Qwen3TTSModel.from_pretrained(f'{DIR}/base', device_map='cpu', dtype=torch.float32); W = WhisperModel('base', device='cpu', compute_type='int8', cpu_threads=4); K = {}
+    m = Qwen3TTSModel.from_pretrained(f'{DIR}/base', device_map='cpu', dtype=torch.bfloat16 if 'amx_bf16' in open('/proc/cpuinfo').read() else torch.float32); W = WhisperModel('base', device='cpu', compute_type='int8', cpu_threads=4); K = {}
     def clon(q):
         if q not in K: K[q] = m.create_voice_clone_prompt(ref_audio=f'{AQ}/voces/{q}.flac', ref_text=VOCES[q]['texto'])[0]
         return K[q]
     def dice(a, t): return difflib.SequenceMatcher(None, norm(t), norm(' '.join(x.text for x in W.transcribe(signal.resample_poly(a, 2, 3).astype('float32'), language='es', beam_size=1)[0]))).ratio()
     for d in L:
-        t0 = time.time(); g = json.load(open(f'{d}/guion.json')); E = elenco(d, len(g)); H = hashlib.md5(' '.join(s['t'] for s in g).encode()).hexdigest() + '-' + ''.join(E); sello = f'{d}/voz/.qwen'
-        if os.path.exists(sello) and open(sello).read().strip() == H and all('dur' in s for s in g): print('ya', d, flush=True); continue
+        t0 = time.time(); g = json.load(open(f'{d}/guion.json')); E, H = huella(d, g); sello = f'{d}/voz/.qwen'
         os.makedirs(f'{d}/voz', exist_ok=True); B = {}; falta = list(range(len(g)))
         for intento in range(4):
             if not falta: break
-            torch.manual_seed(100 + intento * 17); T = [g[i]['t'] for i in falta]
-            w, sr = m.generate_voice_clone(text=T, language=['Spanish'] * len(T), voice_clone_prompt=[clon(E[i]) for i in falta], max_new_tokens=int(max(map(len, T)) / 8 * 12.5) + 40)
-            for i, a in zip(falta, w):
+            torch.manual_seed(100 + intento * 17); w = {}; O = sorted(falta, key=lambda i: len(g[i]['t'])); LOTE = int(os.environ.get('LOTE', 3))
+            for k in range(0, len(O), LOTE):  # de tres en tres y por largo parecido: ocho a la vez pedían 14 GB y el sistema mataba el proceso
+                G = O[k:k + LOTE]; T = [g[i]['t'] for i in G]
+                with torch.inference_mode(): a_, sr = m.generate_voice_clone(text=T, language=['Spanish'] * len(T), voice_clone_prompt=[clon(E[i]) for i in G], max_new_tokens=int(max(map(len, T)) / 8 * 12.5) + 40)
+                w.update(zip(G, a_)); print('  lote', G, round(time.time() - t0), 's', flush=True)
+            for i, a in w.items():
                 a = pausas(np.asarray(a, dtype='float64')); t = g[i]['t']; r = dice(a, t); c = len(t) / (len(a) / SR); nota = r - (.15 if c < 8.5 or c > 27 else 0)
                 if i not in B or nota > B[i][0]: B[i] = (nota, a, r, c)
             falta = [i for i in falta if B[i][0] < .86]
+            if falta: print('  repite', [(i, round(B[i][0], 2)) for i in falta], flush=True)
         for i, s in enumerate(g):
             nota, a, r, c = B[i]; v = min(1.22, max(.95, CPS[E[i]] / c)); a = np.tanh(a * (.11 / max(1e-4, np.sqrt(np.mean(a ** 2)))) * 1.05); f = f"{d}/voz/{s['id']}.wav"; sf.write(f + '.t.wav', a, SR)
             subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', f + '.t.wav', '-af', f'atempo={v:.3f}', '-ac', '1', '-ar', str(SR), f], check=True); os.remove(f + '.t.wav')
