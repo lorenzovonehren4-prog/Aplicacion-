@@ -2,43 +2,164 @@
  {
   "id": "s0",
   "t": "Ciento veintinueve hombres se metieron en el hielo, y ninguno volvió.",
-  "gap": 0.25
+  "gap": 0.5,
+  "dur": 5.07,
+  "pal": [
+   0,
+   0.383,
+   1.04,
+   1.44,
+   1.9,
+   2.3,
+   2.48,
+   2.64,
+   3.04,
+   3.58,
+   4.18
+  ]
  },
  {
   "id": "s1",
   "t": "Salieron de Inglaterra en mil ochocientos cuarenta y cinco, con John Franklin al mando.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.56,
+  "pal": [
+   0,
+   0.36,
+   0.56,
+   1.04,
+   1.22,
+   1.378,
+   1.85,
+   2.205,
+   2.284,
+   2.52,
+   3.2,
+   3.52,
+   3.96,
+   4.38
+  ]
  },
  {
   "id": "s2",
   "t": "Buscaban un camino por el norte, para pasar del Atlántico al Pacífico.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.94,
+  "pal": [
+   0,
+   0.36,
+   0.52,
+   0.76,
+   0.98,
+   1.1,
+   1.32,
+   2.0,
+   2.28,
+   2.46,
+   2.96,
+   3.34
+  ]
  },
  {
   "id": "s3",
   "t": "Pero sus dos barcos, el Erebus y el Terror, se quedaron atrapados.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.35,
+  "pal": [
+   0,
+   0.14,
+   0.34,
+   0.54,
+   1.4,
+   1.44,
+   1.88,
+   2.22,
+   2.36,
+   3.04,
+   3.24,
+   3.62
+  ]
  },
  {
   "id": "s4",
   "t": "Y así pasaron más de un invierno, encerrados, con frío y con enfermedades.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.2,
+  "pal": [
+   0,
+   0.12,
+   0.26,
+   0.68,
+   0.96,
+   1.1,
+   1.2,
+   2.06,
+   3.14,
+   3.34,
+   3.68,
+   4.2,
+   4.36
+  ]
  },
  {
   "id": "s5",
   "t": "Al final intentaron escapar caminando sobre la nieve.",
-  "gap": 0.3,
-  "dur": 3.073,
-  "voz": "S"
+  "gap": 0.5,
+  "dur": 2.6,
+  "voz": "S",
+  "pal": [
+   0,
+   0.13,
+   0.37,
+   0.91,
+   1.35,
+   1.85,
+   2.05,
+   2.21
+  ]
  },
  {
   "id": "s6",
   "t": "Los barcos no aparecieron hasta más de ciento sesenta años después.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.47,
+  "pal": [
+   0,
+   0.16,
+   0.48,
+   0.64,
+   1.1,
+   1.3,
+   1.56,
+   1.74,
+   2.02,
+   2.34,
+   2.9
+  ]
  },
  {
   "id": "s7",
   "t": "Y eso que los inuit habían contado dónde estaban. ¿Por qué crees que nadie les hizo caso?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.79,
+  "pal": [
+   0,
+   0.15,
+   0.39,
+   0.53,
+   0.67,
+   1.01,
+   1.55,
+   2.05,
+   2.21,
+   3.19,
+   3.27,
+   3.41,
+   3.67,
+   3.79,
+   3.99,
+   4.19,
+   4.37
+  ]
  }
 ]
