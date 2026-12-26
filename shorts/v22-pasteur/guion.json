@@ -2,41 +2,176 @@
  {
   "id": "s0",
   "t": "A este niño lo mordió un perro con rabia, y por eso cambió la medicina.",
-  "gap": 0.25
+  "gap": 0.37,
+  "dur": 4.11,
+  "pal": [
+   0,
+   0.12,
+   0.32,
+   0.86,
+   0.94,
+   1.24,
+   1.36,
+   1.64,
+   1.82,
+   2.12,
+   2.5,
+   2.64,
+   3.08,
+   3.44,
+   3.56
+  ]
  },
  {
   "id": "s1",
   "t": "Se llamaba Joseph Meister, y tenía nueve años.",
-  "gap": 0.2
+  "gap": 0.43,
+  "dur": 2.75,
+  "pal": [
+   0,
+   0.16,
+   0.48,
+   0.82,
+   1.28,
+   1.62,
+   1.9,
+   2.22
+  ]
  },
  {
   "id": "s2",
   "t": "El problema es que cuando aparecían los síntomas de la rabia, casi siempre era mortal.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.47,
+  "pal": [
+   0,
+   0.14,
+   0.46,
+   0.84,
+   0.92,
+   1.08,
+   1.64,
+   1.82,
+   2.18,
+   2.36,
+   2.46,
+   3.06,
+   3.28,
+   3.66,
+   4.02
+  ]
  },
  {
   "id": "s3",
   "t": "Así que su madre lo llevó con Louis Pasteur, un científico que estaba experimentando con una vacuna.",
-  "gap": 0.2
+  "gap": 0.49,
+  "dur": 4.86,
+  "pal": [
+   0,
+   0.19,
+   0.35,
+   0.49,
+   0.69,
+   0.87,
+   1.13,
+   1.31,
+   1.51,
+   2.29,
+   2.39,
+   2.95,
+   3.03,
+   3.31,
+   3.99,
+   4.25,
+   4.41
+  ]
  },
  {
   "id": "s4",
   "t": "Pero Pasteur no era médico, y esa vacuna nunca se había probado así en una persona.",
-  "gap": 0.2
+  "gap": 0.48,
+  "dur": 4.47,
+  "pal": [
+   0,
+   0.18,
+   0.7,
+   0.98,
+   1.18,
+   1.5,
+   1.9,
+   2.08,
+   2.42,
+   2.72,
+   2.94,
+   3.12,
+   3.48,
+   3.68,
+   3.86,
+   4.0
+  ]
  },
  {
   "id": "s5",
   "t": "Aun así, se arriesgaron: le pusieron trece inyecciones en once días.",
-  "gap": 0.2
+  "gap": 0.46,
+  "dur": 4.22,
+  "pal": [
+   0,
+   0.27,
+   0.75,
+   0.87,
+   1.75,
+   1.87,
+   2.25,
+   2.57,
+   3.19,
+   3.59,
+   3.75
+  ]
  },
  {
   "id": "s6",
   "t": "Y el niño nunca desarrolló la enfermedad. Se salvó.",
-  "gap": 0.2
+  "gap": 0.47,
+  "dur": 2.81,
+  "pal": [
+   0,
+   0.09,
+   0.23,
+   0.47,
+   0.95,
+   1.49,
+   1.57,
+   2.37,
+   2.43
+  ]
  },
  {
   "id": "s7",
   "t": "¿Y sabes qué es lo más bonito? Que años después, trabajó de conserje en el instituto de Pasteur. ¿Lo sabías?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 5.98,
+  "pal": [
+   0.01,
+   0.13,
+   0.33,
+   0.55,
+   0.67,
+   0.79,
+   0.93,
+   1.63,
+   1.73,
+   1.99,
+   2.35,
+   3.07,
+   3.15,
+   3.69,
+   3.89,
+   3.99,
+   4.49,
+   4.61,
+   5.35,
+   5.49
+  ]
  }
 ]
