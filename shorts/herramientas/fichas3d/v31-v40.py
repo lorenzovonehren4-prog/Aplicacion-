@@ -13,7 +13,7 @@ EP('v32-braille','1824','EL ALFABETO DE UN NIÑO','Un adolescente ciego cambió 
 ("Se llamaba Louis Braille, y de niño se hirió un ojo con una herramienta de su papá.",'interior:noche','cerca,cara','mesa -2.6 -1.6; punzon -2.6 -1.6 .7 @1.5; fuego 3.6 -4 .5','nino 0 0 0 alarma; obrero 2.2 -1 -35 alarma','EL ACCIDENTE','shake'),
 ("A los cinco años, ya no veía nada.",'campo:noche','cerca,lejos','casa -5 -8; luna 5 -22','nino 0 0 0 duda','SIN LUZ'),
 ("En su escuela para ciegos había muy pocos libros, y eran enormes y lentísimos de leer.",'interior:sala','lado,cara','mesa 0 -1.8; libro -.9 -1.8 1.2 @2; libro 1 -1.8 1 @2','nino -1.6 .4 30 duda; nina 1.6 .4 -30 duda','CASI SIN LIBROS'),
-("Pero un día conoció un sistema militar de puntos, para leer mensajes en la oscuridad.",'campo:noche','grua,lado','tienda -4 -3; fuego 3 -2 .6','soldado -1.3 0 30 normal señala; nino 1.3 0 -30 sorpresa','PUNTOS'),
+("Pero un día conoció un sistema militar de puntos, para leer mensajes en la oscuridad.",'campo:noche','grua,lado','carpa -4 -3; fuego 3 -2 .6','soldado -1.3 0 30 normal señala; nino 1.3 0 -30 sorpresa','PUNTOS'),
 ("Entonces lo simplificó a sólo seis puntos, y lo terminó cuando tenía unos quince años.",'interior:noche','cara,baja','mesa 0 -1.6; braille 0 -1.6 .5 @1.5','nino -1.4 0 40 alivio escribe','6 PUNTOS'),
 ("Y aunque funcionaba, su propia escuela tardó años en aceptarlo.",'interior:sala','cara,orbita','mesa 3 -2; libro 3 -2 .7 @1.8','noble 1.4 0 -30 duda; nino -1 .4 30 duda','NO LO QUERÍAN'),
 ("Hoy se usa en todo el mundo. ¿Alguna vez lo has tocado?",'ciudad:dia','heroe,amplio','braille -2.6 -1 .7 @.4; interrogacion 2.6 -1','nina -1.2 1 15 alivio saluda','¿LO CONOCES?'),

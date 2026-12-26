@@ -31,8 +31,8 @@ EP('v23-houdini','1913','HOUDINI','Se encerraba bajo el agua para escapar 🔒',
 EP('v24-panama','1914','EL CANAL DE PANAMÁ','Partieron un continente en dos 🚢',['Britannica: Panama Canal','Autoridad del Canal de Panamá'],[
 ("Para unir dos océanos, tuvieron que partir un continente en dos.",'selva:dia','amplio,cara','vapor 0 -8 1.3','obrero -1.3 0 20 sorpresa; ingeniero 1.3 0 -20 normal','PARTIDO EN DOS'),
 ("Es que antes, los barcos tenían que darle la vuelta a toda Sudamérica.",'mar:tormenta','dron,lado','vapor -3 -5 1.2 >6,0,0; iceberg 9 -16','marinero 0 1 0 alarma','MILES DE KM'),
-("Francia fue la primera que intentó hacer el canal, y fracasó.",'selva:tormenta','grua,cerca','tienda 3 -4; roca -3 -3 1.2','capitan 0 0 0 duda; obrero -2 -.6 30 duda','FRACASO'),
-("La selva, los derrumbes y las enfermedades mataron a más de veinte mil trabajadores.",'selva:tormenta','cara,lejos','mosquito 2.4 -.6 .8; tumba -2 -2; tumba 0 -3; tumba 2 -3.4; tumba -3 -5; tumba 1 -6','','+20.000'),
+("Francia fue la primera que intentó hacer el canal, y fracasó.",'selva:tormenta','grua,cerca','carpa 3 -4; roca -3 -3 1.2','capitan 0 0 0 duda; obrero -2 -.6 30 duda','FRACASO'),
+("La selva, los derrumbes y las enfermedades mataron a más de veinte mil trabajadores.",'selva:tormenta','cerca,baja','mosquito 2.4 -.6 .8; tumba -2 -2; tumba 0 -3; tumba 2 -3.4; tumba -3 -5; tumba 1 -6','','+20.000'),
 ("Después Estados Unidos retomó la obra, y lo primero que hizo fue combatir a los mosquitos.",'interior:sala','cerca,cara','mesa 0 -1.8; mosquito 0 -1.8 .6 @1.5','cientifico -1.2 0 25 normal señala; ingeniero 1.2 0 -25 duda','MOSQUITOS'),
 ("Y en vez de cortar la montaña hasta el nivel del mar, decidieron subir los barcos con esclusas.",'selva:dia','lado,orbita','esclusa 0 -2.5 1.15','','ESCLUSAS'),
 ("Por fin, en mil novecientos catorce, el canal abrió.",'selva:dia','amplio,cara','vapor 0 -7 1.4 >3,0,0; bandera -3 -1; bandera_azul 3 -1','ingeniero -1.4 1 20 alivio brazos; obrero 1.4 1 -20 alivio brazos','1914'),
@@ -66,7 +66,7 @@ EP('v27-marconi','1901','EL MENSAJE QUE CRUZÓ EL MAR','Tres puntos que cambiaro
 ("Y al otro lado del océano, en Canadá, él levantó una antena con una cometa.",'montana:tormenta','grua,baja','cometa 1 -4 1; torre -6 -12','cientifico -1 1 15 duda señala; marinero 1.4 .6 -20 alarma','UNA COMETA'),
 ("Hasta que el doce de diciembre, aseguró que había oído los tres puntos.",'interior:sala','amplio,cara','radio 0 -1 1 @1.4; mesa 0 -1','cientifico -1.8 .2 45 alivio brazos; marinero 1.8 .2 -45 sorpresa','¡LOS OÍ!'),
 ("¡Y estaban a más de tres mil kilómetros de distancia!",'mar:dia','dron,lejos','vapor -4 -8 .9; vapor 6 -14; torre 0 -24','','3.000 KM'),
-("De ahí salió el mundo conectado que tienes en la mano. ¿Y tú, qué mensaje habrías enviado?",'calle_nueva:noche','heroe,amplio','morse 0 1.6 .6; interrogacion 2.6 -1','','¿TU MENSAJE?'),
+("De ahí salió el mundo conectado que tienes en la mano. ¿Y tú, qué mensaje habrías enviado?",'calle_nueva:tarde','heroe,amplio','morse 0 1.6 .6; interrogacion 2.6 -1','','¿TU MENSAJE?'),
 ])
 EP('v28-maraton','490 a.C.','LA PRIMERA MARATÓN','Corrió para dar una noticia y cayó muerto, según la leyenda 🏃',['Britannica: Battle of Marathon','Britannica: Pheidippides'],[
 ("Según la leyenda, la maratón nació porque este hombre murió al terminar de correr.",'campo:tarde','amplio,cara','templo 0 -13 1.2','romano -.4 0 90 alarma corre','42 KM'),
