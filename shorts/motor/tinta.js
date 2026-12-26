@@ -78,7 +78,8 @@ function dibuja(g,o,e){
   const R=o.nino?.68:.63, hx=giro*.05+Math.sin(e.cy)*.04, hy=2.3+res*2, fx=giro*.2+Math.sin(e.cy)*.08;
   g.save(); g.translate(hx,hy); g.rotate((e.cz||0)*.8+Math.sin(e.t*1.4)*.025);
   const cp=o.pelo||'#4a2e18', SO=o.sombrero, ho=o.color;
-  if(o.largo){ G([-.6,.2],[-.86,-.5,-.6,-.78],[0,-.95,.6,-.78],[.86,-.5,.6,.2]); g.closePath(); pinta(cp,-.6,.6,-.8,.4); }
+  if(o.largo&&o.calvo){ for(const s of [-1,1]){ G([s*.5,.16],[s*.74,.0,s*.7,-.3],[s*.78,-.5,s*.66,-.62],[s*.6,-.56,s*.56,-.66],[s*.44,-.62,s*.3,-.4]); g.closePath(); pinta(cp,-.6,.6,-.8,.4); } }
+  else if(o.largo){ G([-.6,.2],[-.86,-.5,-.6,-.78],[0,-.95,.6,-.78],[.86,-.5,.6,.2]); g.closePath(); pinta(cp,-.6,.6,-.8,.4); }
   if(o.mono){ elip(-fx*.6,R*1.02,.24,.22); pinta(cp,-.2,.2,.5,.9); }
   if(SO==='capucha'){ elip(0,-.02,R*1.17,R*1.17); pinta(ropa,-.7,.7,-.7,.7); }
   elip(0,0,R,R*.98); { const l=g.createRadialGradient(-.18,.2,.1,0,0,R*1.1); l.addColorStop(0,cla(piel,.35)); l.addColorStop(.65,piel); l.addColorStop(1,osc(piel,.3)); g.fillStyle=esp&&!o.calvo?cp:l; g.fill(); tinta(.068); }
