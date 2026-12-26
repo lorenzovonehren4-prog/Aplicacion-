@@ -2,41 +2,188 @@
  {
   "id": "s0",
   "t": "Estos dos hombres hicieron una carrera hasta el fin del mundo, y uno de ellos no volvió.",
-  "gap": 0.25
+  "gap": 0.5,
+  "dur": 5.02,
+  "pal": [
+   0,
+   0.34,
+   0.52,
+   0.88,
+   1.46,
+   1.7,
+   2.1,
+   2.38,
+   2.56,
+   2.72,
+   2.88,
+   3.14,
+   3.64,
+   3.84,
+   3.98,
+   4.26,
+   4.56
+  ]
  },
  {
   "id": "s1",
   "t": "Era mil novecientos once. El noruego Amundsen y el británico Scott querían ser los primeros en llegar al Polo Sur.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 6.64,
+  "pal": [
+   0,
+   0.2,
+   0.512,
+   1.45,
+   1.84,
+   2.0,
+   2.32,
+   2.84,
+   3.2,
+   3.3,
+   3.8,
+   4.12,
+   4.68,
+   4.88,
+   5.04,
+   5.56,
+   5.68,
+   5.9,
+   6.1,
+   6.34
+  ]
  },
  {
   "id": "s2",
   "t": "Amundsen llevó perros de trineo, y se vistió con pieles.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.08,
+  "pal": [
+   0,
+   0.42,
+   0.72,
+   1.08,
+   1.2,
+   1.6,
+   2.0,
+   2.1,
+   2.42,
+   2.58
+  ]
  },
  {
   "id": "s3",
   "t": "Scott confió en ponis y en motores, pero le fallaron, y sus hombres tuvieron que arrastrar los trineos.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.66,
+  "pal": [
+   0,
+   0.36,
+   0.82,
+   0.94,
+   1.34,
+   1.48,
+   1.48,
+   2.28,
+   2.46,
+   2.58,
+   2.96,
+   3.44,
+   3.6,
+   3.88,
+   4.32,
+   4.48,
+   4.9,
+   5.06
+  ]
  },
  {
   "id": "s4",
   "t": "Así que Amundsen llegó primero, el catorce de diciembre.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.01,
+  "pal": [
+   0,
+   0.19,
+   0.35,
+   0.81,
+   1.03,
+   1.83,
+   1.91,
+   2.21,
+   2.47
+  ]
  },
  {
   "id": "s5",
   "t": "Y cuando Scott llegó, un mes después, lo que encontró fue la bandera de Noruega.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.45,
+  "pal": [
+   0,
+   0.08,
+   0.32,
+   0.62,
+   1.26,
+   1.36,
+   1.54,
+   2.32,
+   2.4,
+   2.54,
+   3.02,
+   3.32,
+   3.46,
+   3.82,
+   3.92
+  ]
  },
  {
   "id": "s6",
   "t": "Lo peor vino en el regreso: él y sus cuatro compañeros murieron de frío y de hambre.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.0,
+  "pal": [
+   0,
+   0.18,
+   0.5,
+   0.7,
+   0.88,
+   0.98,
+   1.82,
+   2.0,
+   2.12,
+   2.28,
+   2.54,
+   3.22,
+   3.72,
+   3.88,
+   4.26,
+   4.5,
+   4.62
+  ]
  },
  {
   "id": "s7",
   "t": "Porque llegar es sólo la mitad del viaje. ¿Y tú, a cuál de los dos admiras más?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.69,
+  "pal": [
+   0,
+   0.2,
+   0.52,
+   1.04,
+   1.22,
+   1.36,
+   1.56,
+   1.76,
+   2.62,
+   2.76,
+   3.3,
+   3.4,
+   3.56,
+   3.68,
+   3.84,
+   3.96,
+   4.36
+  ]
  }
 ]
