@@ -2,41 +2,180 @@
  {
   "id": "s0",
   "t": "El primer viaje de un ser humano al espacio duró menos de dos horas, y éste es el hombre que lo hizo.",
-  "gap": 0.25
+  "gap": 0.5,
+  "dur": 5.26,
+  "pal": [
+   0,
+   0.12,
+   0.36,
+   0.72,
+   0.9,
+   1.08,
+   1.24,
+   1.46,
+   1.68,
+   2.06,
+   2.52,
+   2.86,
+   3.1,
+   3.3,
+   3.8,
+   4.0,
+   4.22,
+   4.4,
+   4.54,
+   4.7,
+   4.84,
+   4.96
+  ]
  },
  {
   "id": "s1",
   "t": "Se llama Yuri Gagarin, es piloto soviético, y sólo tiene veintisiete años.",
-  "gap": 0.2
+  "gap": 0.47,
+  "dur": 4.35,
+  "pal": [
+   0,
+   0.16,
+   0.38,
+   0.68,
+   1.4,
+   1.62,
+   1.88,
+   2.34,
+   2.74,
+   2.94,
+   3.24,
+   3.8
+  ]
  },
  {
   "id": "s2",
   "t": "Justo cuando el cohete empieza a subir, grita: ¡vámonos!",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.15,
+  "pal": [
+   0,
+   0.32,
+   0.44,
+   0.6,
+   0.88,
+   1.2,
+   1.42,
+   1.94,
+   2.62
+  ]
  },
  {
   "id": "s3",
   "t": "Su nave, la Vostok uno, le da la vuelta al planeta a unos veintisiete mil kilómetros por hora.",
-  "gap": 0.2
+  "gap": 0.44,
+  "dur": 4.84,
+  "pal": [
+   0,
+   0.16,
+   0.68,
+   0.74,
+   1.3,
+   1.62,
+   1.72,
+   1.84,
+   1.94,
+   2.12,
+   2.34,
+   2.6,
+   2.84,
+   3.0,
+   3.645,
+   3.86,
+   4.36,
+   4.56
+  ]
  },
  {
   "id": "s4",
   "t": "Y así se convierte en la primera persona que ve la Tierra desde el espacio.",
-  "gap": 0.2
+  "gap": 0.43,
+  "dur": 3.54,
+  "pal": [
+   0,
+   0.14,
+   0.36,
+   0.54,
+   0.92,
+   1.08,
+   1.18,
+   1.46,
+   1.94,
+   2.16,
+   2.28,
+   2.42,
+   2.7,
+   2.9,
+   3.08
+  ]
  },
  {
   "id": "s5",
   "t": "Pero casi no pilotaba, porque casi todo se controlaba desde abajo.",
-  "gap": 0.2
+  "gap": 0.49,
+  "dur": 3.43,
+  "pal": [
+   0,
+   0.21,
+   0.49,
+   0.69,
+   1.37,
+   1.55,
+   1.81,
+   2.09,
+   2.29,
+   2.77,
+   2.97
+  ]
  },
  {
   "id": "s6",
   "t": "Y para volver, saltó de la cápsula, y aterrizó en paracaídas en medio del campo.",
-  "gap": 0.2
+  "gap": 0.48,
+  "dur": 4.3,
+  "pal": [
+   0,
+   0.11,
+   0.29,
+   0.91,
+   1.17,
+   1.23,
+   1.35,
+   1.75,
+   2.01,
+   2.53,
+   2.61,
+   3.25,
+   3.45,
+   3.71,
+   3.91
+  ]
  },
  {
   "id": "s7",
   "t": "En ciento ocho minutos cambió la historia. ¿Y tú, qué habrías mirado primero?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.68,
+  "pal": [
+   0.01,
+   0.19,
+   0.47,
+   0.67,
+   1.21,
+   1.79,
+   1.89,
+   2.97,
+   3.07,
+   3.53,
+   3.67,
+   3.97,
+   4.25
+  ]
  }
 ]
