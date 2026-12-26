@@ -2,41 +2,182 @@
  {
   "id": "s0",
   "t": "A este hombre lo encerraron en su casa por decir que la Tierra se mueve.",
-  "gap": 0.25
+  "gap": 0.29,
+  "dur": 3.82,
+  "pal": [
+   0,
+   0.12,
+   0.36,
+   0.66,
+   0.84,
+   1.36,
+   1.52,
+   1.64,
+   1.9,
+   2.22,
+   2.58,
+   2.78,
+   2.94,
+   3.24,
+   3.44
+  ]
  },
  {
   "id": "s1",
   "t": "Era Galileo Galilei, y todo empezó cuando mejoró un invento nuevo: el telescopio.",
-  "gap": 0.2
+  "gap": 0.37,
+  "dur": 5.02,
+  "pal": [
+   0,
+   0.19,
+   0.65,
+   1.11,
+   1.43,
+   1.63,
+   2.11,
+   2.29,
+   2.89,
+   3.11,
+   3.57,
+   4.21,
+   4.35
+  ]
  },
  {
   "id": "s2",
   "t": "En mil seiscientos diez miró a Júpiter, y descubrió cuatro lunas que giraban a su alrededor.",
-  "gap": 0.2
+  "gap": 0.48,
+  "dur": 4.8,
+  "pal": [
+   0.02,
+   0.16,
+   0.358,
+   0.952,
+   1.2,
+   1.5,
+   1.6,
+   1.9,
+   2.3,
+   2.74,
+   3.1,
+   3.58,
+   3.7,
+   4.1,
+   4.2,
+   4.3
+  ]
  },
  {
   "id": "s3",
   "t": "O sea que no todo giraba alrededor de la Tierra, como se creía.",
-  "gap": 0.2
+  "gap": 0.4,
+  "dur": 3.0,
+  "pal": [
+   0.02,
+   0.12,
+   0.24,
+   0.4,
+   0.58,
+   0.84,
+   1.24,
+   1.52,
+   1.82,
+   1.92,
+   2.16,
+   2.42,
+   2.58
+  ]
  },
  {
   "id": "s4",
   "t": "El problema es que eso chocaba con lo que enseñaba la Iglesia en esa época.",
-  "gap": 0.2
+  "gap": 0.42,
+  "dur": 3.61,
+  "pal": [
+   0,
+   0.14,
+   0.5,
+   0.72,
+   0.82,
+   1.04,
+   1.52,
+   1.72,
+   1.82,
+   1.92,
+   2.34,
+   2.48,
+   2.82,
+   3.0,
+   3.2
+  ]
  },
  {
   "id": "s5",
   "t": "Así que en mil seiscientos treinta y tres lo juzgaron, y lo obligaron a decir que estaba equivocado.",
-  "gap": 0.2
+  "gap": 0.39,
+  "dur": 4.99,
+  "pal": [
+   0,
+   0.23,
+   0.43,
+   0.67,
+   0.796,
+   1.176,
+   1.429,
+   1.492,
+   1.65,
+   2.19,
+   2.69,
+   2.91,
+   3.05,
+   3.47,
+   3.59,
+   3.85,
+   4.01,
+   4.33
+  ]
  },
  {
   "id": "s6",
   "t": "Pasó sus últimos años arrestado en su propia casa, y aun así siguió trabajando.",
-  "gap": 0.2
+  "gap": 0.45,
+  "dur": 4.54,
+  "pal": [
+   0,
+   0.27,
+   0.41,
+   0.71,
+   1.05,
+   1.65,
+   1.77,
+   1.91,
+   2.13,
+   2.81,
+   2.85,
+   3.01,
+   3.53,
+   3.93
+  ]
  },
  {
   "id": "s7",
   "t": "Y al final, tenía razón. ¿Y tú, habrías defendido tu idea como él?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.47,
+  "pal": [
+   0.02,
+   0.14,
+   0.24,
+   0.88,
+   1.16,
+   2.16,
+   2.24,
+   2.7,
+   3.04,
+   3.52,
+   3.66,
+   3.9,
+   4.14
+  ]
  }
 ]
