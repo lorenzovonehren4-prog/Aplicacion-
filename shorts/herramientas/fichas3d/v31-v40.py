@@ -9,24 +9,24 @@ EP('v31-klondike','1896','LA FIEBRE DEL ORO','Miles corrieron por oro y pocos se
 ("¿Y tú, habrías ido por el oro, o habrías puesto una tienda?",'campo:tarde','heroe,amplio','oro -2.6 -1 .9; tienda 3 -3; interrogacion 0 -3','','¿ORO O TIENDA?'),
 ])
 EP('v32-braille','1824','EL ALFABETO DE UN NIÑO','Un adolescente ciego cambió millones de vidas ✋',['Britannica: Louis Braille','American Foundation for the Blind'],[
-("El alfabeto que usan millones de personas ciegas lo creó un adolescente.",'interior:sala','amplio,cara','mesa 0 -1.6; libro 0 -1.6 .9 @1.9','nino 0 0 0 alivio','UN ADOLESCENTE'),
-("Se llamaba Louis Braille, y de niño se hirió un ojo con una herramienta de su papá.",'interior:noche','cerca,cara','mesa -2.6 -1.6; fuego 3.6 -4 .5','nino 0 0 0 alarma; obrero 2.2 -1 -35 alarma','EL ACCIDENTE','shake'),
+("El alfabeto que usan millones de personas ciegas lo creó un adolescente.",'interior:sala','amplio,cara','mesa 0 -1.6; braille 0 -1.6 .5 @1.5','nino 0 0 0 alivio','UN ADOLESCENTE'),
+("Se llamaba Louis Braille, y de niño se hirió un ojo con una herramienta de su papá.",'interior:noche','cerca,cara','mesa -2.6 -1.6; punzon -2.6 -1.6 .7 @1.5; fuego 3.6 -4 .5','nino 0 0 0 alarma; obrero 2.2 -1 -35 alarma','EL ACCIDENTE','shake'),
 ("A los cinco años, ya no veía nada.",'campo:noche','cerca,lejos','casa -5 -8; luna 5 -22','nino 0 0 0 duda','SIN LUZ'),
 ("En su escuela para ciegos había muy pocos libros, y eran enormes y lentísimos de leer.",'interior:sala','lado,cara','mesa 0 -1.8; libro -.9 -1.8 1.2 @2; libro 1 -1.8 1 @2','nino -1.6 .4 30 duda; nina 1.6 .4 -30 duda','CASI SIN LIBROS'),
 ("Pero un día conoció un sistema militar de puntos, para leer mensajes en la oscuridad.",'campo:noche','grua,lado','tienda -4 -3; fuego 3 -2 .6','soldado -1.3 0 30 normal señala; nino 1.3 0 -30 sorpresa','PUNTOS'),
-("Entonces lo simplificó a sólo seis puntos, y lo terminó cuando tenía unos quince años.",'interior:noche','cara,baja','mesa 0 -1.6; carta 0 -1.6 .9 @2','nino -1.4 0 40 alivio escribe','6 PUNTOS'),
-("Y aunque funcionaba, su propia escuela tardó años en aceptarlo.",'interior:sala','cara,orbita','bandera_azul -3.6 -3; mesa 3 -2','noble 1.4 0 -30 duda; nino -1 .4 30 duda','NO LO QUERÍAN'),
-("Hoy se usa en todo el mundo. ¿Alguna vez lo has tocado?",'ciudad:dia','heroe,amplio','libro -2.6 -1 1 @2; interrogacion 2.6 -1','nina -1.2 1 15 alivio saluda','¿LO CONOCES?'),
+("Entonces lo simplificó a sólo seis puntos, y lo terminó cuando tenía unos quince años.",'interior:noche','cara,baja','mesa 0 -1.6; braille 0 -1.6 .5 @1.5','nino -1.4 0 40 alivio escribe','6 PUNTOS'),
+("Y aunque funcionaba, su propia escuela tardó años en aceptarlo.",'interior:sala','cara,orbita','mesa 3 -2; libro 3 -2 .7 @1.8','noble 1.4 0 -30 duda; nino -1 .4 30 duda','NO LO QUERÍAN'),
+("Hoy se usa en todo el mundo. ¿Alguna vez lo has tocado?",'ciudad:dia','heroe,amplio','braille -2.6 -1 .7 @.4; interrogacion 2.6 -1','nina -1.2 1 15 alivio saluda','¿LO CONOCES?'),
 ])
 EP('v33-tesla','1901','LA TORRE DE TESLA','Quiso enviar energía sin cables ⚡',['Britannica: Nikola Tesla','Tesla Science Center at Wardenclyffe'],[
-("Este inventor construyó una torre para enviar señales, y hasta energía, sin ningún cable.",'campo:tormenta','amplio,baja','torre 0 -8 2; nube 0 -12','noble 0 1 0 alivio brazos','SIN CABLES','shake'),
+("Este inventor construyó una torre para enviar señales, y hasta energía, sin ningún cable.",'campo:tormenta','amplio,baja','bobina 0 -9 1; nube 0 -14','noble 0 1 0 alivio brazos','SIN CABLES','shake'),
 ("Era Nikola Tesla. Nació en lo que hoy es Croacia, y emigró a Estados Unidos.",'mar:tarde','grua,lado','vapor 0 -7 1.4 >3,0,0; sol 8 -30','noble 0 1.6 0 alivio saluda','TESLA'),
 ("Ahí ayudó a que la corriente alterna llegara a las casas.",'calle_nueva:noche','dron,cerca','casa -5 -5; casa 5 -5','noble -1.4 1 20 alivio señala; mujer 1.4 1 -20 sorpresa','LA ELECTRICIDAD'),
-("Y en mil novecientos uno empezó su gran torre, Wardenclyffe, cerca de Nueva York.",'campo:dia','subir,amplio','torre 0 -9 2.2; casa -7 -6','obrero -1.6 1 20 normal señala; ingeniero 1.6 1 -20 duda','1901'),
+("Y en mil novecientos uno empezó su gran torre, Wardenclyffe, cerca de Nueva York.",'campo:dia','subir,amplio','bobina 0 -10 1.1; casa -7 -6','obrero -1.6 1 20 normal señala; ingeniero 1.6 1 -20 duda','1901'),
 ("Un banquero le puso el dinero, pero después ya no quiso darle más.",'interior:sala','cara,orbita','mesa 0 -1.8; oro 0 -1.8 .5 @1.5','noble -1.4 0 30 alarma; noble 1.4 0 -30 duda','SIN DINERO'),
-("Así que la torre nunca funcionó como él soñaba, y en mil novecientos diecisiete la demolieron.",'campo:tormenta','baja,lejos','torre 0 -9 1.8; polvo 0 -7 .9; humo -3 -10','noble 0 2 180 alarma','DEMOLIDA','shake'),
+("Así que la torre nunca funcionó como él soñaba, y en mil novecientos diecisiete la demolieron.",'campo:tormenta','baja,lejos','bobina 0 -10 1; polvo 0 -7 .9; humo -3 -10','noble 0 2 180 alarma','DEMOLIDA','shake'),
 ("Tesla murió solo y casi sin dinero, en la habitación de un hotel.",'interior:noche','cerca,cara','cama 1.4 -1.6; paloma -2 0 .7 @-1','noble -1.2 0 20 duda','SOLO'),
-("Y hoy tu teléfono funciona sin cables. ¿Tú crees que se adelantó demasiado?",'calle_nueva:tarde','heroe,amplio','torre -5 -12; interrogacion 2.6 -1','noble -1.5 0 20 alivio saluda','¿SE ADELANTÓ?'),
+("Y hoy tu teléfono funciona sin cables. ¿Tú crees que se adelantó demasiado?",'campo:tarde','heroe,amplio','bobina -3 -13 1; interrogacion 2.6 -1','noble -1.5 0 20 alivio saluda','¿SE ADELANTÓ?'),
 ])
 EP('v34-primer-globo','1783','EL PRIMER VUELO','Los primeros pasajeros fueron tres animales 🎈',['Britannica: Montgolfier brothers','Smithsonian National Air and Space Museum'],[
 ("Los primeros pasajeros de un globo fueron una oveja, un pato y un gallo.",'campo:dia','amplio,cara','globo 0 -5 1.1 @1 >0,2,0; pollo -2 1 .9; pato 2.4 0 .7 @-1.6; oveja 3 -1 .7','','¿UN GALLO?'),

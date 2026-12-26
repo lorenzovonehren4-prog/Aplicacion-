@@ -264,6 +264,7 @@ TRES.run({ fundido:CIN?.24:0, pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz,
     dron:[[12,24,24],[-5,17,19],[0,1,-2]], lado:[[-7,4,16],[7,4,16],[0,2.6,-1]], heroe:[[0,4.4,17],[0,3.4,12.5],[0,2.6,0]], detalle:[[1.4,3.1,8.2],[.3,2.7,6.2],[0,2.3,-1]], frente:[[0,3.4,13],[0,3,10.5],[0,2.6,0]], pica:[[0,11,9],[1,8,8],[0,1.4,0]], contra:[[1.5,.7,8],[.6,.9,6.6],[0,3.4,-1]], lejos:[[-6,8,38],[2,6,31],[0,4.6,-8]], cerca:[[-1.6,4.4,11],[1.4,3.8,9.4],[0,2,0]], aire:[[1.7,5.6,9.4],[-1.2,9.4,7.6],[0,8.3,0]], subir:[[0,1.6,14],[0,6,17],[0,5.4,-2]] };
   const GRANDE=['torre','castillo','templo','piramide','muro','puente','volcan','pagoda','barco','estela'];
   if(PL&&window.OBJETOS) Object.assign(P,window.OBJETOS({THREE,M,O,put,cil,esf,bx,basic,halo,lienzo,rnd,P,ERA})); else P.rafagas=()=>new THREE.Group();
+  if(PL&&window.HISTORIA){ Object.assign(P,window.HISTORIA({THREE,M,O,put,cil,esf,bx,basic,halo,lienzo,rnd,P,ERA})); if(window.CORTES) for(const k in HISTORIA.VOZ) CORTES.VOZ[k]=CORTES.VOZ[k]||HISTORIA.VOZ[k]; }
   let AN=null; const caballo3d=P.caballo; if(PL&&window.ANIMALES){ const {_mira,...R}=ANIMALES({THREE,rnd,ERA}); AN=_mira; Object.assign(P,R); }
   if(PL&&window.CUARTOS) CU=CUARTOS.crear({THREE,M,O,put,cil,esf,bx,basic,halo,lienzo,rnd,P,ERA});
   if(PL&&window.LUGARES) LU=LUGARES({THREE,M,O,put,cil,esf,bx,basic,lienzo,rnd,P,ERA,arbol,pino});
