@@ -31,33 +31,33 @@ EP('w43-gordievsky-1','1985','EL ESPÍA DOBLE','El jefe del KGB que espiaba para
 ("¿Tú qué harías? ¿A, volver a Moscú, o B, quedarte en Londres? Comenta tu letra, y mira la parte dos.",'calle_nueva:tarde','heroe,amplio','coche -5 -6','','¿QUÉ HARÍAS?','AB=Volver a Moscú|Quedarte en Londres'),
 ])
 EP('w44-gordievsky-2','1985','EL MALETERO','El espía que escapó en un maletero 🚗 (Parte 2)',['CIA, Studies in Intelligence: review of The Spy and the Traitor','Wikipedia: Oleg Gordievsky','Gulf News: A gripping tale of escape from the USSR','CBC: Oleg Gordievsky obituary'],[
-("Este espía doble escapó de Rusia en el maletero de un coche.",'calle_nueva:noche','amplio,cara','coche 0 -2 1.2','hombre -1.7 .8 90 alarma corre','EL MALETERO'),
+("Este espía doble escapó de Rusia en el maletero de un coche.",'calle_nueva:tarde','amplio,cara','maletero 0 -1.4 1.05','','EL MALETERO'),
 ("Lo habían llamado a Moscú, él volvió, y era una trampa.",'ciudad:noche','baja,lejos','castillo 0 -28 1.4; bandera 3 -5','hombre 0 .8 180 alarma camina','LA TRAMPA','shake'),
 ("Lo drogaron y lo interrogaron durante unas cinco horas, pero no confesó.",'interior:noche','cara,cerca','mesa 0 -2.2; lampara 3 -2.6','hombre -1.3 .3 30 alarma; policia 1.4 0 -35 normal señala','5 HORAS'),
 ("Así que puso en marcha un plan de escape: pararse en una esquina, con una bolsa de supermercado.",'calle_nueva:tarde','lado,cerca','coche -5 -5','hombre 0 .4 0 duda','LA SEÑAL'),
-("Los británicos vieron la señal. Él se les escapó a los que lo vigilaban, y se escondió en el maletero.",'campo:dia','grua,lado','coche 0 -2 1.2; arbol -5 -7','hombre -1.6 1 90 alarma corre','EL ESCAPE'),
-("En la frontera había perros, y la esposa de un agente cambió un pañal encima del maletero, para despistarlos.",'campo:tormenta','cara,cerca','coche 0 -2.6 1.2; perro 2.4 .6 .9','mujer -1.2 .4 20 duda; policia 1.3 -.2 -20 normal','UN PAÑAL'),
+("Los británicos vieron la señal. Él se les escapó a los que lo vigilaban, y se escondió en el maletero.",'campo:dia','grua,lado','maletero 0 -2 1.05; arbol -5 -7','','EL ESCAPE'),
+("En la frontera había perros, y la esposa de un agente cambió un pañal encima del maletero, para despistarlos.",'campo:tormenta','cara,cerca','maletero .4 -3 1; perro 2.4 .6 .9','mujer -1.2 .4 20 duda; policia 1.3 -.2 -20 normal','UN PAÑAL'),
 ("Y funcionó. Llegó a Finlandia, pero tardó seis años en volver a ver a su familia.",'nieve:tarde','dron,cara','bandera_blanca 3 -3','hombre 0 .3 0 alivio brazos','¡LIBRE!'),
 ("¿Tú habrías vuelto a Moscú?",'calle_nueva:tarde','heroe,amplio','interrogacion 0 -3','hombre -1.8 0 20 duda','¿VALIÓ LA PENA?'),
 ])
 EP('w45-cuerda-1','1985','LA CUERDA','Su amigo colgaba de la cuerda 🏔️ ¿A o B?',['Wikipedia: Touching the Void (book)','Wikipedia: Joe Simpson (mountaineer)','Sports Illustrated Vault: Back to the Brink','Red Bulletin: Joe Simpson interview'],[
-("Su amigo cuelga en el vacío, y él está a punto de caerse también.",'nieve:tormenta','amplio,cara','monte 0 -20 1','explorador 0 0 0 alarma','LA CUERDA','shake'),
+("Su amigo cuelga en el vacío, y él está a punto de caerse también.",'nieve:tormenta','amplio,cara','monte 0 -24 1; colgado .5 -3 .95 @1.3','','LA CUERDA','shake'),
 ("Y eso que todo iba bien. Acababan de llegar a la cima del Siula Grande, en el Perú.",'nieve:dia','grua,heroe','monte 0 -22 1.2','explorador -1.2 .2 20 alivio brazos; explorador 1.2 .2 -20 alivio brazos','6344 M'),
 ("Pero al bajar, Joe se rompe una pierna.",'nieve:tarde','cerca,cara','roca -3 -1 .9','explorador -1.4 -.4 30 alarma; explorador 1 .6 -20 alarma tumbado','LA PIERNA','shake'),
 ("Y ahí arriba, nadie los va a ir a rescatar.",'nieve:noche','lejos,orbita','monte 0 -20 1.2','explorador 0 .3 0 duda','SIN RESCATE'),
-("Así que Simon ata dos cuerdas, y lo va bajando poco a poco.",'nieve:tormenta','lado,baja','roca 3 -2 .8','explorador -1.5 -.6 60 duda; explorador 1.5 .8 -60 alarma','POCO A POCO'),
-("Pero se hace de noche, no ve nada, y lo baja por un precipicio.",'nieve:noche','dron,cerca','iceberg 0 -10 1.2','explorador 0 0 180 alarma','EL BORDE'),
+("Así que Simon ata dos cuerdas, y lo va bajando poco a poco.",'nieve:tormenta','lado,baja','colgado .5 -3 .95 @1.1 >0,-1.2,0','','POCO A POCO'),
+("Pero se hace de noche, no ve nada, y lo baja por un precipicio.",'nieve:noche','dron,cerca','colgado .5 -3 .95 @1.3','','EL BORDE'),
 ("No lo oye, no lo puede subir, y la nieve se deshace debajo de él.",'nieve:tormenta','cara,baja','iceberg 5 -9','explorador 0 .4 20 alarma','RESBALA'),
-("¿Tú qué harías? ¿A, seguir aguantando, o B, cortar la cuerda? Comenta tu letra, y mira la parte dos.",'nieve:noche','heroe,amplio','monte 0 -20 1','','¿QUÉ HARÍAS?','AB=Seguir sujetando|Cortar la cuerda'),
+("¿Tú qué harías? ¿A, seguir aguantando, o B, cortar la cuerda? Comenta tu letra, y mira la parte dos.",'nieve:noche','heroe,amplio','monte 0 -24 1; colgado .3 -7 .95 @1.2','','¿QUÉ HARÍAS?','AB=Seguir sujetando|Cortar la cuerda'),
 ])
 EP('w46-cuerda-2','1985','EL REGRESO','Cortó la cuerda, y su amigo volvió 🏔️ (Parte 2)',['Wikipedia: Touching the Void (book)','Wikipedia: Joe Simpson (mountaineer)','Sports Illustrated Vault: Back to the Brink','Red Bulletin: Joe Simpson interview'],[
-("Simon tenía a su amigo colgando de una cuerda, y la cortó.",'nieve:tormenta','amplio,cara','monte 0 -20 1','explorador 0 0 0 alarma','LA CORTÓ','shake'),
+("Simon tenía a su amigo colgando de una cuerda, y la cortó.",'nieve:tormenta','amplio,cara','monte 0 -24 1; colgado .5 -3 .95 @1.3','','LA CORTÓ','shake'),
 ("Aguantó más de una hora, hasta que él también se estaba resbalando.",'nieve:noche','cerca,baja','luna -5 -28','explorador 0 .3 0 alarma','UNA HORA'),
 ("Al día siguiente vio una grieta enorme, y pensó que Joe estaba muerto.",'hielo:dia','grua,lejos','iceberg 0 -12 1.2','explorador 0 .6 180 duda','LA GRIETA'),
-("Pero Joe había caído dentro de la grieta, sobre un puente de nieve, y estaba vivo.",'cueva:noche','cara,orbita','iceberg -4 -6 .8; iceberg 4 -6 .8','explorador 0 .4 0 sorpresa','¡VIVO!'),
+("Pero Joe había caído dentro de la grieta, sobre un puente de nieve, y estaba vivo.",'cueva:noche','cara,cara','iceberg -4 -7 .8; iceberg 4 -7 .8','explorador 0 .4 0 sorpresa','¡VIVO!'),
 ("Salió, y se arrastró durante tres días con la pierna rota, casi sin comida ni agua.",'nieve:dia','lado,cerca','roca -3 -2 .8; roca 3 -3','explorador 0 .4 0 alarma tumbado','3 DÍAS'),
-("Y llegó al campamento unas horas antes de que Simon se fuera.",'montana:noche','lejos,cara','carpa 0 -5 1.2; fuego 2.6 -1.4 .6','explorador -1.6 .8 30 sorpresa','POR HORAS'),
-("¿Y sabes qué hizo cuando lo vio? Le dio las gracias. Y siempre lo defendió.",'montana:tarde','cara,heroe','carpa 0 -6 1.1','explorador -1 .2 40 alivio; explorador 1 .2 -40 alivio saluda','«GRACIAS»'),
+("Y llegó al campamento unas horas antes de que Simon se fuera.",'montana:noche','lejos,cara','carpa 3 -6 1; fuego -2.6 -2.4 .6','explorador -1 .4 30 sorpresa; explorador 1.4 .8 -30 alarma tumbado','POR HORAS'),
+("¿Y sabes qué hizo cuando lo vio? Le dio las gracias. Y siempre lo defendió.",'montana:tarde','cara,heroe','roca -4 -6 .8','explorador -1 .2 40 alivio; explorador 1 .2 -40 alivio saluda','«GRACIAS»'),
 ("¿Tú lo habrías perdonado?",'montana:dia','heroe,amplio','interrogacion 0 -3','explorador -1.8 0 20 duda','¿PERDONARÍAS?'),
 ])
 EP('w47-tifon-1','1944','EL TIFÓN','Un barco roto y gritos en el mar 🌊 ¿A o B?',['Wikipedia: USS Tabberer','Naval History and Heritage Command: Tabberer (DE-418)','Wikipedia: Typhoon Cobra','USNI Proceedings: In the Coils of the Cobra'],[
@@ -65,7 +65,7 @@ EP('w47-tifon-1','1944','EL TIFÓN','Un barco roto y gritos en el mar 🌊 ¿A o
 ("Los hundió un tifón, y la flota americana se había metido justo adentro.",'mar:tormenta','dron,lado','ola -3 -8 1.2; ola 3 -12 1.4; nube 0 -14','','1944'),
 ("Uno de los barcos más pequeños aguanta, pero se queda sin mástil y sin antenas.",'bunker:noche','cara,cerca','radio 2.6 -1.4 .8','capitan -1.2 .3 25 alarma; marinero 1 .4 -25 alarma brazos','SIN RADIO','shake'),
 ("Y cuando está anocheciendo, ven a un hombre en el agua.",'mar:noche','lejos,cerca','ola 4 -12 .8','marinero 0 0 0 alarma brazos','¡UN HOMBRE!'),
-("Lo suben, y les cuenta que su barco se hundió.",'bunker:sala','orbita,cara','barril 3 -2 .8','marinero -1.3 .2 35 alarma; capitan 1.3 .2 -35 sorpresa','UN SUPERVIVIENTE'),
+("Lo suben, y les cuenta que su barco se hundió.",'bunker:sala','orbita,cara','','marinero -1.3 .2 35 alarma; capitan 1.3 .2 -35 sorpresa','UN SUPERVIVIENTE'),
 ("Entonces puede haber muchos más, entre las olas y los tiburones.",'mar:noche','grua,lejos','pez -2.6 -3 .9; ola 3 -10 .9','marinero -1.2 -.6 20 alarma brazos; marinero 1.4 .2 -20 alarma brazos','¿HAY MÁS?'),
 ("Pero la orden es clara: todos los barcos tienen que volver a puerto.",'bunker:noche','lado,cara','mapa 0 -4 1 @3','capitan 0 .3 0 duda piensa','LA ORDEN'),
 ("¿Tú qué harías? ¿A, volver a puerto, o B, seguir buscando? Comenta tu letra, y mira la parte dos.",'mar:noche','heroe,amplio','ola 0 -14 1','','¿QUÉ HARÍAS?','AB=Volver a puerto|Seguir buscando'),
@@ -87,7 +87,7 @@ EP('w49-leonov-1','1965','EL PASEO ESPACIAL','El astronauta que no cabía en su 
 ("Pero en el vacío, su traje se empezó a inflar como un globo.",'espacio:espacio','cerca,cara','tierra 5 -10 1','astronauta 0 .3 0 alarma brazos','EL TRAJE CRECE'),
 ("Se puso tan duro, que ya no podía meterse por la entrada.",'espacio:espacio','baja,lado','tierra -5 -10 1; capsula 2.6 -2.4 1','astronauta 0 .3 -30 alarma','NO CABE'),
 ("Y en unos cinco minutos, se iba a quedar a oscuras.",'espacio:espacio','lejos,cara','tierra 0 -9 1.4; sol 9 -28 .8 >4,-5,0','astronauta 0 0 0 duda','5 MINUTOS'),
-("Podía soltar un poco de oxígeno por una válvula, pero era muy peligroso.",'espacio:espacio','cara,orbita','tierra 0 -8 1.2 @-1','astronauta 0 .3 0 duda piensa','LA VÁLVULA'),
+("Podía soltar un poco de oxígeno por una válvula, pero era muy peligroso.",'espacio:espacio','cara,orbita','capsula 3 -5 .9','astronauta 0 .3 0 duda piensa','LA VÁLVULA'),
 ("¿Tú qué harías? ¿A, avisar a la Tierra, o B, abrir la válvula? Comenta tu letra, y mira la parte dos.",'espacio:espacio','heroe,amplio','tierra 0 -9 1.4 @-1','','¿QUÉ HARÍAS?','AB=Avisar a la Tierra|Abrir la válvula'),
 ])
 EP('w50-leonov-2','1965','PERDIDOS EN EL HIELO','Salió vivo del espacio y cayó en un bosque 🌲 (Parte 2)',['Smithsonian Air & Space: The Nightmare of Voskhod 2','Wikipedia: Voskhod 2','RussianSpaceWeb: Voskhod 2 landing'],[
