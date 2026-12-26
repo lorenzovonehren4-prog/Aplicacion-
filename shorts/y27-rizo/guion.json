@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Estos dos valientes se lanzan a un aro de madera que te pone de cabeza, ¡y bajan agarrándose el cuello!",
-  "gap": 0.35,
+  "gap": 0.5,
   "v": "J",
   "pausa": 0.35,
   "son": [
@@ -10,20 +10,58 @@
     "lanzan",
     "tren"
    ]
+  ],
+  "dur": 5.68,
+  "pal": [
+   0,
+   0.36,
+   0.54,
+   1.02,
+   1.34,
+   1.72,
+   1.82,
+   1.94,
+   2.12,
+   2.24,
+   2.6,
+   2.76,
+   2.92,
+   3.18,
+   3.32,
+   3.76,
+   4.24,
+   4.58,
+   5.18,
+   5.32
   ]
  },
  {
   "id": "s1",
   "t": "Fue en mil ochocientos noventa y cinco, en Coney Island, Nueva York.",
-  "gap": 0.15,
+  "gap": 0.46,
   "v": "J",
   "pausa": 0.15,
-  "son": []
+  "son": [],
+  "dur": 3.31,
+  "pal": [
+   0,
+   0.15,
+   0.33,
+   0.445,
+   0.79,
+   1.02,
+   1.078,
+   1.25,
+   1.91,
+   2.21,
+   2.75,
+   2.93
+  ]
  },
  {
   "id": "s2",
   "t": "Se cuenta que antes de subir gente la probaron con sacos de arena, y hasta con monos.",
-  "gap": 0.3,
+  "gap": 0.34,
   "v": "C",
   "pausa": 0.3,
   "son": [
@@ -31,20 +69,58 @@
     "monos",
     "rata"
    ]
+  ],
+  "dur": 4.24,
+  "pal": [
+   0,
+   0.14,
+   0.36,
+   0.56,
+   0.8,
+   0.96,
+   1.1,
+   1.48,
+   1.8,
+   2.12,
+   2.3,
+   2.7,
+   2.8,
+   3.04,
+   3.38,
+   3.5,
+   3.74
   ]
  },
  {
   "id": "s3",
   "t": "El rizo era un círculo perfecto, y parecía una buena idea. ¿Qué podía salir mal?",
-  "gap": 0.45,
+  "gap": 0.5,
   "v": "J",
   "pausa": 0.45,
-  "son": []
+  "son": [],
+  "dur": 4.42,
+  "pal": [
+   0.06,
+   0.26,
+   0.5,
+   0.66,
+   0.8,
+   1.24,
+   1.82,
+   2.04,
+   2.36,
+   2.54,
+   2.7,
+   3.4,
+   3.48,
+   3.82,
+   4.08
+  ]
  },
  {
   "id": "s4",
   "t": "Pues que el carrito entraba en el círculo y, ¡zas!, el golpe te hundía la cabeza entre los hombros.",
-  "gap": 0.3,
+  "gap": 0.29,
   "v": "D",
   "pausa": 0.3,
   "son": [
@@ -52,12 +128,34 @@
     "zas",
     "boom"
    ]
+  ],
+  "dur": 5.07,
+  "pal": [
+   0,
+   0.14,
+   0.28,
+   0.4,
+   0.72,
+   1.22,
+   1.3,
+   1.4,
+   1.78,
+   2.1,
+   2.78,
+   2.94,
+   3.18,
+   3.42,
+   3.86,
+   3.98,
+   4.3,
+   4.48,
+   4.64
   ]
  },
  {
   "id": "s5",
   "t": "Así que muchos subían una vez, y nunca más.",
-  "gap": 0.35,
+  "gap": 0.46,
   "v": "C",
   "pausa": 0.35,
   "son": [
@@ -65,6 +163,18 @@
     "nunca",
     "error"
    ]
+  ],
+  "dur": 2.46,
+  "pal": [
+   0,
+   0.32,
+   0.48,
+   0.7,
+   1.06,
+   1.26,
+   1.48,
+   1.72,
+   2.0
   ]
  },
  {
@@ -73,12 +183,33 @@
   "gap": 0.6,
   "v": "J",
   "pausa": 0.6,
-  "son": []
+  "son": [],
+  "dur": 4.86,
+  "pal": [
+   0,
+   0.22,
+   0.4,
+   0.68,
+   1.16,
+   1.3,
+   1.74,
+   1.92,
+   2.04,
+   2.22,
+   2.36,
+   2.86,
+   3.02,
+   3.2,
+   3.48,
+   4.2,
+   4.42,
+   4.58
+  ]
  },
  {
   "id": "s7",
   "t": "Piensa en un tobogán: si se curva poco a poco, te deslizas; pero si dobla de golpe, te estampas.",
-  "gap": 0.3,
+  "gap": 0.33,
   "v": "J",
   "pausa": 0.3,
   "son": [
@@ -90,28 +221,92 @@
     "estampas",
     "martillo"
    ]
+  ],
+  "dur": 5.23,
+  "pal": [
+   0,
+   0.28,
+   0.4,
+   0.5,
+   1.2,
+   1.3,
+   1.46,
+   1.74,
+   2.0,
+   2.12,
+   2.58,
+   2.66,
+   3.42,
+   3.62,
+   3.76,
+   4.0,
+   4.14,
+   4.56,
+   4.62
   ]
  },
  {
   "id": "s8",
   "t": "Y el círculo dobla de golpe justo abajo, que es donde vas más rápido.",
-  "gap": 0.35,
+  "gap": 0.5,
   "v": "J",
   "pausa": 0.35,
-  "son": []
+  "son": [],
+  "dur": 3.68,
+  "pal": [
+   0.06,
+   0.24,
+   0.36,
+   0.68,
+   1.08,
+   1.22,
+   1.46,
+   1.78,
+   2.5,
+   2.62,
+   2.72,
+   2.82,
+   3.1,
+   3.24
+  ]
  },
  {
   "id": "s9",
   "t": "¿La solución? Una gota puesta boca abajo. La curva suave va al pie, y la cerrada va arriba, donde vas más lento.",
-  "gap": 0.3,
+  "gap": 0.47,
   "v": "J",
   "pausa": 0.3,
-  "son": []
+  "son": [],
+  "dur": 6.51,
+  "pal": [
+   0,
+   0.11,
+   0.87,
+   1.05,
+   1.43,
+   1.79,
+   1.95,
+   2.75,
+   2.87,
+   3.15,
+   3.57,
+   3.73,
+   3.89,
+   4.01,
+   4.39,
+   4.49,
+   4.87,
+   5.09,
+   5.69,
+   5.79,
+   6.01,
+   6.15
+  ]
  },
  {
   "id": "s10",
   "t": "En una carrera se ve clarito: el círculo te aplasta, y la gota te lleva.",
-  "gap": 0.3,
+  "gap": 0.46,
   "v": "D",
   "pausa": 0.3,
   "son": [
@@ -119,20 +314,50 @@
     "Carrera",
     "aplauso"
    ]
+  ],
+  "dur": 3.91,
+  "pal": [
+   0.03,
+   0.23,
+   0.37,
+   0.67,
+   0.83,
+   0.93,
+   1.65,
+   1.79,
+   2.15,
+   2.33,
+   2.75,
+   3.05,
+   3.21,
+   3.45,
+   3.55
   ]
  },
  {
   "id": "s11",
   "t": "Y tardaron unos ochenta años en dar con ella.",
-  "gap": 0.2,
+  "gap": 0.5,
   "v": "J",
   "pausa": 0.2,
-  "son": []
+  "son": [],
+  "dur": 2.23,
+  "pal": [
+   0,
+   0.12,
+   0.52,
+   0.68,
+   1.06,
+   1.48,
+   1.68,
+   1.78,
+   1.96
+  ]
  },
  {
   "id": "s12",
   "t": "Por eso hoy das la misma vuelta, y bajas riéndote.",
-  "gap": 0.35,
+  "gap": 0.44,
   "v": "J",
   "pausa": 0.35,
   "son": [
@@ -140,6 +365,19 @@
     "riéndote",
     "risa"
    ]
+  ],
+  "dur": 2.67,
+  "pal": [
+   0.02,
+   0.14,
+   0.32,
+   0.6,
+   0.78,
+   0.96,
+   1.18,
+   1.5,
+   1.86,
+   2.14
   ]
  },
  {
@@ -147,6 +385,25 @@
   "t": "¿Y tú, en cuál te subes? ¿A, el círculo, o B, la gota? Comenta tu letra.",
   "gap": 0.5,
   "v": "J",
-  "son": []
+  "son": [],
+  "dur": 4.52,
+  "pal": [
+   0.01,
+   0.11,
+   0.55,
+   0.61,
+   0.73,
+   0.87,
+   1.55,
+   1.89,
+   2.01,
+   2.33,
+   2.75,
+   3.09,
+   3.11,
+   3.51,
+   4.07,
+   4.21
+  ]
  }
 ]
