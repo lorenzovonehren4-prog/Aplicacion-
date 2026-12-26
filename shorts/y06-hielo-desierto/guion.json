@@ -1,9 +1,8 @@
 [
  {
   "id": "s0",
-  "t": "Tiró agua en medio del desierto, y se puso a esperar que fuera hielo.",
-  "gap": 0.322,
-  "dur": 4.203
+  "t": "Este hombre tiró agua en medio del desierto, y se puso a esperar que se hiciera hielo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
@@ -13,15 +12,13 @@
  },
  {
   "id": "s2",
-  "t": "Era Persia, hace más de dos mil años. Sin electricidad, claro.",
-  "gap": 0.247,
-  "dur": 3.824
+  "t": "Pero esto pasaba en Persia, hace más de dos mil años, y claro, sin electricidad.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Y al sol, el hielo dura menos que un helado.",
-  "gap": 0.393,
-  "dur": 2.819
+  "t": "El problema es que bajo ese sol, el hielo dura menos que un helado.",
+  "gap": 0.2
  },
  {
   "id": "s4",
@@ -31,62 +28,52 @@
  },
  {
   "id": "s5",
-  "t": "En las noches de invierno, llenaban un estanque muy poco profundo.",
-  "gap": 0.374,
-  "dur": 3.172
+  "t": "Y en las noches de invierno, llenaban un estanque muy poco profundo.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "El truco: con el cielo despejado, el agua pierde su calor hacia arriba.",
-  "gap": 0.363,
-  "dur": 3.991
+  "t": "Ahí está el truco: cuando el cielo está despejado, el agua pierde su calor hacia arriba.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Tanto, que puede helarse con el aire por encima de cero.",
-  "gap": 0.42,
-  "dur": 3.142
+  "t": "Pierde tanto, que puede congelarse aunque el aire esté por encima de cero.",
+  "gap": 0.2
  },
  {
   "id": "s8",
-  "t": "Antes del amanecer, rompían el hielo,",
-  "gap": 0.138,
-  "dur": 2.04
+  "t": "Entonces, antes del amanecer, rompían el hielo,",
+  "gap": 0.2
  },
  {
   "id": "s9",
-  "t": "y a correr, que venía el sol.",
-  "gap": 0.411,
-  "dur": 1.6
+  "t": "y salían corriendo, porque ya venía el sol.",
+  "gap": 0.2
  },
  {
   "id": "s10",
-  "t": "Lo guardaban en una nevera de barro. Algunas, altas como un edificio de seis pisos.",
-  "gap": 0.42,
-  "dur": 4.846
+  "t": "Lo guardaban en una especie de nevera de barro. Algunas eran altas como un edificio de seis pisos.",
+  "gap": 0.2
  },
  {
   "id": "s11",
-  "t": "Debajo había un pozo, con capas de hielo y de paja.",
-  "gap": 0.419,
-  "dur": 3.017
+  "t": "Debajo había un pozo, donde ponían capas de hielo y de paja.",
+  "gap": 0.2
  },
  {
   "id": "s12",
-  "t": "Muros de dos metros frenaban el calor, y el aire caliente salía por arriba.",
-  "gap": 0.408,
-  "dur": 4.159
+  "t": "Los muros, de dos metros, frenaban el calor, y el aire caliente se escapaba por arriba.",
+  "gap": 0.2
  },
  {
   "id": "s13",
-  "t": "Meses después, en pleno verano, sacaban hielo. En el desierto.",
-  "gap": 0.404,
-  "dur": 4.309
+  "t": "Y meses después, en pleno verano, sacaban hielo en medio del desierto.",
+  "gap": 0.2
  },
  {
   "id": "s14",
-  "t": "¿Tú qué harías? ¿A, un postre helado, o B, venderlo carísimo? Comenta tu letra.",
-  "gap": 0.5,
-  "dur": 5.299
+  "t": "¿Y tú, qué harías con él? ¿A, un postre helado, o B, venderlo carísimo? Comenta tu letra.",
+  "gap": 0.5
  }
 ]

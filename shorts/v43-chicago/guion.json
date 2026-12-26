@@ -1,58 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Durante más de un siglo se culpó a una vaca de quemar una ciudad.",
-  "gap": 0.3,
-  "dur": 4.013,
-  "voz": "M"
+  "t": "Durante más de cien años le echaron la culpa a esta vaca de quemar una ciudad entera.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Todo era de madera y llevaba meses sin llover.",
-  "gap": 0.2,
-  "dur": 2.807,
-  "voz": "M"
+  "t": "Fue en Chicago, en mil ochocientos setenta y uno. Casi todo era de madera, y llevaba meses sin llover.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "El fuego empezó en el granero de la familia O'Leary.",
-  "gap": 0.2,
-  "dur": 3.351,
-  "voz": "M"
+  "t": "El fuego empezó en el granero de una familia, los O'Leary.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "La historia decía que su vaca pateó un farol.",
-  "gap": 0.3,
-  "dur": 2.781,
-  "voz": "M"
+  "t": "Y la gente empezó a contar que su vaca había pateado un farol.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Un periodista reconoció después que se lo había inventado.",
-  "gap": 0.3,
-  "dur": 2.838,
-  "voz": "N"
+  "t": "Pero un periodista reconoció años después que esa historia se la habían inventado.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "El incendio duró más de un día y dejó a unas cien mil personas sin hogar.",
-  "gap": 0.3,
-  "dur": 4.926,
-  "voz": "P"
+  "t": "El incendio duró más de un día, y dejó a unas cien mil personas sin hogar.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "La ciudad se reconstruyó y en poco tiempo levantó los primeros rascacielos.",
-  "gap": 0.2,
-  "dur": 4.762,
-  "voz": "M"
+  "t": "Después la ciudad se reconstruyó, y en pocos años levantó los primeros rascacielos.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "En mil novecientos noventa y siete la ciudad absolvió a la vaca. ¿Justicia tardía?",
-  "gap": 0.5,
-  "dur": 5.333,
-  "voz": "M"
+  "t": "¿Y la vaca? En mil novecientos noventa y siete, la ciudad por fin la declaró inocente. ¿No es un poquito tarde?",
+  "gap": 0.5
  }
 ]

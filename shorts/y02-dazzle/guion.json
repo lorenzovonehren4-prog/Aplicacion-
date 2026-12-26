@@ -1,92 +1,77 @@
 [
  {
   "id": "s0",
-  "t": "Los submarinos los cazaban, y ellos pintaron sus barcos a rayas chillonas.",
-  "gap": 0.215,
-  "dur": 4.276
+  "t": "Los submarinos estaban cazando a estos barcos, y a ellos se les ocurrió pintarlos con rayas chillonas.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Se veían desde lejísimos. Parecía una locura.",
-  "gap": 0.332,
-  "dur": 2.899
+  "t": "Se veían desde lejísimos, así que parecía una locura.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Mil novecientos diecisiete. Alemania hundía barcos británicos a diario.",
-  "gap": 0.329,
-  "dur": 4.071
+  "t": "Era mil novecientos diecisiete, en plena guerra, y Alemania hundía barcos británicos a diario.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "¿Pintarlos de gris? No bastaba: el cielo cambia, y el humo delata.",
-  "gap": 0.42,
-  "dur": 4.193
+  "t": "¿Y por qué no pintarlos de gris? Porque no bastaba: el cielo cambia de color, y el humo los delata.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "El pintor Norman Wilkinson pensó al revés: si no puedes esconderlo, confunde.",
-  "gap": 0.42,
-  "dur": 4.415
+  "t": "Entonces el pintor Norman Wilkinson pensó al revés: si no puedes esconder un barco, confunde al que lo mira.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "¿Hacerlo más visible? Suena a broma.",
-  "gap": 0.42,
-  "dur": 2.465
+  "t": "¿Y para eso lo hacía más visible? Sonaba a broma.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Se cuenta que lo probó con el rey: un barquito, un periscopio, ¿adónde va?",
-  "gap": 0.384,
-  "dur": 4.016
+  "t": "Se cuenta que lo probó con el rey: le puso un barquito delante de un periscopio, y le preguntó hacia dónde iba.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Al sur, dijo el rey. Iba casi al este.",
-  "gap": 0.42,
-  "dur": 2.934
+  "t": "El rey dijo que al sur, pero el barquito iba casi al este.",
+  "gap": 0.2
  },
  {
   "id": "s8",
-  "t": "¿El truco? El torpedo es lento: se apunta adonde el barco estará.",
-  "gap": 0.42,
-  "dur": 3.64
+  "t": "¿Por qué funciona? Porque el torpedo es lento, y hay que apuntar adonde el barco va a estar.",
+  "gap": 0.2
  },
  {
   "id": "s9",
-  "t": "El capitán mira unos segundos, y adivina el rumbo por la forma del casco.",
-  "gap": 0.42,
-  "dur": 3.247
+  "t": "Así que el capitán mira unos segundos, y adivina el rumbo por la forma del casco.",
+  "gap": 0.2
  },
  {
   "id": "s10",
-  "t": "Pero las rayas rompen esa forma. ¿Viene, o se va?",
-  "gap": 0.42,
-  "dur": 3.208
+  "t": "Pero las rayas rompen esa forma, y ya no sabes si el barco viene o se va.",
+  "gap": 0.2
  },
  {
   "id": "s11",
-  "t": "Unos grados de error, y el torpedo pasa de largo.",
-  "gap": 0.42,
-  "dur": 2.422
+  "t": "Y con unos grados de error, el torpedo pasa de largo.",
+  "gap": 0.2
  },
  {
   "id": "s12",
-  "t": "Pintaron más de dos mil.",
-  "gap": 0.391,
-  "dur": 1.267
+  "t": "Al final pintaron más de dos mil barcos.",
+  "gap": 0.2
  },
  {
   "id": "s13",
-  "t": "¿Funcionó? Aún se discute. Un estudio de dos mil veinticinco dice que engañaban, pero poco.",
-  "gap": 0.42,
-  "dur": 5.088
+  "t": "¿Pero de verdad funcionó? Todavía se discute. Un estudio de dos mil veinticinco dice que engañaban, pero poco.",
+  "gap": 0.2
  },
  {
   "id": "s14",
-  "t": "¿En cuál navegarías? ¿A, el gris, o B, el de rayas? Comenta tu letra.",
-  "gap": 0.5,
-  "dur": 4.633
+  "t": "¿Y tú, en cuál navegarías? ¿A, en el gris, o B, en el de rayas? Comenta tu letra.",
+  "gap": 0.5
  }
 ]

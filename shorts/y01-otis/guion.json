@@ -1,57 +1,48 @@
 [
  {
   "id": "s0",
-  "t": "Se subió a un ascensor, y mandó cortar la única cuerda que lo sostenía.",
-  "gap": 0.374,
-  "dur": 4.122
+  "t": "Este hombre se subió a un ascensor, y mandó cortar la única cuerda que lo sostenía.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Abajo, la gente se tapaba los ojos.",
-  "gap": 0.385,
-  "dur": 2.356
+  "t": "Abajo, la gente se tapaba los ojos para no mirar.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Nueva York, mil ochocientos cincuenta y cuatro. Los montacargas se caían sin avisar.",
-  "gap": 0.297,
-  "dur": 4.855
+  "t": "Fue en Nueva York, en mil ochocientos cincuenta y cuatro. En esa época los montacargas se caían sin avisar.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Bastaba una cuerda vieja, y adiós.",
-  "gap": 0.389,
-  "dur": 2.094
+  "t": "Bastaba con que la cuerda estuviera vieja, y adiós.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Elisha Otis inventó un freno, pero casi nadie se lo compraba.",
-  "gap": 0.29,
-  "dur": 3.193
+  "t": "Elisha Otis había inventado un freno para eso, pero casi nadie se lo compraba.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Así que cargó una plataforma de cajas, se puso encima, y pidió que lo subieran bien alto.",
-  "gap": 0.399,
-  "dur": 4.764
+  "t": "Así que cargó una plataforma con cajas, se puso encima, y pidió que lo subieran bien alto.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Arriba, un hombre levantó el hacha.",
-  "gap": 0.3,
-  "dur": 2.211
+  "t": "Entonces, arriba, un hombre levantó el hacha.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Y de un golpe, partió la cuerda.",
-  "gap": 0.336,
-  "dur": 1.893
+  "t": "Y de un solo golpe, partió la cuerda.",
+  "gap": 0.2
  },
  {
   "id": "s8",
-  "t": "La multitud gritó. La plataforma cayó unos centímetros, y se frenó en seco.",
-  "gap": 0.41,
-  "dur": 4.407
+  "t": "La multitud gritó. Pero la plataforma cayó unos centímetros, y se frenó en seco.",
+  "gap": 0.2
  },
  {
   "id": "s9",
@@ -61,32 +52,27 @@
  },
  {
   "id": "s10",
-  "t": "¿El truco? Arriba llevaba un muelle de carro. La cuerda tensa lo mantenía doblado.",
-  "gap": 0.311,
-  "dur": 4.526
+  "t": "¿Cuál era el truco? Que arriba llevaba un muelle, y la cuerda tensa lo mantenía doblado.",
+  "gap": 0.2
  },
  {
   "id": "s11",
-  "t": "Sin cuerda, el muelle se abre de golpe, y clava dos ganchos en los dientes de los rieles.",
-  "gap": 0.307,
-  "dur": 4.54
+  "t": "Pero si la cuerda se rompe, el muelle se abre de golpe, y clava dos ganchos en los dientes de los rieles.",
+  "gap": 0.2
  },
  {
   "id": "s12",
-  "t": "Y cuanto más pesa la carga, más fuerte se agarra.",
-  "gap": 0.336,
-  "dur": 2.63
+  "t": "Y lo mejor es que cuanto más pesa la carga, más fuerte se agarra.",
+  "gap": 0.2
  },
  {
   "id": "s13",
-  "t": "Sin aquel hachazo, quizá hoy no habría rascacielos.",
-  "gap": 0.41,
-  "dur": 2.899
+  "t": "Sin ese hachazo, quizá hoy no tendríamos rascacielos.",
+  "gap": 0.2
  },
  {
   "id": "s14",
-  "t": "¿Tú te habrías subido? ¿A, sí, o B, ni loco? Comenta tu letra.",
-  "gap": 0.5,
-  "dur": 5.308
+  "t": "¿Y tú, te habrías subido? ¿A, sí, o B, ni loco? Comenta tu letra.",
+  "gap": 0.5
  }
 ]

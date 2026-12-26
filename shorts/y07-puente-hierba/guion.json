@@ -1,81 +1,68 @@
 [
  {
   "id": "s0",
-  "t": "Cada año, cortan su propio puente, y lo tiran al río. A propósito.",
-  "gap": 0.217,
-  "dur": 4.189
+  "t": "Cada año, estas personas cortan su propio puente, y lo tiran al río a propósito.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "¿Y el nuevo? Lo hacen con hierba.",
-  "gap": 0.22,
-  "dur": 1.978
+  "t": "¿Y el puente nuevo? Lo hacen con hierba.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "La misma que comen las llamas.",
-  "gap": 0.276,
-  "dur": 1.367
+  "t": "Sí, la misma hierba que se comen las llamas.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Los incas tenían quizá doscientos puentes así, por todos los Andes.",
-  "gap": 0.235,
-  "dur": 3.989
+  "t": "Los incas tenían quizá unos doscientos puentes así, por todos los Andes.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "A los españoles les daba pánico: aquello se movía a cada paso.",
-  "gap": 0.314,
-  "dur": 3.413
+  "t": "Y a los españoles les daba pánico cruzarlos, porque se movían a cada paso.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Intentaron hacer uno de piedra sobre el Apurímac. Fue un fracaso.",
-  "gap": 0.303,
-  "dur": 3.315
+  "t": "Por eso intentaron hacer uno de piedra sobre el río Apurímac, pero fue un fracaso.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "¿Y la hierba? Aguantando.",
-  "gap": 0.235,
-  "dur": 1.62
+  "t": "¿Y el de hierba? Seguía aguantando.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿El secreto? Una brizna sola se rompe con dos dedos.",
-  "gap": 0.276,
-  "dur": 3.236
+  "t": "¿Cuál es el secreto? Mira: una brizna sola la rompes con dos dedos.",
+  "gap": 0.2
  },
  {
   "id": "s8",
-  "t": "Pero al torcerlas juntas, se aprietan, y ya no resbalan.",
-  "gap": 0.306,
-  "dur": 3.337
+  "t": "Pero si tuerces muchas juntas, se aprietan entre ellas, y ya no se resbalan.",
+  "gap": 0.2
  },
  {
   "id": "s9",
-  "t": "Muchas cuerdas finas hacen una soga. Y varias sogas trenzadas, un cable.",
-  "gap": 0.265,
-  "dur": 4.361
+  "t": "Con muchas cuerdas finas haces una soga, y con varias sogas trenzadas, un cable.",
+  "gap": 0.2
  },
  {
   "id": "s10",
-  "t": "Así, el peso se reparte entre miles de briznas.",
-  "gap": 0.243,
-  "dur": 2.724
+  "t": "Así, el peso se reparte entre miles y miles de briznas.",
+  "gap": 0.2
  },
  {
   "id": "s11",
-  "t": "Según las pruebas, sus cables aguantan unas siete toneladas. Un elefante.",
-  "gap": 0.261,
-  "dur": 4.231
+  "t": "Según las pruebas, sus cables aguantan unas siete toneladas, más o menos lo que pesa un elefante grande.",
+  "gap": 0.2
  },
  {
   "id": "s12",
-  "t": "Pero la hierba se pudre.",
-  "gap": 0.19,
-  "dur": 1.027
+  "t": "El único problema es que la hierba se pudre.",
+  "gap": 0.2
  },
  {
   "id": "s13",
@@ -85,14 +72,12 @@
  },
  {
   "id": "s14",
-  "t": "En unos días, puente nuevo. El último de los incas.",
-  "gap": 0.25,
-  "dur": 2.974
+  "t": "Y en unos días ya tienen puente nuevo: el último de los incas.",
+  "gap": 0.2
  },
  {
   "id": "s15",
-  "t": "¿Tú cruzarías? ¿A, sin mirar abajo, o B, ni loco? Comenta tu letra.",
-  "gap": 0.5,
-  "dur": 4.904
+  "t": "¿Y tú, lo cruzarías? ¿A, sin mirar abajo, o B, ni loco? Comenta tu letra.",
+  "gap": 0.5
  }
 ]

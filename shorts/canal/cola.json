@@ -492,157 +492,218 @@
   {
    "carpeta": "i20-onoda",
    "publicar": "2026-12-25T17:30:00Z",
-   "id": "-hhcP6owBcM"
+   "id": "-hhcP6owBcM",
+   "estado": "publicado"
   },
   {
    "carpeta": "j01-incendio-londres",
    "publicar": "2026-12-26T00:30:00Z",
-   "id": "umCK2Uvqwk8"
+   "id": "umCK2Uvqwk8",
+   "estado": "publicado"
   },
   {
    "carpeta": "j02-eclipse-colon",
-   "publicar": "2026-12-26T17:30:00Z",
-   "id": "MrUIXfro5PU"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "MrUIXfro5PU",
+   "estado": "publicado"
   },
   {
    "carpeta": "j03-hindenburg",
-   "publicar": "2026-12-27T00:30:00Z",
-   "id": "Ldk2nc2DKE0"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "Ldk2nc2DKE0",
+   "estado": "publicado"
   },
   {
    "carpeta": "j04-lucy",
-   "publicar": "2026-12-27T17:30:00Z",
-   "id": "zisHoJlc5jc"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "zisHoJlc5jc",
+   "estado": "publicado"
   },
   {
    "carpeta": "j05-penicilina",
-   "publicar": "2026-12-28T00:30:00Z",
-   "id": "BHSXHBFPYdY"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "BHSXHBFPYdY",
+   "estado": "publicado"
   },
   {
    "carpeta": "j06-otzi",
-   "publicar": "2026-12-28T17:30:00Z",
-   "id": "Eb8XLErYhKk"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "Eb8XLErYhKk",
+   "estado": "publicado"
   },
   {
    "carpeta": "j07-juana-arco",
-   "publicar": "2026-12-29T00:30:00Z",
-   "id": "705nWhkHsv4"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "705nWhkHsv4",
+   "estado": "publicado"
   },
   {
    "carpeta": "j08-mineros-chile",
-   "publicar": "2026-12-29T17:30:00Z",
-   "id": "fGRnafAOWjE"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "fGRnafAOWjE",
+   "estado": "publicado"
   },
   {
    "carpeta": "j09-napoleon-altura",
-   "publicar": "2026-12-30T00:30:00Z",
-   "id": "2Mm-zffHyYM"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "2Mm-zffHyYM",
+   "estado": "publicado"
   },
   {
    "carpeta": "j10-cuervos-torre",
-   "publicar": "2026-12-30T17:30:00Z",
-   "id": "O0ukjsmls2k"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "O0ukjsmls2k",
+   "estado": "publicado"
   },
   {
    "carpeta": "j11-alejandria",
-   "publicar": "2026-12-31T00:30:00Z",
-   "id": "KafVMv44Qg0"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "KafVMv44Qg0",
+   "estado": "publicado"
   },
   {
    "carpeta": "j12-hermanos-wright",
-   "publicar": "2026-12-31T17:30:00Z",
-   "id": "X-T4G9jLo7A"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "X-T4G9jLo7A",
+   "estado": "publicado"
   },
   {
    "carpeta": "j13-caral",
-   "publicar": "2027-01-01T00:30:00Z",
-   "id": "ZCqARjyUJbg"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "ZCqARjyUJbg",
+   "estado": "publicado"
   },
   {
    "carpeta": "j14-sipan",
-   "publicar": "2027-01-01T17:30:00Z",
-   "id": "8Us3JGANNd0"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "8Us3JGANNd0",
+   "estado": "publicado"
   },
   {
    "carpeta": "j15-quipus",
-   "publicar": "2027-01-02T00:30:00Z",
-   "id": "Rjdmsum8H0U"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "Rjdmsum8H0U",
+   "estado": "publicado"
   },
   {
    "carpeta": "j16-vasa",
-   "publicar": "2027-01-02T17:30:00Z",
-   "id": "8ffbNT1jpSs"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "8ffbNT1jpSs",
+   "estado": "publicado"
   },
   {
    "carpeta": "j17-tulipanes",
-   "publicar": "2027-01-03T00:30:00Z",
-   "id": "umAPRjvfh5Y"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "umAPRjvfh5Y",
+   "estado": "publicado"
   },
   {
    "carpeta": "j18-ada-lovelace",
-   "publicar": "2027-01-03T17:30:00Z",
-   "id": "qNaVXXJ8Vh0"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "qNaVXXJ8Vh0",
+   "estado": "publicado"
   },
   {
    "carpeta": "j19-curie",
-   "publicar": "2027-01-04T00:30:00Z",
-   "id": "gYAW-vI5XDo"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "gYAW-vI5XDo",
+   "estado": "publicado"
   },
   {
    "carpeta": "j20-cerebro-einstein",
-   "publicar": "2027-01-04T17:30:00Z",
-   "id": "ka5dG5IQqx0"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "ka5dG5IQqx0",
+   "estado": "publicado"
   },
   {
    "carpeta": "q01-carrington-3d",
-   "publicar": "2027-01-05T00:30:00Z",
-   "id": "1ojsRb512xg"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "1ojsRb512xg",
+   "estado": "publicado"
   },
   {
    "carpeta": "q02-sarajevo-3d",
-   "publicar": "2027-01-05T17:30:00Z",
-   "id": "hf02yEp13bE"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "hf02yEp13bE",
+   "estado": "publicado"
   },
   {
    "carpeta": "p01-liechtenstein-3d",
-   "publicar": "2027-01-06T00:30:00Z",
-   "id": "IUcK6ABxuY4"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "IUcK6ABxuY4",
+   "estado": "publicado"
   },
   {
    "carpeta": "m01-roanoke",
-   "publicar": "2027-01-06T17:30:00Z",
-   "id": "pHQUpiUBVac"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "pHQUpiUBVac",
+   "estado": "publicado"
   },
   {
    "carpeta": "m02-dyatlov",
-   "publicar": "2027-01-07T00:30:00Z",
-   "id": "AW-TtX87Vh4"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "AW-TtX87Vh4",
+   "estado": "publicado"
   },
   {
    "carpeta": "m03-agatha-christie",
-   "publicar": "2027-01-07T17:30:00Z",
-   "id": "8fhJxsROPcA"
+   "publicar": "2026-12-26T08:02:00Z",
+   "id": "8fhJxsROPcA",
+   "estado": "publicado"
   },
   {
    "carpeta": "m04-piedras-valle-muerte",
    "publicar": "2027-01-08T00:30:00Z",
-   "id": "NvsITA57aO8"
+   "id": "NvsITA57aO8",
+   "estado": "no está en YouTube (26-dic-2026)"
   },
   {
    "carpeta": "m05-codex-gigas",
    "publicar": "2027-01-08T17:30:00Z",
-   "id": "P1pnARHvqGM"
+   "id": "P1pnARHvqGM",
+   "estado": "no está en YouTube (26-dic-2026)"
   },
   {
    "carpeta": "m06-cicada-3301",
    "publicar": "2027-01-09T00:30:00Z",
-   "id": "SJWvwwLhUow"
+   "id": "SJWvwwLhUow",
+   "estado": "no está en YouTube (26-dic-2026)"
   },
   {
    "carpeta": "m08-hombre-tollund",
    "publicar": "2027-01-09T17:30:00Z",
-   "id": "v_H2idaTq58"
+   "id": "v_H2idaTq58",
+   "estado": "no está en YouTube (26-dic-2026)"
+  },
+  {
+   "carpeta": "y21-dodge",
+   "publicar": "2026-12-26T15:00:00Z",
+   "id": "eu9m7zRoFLg"
+  },
+  {
+   "carpeta": "y18-corte-luz",
+   "publicar": "2026-12-26T17:30:00Z",
+   "id": "8B9IvdcW6H8"
+  },
+  {
+   "carpeta": "y17-dengue-fiebre",
+   "publicar": "2026-12-26T21:00:00Z",
+   "id": "PWOqu0NLLDw"
+  },
+  {
+   "carpeta": "y26-aceite-mar",
+   "publicar": "2026-12-27T00:30:00Z",
+   "id": "zzUGS278Uuw"
+  },
+  {
+   "carpeta": "y23-sismo-dragones",
+   "publicar": "2026-12-27T15:00:00Z",
+   "id": "_3773ces5Pw"
+  },
+  {
+   "carpeta": "y16-dengue-balde",
+   "publicar": "2026-12-27T17:30:00Z",
+   "id": "Z3su2yAoHNw"
   }
  ]
 }

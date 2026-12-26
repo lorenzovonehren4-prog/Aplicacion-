@@ -19,14 +19,14 @@ EP('v42-mascara-hierro','1698','LA MÁSCARA DE HIERRO','Un preso al que nadie po
 ("El secreto sigue abierto. ¿Tú quién crees que era?",'cueva:tarde','heroe,amplio','muro -5 -6; interrogacion 2.6 -1','monje -1.4 0 20 duda','¿TÚ QUÉ?'),
 ])
 EP('v43-chicago','1871','EL GRAN INCENDIO DE CHICAGO','Culparon a una vaca que no tuvo la culpa 🐄',['Britannica: Chicago fire of 1871','Chicago History Museum'],[
-("Durante más de un siglo se culpó a una vaca de quemar una ciudad.",'ciudad:noche','amplio,cara','vaca 0 -2 1; fuego -5 -7 2; fuego 5 -8 2','mujer -2 1 25 alarma','¿UNA VACA?','shake'),
-("Todo era de madera y llevaba meses sin llover.",'ciudad:tarde','grua,lado','casa -3 -5; casa 0 -5.4; casa 3 -5; sol 9 -28','obrero 0 1 90 duda camina','1871'),
-("El fuego empezó en el granero de la familia O'Leary.",'interior:noche','cara,cerca','barril -3 -2; fuego 2.4 -2 1; vaca -2 -4 .8','mujer 0 0 0 alarma','EL GRANERO'),
-("La historia decía que su vaca pateó un farol.",'campo:noche','lado,cara','vaca -1 -1 .9; fuego 2 0 .5; casa -6 -8; luna 6 -22','','UN FAROL'),
-("Un periodista reconoció después que se lo había inventado.",'interior:sala','cerca,orbita','mesa 0 -1.6; carta 0 -1.6 .7 @1.9','periodista -1.2 0 30 alivio escribe; policia 1.4 0 -30 sorpresa','INVENTADO'),
-("El incendio duró más de un día y dejó a unas cien mil personas sin hogar.",'ciudad:noche','dron,lejos','fuego -5 -5 2.2; fuego 0 -9 2.8; fuego 5 -5 2.2; humo -3 -11; humo 3 -11','mujer -1 3 180 alarma corre; hombre 1.2 3 180 alarma corre','100.000'),
-("La ciudad se reconstruyó y en poco tiempo levantó los primeros rascacielos.",'calle_nueva:dia','subir,amplio','torre -6 -10; bandera -3 -1; bandera_azul 3 -1','ingeniero -1.4 1 20 alivio señala; obrero 1.4 1 -20 alivio brazos','RASCACIELOS'),
-("En mil novecientos noventa y siete la ciudad absolvió a la vaca. ¿Justicia tardía?",'campo:dia','heroe,amplio','vaca 1.4 -3 1; interrogacion -2.6 -1; arbol -6 -8','','INOCENTE'),
+("Durante más de cien años le echaron la culpa a esta vaca de quemar una ciudad entera.",'ciudad:noche','amplio,cara','vaca 0 -2 1; fuego -5 -7 2; fuego 5 -8 2','mujer -2 1 25 alarma','¿UNA VACA?','shake'),
+("Fue en Chicago, en mil ochocientos setenta y uno. Casi todo era de madera, y llevaba meses sin llover.",'ciudad:tarde','grua,lado','casa -3 -5; casa 0 -5.4; casa 3 -5; sol 9 -28','obrero 0 1 90 duda camina','1871'),
+("El fuego empezó en el granero de una familia, los O'Leary.",'interior:noche','cara,cerca','barril -3 -2; fuego 2.4 -2 1; vaca -2 -4 .8','mujer 0 0 0 alarma','EL GRANERO'),
+("Y la gente empezó a contar que su vaca había pateado un farol.",'campo:noche','lado,cara','vaca -1 -1 .9; fuego 2 0 .5; casa -6 -8; luna 6 -22','','UN FAROL'),
+("Pero un periodista reconoció años después que esa historia se la habían inventado.",'interior:sala','cerca,orbita','mesa 0 -1.6; carta 0 -1.6 .7 @1.9','periodista -1.2 0 30 alivio escribe; policia 1.4 0 -30 sorpresa','INVENTADO'),
+("El incendio duró más de un día, y dejó a unas cien mil personas sin hogar.",'ciudad:noche','dron,lejos','fuego -5 -5 2.2; fuego 0 -9 2.8; fuego 5 -5 2.2; humo -3 -11; humo 3 -11','mujer -1 3 180 alarma corre; hombre 1.2 3 180 alarma corre','100.000'),
+("Después la ciudad se reconstruyó, y en pocos años levantó los primeros rascacielos.",'calle_nueva:dia','subir,amplio','torre -6 -10; bandera -3 -1; bandera_azul 3 -1','ingeniero -1.4 1 20 alivio señala; obrero 1.4 1 -20 alivio brazos','RASCACIELOS'),
+("¿Y la vaca? En mil novecientos noventa y siete, la ciudad por fin la declaró inocente. ¿No es un poquito tarde?",'campo:dia','heroe,amplio','vaca 1.4 -3 1; interrogacion -2.6 -1; arbol -6 -8','','INOCENTE'),
 ])
 EP('v44-franklin','1845','LA EXPEDICIÓN PERDIDA','Dos barcos desaparecieron en el hielo 🧊',['Britannica: John Franklin','Parks Canada: Wrecks of Erebus and Terror'],[
 ("Ciento veintinueve hombres entraron en el hielo y ninguno volvió.",'nieve:tormenta','amplio,cara','barco 0 -7 1.4; iceberg -7 -8; iceberg 7 -9','capitan 0 1 0 alarma','129 HOMBRES','shake'),

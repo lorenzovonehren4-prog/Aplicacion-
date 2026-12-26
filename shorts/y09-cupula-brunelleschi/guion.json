@@ -1,33 +1,28 @@
 [
  {
   "id": "s0",
-  "t": "Pone ladrillos inclinados sobre el vacío, y nada los sujeta por debajo.",
-  "gap": 0.274,
-  "dur": 3.583
+  "t": "Este hombre pone ladrillos inclinados sobre el vacío, y no hay nada que los sujete por debajo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Florencia tenía una catedral con un agujero gigante en el techo.",
-  "gap": 0.294,
-  "dur": 3.168
+  "t": "Es que Florencia tenía una catedral con un agujero gigante en el techo.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Lo normal era llenarlo de madera. Pero hacía falta un bosque.",
-  "gap": 0.337,
-  "dur": 3.282
+  "t": "Lo normal era sostenerlo todo con madera, pero para eso hacía falta un bosque entero.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Filippo Brunelleschi, un orfebre, dijo: yo la cierro sin eso.",
-  "gap": 0.235,
-  "dur": 3.595
+  "t": "Entonces un orfebre, Filippo Brunelleschi, dijo: yo la cierro sin eso.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Lo tomaron por loco. Según Vasari, lo sacaron a cuestas.",
-  "gap": 0.302,
-  "dur": 3.56
+  "t": "Y claro, lo tomaron por loco. Según Vasari, hasta lo sacaron a cuestas.",
+  "gap": 0.2
  },
  {
   "id": "s5",
@@ -37,56 +32,47 @@
  },
  {
   "id": "s6",
-  "t": "Nadie pudo. Él lo cascó contra la mesa, y listo.",
-  "gap": 0.216,
-  "dur": 3.105
+  "t": "Nadie pudo. Entonces él lo golpeó contra la mesa, y listo, se quedó parado.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Le dieron la obra. Primero, dos cúpulas, una dentro de otra.",
-  "gap": 0.247,
-  "dur": 3.799
+  "t": "Al final le dieron la obra. Y lo primero que hizo fueron dos cúpulas, una dentro de otra.",
+  "gap": 0.2
  },
  {
   "id": "s8",
-  "t": "La roja sostiene. La azul protege. Y el hueco ahorra peso.",
-  "gap": 0.27,
-  "dur": 4.126
+  "t": "La roja es la que sostiene, la azul la protege, y el hueco del medio ahorra peso.",
+  "gap": 0.2
  },
  {
   "id": "s9",
-  "t": "Pero arriba, los ladrillos se inclinan. Con el mortero fresco, resbalan.",
-  "gap": 0.263,
-  "dur": 3.754
+  "t": "Pero arriba, los ladrillos quedan tan inclinados, que con el mortero fresco se resbalan.",
+  "gap": 0.2
  },
  {
   "id": "s10",
-  "t": "El truco: cada pocos ladrillos, puso uno de pie.",
-  "gap": 0.251,
-  "dur": 2.99
+  "t": "Y aquí viene el truco: cada pocos ladrillos, puso uno de pie.",
+  "gap": 0.2
  },
  {
   "id": "s11",
-  "t": "Aprietan a los tumbados, como sujetalibros, mientras el mortero seca.",
-  "gap": 0.176,
-  "dur": 3.648
+  "t": "Ésos aprietan a los que están echados, como sujetalibros, mientras el mortero se seca.",
+  "gap": 0.2
  },
  {
   "id": "s12",
-  "t": "Esta espina de pez sube en espiral, y cada vuelta sostiene la siguiente.",
-  "gap": 0.169,
-  "dur": 4.289
+  "t": "Esa forma de espina de pez sube en espiral, y cada vuelta sostiene a la siguiente.",
+  "gap": 0.2
  },
  {
   "id": "s13",
-  "t": "Dieciséis años después, estaba cerrada. Y ahí sigue.",
-  "gap": 0.227,
-  "dur": 3.431
+  "t": "Dieciséis años después, la cúpula estaba cerrada, y ahí sigue hasta hoy.",
+  "gap": 0.2
  },
  {
   "id": "s14",
-  "t": "¿Le habrías dado la obra? ¿A, sí, o B, ni un ladrillo? Comenta tu letra.",
-  "gap": 0.5,
-  "dur": 5.329
+  "t": "¿Y tú, le habrías dado la obra? ¿A, sí, o B, ni un ladrillo? Comenta tu letra.",
+  "gap": 0.5
  }
 ]
