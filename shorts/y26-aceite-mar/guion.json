@@ -1,7 +1,7 @@
 [
  {
   "id": "s0",
-  "t": "Quiso calmar un estanque revuelto… con una cucharadita de aceite.",
+  "t": "Este hombre va a calmar un estanque revuelto con una sola cucharadita de aceite.",
   "gap": 0.35,
   "v": "J",
   "pausa": 0.35,
@@ -10,69 +10,57 @@
     "estanque",
     "ola"
    ]
-  ],
-  "dur": 3.6,
-  "voz": "J"
+  ]
  },
  {
   "id": "s1",
-  "t": "Era Benjamin Franklin, el del rayo y la cometa.",
+  "t": "Es Benjamin Franklin, el mismo del rayo y la cometa.",
   "gap": 0.2,
   "v": "J",
-  "son": [],
-  "dur": 2.825,
-  "voz": "J"
+  "son": []
  },
  {
   "id": "s2",
-  "t": "Años antes, en el mar, el viento rizaba cada estela… menos dos.",
-  "gap": 0.3,
+  "t": "Años antes, en un viaje por mar, vio que el viento revolvía el agua detrás de cada barco, menos detrás de dos.",
+  "gap": 0.2,
   "v": "J",
   "son": [
    [
     "viento",
     "viento"
    ]
-  ],
-  "dur": 4.121,
-  "voz": "J"
+  ]
  },
  {
   "id": "s3",
-  "t": "Preguntó, y el capitán lo miró con desprecio.",
+  "t": "Le preguntó al capitán, y él lo miró como si fuera tonto.",
   "gap": 0.25,
   "v": "C",
   "pausa": 0.25,
-  "son": [],
-  "dur": 2.546,
-  "voz": "C"
+  "son": []
  },
  {
   "id": "s4",
-  "t": "¡Los cocineros! Habían tirado su agua grasienta.",
-  "gap": 0.3,
+  "t": "Le dijo que seguro los cocineros habían tirado su agua con grasa.",
+  "gap": 0.2,
   "v": "C",
   "son": [
    [
     "tirado",
     "beber"
    ]
-  ],
-  "dur": 2.928,
-  "voz": "C"
+  ]
  },
  {
   "id": "s5",
-  "t": "No le hizo caso. Años después, en Londres, lo probó.",
-  "gap": 0.3,
+  "t": "Franklin no le hizo mucho caso, pero años después, en Londres, decidió probarlo.",
+  "gap": 0.2,
   "v": "J",
-  "son": [],
-  "dur": 3.06,
-  "voz": "J"
+  "son": []
  },
  {
   "id": "s6",
-  "t": "Echó aceite donde la ola era más grande… ¡y el viento se lo devolvió!",
+  "t": "Primero echó el aceite donde las olas eran más grandes, y el viento se lo devolvió a la orilla.",
   "gap": 0.3,
   "v": "C",
   "pausa": 0.3,
@@ -85,23 +73,19 @@
     "devolvió",
     "error"
    ]
-  ],
-  "dur": 3.894,
-  "voz": "C"
+  ]
  },
  {
   "id": "s7",
-  "t": "Cruzó al otro lado, donde nacen las olas. Una cucharadita.",
+  "t": "Entonces cruzó al otro lado, donde nacen las olas, y echó sólo una cucharadita.",
   "gap": 0.75,
   "v": "J",
   "pausa": 0.75,
-  "son": [],
-  "dur": 3.498,
-  "voz": "J"
+  "son": []
  },
  {
   "id": "s8",
-  "t": "El agua se alisó: casi ocho canchas de tenis, como un espejo.",
+  "t": "Y el agua se fue alisando: un pedazo de casi ocho canchas de tenis quedó como un espejo.",
   "gap": 0.35,
   "v": "J",
   "pausa": 0.35,
@@ -110,31 +94,25 @@
     "espejo",
     "idea"
    ]
-  ],
-  "dur": 3.699,
-  "voz": "J"
+  ]
  },
  {
   "id": "s9",
-  "t": "¿El truco? El viento se agarra a las arruguitas del agua.",
-  "gap": 0.3,
+  "t": "¿Cuál es el truco? Que el viento, para hacer olas, se agarra de las arruguitas del agua.",
+  "gap": 0.2,
   "v": "J",
-  "son": [],
-  "dur": 3.241,
-  "voz": "J"
+  "son": []
  },
  {
   "id": "s10",
-  "t": "El aceite se estira en una piel finísima, y las borra.",
-  "gap": 0.3,
+  "t": "Pero el aceite se estira en una capa finísima, y borra esas arrugas.",
+  "gap": 0.2,
   "v": "J",
-  "son": [],
-  "dur": 3.183,
-  "voz": "J"
+  "son": []
  },
  {
   "id": "s11",
-  "t": "Y el viento patina, como tú en calcetines sobre piso encerado.",
+  "t": "Entonces el viento patina, como tú cuando corres en calcetines sobre un piso encerado.",
   "gap": 0.3,
   "v": "C",
   "pausa": 0.3,
@@ -143,13 +121,11 @@
     "calcetines",
     "risa"
    ]
-  ],
-  "dur": 3.519,
-  "voz": "C"
+  ]
  },
  {
   "id": "s12",
-  "t": "¿Y en el mar? Las olas grandes ni se enteraron.",
+  "t": "¿Y funciona en el mar? Él lo probó, pero las olas grandes ni se enteraron.",
   "gap": 0.3,
   "v": "C",
   "pausa": 0.3,
@@ -158,26 +134,20 @@
     "olas",
     "ola"
    ]
-  ],
-  "dur": 2.666,
-  "voz": "C"
+  ]
  },
  {
   "id": "s13",
-  "t": "Aun así, paseaba con aceite escondido en el bastón.",
+  "t": "Aun así, desde entonces salía a pasear con aceite escondido en el bastón.",
   "gap": 0.2,
   "v": "J",
-  "son": [],
-  "dur": 2.955,
-  "voz": "J"
+  "son": []
  },
  {
   "id": "s14",
-  "t": "¿Le creerías al capitán? ¿A, a la primera, o B, tras probarlo? Comenta tu letra.",
+  "t": "¿Y tú, le habrías creído al capitán? ¿A, a la primera, o B, sólo tras probarlo? Comenta tu letra.",
   "gap": 0.5,
   "v": "J",
-  "son": [],
-  "dur": 5.243,
-  "voz": "J"
+  "son": []
  }
 ]

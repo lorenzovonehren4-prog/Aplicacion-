@@ -2,7 +2,7 @@
 window.PROPS=({THREE,M,O,bx,put,cil,esf,cap,basic,halo,lienzo,suelo,P,rnd,clamp,lerp,k01,eio,eout,ini,segs})=>{
  const MAD='#b07a3e', MAD2='#7a4c26', HIE='#5a626c', ACE='#b4bec8', ROJ='#e0362a', AZU='#2f6ad0', ORO='#f0b62c', PI=Math.PI;
  const DUR=i=>(ini[i+1]??(segs[i].start+segs[i].dur+.5))-ini[i];
- const PAL=(i,w)=>{ const s=segs[i], p=Math.max(0,s.t.toLowerCase().indexOf(w.toLowerCase())); return s.start-ini[i]+s.dur*p/s.t.length; };
+ const PAL=(i,w)=>{ const s=segs[i], p=Math.max(0,s.t.toLowerCase().indexOf(w.toLowerCase())); return s.start-ini[i]+(s.pal?s.pal[s.t.slice(0,p+1).trim().split(/\s+/).length-1]:s.dur*p/s.t.length); };
  const Y=new THREE.Vector3(0,1,0), D3=new THREE.Vector3();
  const une=(m,a,b)=>{ D3.set(b[0]-a[0],b[1]-a[1],b[2]-a[2]); const L=D3.length()||.001; m.position.set((a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2); m.quaternion.setFromUnitVectors(Y,D3.divideScalar(L)); };
  // ---- gente dibujada

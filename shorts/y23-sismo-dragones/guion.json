@@ -1,8 +1,8 @@
 [
  {
   "id": "s0",
-  "t": "Un dragón escupió una bola, un sapo se la tragó, y eso significaba: ¡terremoto!",
-  "gap": 0.35,
+  "t": "Este dragón escupió una bola, un sapo se la tragó, y eso sólo podía significar una cosa: ¡terremoto!",
+  "gap": 0.22,
   "v": "E",
   "pausa": 0.35,
   "son": [
@@ -11,32 +11,83 @@
     "campana"
    ]
   ],
-  "dur": 4.84,
-  "voz": "E"
+  "dur": 6.89,
+  "pal": [
+   0,
+   0.2,
+   0.6,
+   1.04,
+   1.22,
+   1.84,
+   2.04,
+   2.38,
+   2.48,
+   2.6,
+   3.32,
+   3.46,
+   3.7,
+   4.02,
+   4.36,
+   4.96,
+   5.26,
+   6.0
+  ]
  },
  {
   "id": "s1",
-  "t": "Pero en el palacio... no temblaba nada.",
-  "gap": 0.35,
+  "t": "Pero en el palacio nadie había sentido nada, ni un temblorcito.",
+  "gap": 0.27,
   "v": "M",
   "pausa": 0.35,
   "son": [],
-  "dur": 2.707,
-  "voz": "M"
+  "dur": 3.62,
+  "pal": [
+   0.06,
+   0.43,
+   0.53,
+   0.63,
+   0.97,
+   1.49,
+   1.75,
+   1.97,
+   2.61,
+   2.81,
+   2.95
+  ]
  },
  {
   "id": "s2",
-  "t": "China, siglo dos. Un astrónomo de la corte construyó esta vasija enorme.",
-  "gap": 0.2,
+  "t": "Esto pasó en China, hace casi mil novecientos años. Un astrónomo de la corte había inventado esta vasija enorme.",
+  "gap": 0.17,
   "v": "M",
   "son": [],
-  "dur": 4.901,
-  "voz": "M"
+  "dur": 6.82,
+  "pal": [
+   0.06,
+   0.58,
+   0.82,
+   1.0,
+   1.52,
+   1.7,
+   1.96,
+   2.095,
+   2.5,
+   3.72,
+   3.92,
+   4.34,
+   4.46,
+   4.54,
+   4.84,
+   5.1,
+   5.64,
+   5.82,
+   6.24
+  ]
  },
  {
   "id": "s3",
-  "t": "Ocho dragones, ocho bolas, ocho sapos boquiabiertos.",
-  "gap": 0.2,
+  "t": "Tenía ocho dragones, cada uno con una bola en la boca, y debajo, ocho sapos esperando.",
+  "gap": 0.23,
   "v": "M",
   "son": [
    [
@@ -44,32 +95,77 @@
     "rata"
    ]
   ],
-  "dur": 3.525,
-  "voz": "M"
+  "dur": 5.38,
+  "pal": [
+   0.06,
+   0.53,
+   0.93,
+   1.57,
+   1.77,
+   2.07,
+   2.25,
+   2.41,
+   2.69,
+   2.81,
+   2.87,
+   3.41,
+   3.55,
+   3.83,
+   4.49,
+   4.85
+  ]
  },
  {
   "id": "s4",
-  "t": "Cada uno miraba a un lado del mundo, para señalar dónde temblaba.",
-  "gap": 0.2,
+  "t": "Cada dragón miraba hacia un lado del mundo, para señalar de dónde venía el temblor.",
+  "gap": 0.19,
   "v": "M",
   "son": [],
-  "dur": 4.117,
-  "voz": "M"
+  "dur": 4.4,
+  "pal": [
+   0.06,
+   0.5,
+   0.9,
+   1.28,
+   1.52,
+   1.76,
+   1.94,
+   2.12,
+   2.34,
+   2.72,
+   3.08,
+   3.24,
+   3.62,
+   3.88,
+   4.02
+  ]
  },
  {
   "id": "s5",
-  "t": "Aquel día escupió el del oeste. Y nadie sintió nada.",
-  "gap": 0.3,
+  "t": "Y aquel día escupió el del oeste, aunque nadie sintió nada.",
+  "gap": 0.26,
   "v": "M",
   "pausa": 0.3,
   "son": [],
-  "dur": 3.58,
-  "voz": "M"
+  "dur": 3.59,
+  "pal": [
+   0.06,
+   0.41,
+   0.69,
+   0.89,
+   1.55,
+   1.65,
+   1.77,
+   2.39,
+   2.57,
+   2.89,
+   3.25
+  ]
  },
  {
   "id": "s6",
-  "t": "Los sabios de la capital desconfiaron. ¿Estaría rota?",
-  "gap": 0.3,
+  "t": "Los sabios de la capital desconfiaron, y pensaron que la vasija estaba rota.",
+  "gap": 0.2,
   "v": "C",
   "pausa": 0.3,
   "son": [
@@ -78,13 +174,27 @@
     "murmullo"
    ]
   ],
-  "dur": 3.174,
-  "voz": "C"
+  "dur": 3.85,
+  "pal": [
+   0.06,
+   0.48,
+   0.78,
+   0.9,
+   0.98,
+   1.22,
+   1.98,
+   2.3,
+   2.6,
+   2.72,
+   2.84,
+   3.14,
+   3.4
+  ]
  },
  {
   "id": "s7",
-  "t": "Pasó un día. Pasó otro... Ninguna noticia.",
-  "gap": 0.45,
+  "t": "Pasó un día, luego otro, y no llegaba ninguna noticia.",
+  "gap": 0.24,
   "v": "M",
   "pausa": 0.45,
   "son": [
@@ -93,40 +203,99 @@
     "viento"
    ]
   ],
-  "dur": 3.595,
-  "voz": "M"
+  "dur": 3.83,
+  "pal": [
+   0.06,
+   0.51,
+   0.61,
+   1.23,
+   1.41,
+   2.11,
+   2.17,
+   2.39,
+   2.77,
+   3.23
+  ]
  },
  {
   "id": "s8",
-  "t": "¿Qué notó la vasija? La original se perdió, y aún se discute.",
-  "gap": 0.3,
+  "t": "¿Y cómo pudo notarlo la vasija? La original se perdió, así que aún se discute.",
+  "gap": 0.15,
   "v": "M",
   "son": [],
-  "dur": 4.156,
-  "voz": "M"
+  "dur": 4.62,
+  "pal": [
+   0.06,
+   0.42,
+   0.74,
+   1.02,
+   1.38,
+   1.54,
+   2.4,
+   2.54,
+   2.8,
+   2.98,
+   3.46,
+   3.64,
+   3.8,
+   4.0,
+   4.16
+  ]
  },
  {
   "id": "s9",
-  "t": "Se cree que dentro colgaba una pesa, como una lámpara del techo.",
-  "gap": 0.2,
+  "t": "Pero se cree que adentro colgaba una pesa, como una lámpara del techo.",
+  "gap": 0.25,
   "v": "M",
   "son": [],
-  "dur": 4.233,
-  "voz": "M"
+  "dur": 3.53,
+  "pal": [
+   0.06,
+   0.37,
+   0.51,
+   0.65,
+   0.75,
+   1.17,
+   1.53,
+   1.73,
+   2.29,
+   2.47,
+   2.69,
+   2.99,
+   3.19
+  ]
  },
  {
   "id": "s10",
-  "t": "Llega un temblor débil. Tú ni lo notas, pero la lámpara se mece.",
-  "gap": 0.2,
+  "t": "Cuando llega un temblor muy débil, tú ni lo notas, pero la lámpara se mece un poquito.",
+  "gap": 0.21,
   "v": "M",
   "son": [],
-  "dur": 4.314,
-  "voz": "M"
+  "dur": 4.57,
+  "pal": [
+   0.06,
+   0.41,
+   0.65,
+   0.81,
+   1.13,
+   1.39,
+   1.93,
+   2.03,
+   2.13,
+   2.25,
+   2.81,
+   2.99,
+   3.11,
+   3.49,
+   3.67,
+   3.97,
+   4.13
+  ]
  },
  {
   "id": "s11",
-  "t": "La pesa empuja una palanca, el dragón abre la boca, ¡y cae la bola!",
-  "gap": 0.35,
+  "t": "Entonces la pesa empuja una palanca, el dragón abre la boca, ¡y cae la bola!",
+  "gap": 0.26,
   "v": "M",
   "pausa": 0.35,
   "son": [
@@ -139,13 +308,29 @@
     "moneda"
    ]
   ],
-  "dur": 4.549,
-  "voz": "M"
+  "dur": 4.69,
+  "pal": [
+   0.06,
+   0.61,
+   1.01,
+   1.35,
+   1.77,
+   1.89,
+   2.57,
+   2.69,
+   3.01,
+   3.27,
+   3.41,
+   3.59,
+   3.95,
+   4.27,
+   4.37
+  ]
  },
  {
   "id": "s12",
-  "t": "Días después, se abren las puertas. ¡Un mensajero, al galope!",
-  "gap": 0.2,
+  "t": "Días después se abrieron las puertas, y entró un mensajero al galope.",
+  "gap": 0.24,
   "v": "E",
   "pausa": 0.2,
   "son": [
@@ -158,12 +343,25 @@
     "marcha"
    ]
   ],
-  "dur": 3.735,
-  "voz": "E"
+  "dur": 3.68,
+  "pal": [
+   0.06,
+   0.62,
+   0.92,
+   1.2,
+   1.58,
+   1.7,
+   2.02,
+   2.38,
+   2.64,
+   2.76,
+   3.18,
+   3.28
+  ]
  },
  {
   "id": "s13",
-  "t": "Muy lejos, al oeste, la tierra había temblado.",
+  "t": "Traía una noticia: muy lejos, hacia el oeste, la tierra había temblado.",
   "gap": 0.7,
   "v": "M",
   "pausa": 0.7,
@@ -173,16 +371,44 @@
     "roca"
    ]
   ],
-  "dur": 3.459,
-  "voz": "M"
+  "dur": 4.51,
+  "pal": [
+   0.06,
+   0.54,
+   0.7,
+   1.62,
+   1.8,
+   2.2,
+   2.54,
+   2.7,
+   3.24,
+   3.36,
+   3.68,
+   3.98
+  ]
  },
  {
   "id": "s14",
-  "t": "El dragón tenía razón.",
+  "t": "El dragón tenía razón. Y cuentan que todos se quedaron con la boca abierta.",
   "gap": 0.5,
   "v": "B",
   "son": [],
-  "dur": 1.511,
-  "voz": "B"
+  "dur": 4.28,
+  "pal": [
+   0.06,
+   0.38,
+   0.72,
+   0.94,
+   1.32,
+   1.88,
+   2.26,
+   2.4,
+   2.72,
+   2.94,
+   3.22,
+   3.38,
+   3.52,
+   3.74
+  ]
  }
 ]

@@ -69,7 +69,7 @@ window.PROPS=({THREE,M,O,bx,put,cil,esf,cap,basic,halo,lienzo,P,rnd,clamp,lerp,k
  const escalera=(h=3)=>{ const g=new THREE.Group(); put(g,cj(2.1,.2,1.5,'#e0a030',.05),0,h); for(const x of [-.95,.95]) for(const z of [-.6,.6]) put(g,cj(.14,h,.14,'#c88420',.03),x,h/2,z); for(let i=1;i<h/.6;i++) put(g,cj(1.9,.11,.11,'#c88420',.02),0,i*.6,.62); return g; };
  const NOMBRES=segs.map(s=>s.t);
  // instante (segundos dentro de la escena i) en que la voz llega a una palabra
- const di=(i,w)=>{ const s=segs[i], p=Math.max(0,s.t.indexOf(w)); return s.start-ini[i]+s.dur*p/s.t.length; };
+ const di=(i,w)=>{ const s=segs[i], p=Math.max(0,s.t.indexOf(w)); return s.start-ini[i]+(s.pal?s.pal[s.t.slice(0,p+1).trim().split(/\s+/).length-1]:s.dur*p/s.t.length); };
  const N={}; segs.forEach((s,i)=>{ for(const [k,w] of [['gancho','colador'],['cuenta','apuntan'],['placas','clarísimo'],['motor','señaló'],['vuelan','muchos no'],['cae','tocados'],['nadie','no volvieron.'],['clase','clase'],['prueba','informes']]) if(s.t.includes(w)&&N[k]===undefined) N[k]=i; });
  return {
   sets:{

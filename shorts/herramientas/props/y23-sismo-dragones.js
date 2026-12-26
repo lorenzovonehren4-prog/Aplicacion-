@@ -3,7 +3,7 @@ window.PROPS=({THREE,M,O,bx,put,cil,esf,cap,basic,halo,lienzo,suelo,cartel,rnd,c
  const NEG='#170d07', ORO='#f4bd3a', BRON='#b9702a', JADE='#2f9a86', SAPO='#7db63a', ROJO='#c8301e', LACA='#a8281c', TEJA='#5f6f7c', BOLA='#ffd12e', AZUL='#2f86ff', PI=Math.PI;
  const G=()=>new THREE.Group(), neg=basic(NEG,{side:THREE.BackSide}), CA={}, m$=c=>CA[c]||(CA[c]=M(c)), b$=c=>CA['b'+c]||(CA['b'+c]=basic(c)), me$=(c,s=46)=>CA['p'+c+s]||(CA['p'+c+s]=new THREE.MeshPhongMaterial({color:c,specular:'#ffe8b0',shininess:s}));
  // segundo (desde el inicio de la escena i) en que la voz dice una palabra
- const di=(i,p)=>{ const s=segs[i]; if(!s) return 1; const x=Math.max(0,s.t.toLowerCase().indexOf(p.toLowerCase())); return s.start-ini[i]+s.dur*x/s.t.length; };
+ const di=(i,p)=>{ const s=segs[i]; if(!s) return 1; const x=Math.max(0,s.t.toLowerCase().indexOf(p.toLowerCase())); return s.start-ini[i]+(s.pal?s.pal[s.t.slice(0,x+1).trim().split(/\s+/).length-1]:s.dur*x/s.t.length); };
  const v3=p=>new THREE.Vector3(...p);
  const tubo=(P,r,mt,n=30,g=.028)=>{ const c=new THREE.CatmullRomCurve3(P.map(v3)), m=new THREE.Mesh(new THREE.TubeGeometry(c,n,r,9),mt); m.castShadow=true; m.add(new THREE.Mesh(new THREE.TubeGeometry(c,n,r+g,9),neg)); return m; };
  const cono=(r,h,mt,g=.02)=>O(new THREE.ConeGeometry(r,h,9),mt,g);

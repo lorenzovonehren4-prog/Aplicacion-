@@ -71,3 +71,4 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 - Prueba: UN narrador, guion entero de corrido (Gemini TTS, 10 peticiones al día por modelo), frases con «entonces, porque, así que» que dicen quién, dónde y por qué. Dudosas: 6-8 de unas 185.
 - Hasta que el dueño elija narrador: no grabar más vídeos con la voz de Qwen ni publicar y21, y23, y26 con la voz actual. Guion reescrito de ejemplo: `canal/guion_nuevo_y21.json`.
 - **Elegido: narrador 2 (Algenib), solo y de corrido.** `motor/voz_sola.py` lo hace para todos. Una toma más actuada subía el tono de 147 a 189 Hz y ya no parecía el mismo: no se usa. Los efectos bajan 6 dB más bajo la voz (antes unos 3).
+- Openverse (api.openverse.org) ya está permitido en la red, pero sin registro limita las búsquedas y el cupo parece compartido: pidió esperar entre 1,5 y 23 h. No insistir; buscar pocos sonidos y de uno en uno.
