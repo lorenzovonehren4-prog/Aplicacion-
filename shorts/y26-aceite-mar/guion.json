@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Este hombre va a calmar un estanque revuelto con una sola cucharadita de aceite.",
-  "gap": 0.35,
+  "gap": 0.18,
   "v": "J",
   "pausa": 0.35,
   "son": [
@@ -10,58 +10,159 @@
     "estanque",
     "ola"
    ]
+  ],
+  "dur": 4.43,
+  "pal": [
+   0,
+   0.22,
+   0.56,
+   0.9,
+   1.0,
+   1.24,
+   1.44,
+   1.88,
+   2.36,
+   2.64,
+   2.96,
+   3.24,
+   3.86,
+   3.98
   ]
  },
  {
   "id": "s1",
   "t": "Es Benjamin Franklin, el mismo del rayo y la cometa.",
-  "gap": 0.2,
+  "gap": 0.22,
   "v": "J",
-  "son": []
+  "son": [],
+  "dur": 3.3,
+  "pal": [
+   0.06,
+   0.45,
+   0.93,
+   1.75,
+   1.85,
+   2.11,
+   2.25,
+   2.69,
+   2.77,
+   2.87
+  ]
  },
  {
   "id": "s2",
   "t": "Años antes, en un viaje por mar, vio que el viento revolvía el agua detrás de cada barco, menos detrás de dos.",
-  "gap": 0.2,
+  "gap": 0.44,
   "v": "J",
   "son": [
    [
     "viento",
     "viento"
    ]
+  ],
+  "dur": 6.36,
+  "pal": [
+   0.06,
+   0.49,
+   1.15,
+   1.23,
+   1.35,
+   1.57,
+   1.79,
+   2.35,
+   2.49,
+   2.63,
+   2.75,
+   2.97,
+   3.53,
+   3.67,
+   3.85,
+   4.19,
+   4.29,
+   4.53,
+   5.21,
+   5.51,
+   5.95,
+   6.05
   ]
  },
  {
   "id": "s3",
   "t": "Le preguntó al capitán, y él lo miró como si fuera tonto.",
-  "gap": 0.25,
+  "gap": 0.23,
   "v": "C",
   "pausa": 0.25,
-  "son": []
+  "son": [],
+  "dur": 2.74,
+  "pal": [
+   0,
+   0.11,
+   0.43,
+   0.53,
+   0.81,
+   1.29,
+   1.41,
+   1.55,
+   1.81,
+   1.97,
+   2.11,
+   2.31
+  ]
  },
  {
   "id": "s4",
   "t": "Le dijo que seguro los cocineros habían tirado su agua con grasa.",
-  "gap": 0.2,
+  "gap": 0.5,
   "v": "C",
   "son": [
    [
     "tirado",
     "beber"
    ]
+  ],
+  "dur": 3.32,
+  "pal": [
+   0.06,
+   0.3,
+   0.5,
+   0.62,
+   1.04,
+   1.251,
+   1.78,
+   2.0,
+   2.34,
+   2.54,
+   2.76,
+   2.96
   ]
  },
  {
   "id": "s5",
   "t": "Franklin no le hizo mucho caso, pero años después, en Londres, decidió probarlo.",
-  "gap": 0.2,
+  "gap": 0.25,
   "v": "J",
-  "son": []
+  "son": [],
+  "dur": 4.56,
+  "pal": [
+   0,
+   0.3,
+   0.68,
+   0.78,
+   0.98,
+   1.16,
+   1.74,
+   1.96,
+   2.24,
+   2.9,
+   3.0,
+   3.58,
+   4.04
+  ]
  },
  {
   "id": "s6",
   "t": "Primero echó el aceite donde las olas eran más grandes, y el viento se lo devolvió a la orilla.",
-  "gap": 0.3,
+  "gap": 0.22,
   "v": "C",
   "pausa": 0.3,
   "son": [
@@ -73,6 +174,28 @@
     "devolvió",
     "error"
    ]
+  ],
+  "dur": 4.55,
+  "pal": [
+   0,
+   0.47,
+   0.73,
+   0.83,
+   1.05,
+   1.29,
+   1.53,
+   1.75,
+   1.89,
+   2.27,
+   2.99,
+   3.03,
+   3.15,
+   3.33,
+   3.55,
+   3.65,
+   4.05,
+   4.13,
+   4.19
   ]
  },
  {
@@ -81,12 +204,29 @@
   "gap": 0.75,
   "v": "J",
   "pausa": 0.75,
-  "son": []
+  "son": [],
+  "dur": 5.05,
+  "pal": [
+   0.06,
+   0.62,
+   1.08,
+   1.26,
+   1.46,
+   1.74,
+   2.14,
+   2.56,
+   2.7,
+   3.0,
+   3.38,
+   3.62,
+   3.92,
+   4.34
+  ]
  },
  {
   "id": "s8",
   "t": "Y el agua se fue alisando: un pedazo de casi ocho canchas de tenis quedó como un espejo.",
-  "gap": 0.35,
+  "gap": 0.5,
   "v": "J",
   "pausa": 0.35,
   "son": [
@@ -94,26 +234,83 @@
     "espejo",
     "idea"
    ]
+  ],
+  "dur": 5.51,
+  "pal": [
+   0.02,
+   0.3,
+   0.46,
+   0.66,
+   0.86,
+   1.06,
+   1.98,
+   2.16,
+   2.46,
+   2.62,
+   2.8,
+   3.3,
+   3.62,
+   3.8,
+   4.12,
+   4.58,
+   4.8,
+   5.04
   ]
  },
  {
   "id": "s9",
   "t": "¿Cuál es el truco? Que el viento, para hacer olas, se agarra de las arruguitas del agua.",
-  "gap": 0.2,
+  "gap": 0.32,
   "v": "J",
-  "son": []
+  "son": [],
+  "dur": 4.52,
+  "pal": [
+   0,
+   0.19,
+   0.29,
+   0.39,
+   0.97,
+   1.17,
+   1.31,
+   1.67,
+   1.93,
+   2.17,
+   2.79,
+   2.89,
+   3.21,
+   3.31,
+   3.45,
+   4.05,
+   4.21
+  ]
  },
  {
   "id": "s10",
   "t": "Pero el aceite se estira en una capa finísima, y borra esas arrugas.",
-  "gap": 0.2,
+  "gap": 0.14,
   "v": "J",
-  "son": []
+  "son": [],
+  "dur": 3.61,
+  "pal": [
+   0,
+   0.15,
+   0.29,
+   0.55,
+   0.81,
+   1.19,
+   1.29,
+   1.43,
+   1.73,
+   2.29,
+   2.53,
+   2.91,
+   3.05
+  ]
  },
  {
   "id": "s11",
   "t": "Entonces el viento patina, como tú cuando corres en calcetines sobre un piso encerado.",
-  "gap": 0.3,
+  "gap": 0.42,
   "v": "C",
   "pausa": 0.3,
   "son": [
@@ -121,12 +318,29 @@
     "calcetines",
     "risa"
    ]
+  ],
+  "dur": 4.25,
+  "pal": [
+   0.06,
+   0.56,
+   0.8,
+   0.98,
+   1.38,
+   1.82,
+   1.98,
+   2.2,
+   2.54,
+   2.66,
+   3.12,
+   3.34,
+   3.48,
+   3.78
   ]
  },
  {
   "id": "s12",
   "t": "¿Y funciona en el mar? Él lo probó, pero las olas grandes ni se enteraron.",
-  "gap": 0.3,
+  "gap": 0.24,
   "v": "C",
   "pausa": 0.3,
   "son": [
@@ -134,20 +348,76 @@
     "olas",
     "ola"
    ]
+  ],
+  "dur": 4.09,
+  "pal": [
+   0.05,
+   0.11,
+   0.49,
+   0.69,
+   0.79,
+   1.49,
+   1.61,
+   1.77,
+   2.27,
+   2.41,
+   2.552,
+   2.73,
+   3.07,
+   3.49,
+   3.63
   ]
  },
  {
   "id": "s13",
   "t": "Aun así, desde entonces salía a pasear con aceite escondido en el bastón.",
-  "gap": 0.2,
+  "gap": 0.48,
   "v": "J",
-  "son": []
+  "son": [],
+  "dur": 3.92,
+  "pal": [
+   0.06,
+   0.38,
+   0.92,
+   1.0,
+   1.42,
+   1.84,
+   1.94,
+   2.26,
+   2.38,
+   2.7,
+   3.38,
+   3.48,
+   3.56
+  ]
  },
  {
   "id": "s14",
   "t": "¿Y tú, le habrías creído al capitán? ¿A, a la primera, o B, sólo tras probarlo? Comenta tu letra.",
   "gap": 0.5,
   "v": "J",
-  "son": []
+  "son": [],
+  "dur": 5.97,
+  "pal": [
+   0.02,
+   0.14,
+   0.24,
+   0.72,
+   1.04,
+   1.36,
+   1.46,
+   1.82,
+   2.44,
+   2.72,
+   2.8,
+   3.06,
+   3.56,
+   3.7,
+   4.1,
+   4.32,
+   5.16,
+   5.46,
+   5.64
+  ]
  }
 ]

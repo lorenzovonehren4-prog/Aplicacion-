@@ -1,7 +1,7 @@
 [
  {
   "id": "s0",
-  "t": "El bombardero volvió como un colador… y él quiso blindarlo justo donde no había agujeros.",
+  "t": "El bombardero volvió como un colador, y este hombre quiso blindarlo justo donde no había agujeros.",
   "gap": 0.35,
   "v": "M",
   "pausa": 0.35,
@@ -10,12 +10,11 @@
     "blindarlo",
     "martillo"
    ]
-  ],
-  "dur": 4.299
+  ]
  },
  {
   "id": "s1",
-  "t": "¿Donde NO había? Sonaba a chiste.",
+  "t": "¿Cómo que donde no había? Sonaba a chiste.",
   "gap": 0.25,
   "v": "C",
   "pausa": 0.25,
@@ -24,12 +23,11 @@
     "chiste",
     "risa"
    ]
-  ],
-  "dur": 2.493
+  ]
  },
  {
   "id": "s2",
-  "t": "Cada día salen bombarderos… y muchos no vuelven.",
+  "t": "El problema era serio: cada día salen bombarderos, y muchos no vuelven.",
   "gap": 0.25,
   "v": "M",
   "pausa": 0.25,
@@ -38,12 +36,11 @@
     "salen",
     "avion"
    ]
-  ],
-  "dur": 2.391
+  ]
  },
  {
   "id": "s3",
-  "t": "Forrarlos de acero es imposible: no despegarían.",
+  "t": "Y forrarlos enteros de acero era imposible, porque no podrían despegar.",
   "gap": 0.2,
   "v": "M",
   "son": [
@@ -51,12 +48,11 @@
     "imposible",
     "error"
    ]
-  ],
-  "dur": 2.529
+  ]
  },
  {
   "id": "s4",
-  "t": "Así que apuntan cada balazo: en las alas, en el fuselaje, en la cola.",
+  "t": "Así que apuntan cada balazo que traen: en las alas, en el fuselaje, en la cola.",
   "gap": 0.2,
   "v": "M",
   "pausa": 0.2,
@@ -65,12 +61,11 @@
     "apuntan",
     "pluma"
    ]
-  ],
-  "dur": 3.667
+  ]
  },
  {
   "id": "s5",
-  "t": "Los militares lo ven clarísimo: acero donde hay más agujeros.",
+  "t": "Y los militares lo ven clarísimo: hay que poner acero donde hay más agujeros.",
   "gap": 0.2,
   "v": "C",
   "son": [
@@ -78,39 +73,35 @@
     "acero",
     "cadena"
    ]
-  ],
-  "dur": 3.1
+  ]
  },
  {
   "id": "s6",
-  "t": "Pero Abraham Wald, un matemático que huyó de los nazis, busca lo que falta.",
+  "t": "Pero Abraham Wald, un matemático que había huido de los nazis, se fijó en lo que faltaba.",
   "gap": 0.25,
   "v": "M",
   "pausa": 0.25,
-  "son": [],
-  "dur": 3.595
+  "son": []
  },
  {
   "id": "s7",
-  "t": "Se cuenta que señaló el motor, intacto, y pidió el acero ahí.",
+  "t": "Se cuenta que señaló el motor, que estaba intacto, y pidió poner el acero ahí.",
   "gap": 0.55,
   "v": "M",
   "pausa": 0.55,
-  "son": [],
-  "dur": 3.125
+  "son": []
  },
  {
   "id": "s8",
-  "t": "¿Por qué? Fíjate: estos aviones… volvieron.",
+  "t": "¿Por qué? Porque todos los aviones que estaban mirando habían vuelto.",
   "gap": 0.25,
   "v": "M",
   "pausa": 0.25,
-  "son": [],
-  "dur": 3.45
+  "son": []
  },
  {
   "id": "s9",
-  "t": "Cada agujero dice: aquí me dieron, y seguí volando.",
+  "t": "O sea que cada agujero quiere decir: aquí me dieron, y pude seguir volando.",
   "gap": 0.35,
   "v": "M",
   "pausa": 0.35,
@@ -119,17 +110,15 @@
     "volando",
     "aire"
    ]
-  ],
-  "dur": 2.712
+  ]
  },
  {
   "id": "s10",
-  "t": "¿Y los tocados en el motor?",
+  "t": "¿Y los aviones tocados en el motor?",
   "gap": 0.7,
   "v": "S",
   "pausa": 0.7,
-  "son": [],
-  "dur": 1.101
+  "son": []
  },
  {
   "id": "s11",
@@ -142,7 +131,7 @@
  },
  {
   "id": "s12",
-  "t": "Es como preguntar en clase quién ha faltado: nadie levanta la mano.",
+  "t": "Es como preguntar en clase quién ha faltado: nadie va a levantar la mano.",
   "gap": 0.3,
   "v": "M",
   "pausa": 0.3,
@@ -151,12 +140,11 @@
     "clase",
     "campana"
    ]
-  ],
-  "dur": 3.135
+  ]
  },
  {
   "id": "s13",
-  "t": "Esa escena casi no tiene pruebas. Sus ocho informes sí, y se usaron hasta en Vietnam.",
+  "t": "De esa escena casi no hay pruebas, pero sus ocho informes sí existen, y se usaron hasta en Vietnam.",
   "gap": 0.35,
   "v": "M",
   "pausa": 0.35,
@@ -165,15 +153,13 @@
     "informes",
     "papel"
    ]
-  ],
-  "dur": 5.058
+  ]
  },
  {
   "id": "s14",
-  "t": "Un millonario dejó los estudios. ¿A, lo imitas, o B, preguntas por los que no volvieron? Comenta tu letra.",
+  "t": "Ahora tú: un millonario dejó los estudios. ¿A, lo imitas, o B, preguntas por los que fracasaron? Comenta tu letra.",
   "gap": 0.5,
   "v": "M",
-  "son": [],
-  "dur": 7.316
+  "son": []
  }
 ]

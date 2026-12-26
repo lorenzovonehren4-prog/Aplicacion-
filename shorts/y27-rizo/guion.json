@@ -1,7 +1,7 @@
 [
  {
   "id": "s0",
-  "t": "Dos valientes se lanzan a un aro de madera, boca abajo… ¡y bajan agarrándose el cuello!",
+  "t": "Estos dos valientes se lanzan a un aro de madera que te pone de cabeza, ¡y bajan agarrándose el cuello!",
   "gap": 0.35,
   "v": "J",
   "pausa": 0.35,
@@ -10,21 +10,19 @@
     "lanzan",
     "tren"
    ]
-  ],
-  "dur": 4.408
+  ]
  },
  {
   "id": "s1",
-  "t": "Mil ochocientos noventa y cinco, Coney Island.",
+  "t": "Fue en mil ochocientos noventa y cinco, en Coney Island, Nueva York.",
   "gap": 0.15,
   "v": "J",
   "pausa": 0.15,
-  "son": [],
-  "dur": 2.433
+  "son": []
  },
  {
   "id": "s2",
-  "t": "Se cuenta que antes la probaron con sacos de arena… y con monos.",
+  "t": "Se cuenta que antes de subir gente la probaron con sacos de arena, y hasta con monos.",
   "gap": 0.3,
   "v": "C",
   "pausa": 0.3,
@@ -33,21 +31,19 @@
     "monos",
     "rata"
    ]
-  ],
-  "dur": 3.008
+  ]
  },
  {
   "id": "s3",
-  "t": "El rizo era un círculo perfecto. ¿Qué podía salir mal?",
+  "t": "El rizo era un círculo perfecto, y parecía una buena idea. ¿Qué podía salir mal?",
   "gap": 0.45,
   "v": "J",
   "pausa": 0.45,
-  "son": [],
-  "dur": 3.473
+  "son": []
  },
  {
   "id": "s4",
-  "t": "El carrito entra en el círculo… ¡y zas! La cabeza se te hunde entre los hombros.",
+  "t": "Pues que el carrito entraba en el círculo y, ¡zas!, el golpe te hundía la cabeza entre los hombros.",
   "gap": 0.3,
   "v": "D",
   "pausa": 0.3,
@@ -56,35 +52,32 @@
     "zas",
     "boom"
    ]
-  ],
-  "dur": 4.613
+  ]
  },
  {
   "id": "s5",
-  "t": "Muchos subían una vez. Una.",
+  "t": "Así que muchos subían una vez, y nunca más.",
   "gap": 0.35,
   "v": "C",
   "pausa": 0.35,
   "son": [
    [
-    "Una.",
+    "nunca",
     "error"
    ]
-  ],
-  "dur": 2.237
+  ]
  },
  {
   "id": "s6",
-  "t": "Hasta que alguien estira el rizo, como un huevo… y ya duele menos. ¿Por qué?",
+  "t": "Hasta que alguien estira el rizo, como si fuera un huevo, y ya duele menos. ¿Pero por qué?",
   "gap": 0.6,
   "v": "J",
   "pausa": 0.6,
-  "son": [],
-  "dur": 4.457
+  "son": []
  },
  {
   "id": "s7",
-  "t": "Piensa en un tobogán. Si se curva poco a poco, te deslizas; si dobla de golpe, te estampas.",
+  "t": "Piensa en un tobogán: si se curva poco a poco, te deslizas; pero si dobla de golpe, te estampas.",
   "gap": 0.3,
   "v": "J",
   "pausa": 0.3,
@@ -97,30 +90,27 @@
     "estampas",
     "martillo"
    ]
-  ],
-  "dur": 5.887
+  ]
  },
  {
   "id": "s8",
-  "t": "El círculo dobla de golpe, justo abajo, donde vas más rápido.",
+  "t": "Y el círculo dobla de golpe justo abajo, que es donde vas más rápido.",
   "gap": 0.35,
   "v": "J",
   "pausa": 0.35,
-  "son": [],
-  "dur": 3.241
+  "son": []
  },
  {
   "id": "s9",
-  "t": "¿La solución? Una gota, boca abajo. La curva suave, al pie; la cerrada, arriba, donde vas más lento.",
+  "t": "¿La solución? Una gota puesta boca abajo. La curva suave va al pie, y la cerrada va arriba, donde vas más lento.",
   "gap": 0.3,
   "v": "J",
   "pausa": 0.3,
-  "son": [],
-  "dur": 7.768
+  "son": []
  },
  {
   "id": "s10",
-  "t": "¡Carrera! El círculo te aplasta. La gota te lleva.",
+  "t": "En una carrera se ve clarito: el círculo te aplasta, y la gota te lleva.",
   "gap": 0.3,
   "v": "D",
   "pausa": 0.3,
@@ -129,21 +119,19 @@
     "Carrera",
     "aplauso"
    ]
-  ],
-  "dur": 4.0
+  ]
  },
  {
   "id": "s11",
-  "t": "Tardaron ochenta años en dar con ella.",
+  "t": "Y tardaron unos ochenta años en dar con ella.",
   "gap": 0.2,
   "v": "J",
   "pausa": 0.2,
-  "son": [],
-  "dur": 1.827
+  "son": []
  },
  {
   "id": "s12",
-  "t": "Hoy das la misma vuelta… y bajas riéndote.",
+  "t": "Por eso hoy das la misma vuelta, y bajas riéndote.",
   "gap": 0.35,
   "v": "J",
   "pausa": 0.35,
@@ -152,15 +140,13 @@
     "riéndote",
     "risa"
    ]
-  ],
-  "dur": 2.101
+  ]
  },
  {
   "id": "s13",
-  "t": "¿En cuál te subes? ¿A, el círculo, o B, la gota? Comenta tu letra.",
+  "t": "¿Y tú, en cuál te subes? ¿A, el círculo, o B, la gota? Comenta tu letra.",
   "gap": 0.5,
   "v": "J",
-  "son": [],
-  "dur": 5.892
+  "son": []
  }
 ]

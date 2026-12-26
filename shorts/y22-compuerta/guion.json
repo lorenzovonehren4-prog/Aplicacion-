@@ -1,7 +1,7 @@
 [
  {
   "id": "s0",
-  "t": "El tsunami ya venía, y la compuerta que nadie quiso se quedó sin luz... a medio cerrar.",
+  "t": "El tsunami ya venía, y la compuerta que nadie había querido se quedó sin luz, a medio cerrar.",
   "gap": 0.35,
   "v": "M",
   "pausa": 0.35,
@@ -10,21 +10,19 @@
     "tsunami",
     "mar"
    ]
-  ],
-  "dur": 3.939
+  ]
  },
  {
   "id": "s1",
-  "t": "Años antes, el alcalde Wamura se empeñó en cerrar el valle con un muro de cinco pisos.",
+  "t": "Años antes, el alcalde Wamura se había empeñado en cerrar el valle con un muro de cinco pisos.",
   "gap": 0.2,
   "v": "M",
   "pausa": 0.2,
-  "son": [],
-  "dur": 4.192
+  "son": []
  },
  {
   "id": "s2",
-  "t": "¿Cinco pisos, para un pueblo de pescadores? Lo llamaron derroche.",
+  "t": "¿Cinco pisos, para un pueblito de pescadores? Muchos decían que era un derroche.",
   "gap": 0.25,
   "v": "M",
   "pausa": 0.25,
@@ -33,12 +31,11 @@
     "derroche",
     "moneda"
    ]
-  ],
-  "dur": 4.148
+  ]
  },
  {
   "id": "s3",
-  "t": "Tardaron doce años en terminarla... y el mar siguió en calma.",
+  "t": "Tardaron doce años en terminarla, y el mar siguió en calma.",
   "gap": 0.3,
   "v": "M",
   "pausa": 0.3,
@@ -47,21 +44,19 @@
     "años",
     "martillo"
    ]
-  ],
-  "dur": 2.767
+  ]
  },
  {
   "id": "s4",
-  "t": "Wamura murió sin saber si servía.",
+  "t": "El alcalde murió sin saber si su muro servía de algo.",
   "gap": 0.6,
   "v": "M",
   "pausa": 0.6,
-  "son": [],
-  "dur": 1.639
+  "son": []
  },
  {
   "id": "s5",
-  "t": "Dos mil once: tiembla la tierra, y el mar se levanta.",
+  "t": "Hasta que en dos mil once tiembla la tierra, y el mar se levanta.",
   "gap": 0.2,
   "v": "B",
   "pausa": 0.2,
@@ -70,12 +65,11 @@
     "tiembla",
     "boom"
    ]
-  ],
-  "dur": 2.906
+  ]
  },
  {
   "id": "s6",
-  "t": "Las hojas bajaban... y se cortó la luz.",
+  "t": "Las hojas de la compuerta empiezan a bajar, pero de pronto se corta la luz.",
   "gap": 0.15,
   "v": "M",
   "pausa": 0.15,
@@ -84,12 +78,11 @@
     "luz",
     "error"
    ]
-  ],
-  "dur": 1.952
+  ]
  },
  {
   "id": "s7",
-  "t": "¡Tres bomberos corrieron a cerrarla a mano!",
+  "t": "Entonces, tres bomberos corrieron a cerrarla a mano.",
   "gap": 0.1,
   "v": "D",
   "pausa": 0.1,
@@ -98,12 +91,11 @@
     "cerrarla",
     "reja"
    ]
-  ],
-  "dur": 1.983
+  ]
  },
  {
   "id": "s8",
-  "t": "Al huir, oyeron detrás los árboles partirse.",
+  "t": "Y mientras huían, escucharon cómo se partían los árboles detrás de ellos.",
   "gap": 0.3,
   "v": "D",
   "pausa": 0.3,
@@ -112,39 +104,35 @@
     "árboles",
     "roca"
    ]
-  ],
-  "dur": 2.42
+  ]
  },
  {
   "id": "s9",
-  "t": "Venía una ola de veinte metros. La compuerta medía quince.",
+  "t": "Venía una ola de unos veinte metros, y la compuerta sólo medía quince.",
   "gap": 0.7,
   "v": "B",
   "pausa": 0.7,
-  "son": [],
-  "dur": 3.751
+  "son": []
  },
  {
   "id": "s10",
-  "t": "¿Por qué quince? Porque los abuelos contaban que una ola ya había llegado hasta ahí.",
+  "t": "¿Y por qué quince? Porque los abuelos contaban que una ola ya había llegado hasta ahí.",
   "gap": 0.25,
   "v": "M",
   "pausa": 0.25,
-  "son": [],
-  "dur": 4.415
+  "son": []
  },
  {
   "id": "s11",
-  "t": "El valle es una botella... y él le puso el corcho.",
+  "t": "Pero el valle tiene forma de botella, y él le había puesto el corcho.",
   "gap": 0.3,
   "v": "M",
   "pausa": 0.3,
-  "son": [],
-  "dur": 2.388
+  "son": []
  },
  {
   "id": "s12",
-  "t": "El agua la saltó sin fuerza, y se paró antes de las casas.",
+  "t": "Así que el agua la saltó, pero ya sin fuerza, y se paró antes de llegar a las casas.",
   "gap": 0.45,
   "v": "M",
   "pausa": 0.45,
@@ -153,21 +141,19 @@
     "agua",
     "ola"
    ]
-  ],
-  "dur": 2.835
+  ]
  },
  {
   "id": "s13",
-  "t": "En el pueblo faltó un solo vecino, que había ido a ver su barca.",
+  "t": "En todo el pueblo faltó un solo vecino, que había ido a ver su barca.",
   "gap": 0.6,
   "v": "M",
   "pausa": 0.6,
-  "son": [],
-  "dur": 3.005
+  "son": []
  },
  {
   "id": "s14",
-  "t": "Los demás visitan la tumba de Wamura... para darle las gracias.",
+  "t": "Y los demás todavía visitan la tumba de Wamura, para darle las gracias.",
   "gap": 0.6,
   "v": "M",
   "pausa": 0.6,
@@ -176,7 +162,6 @@
     "tumba",
     "campana"
    ]
-  ],
-  "dur": 2.844
+  ]
  }
 ]

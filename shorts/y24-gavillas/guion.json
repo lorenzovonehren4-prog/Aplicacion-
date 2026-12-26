@@ -1,7 +1,7 @@
 [
  {
   "id": "s0",
-  "t": "Salió medio ahogado de un tsunami... y corrió a prenderle fuego al arroz.",
+  "t": "Este hombre acaba de salvarse de un tsunami, y lo primero que hace es correr a prenderle fuego al arroz.",
   "gap": 0.35,
   "v": "M",
   "pausa": 0.35,
@@ -10,21 +10,19 @@
     "fuego",
     "llama"
    ]
-  ],
-  "dur": 3.351
+  ]
  },
  {
   "id": "s1",
-  "t": "Una gavilla. Otra. Y otra.",
+  "t": "Encendió un montón de paja, luego otro, y otro más.",
   "gap": 0.25,
   "v": "M",
   "pausa": 0.25,
-  "son": [],
-  "dur": 3.047
+  "son": []
  },
  {
   "id": "s2",
-  "t": "Japón, mil ochocientos cincuenta y cuatro. De noche, el mar entra en el pueblo.",
+  "t": "Estamos en Japón, en mil ochocientos cincuenta y cuatro. Es de noche, y el mar está entrando en el pueblo.",
   "gap": 0.2,
   "v": "M",
   "pausa": 0.2,
@@ -33,12 +31,11 @@
     "mar",
     "ola"
    ]
-  ],
-  "dur": 4.798
+  ]
  },
  {
   "id": "s3",
-  "t": "Las casas flotan... ¿y él enciende hogueras?",
+  "t": "Las casas flotan, ¿y a él se le ocurre encender hogueras?",
   "gap": 0.25,
   "v": "M",
   "pausa": 0.25,
@@ -47,12 +44,11 @@
     "hogueras",
     "quemador"
    ]
-  ],
-  "dur": 2.034
+  ]
  },
  {
   "id": "s4",
-  "t": "Abajo, en lo negro, nadie sabía hacia dónde correr.",
+  "t": "Es que allá abajo, en lo negro, nadie sabía hacia dónde correr.",
   "gap": 0.7,
   "v": "M",
   "pausa": 0.7,
@@ -61,30 +57,27 @@
     "nadie",
     "latido"
    ]
-  ],
-  "dur": 2.855
+  ]
  },
  {
   "id": "s5",
-  "t": "Entonces la vieron: una fila de fuego, subiendo al santuario.",
+  "t": "Y entonces la vieron: una fila de fuego que subía hasta el santuario.",
   "gap": 0.25,
   "v": "P",
   "pausa": 0.25,
-  "son": [],
-  "dur": 3.126
+  "son": []
  },
  {
   "id": "s6",
-  "t": "Como las lucecitas del suelo en un cine a oscuras.",
+  "t": "Era como las lucecitas del suelo en un cine a oscuras.",
   "gap": 0.2,
   "v": "M",
   "pausa": 0.2,
-  "son": [],
-  "dur": 2.397
+  "son": []
  },
  {
   "id": "s7",
-  "t": "Se salvaron más de nueve de cada diez.",
+  "t": "Esa noche se salvaron más de nueve de cada diez personas.",
   "gap": 0.35,
   "v": "M",
   "pausa": 0.35,
@@ -93,21 +86,19 @@
     "salvaron",
     "campana"
    ]
-  ],
-  "dur": 1.731
+  ]
  },
  {
   "id": "s8",
-  "t": "El cuento dice que quemó toda su cosecha. Lo real es mejor.",
+  "t": "El cuento dice que quemó toda su cosecha, pero lo que pasó de verdad es mejor.",
   "gap": 0.25,
   "v": "M",
   "pausa": 0.25,
-  "son": [],
-  "dur": 3.719
+  "son": []
  },
  {
   "id": "s9",
-  "t": "Goryo vendía salsa de soja. Y con ese dinero, levantó un dique frente al mar.",
+  "t": "Goryo vendía salsa de soja, y con ese dinero levantó un dique frente al mar.",
   "gap": 0.2,
   "v": "M",
   "pausa": 0.2,
@@ -116,12 +107,11 @@
     "dique",
     "pala"
    ]
-  ],
-  "dur": 4.765
+  ]
  },
  {
   "id": "s10",
-  "t": "Primero, el viejo muro de piedra. Después, pinos. Y detrás, cinco metros de tierra.",
+  "t": "Primero estaba el viejo muro de piedra, después venían los pinos, y detrás, cinco metros de tierra.",
   "gap": 0.3,
   "v": "M",
   "pausa": 0.3,
@@ -130,21 +120,19 @@
     "piedra",
     "roca"
    ]
-  ],
-  "dur": 6.721
+  ]
  },
  {
   "id": "s11",
-  "t": "Murió sin verlo frenar un tsunami.",
+  "t": "Pero murió sin verlo frenar un tsunami.",
   "gap": 0.45,
   "v": "M",
   "pausa": 0.45,
-  "son": [],
-  "dur": 1.65
+  "son": []
  },
  {
   "id": "s12",
-  "t": "Mil novecientos cuarenta y seis. Antes del amanecer... el mar vuelve.",
+  "t": "Hasta que en mil novecientos cuarenta y seis, antes del amanecer, el mar vuelve.",
   "gap": 0.75,
   "v": "P",
   "pausa": 0.75,
@@ -153,25 +141,22 @@
     "vuelve",
     "ola"
    ]
-  ],
-  "dur": 4.129
+  ]
  },
  {
   "id": "s13",
-  "t": "Fuera del dique hubo muertos. Detrás, la mayor parte del pueblo quedó a salvo.",
+  "t": "Fuera del dique hubo muertos, pero detrás, la mayor parte del pueblo quedó a salvo.",
   "gap": 0.4,
   "v": "P",
   "pausa": 0.4,
-  "son": [],
-  "dur": 4.675
+  "son": []
  },
  {
   "id": "s14",
-  "t": "Noventa y dos años después, Goryo los salvó otra vez.",
+  "t": "Noventa y dos años después, Goryo los había salvado otra vez.",
   "gap": 0.6,
   "v": "P",
   "pausa": 0.6,
-  "son": [],
-  "dur": 2.788
+  "son": []
  }
 ]

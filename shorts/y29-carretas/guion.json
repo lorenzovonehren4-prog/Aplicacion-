@@ -1,7 +1,7 @@
 [
  {
   "id": "s0",
-  "t": "Encadenan carretas de granja en círculo, mientras un ejército de caballeros galopa hacia ellos.",
+  "t": "Estos campesinos encadenan sus carretas en círculo, mientras un ejército de caballeros galopa hacia ellos.",
   "gap": 0.35,
   "v": "P",
   "pausa": 0.35,
@@ -10,30 +10,27 @@
     "Encadenan",
     "cadena"
    ]
-  ],
-  "dur": 4.431
+  ]
  },
  {
   "id": "s1",
-  "t": "Y el general que da las órdenes… es ciego.",
+  "t": "Y el general que les da las órdenes es ciego.",
   "gap": 0.45,
   "v": "P",
   "pausa": 0.45,
-  "son": [],
-  "dur": 2.132
+  "son": []
  },
  {
   "id": "s2",
-  "t": "Bohemia, mil cuatrocientos veintiuno. El rey trae un ejército mucho más grande.",
+  "t": "Estamos en Bohemia, en mil cuatrocientos veintiuno. El rey trae un ejército mucho más grande.",
   "gap": 0.2,
   "v": "P",
   "pausa": 0.2,
-  "son": [],
-  "dur": 4.827
+  "son": []
  },
  {
   "id": "s3",
-  "t": "¿Y enfrente? Campesinos, con palos y carretas. Parecía un chiste.",
+  "t": "¿Y quién está enfrente? Unos campesinos, con palos y carretas. Parecía un chiste.",
   "gap": 0.25,
   "v": "C",
   "pausa": 0.25,
@@ -42,12 +39,11 @@
     "chiste",
     "risa"
    ]
-  ],
-  "dur": 5.276
+  ]
  },
  {
   "id": "s4",
-  "t": "Los caballeros bajan las lanzas, ¡y cargan!",
+  "t": "Entonces los caballeros bajan las lanzas, ¡y cargan!",
   "gap": 0.1,
   "v": "D",
   "pausa": 0.1,
@@ -56,12 +52,11 @@
     "cargan",
     "marcha"
    ]
-  ],
-  "dur": 2.174
+  ]
  },
  {
   "id": "s5",
-  "t": "Pero ante las tablas, los caballos se frenan en seco.",
+  "t": "Pero al llegar a las tablas, los caballos se frenan en seco.",
   "gap": 0.2,
   "v": "P",
   "pausa": 0.2,
@@ -70,21 +65,19 @@
     "frenan",
     "roca"
    ]
-  ],
-  "dur": 2.506
+  ]
  },
  {
   "id": "s6",
-  "t": "Cargan otra vez, y otra. ¡Y nadie entra!",
+  "t": "Cargan otra vez, y otra más, ¡y nadie logra entrar!",
   "gap": 0.35,
   "v": "P",
   "pausa": 0.35,
-  "son": [],
-  "dur": 2.897
+  "son": []
  },
  {
   "id": "s7",
-  "t": "Cae la noche. Y el círculo… está rodeado.",
+  "t": "Cae la noche, y ahora el círculo está rodeado.",
   "gap": 0.6,
   "v": "S",
   "pausa": 0.6,
@@ -93,21 +86,19 @@
     "noche",
     "noche"
    ]
-  ],
-  "dur": 3.238
+  ]
  },
  {
   "id": "s8",
-  "t": "¿Cómo aguantaban? Por dentro, cada carreta era un fuerte, con unos veinte hombres.",
+  "t": "¿Cómo aguantaban? Es que por dentro, cada carreta era un fuerte, con unos veinte hombres.",
   "gap": 0.2,
   "v": "P",
   "pausa": 0.2,
-  "son": [],
-  "dur": 4.97
+  "son": []
  },
  {
   "id": "s9",
-  "t": "Disparan por las aberturas, y las cadenas cierran cada hueco.",
+  "t": "Disparan por las aberturas, mientras las cadenas cierran cada hueco.",
   "gap": 0.2,
   "v": "P",
   "pausa": 0.2,
@@ -120,30 +111,27 @@
     "cadenas",
     "cadena"
    ]
-  ],
-  "dur": 2.983
+  ]
  },
  {
   "id": "s10",
-  "t": "Es un corral al revés: los animales se quedan fuera.",
+  "t": "Es como un corral al revés: los animales se quedan afuera.",
   "gap": 0.3,
   "v": "P",
   "pausa": 0.3,
-  "son": [],
-  "dur": 2.609
+  "son": []
  },
  {
   "id": "s11",
-  "t": "Pero aquella muralla tenía algo que ningún castillo tiene… ruedas.",
+  "t": "Pero esa muralla tenía algo que ningún castillo tiene: ruedas.",
   "gap": 0.7,
   "v": "P",
   "pausa": 0.7,
-  "son": [],
-  "dur": 3.064
+  "son": []
  },
  {
   "id": "s12",
-  "t": "¡Sueltan las cadenas, y salen rodando y disparando, por el campamento enemigo!",
+  "t": "¡Así que sueltan las cadenas, y salen rodando y disparando por el campamento enemigo!",
   "gap": 0.3,
   "v": "D",
   "pausa": 0.3,
@@ -156,25 +144,22 @@
     "disparando",
     "disparo"
    ]
-  ],
-  "dur": 4.004
+  ]
  },
  {
   "id": "s13",
-  "t": "Dos semanas después, el que huía… era el rey.",
+  "t": "Y dos semanas después, el que huía era el rey.",
   "gap": 0.4,
   "v": "P",
   "pausa": 0.4,
-  "son": [],
-  "dur": 2.581
+  "son": []
  },
  {
   "id": "s14",
-  "t": "¿Tú dónde te metes? ¿A, en la carreta, o B, en la armadura? Comenta tu letra.",
+  "t": "¿Y tú, dónde te metes? ¿A, en la carreta, o B, en la armadura? Comenta tu letra.",
   "gap": 0.5,
   "v": "P",
   "pausa": 0.5,
-  "son": [],
-  "dur": 6.042
+  "son": []
  }
 ]

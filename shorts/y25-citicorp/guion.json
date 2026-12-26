@@ -1,7 +1,7 @@
 [
  {
   "id": "s0",
-  "t": "Cada noche, unos soldadores rompían las paredes de un rascacielos nuevo... y al amanecer, como si nada.",
+  "t": "Cada noche, unos soldadores rompían las paredes de un rascacielos nuevo, y al amanecer lo dejaban como si nada.",
   "gap": 0.35,
   "v": "M",
   "pausa": 0.35,
@@ -14,12 +14,11 @@
     "paredes",
     "martillo"
    ]
-  ],
-  "dur": 5.132
+  ]
  },
  {
   "id": "s1",
-  "t": "¿Y a los oficinistas? Ni una palabra.",
+  "t": "¿Y a los oficinistas que trabajaban ahí? No les dijeron ni una palabra.",
   "gap": 0.3,
   "v": "S",
   "pausa": 0.3,
@@ -28,20 +27,18 @@
     "oficinistas",
     "teclas"
    ]
-  ],
-  "dur": 2.651
+  ]
  },
  {
   "id": "s2",
-  "t": "Nueva York, mil novecientos setenta y ocho: una torre sobre cuatro patas... y ninguna en las esquinas.",
+  "t": "Era mil novecientos setenta y ocho, en Nueva York. La torre se apoyaba en cuatro patas, y ninguna estaba en las esquinas.",
   "gap": 0.2,
   "v": "M",
-  "son": [],
-  "dur": 4.968
+  "son": []
  },
  {
   "id": "s3",
-  "t": "Su ingeniero estaba tranquilo... hasta que un estudiante hizo una pregunta.",
+  "t": "Su ingeniero estaba tranquilo, hasta que un estudiante hizo una pregunta.",
   "gap": 0.6,
   "v": "M",
   "pausa": 0.6,
@@ -50,20 +47,18 @@
     "estudiante",
     "telefono"
    ]
-  ],
-  "dur": 3.41
+  ]
  },
  {
   "id": "s4",
-  "t": "Repasó las cuentas: un temporal fuerte podía tumbarla.",
+  "t": "Entonces repasó las cuentas, y descubrió que un temporal fuerte podía tumbarla.",
   "gap": 0.2,
   "v": "M",
-  "son": [],
-  "dur": 2.808
+  "son": []
  },
  {
   "id": "s5",
-  "t": "A los vecinos les hablaron de simples refuerzos.",
+  "t": "Pero a los vecinos sólo les hablaron de unos simples refuerzos.",
   "gap": 0.2,
   "v": "M",
   "son": [
@@ -71,12 +66,11 @@
     "vecinos",
     "murmullo"
    ]
-  ],
-  "dur": 2.149
+  ]
  },
  {
   "id": "s6",
-  "t": "Con el arreglo a medias, apareció un huracán.",
+  "t": "Y con el arreglo a medias, apareció un huracán.",
   "gap": 0.2,
   "v": "N",
   "son": [
@@ -84,8 +78,7 @@
     "huracán",
     "viento"
    ]
-  ],
-  "dur": 2.29
+  ]
  },
  {
   "id": "s7",
@@ -103,33 +96,30 @@
  },
  {
   "id": "s8",
-  "t": "¿Qué fallaba? El viento de esquina empuja dos caras a la vez.",
+  "t": "¿Qué estaba fallando? Que el viento de esquina empuja dos caras del edificio a la vez.",
   "gap": 0.15,
   "v": "M",
   "pausa": 0.15,
-  "son": [],
-  "dur": 3.559
+  "son": []
  },
  {
   "id": "s9",
-  "t": "Y las uniones llevaban tornillos, no soldadura.",
+  "t": "Y las piezas estaban unidas con tornillos, en vez de soldadas.",
   "gap": 0.15,
   "v": "M",
   "pausa": 0.15,
-  "son": [],
-  "dur": 2.411
+  "son": []
  },
  {
   "id": "s10",
-  "t": "Como en un abrigo: la costura aguanta... los botones saltan.",
+  "t": "Es como un abrigo: la costura aguanta el jalón, pero los botones saltan.",
   "gap": 0.2,
   "v": "M",
-  "son": [],
-  "dur": 3.045
+  "son": []
  },
  {
   "id": "s11",
-  "t": "Así que soldaban placas, contra reloj.",
+  "t": "Por eso soldaban placas encima, contra reloj.",
   "gap": 0.7,
   "v": "N",
   "pausa": 0.7,
@@ -138,8 +128,7 @@
     "contra",
     "reloj"
    ]
-  ],
-  "dur": 2.124
+  ]
  },
  {
   "id": "s12",
@@ -152,16 +141,15 @@
  },
  {
   "id": "s13",
-  "t": "Hoy se calcula que el riesgo era menor.",
+  "t": "Hoy se calcula que el riesgo era menor de lo que creían.",
   "gap": 0.35,
   "v": "M",
   "pausa": 0.35,
-  "son": [],
-  "dur": 1.832
+  "son": []
  },
  {
   "id": "s14",
-  "t": "Se supo diecisiete años después. La ciudad durmió al lado... sin saberlo.",
+  "t": "Pero todo se supo diecisiete años después. La ciudad durmió al lado, sin saberlo.",
   "gap": 0.5,
   "v": "M",
   "son": [
@@ -169,7 +157,6 @@
     "durmió",
     "noche"
    ]
-  ],
-  "dur": 4.593
+  ]
  }
 ]
