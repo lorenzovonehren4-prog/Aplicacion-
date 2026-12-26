@@ -3,7 +3,7 @@ ERA={'y14':'xx','y15':'xx'}
 INGENIO='y14 y15'
 EP('y14-moais-caminan','RAPA NUI','LAS ESTATUAS QUE ANDABAN','Hicieron caminar una estatua de 4 toneladas 🗿',['Lipo y Hunt (2025), Journal of Archaeological Science: The walking moai hypothesis','Nature (2012): Easter Island statues walked','Scientific American: Easter Island Statues Might Have Been Walked','NOVA (PBS): Paro, el mayor moái erigido'],[
 ("Estas personas ataron una estatua de cuatro toneladas, y la hicieron caminar.",'isla:dia','anda1,anda2','camina_replica 0 0','_joven -2.5 1.3 90 alarma señala #izq; _mujer -3.5 2.3 100 normal señala #izq; _gorro 2.5 1.3 -90 alarma señala #der; hombre 3.5 2.3 -100 normal señala #der',''),
-("Y la llevaban de pie, como cuando mueves una refrigeradora.",'interior:sala','nev1,nev2','nevera 0 0','_joven -2 .5 80 alarma señala #nev','¿UNA NEVERA?'),
+("Y la llevaban de pie, como cuando mueves una refrigeradora.",'interior:sala','nev1,nev2','nevera 0 0','_joven -2 .5 80 alarma señala #nev','¿UNA REFRI?'),
 ("La idea viene de Rapa Nui, la isla de Pascua, en medio del Pacífico.",'mar:dia','isla1,isla2','isla_lejos 0 0','','RAPA NUI'),
 ("Ahí hay casi mil moáis, y alguno pesa como doce elefantes.",'isla:dia','pesa1,pesa2','moai -2 0 1; elefantes 1.55 0','','12 ELEFANTES'),
 ("¿Y cómo llegaron hasta la costa? Pues la tradición de la isla dice que caminando.",'isla:tarde','solos1,solos2','moais_solos 0 0','_rapa 2.5 3 -20 alivio señala','CAMINANDO'),
