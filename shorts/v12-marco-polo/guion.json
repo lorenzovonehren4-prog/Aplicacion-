@@ -2,41 +2,177 @@
  {
   "id": "s0",
   "t": "Este viajero contó cosas tan increíbles, que muchos pensaron que estaba mintiendo.",
-  "gap": 0.25
+  "gap": 0.28,
+  "dur": 4.25,
+  "pal": [
+   0,
+   0.22,
+   0.64,
+   1.02,
+   1.26,
+   1.6,
+   2.22,
+   2.58,
+   2.8,
+   3.26,
+   3.4,
+   3.68
+  ]
  },
  {
   "id": "s1",
   "t": "Se llamaba Marco Polo, y salió de Venecia en mil doscientos setenta y uno, cuando era un adolescente.",
-  "gap": 0.2
+  "gap": 0.31,
+  "dur": 5.31,
+  "pal": [
+   0,
+   0.15,
+   0.49,
+   0.85,
+   1.29,
+   1.65,
+   1.93,
+   2.05,
+   2.43,
+   2.63,
+   2.84,
+   3.416,
+   3.836,
+   3.94,
+   4.15,
+   4.31,
+   4.55,
+   4.71
+  ]
  },
  {
   "id": "s2",
   "t": "Viajó con su padre y con su tío, por desiertos y montañas, hasta llegar a China.",
-  "gap": 0.2
+  "gap": 0.24,
+  "dur": 4.49,
+  "pal": [
+   0.06,
+   0.33,
+   0.49,
+   0.65,
+   0.93,
+   1.15,
+   1.31,
+   1.45,
+   1.61,
+   2.07,
+   2.67,
+   2.79,
+   3.29,
+   3.71,
+   3.97,
+   4.11
+  ]
  },
  {
   "id": "s3",
   "t": "Y ahí conoció a Kublai Kan, el emperador más poderoso de su tiempo.",
-  "gap": 0.2
+  "gap": 0.27,
+  "dur": 3.9,
+  "pal": [
+   0.06,
+   0.14,
+   0.32,
+   0.74,
+   0.88,
+   1.491,
+   1.84,
+   1.96,
+   2.42,
+   2.7,
+   3.24,
+   3.4,
+   3.5
+  ]
  },
  {
   "id": "s4",
   "t": "Vio que usaban papel como dinero, y que quemaban unas piedras negras. Era carbón.",
-  "gap": 0.2
+  "gap": 0.29,
+  "dur": 4.69,
+  "pal": [
+   0.05,
+   0.19,
+   0.35,
+   0.71,
+   1.09,
+   1.33,
+   1.59,
+   2.13,
+   2.25,
+   2.61,
+   2.87,
+   3.27,
+   4.05,
+   4.21
+  ]
  },
  {
   "id": "s5",
   "t": "Más de veinte años después, por fin volvió a Venecia.",
-  "gap": 0.2
+  "gap": 0.28,
+  "dur": 3.15,
+  "pal": [
+   0,
+   0.27,
+   0.45,
+   0.73,
+   1.07,
+   1.75,
+   1.91,
+   2.21,
+   2.59,
+   2.67
+  ]
  },
  {
   "id": "s6",
   "t": "Pero terminó preso, y en la cárcel le dictó sus aventuras a un compañero de celda.",
-  "gap": 0.2
+  "gap": 0.31,
+  "dur": 4.25,
+  "pal": [
+   0,
+   0.18,
+   0.6,
+   0.96,
+   1.32,
+   1.44,
+   1.56,
+   1.94,
+   2.08,
+   2.38,
+   2.5,
+   2.96,
+   3.16,
+   3.24,
+   3.74,
+   3.84
+  ]
  },
  {
   "id": "s7",
   "t": "Ese libro inspiró a otros exploradores, como Colón. ¿Y tú, le habrías creído?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.77,
+  "pal": [
+   0.02,
+   0.22,
+   0.48,
+   1.0,
+   1.1,
+   1.34,
+   2.3,
+   2.42,
+   3.2,
+   3.36,
+   3.5,
+   3.96,
+   4.3
+  ]
  }
 ]
