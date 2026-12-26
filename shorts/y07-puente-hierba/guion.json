@@ -2,82 +2,330 @@
  {
   "id": "s0",
   "t": "Cada año, estas personas cortan su propio puente, y lo tiran al río a propósito.",
-  "gap": 0.25
+  "gap": 0.33,
+  "dur": 4.9,
+  "pal": [
+   0,
+   0.16,
+   0.72,
+   0.94,
+   1.36,
+   1.92,
+   2.14,
+   2.46,
+   2.8,
+   3.16,
+   3.28,
+   3.64,
+   3.78,
+   4.0,
+   4.2
+  ]
  },
  {
   "id": "s1",
   "t": "¿Y el puente nuevo? Lo hacen con hierba.",
-  "gap": 0.2
+  "gap": 0.33,
+  "dur": 2.42,
+  "pal": [
+   0.05,
+   0.11,
+   0.21,
+   0.39,
+   0.61,
+   1.21,
+   1.47,
+   1.71
+  ]
  },
  {
   "id": "s2",
   "t": "Sí, la misma hierba que se comen las llamas.",
-  "gap": 0.2
+  "gap": 0.34,
+  "dur": 2.44,
+  "pal": [
+   0.02,
+   0.46,
+   0.54,
+   0.82,
+   1.2,
+   1.32,
+   1.46,
+   1.62,
+   1.84
+  ]
  },
  {
   "id": "s3",
   "t": "Los incas tenían quizá unos doscientos puentes así, por todos los Andes.",
-  "gap": 0.2
+  "gap": 0.13,
+  "dur": 3.96,
+  "pal": [
+   0.06,
+   0.4,
+   0.7,
+   0.96,
+   1.32,
+   1.54,
+   1.88,
+   2.48,
+   2.94,
+   3.1,
+   3.36,
+   3.56
+  ]
  },
  {
   "id": "s4",
   "t": "Y a los españoles les daba pánico cruzarlos, porque se movían a cada paso.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.19,
+  "pal": [
+   0.06,
+   0.29,
+   0.37,
+   0.47,
+   0.89,
+   1.21,
+   1.49,
+   2.03,
+   2.73,
+   2.89,
+   3.03,
+   3.35,
+   3.51,
+   3.75
+  ]
  },
  {
   "id": "s5",
   "t": "Por eso intentaron hacer uno de piedra sobre el río Apurímac, pero fue un fracaso.",
-  "gap": 0.2
+  "gap": 0.34,
+  "dur": 3.86,
+  "pal": [
+   0,
+   0.13,
+   0.29,
+   0.75,
+   0.99,
+   1.13,
+   1.25,
+   1.63,
+   1.83,
+   1.95,
+   2.15,
+   2.85,
+   3.03,
+   3.25,
+   3.37
+  ]
  },
  {
   "id": "s6",
   "t": "¿Y el de hierba? Seguía aguantando.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.18,
+  "pal": [
+   0,
+   0.13,
+   0.19,
+   0.29,
+   0.55,
+   1.35
+  ]
  },
  {
   "id": "s7",
   "t": "¿Cuál es el secreto? Mira: una brizna sola la rompes con dos dedos.",
-  "gap": 0.2
+  "gap": 0.17,
+  "dur": 3.79,
+  "pal": [
+   0,
+   0.18,
+   0.28,
+   0.4,
+   0.72,
+   1.72,
+   1.92,
+   2.24,
+   2.52,
+   2.8,
+   3.08,
+   3.26,
+   3.4
+  ]
  },
  {
   "id": "s8",
   "t": "Pero si tuerces muchas juntas, se aprietan entre ellas, y ya no se resbalan.",
-  "gap": 0.2
+  "gap": 0.34,
+  "dur": 4.23,
+  "pal": [
+   0.04,
+   0.28,
+   0.44,
+   0.78,
+   1.18,
+   1.74,
+   2.0,
+   2.54,
+   2.76,
+   3.02,
+   3.36,
+   3.5,
+   3.62,
+   3.74
+  ]
  },
  {
   "id": "s9",
   "t": "Con muchas cuerdas finas haces una soga, y con varias sogas trenzadas, un cable.",
-  "gap": 0.2
+  "gap": 0.29,
+  "dur": 4.57,
+  "pal": [
+   0.05,
+   0.31,
+   0.65,
+   0.99,
+   1.37,
+   1.69,
+   1.87,
+   2.45,
+   2.53,
+   2.75,
+   2.97,
+   3.31,
+   3.79,
+   4.09
+  ]
  },
  {
   "id": "s10",
   "t": "Así, el peso se reparte entre miles y miles de briznas.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.43,
+  "pal": [
+   0.06,
+   0.63,
+   0.73,
+   0.95,
+   1.15,
+   1.47,
+   1.71,
+   2.15,
+   2.49,
+   2.69,
+   2.91
+  ]
  },
  {
   "id": "s11",
   "t": "Según las pruebas, sus cables aguantan unas siete toneladas, más o menos lo que pesa un elefante grande.",
-  "gap": 0.2
+  "gap": 0.29,
+  "dur": 5.19,
+  "pal": [
+   0,
+   0.29,
+   0.43,
+   0.99,
+   1.11,
+   1.33,
+   1.79,
+   1.95,
+   2.35,
+   3.37,
+   3.53,
+   3.67,
+   3.79,
+   3.95,
+   4.03,
+   4.27,
+   4.39,
+   4.69
+  ]
  },
  {
   "id": "s12",
   "t": "El único problema es que la hierba se pudre.",
-  "gap": 0.2
+  "gap": 0.38,
+  "dur": 2.33,
+  "pal": [
+   0.06,
+   0.39,
+   0.61,
+   0.99,
+   1.33,
+   1.41,
+   1.55,
+   1.81,
+   1.95
+  ]
  },
  {
   "id": "s13",
   "t": "Por eso, cada junio, cuatro comunidades del Perú tienden cuerdas nuevas, y sueltan las viejas.",
-  "gap": 0.228,
-  "dur": 5.33
+  "gap": 0.25,
+  "dur": 4.93,
+  "pal": [
+   0,
+   0.12,
+   0.46,
+   0.68,
+   1.28,
+   1.48,
+   2.02,
+   2.22,
+   2.48,
+   2.92,
+   3.32,
+   3.6,
+   4.0,
+   4.34,
+   4.44
+  ]
  },
  {
   "id": "s14",
   "t": "Y en unos días ya tienen puente nuevo: el último de los incas.",
-  "gap": 0.2
+  "gap": 0.47,
+  "dur": 3.65,
+  "pal": [
+   0.06,
+   0.26,
+   0.36,
+   0.54,
+   0.76,
+   1.08,
+   1.36,
+   1.7,
+   2.44,
+   2.58,
+   2.9,
+   3.06,
+   3.16
+  ]
  },
  {
   "id": "s15",
   "t": "¿Y tú, lo cruzarías? ¿A, sin mirar abajo, o B, ni loco? Comenta tu letra.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 5.06,
+  "pal": [
+   0,
+   0.12,
+   0.26,
+   0.6,
+   1.48,
+   2.02,
+   2.1,
+   2.34,
+   2.96,
+   3.1,
+   3.62,
+   3.66,
+   4.34,
+   4.58,
+   4.72
+  ]
  }
 ]

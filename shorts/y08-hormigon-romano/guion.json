@@ -2,76 +2,325 @@
  {
   "id": "s0",
   "t": "Estos romanos están tirando ceniza de volcán al mar, y lo que quieren es construir un puerto.",
-  "gap": 0.25
+  "gap": 0.48,
+  "dur": 4.89,
+  "pal": [
+   0,
+   0.28,
+   0.76,
+   1.0,
+   1.52,
+   2.02,
+   2.18,
+   2.48,
+   2.64,
+   2.82,
+   3.2,
+   3.3,
+   3.4,
+   3.64,
+   3.82,
+   4.26,
+   4.48
+  ]
  },
  {
   "id": "s1",
   "t": "Parece absurdo, porque el agua salada destroza casi todo.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.7,
+  "pal": [
+   0,
+   0.19,
+   0.63,
+   0.89,
+   1.07,
+   1.19,
+   1.61,
+   2.09,
+   2.31
+  ]
  },
  {
   "id": "s2",
   "t": "Pero Roma comía trigo que llegaba en barco, así que sin puertos no había pan.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.2,
+  "pal": [
+   0,
+   0.14,
+   0.4,
+   0.86,
+   1.24,
+   1.4,
+   1.72,
+   1.86,
+   2.4,
+   2.6,
+   2.74,
+   2.9,
+   3.22,
+   3.64,
+   3.88
+  ]
  },
  {
   "id": "s3",
   "t": "Entonces clavaron unos cajones de madera en el fondo del mar, llenos de agua.",
-  "gap": 0.2
+  "gap": 0.33,
+  "dur": 3.79,
+  "pal": [
+   0,
+   0.3,
+   0.92,
+   1.08,
+   1.5,
+   1.7,
+   2.0,
+   2.1,
+   2.22,
+   2.44,
+   2.64,
+   2.82,
+   3.36,
+   3.48
+  ]
  },
  {
   "id": "s4",
   "t": "Y adentro echaron cal, ceniza volcánica y pedazos de roca.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.2,
+  "pal": [
+   0.02,
+   0.12,
+   0.44,
+   0.76,
+   1.34,
+   1.58,
+   2.08,
+   2.32,
+   2.74,
+   2.86
+  ]
  },
  {
   "id": "s5",
   "t": "Pero esa papilla, en vez de deshacerse, se volvió piedra debajo del agua.",
-  "gap": 0.2
+  "gap": 0.43,
+  "dur": 3.98,
+  "pal": [
+   0,
+   0.15,
+   0.35,
+   1.03,
+   1.15,
+   1.31,
+   1.45,
+   2.25,
+   2.35,
+   2.71,
+   3.11,
+   3.43,
+   3.63
+  ]
  },
  {
   "id": "s6",
   "t": "Un romano llamado Plinio escribió que cada día se ponía más fuerte. ¿Estaba exagerando?",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.76,
+  "pal": [
+   0,
+   0.12,
+   0.44,
+   0.6,
+   1.18,
+   1.66,
+   1.78,
+   2.02,
+   2.28,
+   2.48,
+   2.8,
+   3.12,
+   3.4,
+   4.18
+  ]
  },
  {
   "id": "s7",
   "t": "Pues le cayeron encima dos mil años de olas.",
-  "gap": 0.2
+  "gap": 0.38,
+  "dur": 2.72,
+  "pal": [
+   0.06,
+   0.31,
+   0.49,
+   0.83,
+   1.13,
+   1.41,
+   1.75,
+   2.07,
+   2.27
+  ]
  },
  {
   "id": "s8",
   "t": "Hoy el hormigón lleva acero por dentro, y en el mar ese acero se oxida, se hincha, y lo revienta.",
-  "gap": 0.2
+  "gap": 0.45,
+  "dur": 5.27,
+  "pal": [
+   0,
+   0.19,
+   0.37,
+   0.71,
+   0.93,
+   1.31,
+   1.49,
+   2.01,
+   2.13,
+   2.23,
+   2.31,
+   2.43,
+   2.75,
+   3.01,
+   3.15,
+   3.85,
+   3.91,
+   4.25,
+   4.47,
+   4.61
+  ]
  },
  {
   "id": "s9",
   "t": "En cambio, el romano seguía entero. Así que los científicos sacaron un trozo, y miraron adentro.",
-  "gap": 0.2
+  "gap": 0.44,
+  "dur": 4.98,
+  "pal": [
+   0,
+   0.13,
+   0.33,
+   0.45,
+   0.77,
+   1.25,
+   2.03,
+   2.31,
+   2.43,
+   2.55,
+   3.07,
+   3.43,
+   3.61,
+   3.91,
+   4.15,
+   4.49
+  ]
  },
  {
   "id": "s10",
   "t": "Y vieron esto: el agua del mar se cuela por una grieta.",
-  "gap": 0.2
+  "gap": 0.17,
+  "dur": 3.37,
+  "pal": [
+   0,
+   0.13,
+   0.39,
+   1.39,
+   1.55,
+   1.71,
+   1.89,
+   2.03,
+   2.21,
+   2.59,
+   2.79,
+   2.93
+  ]
  },
  {
   "id": "s11",
   "t": "Ahí disuelve la ceniza, y de ese caldo empiezan a brotar cristales.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.98,
+  "pal": [
+   0.06,
+   0.37,
+   0.81,
+   0.93,
+   1.27,
+   1.63,
+   1.75,
+   1.97,
+   2.31,
+   2.79,
+   2.89,
+   3.21
+  ]
  },
  {
   "id": "s12",
   "t": "Los cristales crecen, se entrelazan, y cosen la piedra por dentro.",
-  "gap": 0.2
+  "gap": 0.28,
+  "dur": 3.77,
+  "pal": [
+   0.06,
+   0.27,
+   0.63,
+   1.41,
+   1.49,
+   2.11,
+   2.31,
+   2.71,
+   2.85,
+   3.15,
+   3.31
+  ]
  },
  {
   "id": "s13",
   "t": "O sea que el mar, que debía destruirlo, lo estaba reforzando.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.44,
+  "pal": [
+   0,
+   0.2,
+   0.34,
+   0.46,
+   0.6,
+   0.76,
+   1.06,
+   1.36,
+   1.98,
+   2.26,
+   2.6
+  ]
  },
  {
   "id": "s14",
   "t": "Eso sí, tarda más en ponerse duro. ¿Y tu casa, cómo la harías? ¿A, romana, o B, moderna? Comenta tu letra.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 7.28,
+  "pal": [
+   0,
+   0.23,
+   0.65,
+   0.89,
+   1.19,
+   1.33,
+   1.67,
+   2.41,
+   2.51,
+   2.63,
+   2.93,
+   3.37,
+   3.55,
+   4.21,
+   4.65,
+   4.97,
+   5.37,
+   5.73,
+   6.47,
+   6.79,
+   6.93
+  ]
  }
 ]

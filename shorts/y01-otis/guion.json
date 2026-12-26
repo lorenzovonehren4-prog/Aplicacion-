@@ -2,77 +2,317 @@
  {
   "id": "s0",
   "t": "Este hombre se subió a un ascensor, y mandó cortar la única cuerda que lo sostenía.",
-  "gap": 0.25
+  "gap": 0.5,
+  "dur": 4.72,
+  "pal": [
+   0,
+   0.26,
+   0.58,
+   0.8,
+   1.14,
+   1.24,
+   1.36,
+   1.82,
+   2.24,
+   2.56,
+   2.82,
+   3.08,
+   3.5,
+   3.96,
+   4.06,
+   4.18
+  ]
  },
  {
   "id": "s1",
   "t": "Abajo, la gente se tapaba los ojos para no mirar.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.72,
+  "pal": [
+   0,
+   0.41,
+   0.77,
+   0.97,
+   1.17,
+   1.53,
+   1.71,
+   1.93,
+   2.15,
+   2.29
+  ]
  },
  {
   "id": "s2",
   "t": "Fue en Nueva York, en mil ochocientos cincuenta y cuatro. En esa época los montacargas se caían sin avisar.",
-  "gap": 0.2
+  "gap": 0.39,
+  "dur": 5.41,
+  "pal": [
+   0,
+   0.12,
+   0.26,
+   0.42,
+   0.68,
+   0.98,
+   1.188,
+   1.812,
+   2.332,
+   2.436,
+   2.8,
+   3.02,
+   3.2,
+   3.46,
+   3.72,
+   4.24,
+   4.42,
+   4.78,
+   4.94
+  ]
  },
  {
   "id": "s3",
   "t": "Bastaba con que la cuerda estuviera vieja, y adiós.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.63,
+  "pal": [
+   0,
+   0.3,
+   0.5,
+   0.58,
+   0.68,
+   0.92,
+   1.26,
+   1.66,
+   2.04
+  ]
  },
  {
   "id": "s4",
   "t": "Elisha Otis había inventado un freno para eso, pero casi nadie se lo compraba.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.24,
+  "pal": [
+   0,
+   0.54,
+   0.92,
+   1.22,
+   1.7,
+   1.84,
+   2.18,
+   2.32,
+   2.92,
+   3.08,
+   3.3,
+   3.56,
+   3.72,
+   3.78
+  ]
  },
  {
   "id": "s5",
   "t": "Así que cargó una plataforma con cajas, se puso encima, y pidió que lo subieran bien alto.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.1,
+  "pal": [
+   0,
+   0.28,
+   0.42,
+   0.76,
+   0.92,
+   1.28,
+   1.58,
+   2.3,
+   2.4,
+   2.64,
+   3.04,
+   3.46,
+   3.74,
+   3.82,
+   3.94,
+   4.3,
+   4.62
+  ]
  },
  {
   "id": "s6",
   "t": "Entonces, arriba, un hombre levantó el hacha.",
-  "gap": 0.2
+  "gap": 0.4,
+  "dur": 2.7,
+  "pal": [
+   0,
+   0.74,
+   1.0,
+   1.52,
+   1.8,
+   2.24,
+   2.36
+  ]
  },
  {
   "id": "s7",
   "t": "Y de un solo golpe, partió la cuerda.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.46,
+  "pal": [
+   0.06,
+   0.24,
+   0.34,
+   0.48,
+   0.82,
+   1.16,
+   1.88,
+   2.04
+  ]
  },
  {
   "id": "s8",
   "t": "La multitud gritó. Pero la plataforma cayó unos centímetros, y se frenó en seco.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.89,
+  "pal": [
+   0,
+   0.13,
+   0.51,
+   1.43,
+   1.63,
+   1.77,
+   2.17,
+   2.67,
+   2.83,
+   3.35,
+   3.81,
+   3.95,
+   4.33,
+   4.47
+  ]
  },
  {
   "id": "s9",
   "t": "Todo a salvo, señores, dijo Otis, tan tranquilo.",
-  "gap": 0.346,
-  "dur": 2.685
+  "gap": 0.5,
+  "dur": 2.88,
+  "pal": [
+   0,
+   0.19,
+   0.37,
+   0.69,
+   1.43,
+   1.67,
+   1.99,
+   2.27
+  ]
  },
  {
   "id": "s10",
   "t": "¿Cuál era el truco? Que arriba llevaba un muelle, y la cuerda tensa lo mantenía doblado.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.64,
+  "pal": [
+   0,
+   0.12,
+   0.24,
+   0.34,
+   1.12,
+   1.3,
+   1.6,
+   1.98,
+   2.16,
+   2.44,
+   2.9,
+   3.0,
+   3.28,
+   3.66,
+   3.78,
+   4.18
+  ]
  },
  {
   "id": "s11",
   "t": "Pero si la cuerda se rompe, el muelle se abre de golpe, y clava dos ganchos en los dientes de los rieles.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.35,
+  "pal": [
+   0,
+   0.21,
+   0.33,
+   0.47,
+   0.71,
+   0.83,
+   1.45,
+   1.57,
+   1.83,
+   2.07,
+   2.29,
+   2.43,
+   2.67,
+   3.13,
+   3.37,
+   3.67,
+   4.03,
+   4.19,
+   4.31,
+   4.61,
+   4.77,
+   4.87
+  ]
  },
  {
   "id": "s12",
   "t": "Y lo mejor es que cuanto más pesa la carga, más fuerte se agarra.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.74,
+  "pal": [
+   0,
+   0.12,
+   0.22,
+   0.48,
+   0.86,
+   0.96,
+   1.2,
+   1.6,
+   1.9,
+   2.02,
+   2.5,
+   2.84,
+   3.16,
+   3.34
+  ]
  },
  {
   "id": "s13",
   "t": "Sin ese hachazo, quizá hoy no tendríamos rascacielos.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.23,
+  "pal": [
+   0,
+   0.22,
+   0.46,
+   1.18,
+   1.46,
+   1.6,
+   1.96,
+   2.44
+  ]
  },
  {
   "id": "s14",
   "t": "¿Y tú, te habrías subido? ¿A, sí, o B, ni loco? Comenta tu letra.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 5.53,
+  "pal": [
+   0,
+   0.12,
+   0.28,
+   0.78,
+   1.04,
+   1.92,
+   2.38,
+   3.12,
+   3.24,
+   3.82,
+   3.86,
+   4.74,
+   5.04,
+   5.22
+  ]
  }
 ]
