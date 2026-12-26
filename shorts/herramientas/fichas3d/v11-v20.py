@@ -15,7 +15,7 @@ EP('v12-marco-polo','1271','MARCO POLO','Volvió tan rico en historias que nadie
 ("Y ahí conoció a Kublai Kan, el emperador más poderoso de su tiempo.",'interior:sala','cara,amplio','corona 0 -2 .7 @3.6; oro -3.4 -2 1.2; bandera 3.6 -4','rey 0 -.8 0 alivio; mercader -2 .8 45 normal saluda','KUBLAI KAN'),
 ("Vio que usaban papel como dinero, y que quemaban unas piedras negras. Era carbón.",'interior:sala','cerca,cara','mesa 0 0; billete 0 0 .55 @1.5; carbon 2.7 -.6 .8','mercader -1.6 -1 20 sorpresa señala','¿PAPEL = DINERO?'),
 ("Más de veinte años después, por fin volvió a Venecia.",'ciudad:tarde','amplio,cara','casa -6 -4; casa 6 -4; cofre 2.4 0','mercader 0 0 0 alivio saluda','24 AÑOS DESPUÉS'),
-("Pero terminó preso, y en la cárcel le dictó sus aventuras a un compañero de celda.",'cueva:sala','cerca,orbita','mesa 0 -1.6; libro 0 -1.6 .7 @1.9; rejas 0 -3.6 1','mercader -1.4 0 40 normal señala; noble 1.4 0 -40 normal escribe','EN PRISIÓN'),
+("Pero terminó preso, y en la cárcel le dictó sus aventuras a un compañero de celda.",'interior:sala','cerca,orbita','mesa 0 -1.6; libro 0 -1.6 .7 @1.9; rejas 0 -3.6 1','mercader -1.4 0 40 normal señala; noble 1.4 0 -40 normal escribe','EN PRISIÓN'),
 ("Ese libro inspiró a otros exploradores, como Colón. ¿Y tú, le habrías creído?",'mar:tarde','heroe,amplio','barco 0 -8 1.2; interrogacion 2.6 -1','','¿LE CREES?'),
 ])
 EP('v13-moctezuma','1519','LA CIUDAD DEL LAGO','La ciudad que asombró a los españoles 🌋',['Britannica: Tenochtitlan','World History Encyclopedia: Tenochtitlan'],[
