@@ -49,7 +49,7 @@ def main(L):
     for d in L:
         if hecha(d): print('ya', d, flush=True)
     L = [d for d in L if not hecha(d)]
-    if not L: return
+    if not L or '--mira' in sys.argv: return
     import torch; torch.set_num_threads(int(os.environ.get('HILOS', 4)))
     from qwen_tts import Qwen3TTSModel; from faster_whisper import WhisperModel
     m = Qwen3TTSModel.from_pretrained(f'{DIR}/base', device_map='cpu', dtype=torch.bfloat16 if 'amx_bf16' in open('/proc/cpuinfo').read() else torch.float32); W = WhisperModel('base', device='cpu', compute_type='int8', cpu_threads=4); K = {}
@@ -83,4 +83,4 @@ def main(L):
         json.dump(g, open(f'{d}/guion.json', 'w'), ensure_ascii=False, indent=1); mal = [i for i in B if B[i][2] < .7]
         if not mal: open(sello, 'w').write(H)
         print('MAL' if mal else 'ok', d, ''.join(E), round(sum(s['dur'] + s.get('gap', 0) for s in g), 1), 's | peor', round(min(x[2] for x in B.values()), 2), mal, '| tardó', round(time.time() - t0), flush=True)
-if __name__ == '__main__': main(sys.argv[1:])
+if __name__ == '__main__': main([a for a in sys.argv[1:] if a[0] != '-'])
