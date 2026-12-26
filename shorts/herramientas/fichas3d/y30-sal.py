@@ -6,7 +6,7 @@ VOCES={'y30':'MMEEECCMMMMMMCM'}
 PAUSAS={'y30':{0:.35,2:.1,3:.1,4:.35,6:.25,8:.65,9:.3,11:.4,12:.3}}
 SONIDOS={'y30':{0:[('hundió','ola')],1:[('noche','noche')],3:[('acercan','mar')],4:[('fondo','ola')],5:[('encuentran','puerta')],7:[('orilla','mar')],8:[('horas','reloj')],11:[('deshace','aire')],12:[('gana','idea')]}}
 EP('y30-sal','AÑOS 20','EL SACO QUE SUBÍA SOLO','Hundía su propia fortuna en el mar… a propósito 🧂',['Seattle Times (Lucile McDonald, 1961), recogido por Saltwater People Historical Society: sal gruesa y corcho en los sacos de botellas, Puget Sound','Power & Motoryacht: The Rumrunners (con un historiador de la Guardia Costera de EE. UU.)','Cape Cod Life: Cape Cod Rum Runners (entrevista a Bud Cummings, Eastham Historical Society)','CBC / Dutch Thompson: Rum-running in P.E.I.\'s Bygone Days','The Mob Museum: Rum-running'],[
-("Cortó la cuerda… y hundió su fortuna en el mar. ¡A propósito!",'mar_noche:noche','popa,popa2','corta 0 0','_contra -.15 -.6 20 burla señala @.75','¿A PROPÓSITO?'),
+("Cortó la cuerda… y hundió su fortuna en el mar. ¡A propósito!",'mar_noche:noche','popa,popa2','corta 0 0','_contra -.15 -.6 20 burla señala @1.0','¿A PROPÓSITO?'),
 ("Años veinte. En Estados Unidos, el alcohol está prohibido, y llega de noche.",'mar_noche:noche','cartel,flota','cartel -14 0; flota 0 0','_senor -12.25 .6 -25 triste @.35','LEY SECA'),
 ("¡Un foco! Los guardacostas.",'mar_noche:noche','frente1,patru','lancha_f 0 0; patrulla_f 0 -17; haz_f 0 0','_contra -.62 .1 10 alarma @.75; _socio .72 -.2 -10 miedo @.75; _guarda 1.15 -13.6 0 enojo señala @2.55','¡UN FOCO!'),
 ("Motor a fondo… ¡y se acercan!",'mar_noche:noche','caza1,caza2','persigue 0 0','_contra -.62 1.5 10 alarma @.75 #bote; _socio .72 1.2 -10 miedo @.75 #bote',''),
