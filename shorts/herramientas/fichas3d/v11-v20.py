@@ -25,7 +25,7 @@ EP('v13-moctezuma','1519','LA CIUDAD DEL LAGO','La ciudad que asombró a los esp
 ("¿Y de qué comían? Cultivaban en unas islas artificiales, que se llaman chinampas.",'campo:dia','cerca,cara','chinampa 0 -2.6 .95; arbol 6 -7','campesino -1.6 .4 20 alivio; indigena 1.6 .4 -20 normal señala','CHINAMPAS'),
 ("Entonces, en mil quinientos diecinueve, llegó Hernán Cortés, y Moctezuma salió a recibirlo.",'ciudad:tarde','amplio,cara','piramide_mexica 0 -16 1.2; caballo 4 -3','indigena -1.3 0 60 duda; capitan 1.3 0 -60 normal saluda','1519'),
 ("Los españoles escribieron que la ciudad les parecía un sueño.",'selva:tarde','orbita,lejos','piramide_mexica 0 -10 1.5; templo -9 -12','capitan 0 1 180 sorpresa; soldado -2 1.6 180 sorpresa','UN SUEÑO'),
-("Pero dos años después, la guerra, las alianzas indígenas y la viruela acabaron con el imperio.",'ciudad:tormenta','baja,dron','fuego -4 -8 2; fuego 4 -9 2; humo 0 -12; piramide_mexica 0 -18; bacteria 0 -4 .6','indigena -1.4 1 0 alarma; soldado 1.6 0 -20 alarma','1521','shake'),
+("Pero dos años después, la guerra, las alianzas indígenas y la viruela acabaron con el imperio.",'ciudad:tormenta','baja,dron','fuego -4 -8 2; fuego 4 -9 2; humo 0 -12; piramide_mexica 0 -18; virus 0 -4 .6','indigena -1.4 1 0 alarma; soldado 1.6 0 -20 alarma','1521','shake'),
 ("Y sus restos siguen ahí, debajo de las calles. Todavía hoy encuentran templos. ¿Te imaginas uno bajo tu casa?",'calle_nueva:tarde','heroe,amplio','piramide_mexica 0 -7 .5; coche -5 -3; interrogacion 2.8 -1','arqueologo -1.6 0 20 sorpresa','BAJO LA CIUDAD'),
 ])
 EP('v14-gandhi-sal','1930','LA MARCHA DE LA SAL','Desafió a un imperio recogiendo un puñado de sal 🧂',['Britannica: Salt March','Britannica: Mahatma Gandhi'],[

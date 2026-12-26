@@ -41,3 +41,10 @@ Con personajes, el motor pone solo una cubierta de barco bajo sus pies; si la fr
 - Animales en tinta: caballo, alce, vaca, buey (la `vaca` de Japón), perro, cabra, cerdo, oveja, oso, osito, rata, elefante, pato, pollo y paloma. Caminan si llevan movimiento (`>x,y,z`).
 - Nuevos: `grada` (estadio con público), `relojito` (reloj de mesa), `sello` (escudo de madera), `tumba` con flores.
 - `tanda3d.sh` escribe `tomas.json` y `sonido.py` pone un soplo en cada corte y un toque cuando aparece el objeto.
+
+## Objetos de época (`motor/historia.js`, 26-dic-2026)
+
+- México: canoa, chinampa. Comida: pasteles, sal, dulces, papas, taza, copa. Viaje: camello, carpa, trineo, moto, lancha, billete, carbon. Montaña: cumbre, oxigeno. Ciencia: prisma, manzana, jupiter, jeringa, eter, adn, virus, mosquito, bobina (torre de Tesla), cometa, morse, telefono, computadora, braille, punzon. Guerra y cárcel: arco, rejas, grilletes, mascara, ruina. Otros: tanque (Houdini), esclusa, capsula, paracaidista, vesubio, columna, chorro, trofeo, montgolfier.
+- Metro: `anden 0 -5.6` tapa el fondo entero (set `campo:dia`), con `loco` o `electrico` en z=-7.2.
+- La carpa de circo (`tienda`) no sirve para expediciones: usar `carpa`. Enfermedades: `virus` si es virus, `bacteria` sólo si es bacteria.
+- `python3 herramientas/cambia.py cambios.json` cambia escenas sin tocar el texto ni la voz; `reescribe.py` cambia el texto.

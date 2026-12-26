@@ -11,7 +11,7 @@ EP('v21-47-ronin','1703','LOS 47 RONIN','Esperaron casi dos años para vengar a 
 EP('v22-pasteur','1885','LA PRIMERA VACUNA CONTRA LA RABIA','Un niño mordido fue su gran apuesta 🐕',['Institut Pasteur: Joseph Meister','Britannica: Louis Pasteur'],[
 ("A este niño lo mordió un perro con rabia, y por eso cambió la medicina.",'campo:tormenta','amplio,cara','perro 1.8 0 1.1 >-1,0,.5','nino -1 0 40 alarma','¡RABIA!','shake'),
 ("Se llamaba Joseph Meister, y tenía nueve años.",'ciudad:dia','grua,cerca','casa -5 -5; casa 5 -5','nino 0 .4 0 duda; mujer -1.8 -.6 30 alarma','1885'),
-("El problema es que cuando aparecían los síntomas de la rabia, casi siempre era mortal.",'interior:noche','cara,orbita','cama 1.4 -1.6; bacteria -3 -3 .5','nino 2 -.4 -20 duda tumbado; mujer -1.2 0 30 alarma','SIN CURA'),
+("El problema es que cuando aparecían los síntomas de la rabia, casi siempre era mortal.",'interior:noche','cara,orbita','cama 1.4 -1.6; virus -3 -3 .5','nino 2 -.4 -20 duda tumbado; mujer -1.2 0 30 alarma','SIN CURA'),
 ("Así que su madre lo llevó con Louis Pasteur, un científico que estaba experimentando con una vacuna.",'interior:sala','lado,cara','mesa 0 -1.8; jeringa 0 -1.8 .5 @1.5','cientifico -1.4 0 40 normal saluda; mujer 1.2 0 -40 alarma; nino 2.4 .4 -40 duda','PASTEUR'),
 ("Pero Pasteur no era médico, y esa vacuna nunca se había probado así en una persona.",'interior:noche','cerca,cara','mesa -2.6 -1.6; jeringa -2.6 -1.6 .55 @1.5','cientifico 0 0 0 duda piensa','¿Y SI FALLA?'),
 ("Aun así, se arriesgaron: le pusieron trece inyecciones en once días.",'interior:sala','cara,baja','mesa -3 -1.6; jeringa -3 -1.6 .6 @1.5','cientifico -1.2 0 40 normal señala; nino 1 0 -40 alarma','13 DOSIS'),

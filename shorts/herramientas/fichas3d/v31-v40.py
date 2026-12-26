@@ -29,14 +29,14 @@ EP('v33-tesla','1901','LA TORRE DE TESLA','Quiso enviar energía sin cables ⚡'
 ("Y hoy tu teléfono funciona sin cables. ¿Tú crees que se adelantó demasiado?",'campo:tarde','heroe,amplio','bobina -3 -13 1; interrogacion 2.6 -1','noble -1.5 0 20 alivio saluda','¿SE ADELANTÓ?'),
 ])
 EP('v34-primer-globo','1783','EL PRIMER VUELO','Los primeros pasajeros fueron tres animales 🎈',['Britannica: Montgolfier brothers','Smithsonian National Air and Space Museum'],[
-("Los primeros pasajeros de un globo fueron una oveja, un pato y un gallo.",'campo:dia','amplio,cara','globo 0 -5 1.1 @1 >0,2,0; pollo -2 1 .9; pato 2.4 0 .7 @-1.6; oveja 3 -1 .7','','¿UN GALLO?'),
-("Es que los hermanos Montgolfier estaban haciendo pruebas con aire caliente.",'interior:sala','cara,cerca','globo 2.4 -2 .4 @.2; mesa -2.6 -2; fuego 0 -3 .5','noble -1.4 0 30 alivio; noble 1.4 0 -30 sorpresa señala','1783'),
-("¿Y por qué sube un globo? Porque el aire caliente pesa menos, y empuja la tela hacia arriba.",'campo:tarde','cerca,subir','fuego 0 -3 1; globo 0 -3 1.2 @0 >0,3,0','noble -2.6 1 30 sorpresa señala','AIRE CALIENTE'),
-("Pero nadie sabía si allá arriba se podía respirar. Por eso probaron primero con animales.",'campo:dia','lado,cara','pollo -1.6 0 1; oveja 1.6 0 1; globo 0 -10 1','cientifico -3 1 30 duda','LA PRUEBA'),
-("Volaron unos minutos delante del rey, y los tres aterrizaron vivos.",'ciudad:dia','dron,amplio','globo 0 -4 1 @5 >0,-4,0; castillo 0 -20','rey -2.4 1 180 sorpresa; reina 2.4 1 180 sorpresa brazos','¡VIVOS!'),
-("Entonces, dos meses después, ya subieron dos personas.",'campo:dia','baja,grua','globo 0 -3 1.3 >0,5,0','noble -2 1 20 alivio brazos; mujer 2 1 -20 sorpresa brazos; nino 0 2 180 sorpresa señala','AHORA HUMANOS'),
-("Y por primera vez, alguien vio la ciudad desde el cielo.",'ciudad:tarde','dron,lejos','globo 0 0 .8 @5 >3,.6,0','','DESDE EL CIELO'),
-("¿Y tú, te habrías subido a ese primer globo?",'campo:tarde','heroe,amplio','globo 2.4 -6 .9 @1; interrogacion -2.6 -1','','¿SUBIRÍAS?'),
+("Los primeros pasajeros de un globo fueron una oveja, un pato y un gallo.",'campo:dia','amplio,cara','montgolfier 0 -5 1.1 @1 >0,2,0; pollo -2 1 .9; pato 2.4 0 .7 @-1.6; oveja 3 -1 .7','','¿UN GALLO?'),
+("Es que los hermanos Montgolfier estaban haciendo pruebas con aire caliente.",'interior:sala','cara,cerca','montgolfier 2.4 -2 .4 @.2; mesa -2.6 -2; fuego 0 -3 .5','noble -1.4 0 30 alivio; noble 1.4 0 -30 sorpresa señala','1783'),
+("¿Y por qué sube un globo? Porque el aire caliente pesa menos, y empuja la tela hacia arriba.",'campo:tarde','cerca,subir','fuego 0 -3 1; montgolfier 0 -3 1.2 @0 >0,3,0','noble -2.6 1 30 sorpresa señala','AIRE CALIENTE'),
+("Pero nadie sabía si allá arriba se podía respirar. Por eso probaron primero con animales.",'campo:dia','lado,cara','pollo -1.6 0 1; oveja 1.6 0 1; montgolfier 0 -10 1','cientifico -3 1 30 duda','LA PRUEBA'),
+("Volaron unos minutos delante del rey, y los tres aterrizaron vivos.",'ciudad:dia','dron,amplio','montgolfier 0 -4 1 @5 >0,-4,0; castillo 0 -20','rey -2.4 1 180 sorpresa; reina 2.4 1 180 sorpresa brazos','¡VIVOS!'),
+("Entonces, dos meses después, ya subieron dos personas.",'campo:dia','baja,grua','montgolfier 0 -3 1.3 >0,5,0','noble -2 1 20 alivio brazos; mujer 2 1 -20 sorpresa brazos; nino 0 2 180 sorpresa señala','AHORA HUMANOS'),
+("Y por primera vez, alguien vio la ciudad desde el cielo.",'ciudad:tarde','dron,lejos','montgolfier 0 0 .8 @5 >3,.6,0','','DESDE EL CIELO'),
+("¿Y tú, te habrías subido a ese primer globo?",'campo:tarde','heroe,amplio','montgolfier 2.4 -6 .9 @1; interrogacion -2.6 -1','','¿SUBIRÍAS?'),
 ])
 EP('v35-atenas-1896','1896','LOS PRIMEROS JUEGOS MODERNOS','Un aguador ganó la prueba más difícil 🥇',['Britannica: Spyridon Louis','Comité Olímpico Internacional: Atenas 1896'],[
 ("La primera maratón olímpica la ganó un hombre que repartía agua.",'campo:dia','amplio,cara','templo 0 -13 1.2; trofeo 2.4 .2 .8','campesino 0 0 0 alivio brazos','UN AGUADOR'),
@@ -49,11 +49,11 @@ EP('v35-atenas-1896','1896','LOS PRIMEROS JUEGOS MODERNOS','Un aguador ganó la 
 ("Ese día se convirtió en leyenda. ¿Y tú, qué harías con tanta fama?",'ciudad:tarde','heroe,amplio','templo 0 -15; trofeo .8 .6 .9; interrogacion 2.8 -1','campesino -1.6 0 15 alivio saluda','¿Y TÚ?'),
 ])
 EP('v36-viruela','1520','LA ENFERMEDAD QUE CONQUISTÓ','Un enemigo invisible venció a un imperio 🦠',['Britannica: smallpox','National Library of Medicine: Columbian exchange'],[
-("El arma más mortal de la conquista de América no la podía ver nadie.",'selva:tarde','amplio,cara','bacteria 0 -1 1','indigena -2 1 30 alarma','INVISIBLE'),
-("Era la viruela, una enfermedad que no existía en este continente.",'interior:noche','cerca,cara','bacteria 0 0 .9; fuego 4 -4 .4','','VIRUELA'),
-("En Europa llevaba siglos dando vueltas, y muchos adultos ya la habían superado.",'ciudad:dia','grua,lado','casa -5 -6; casa 5 -6; bacteria 0 -6 .6','marinero -1.4 1 25 normal; soldado 1.4 1 -25 normal','DEFENSAS'),
-("Pero en América, nadie tenía defensas contra ella.",'selva:dia','cara,cerca','palma -5 -4; bacteria 3.4 -3 .5','indigena 0 0 0 alarma; indigena -2 -.6 30 duda tumbado; indigena 2 -.6 -30 alarma','SIN DEFENSAS'),
-("Llegó a México en mil quinientos veinte, y avanzó más rápido que los ejércitos.",'ciudad:tormenta','dron,amplio','piramide_mexica 0 -14 1.3; bacteria -4 -4 .7; bacteria 4 -5 .7','','1520','shake'),
+("El arma más mortal de la conquista de América no la podía ver nadie.",'selva:tarde','amplio,cara','virus 0 -1 1','indigena -2 1 30 alarma','INVISIBLE'),
+("Era la viruela, una enfermedad que no existía en este continente.",'interior:noche','cerca,cara','virus 0 0 .9; fuego 4 -4 .4','','VIRUELA'),
+("En Europa llevaba siglos dando vueltas, y muchos adultos ya la habían superado.",'ciudad:dia','grua,lado','casa -5 -6; casa 5 -6','marinero -1.4 1 25 normal; soldado 1.4 1 -25 normal','DEFENSAS'),
+("Pero en América, nadie tenía defensas contra ella.",'selva:dia','amplio,cara','palma -5 -4; virus 3.6 -5 .5','indigena 0 0 0 alarma; indigena -2 -.6 30 duda tumbado; indigena 2 -.6 -30 alarma','SIN DEFENSAS'),
+("Llegó a México en mil quinientos veinte, y avanzó más rápido que los ejércitos.",'ciudad:tormenta','dron,amplio','piramide_mexica 0 -14 1.3; virus -4 -4 .7; virus 4 -5 .7','','1520','shake'),
 ("Mató a una parte enorme de la población, y también al gobernante de los mexicas.",'campo:tormenta','lejos,orbita','lapida -3 -2; lapida 0 -3; lapida 3 -2; lapida -2 -6; lapida 2 -6; corona 0 0 .8 @.2','','MILLONES'),
 ("Hasta que en mil novecientos ochenta, gracias a las vacunas, se declaró eliminada en todo el planeta.",'interior:dia','amplio,cara','mesa 0 -1.6; jeringa 0 -1.6 .6 @1.5','cientifica -1.3 0 20 alivio brazos; cientifico 1.3 0 -20 alivio brazos','ERRADICADA'),
 ("Es la única enfermedad humana que hemos logrado eliminar. ¿Lo sabías?",'espacio:espacio','heroe,amplio','tierra 0 -4 1.1 @-.4; interrogacion 2.4 -1','','LA ÚNICA'),
@@ -82,7 +82,7 @@ EP('v39-anestesia','1846','EL DÍA QUE SE APAGÓ EL DOLOR','La primera cirugía 
 ("Hubo una época en que te operaban despierto, sintiéndolo todo.",'interior:noche','amplio,cara','cama 0 -1.6 1.2','cientifico -2 .4 30 duda; hombre 1.6 .4 -20 alarma','DESPIERTO','shake'),
 ("Por eso los mejores cirujanos eran los más rápidos.",'interior:sala','cara,cerca','mesa 0 -1.8; relojito 1 -1.8 .5 @1.42','cientifico 0 0 0 alarma','CUESTIÓN DE SEGUNDOS'),
 ("Pero en mil ochocientos cuarenta y seis, en Boston, un dentista probó algo nuevo.",'ciudad:dia','grua,lado','casa -5 -5; casa 5 -5; eter 0 1.6 .55','noble -.6 1 90 alivio camina','1846'),
-("Se llamaba William Morton, e hizo que un paciente respirara éter antes de la operación.",'interior:sala','lado,cara','cama 1.6 -2; mesa -3 -1.6; eter 0 1.2 .7','noble -1.6 0 40 normal señala; hombre 2.4 .2 -30 duda','ÉTER'),
+("Se llamaba William Morton, e hizo que un paciente respirara éter antes de la operación.",'interior:sala','lado,cara','mesa 1.6 -1; eter 1.6 -1 .7 @1.5','noble -1.4 0 40 normal señala; hombre 2.9 -.6 -40 duda','ÉTER'),
 ("Entonces el cirujano cortó, y el paciente no gritó.",'interior:noche','cerca,baja','cama 0 -1.4 1.2','cientifico -2.2 .4 40 sorpresa; noble 2.2 .4 -40 alivio; periodista 0 -3 0 sorpresa','SIN GRITOS'),
 ("Se cuenta que el cirujano miró a todos y dijo: señores, esto no es ningún engaño.",'interior:sala','cara,orbita','bandera -3.6 -4','cientifico 0 0 0 alivio brazos','NO ES ENGAÑO'),
 ("Y la noticia cruzó el océano en pocas semanas.",'mapamundi:dia','dron,lado','','','AL MUNDO','MAPA=-71.06,42.36,Boston>-0.12,51.5,Londres*United States of America,United Kingdom'),

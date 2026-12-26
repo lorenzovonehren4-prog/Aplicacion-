@@ -49,14 +49,14 @@ EP('v45-cafe','1600','EL CAFÉ PROHIBIDO','Hubo un tiempo en que beberlo era un 
 ("Hoy se toman miles de millones de tazas al día. ¿Y a ti cómo te gusta?",'ciudad:dia','heroe,amplio','mesa -2.6 -1; taza -2.6 -1 .75 @1.5; interrogacion 2.6 -1','mujer -1 1 10 alivio saluda','¿Y LA TUYA?'),
 ])
 EP('v46-metro','1863','EL PRIMER METRO','Viajaban bajo tierra entre humo de carbón 🚇',['London Transport Museum','Britannica: London Underground'],[
-("El primer metro del mundo iba bajo tierra, con locomotoras que echaban humo.",'cueva:sala','amplio,cara','tren 0 -2 1.1 >2,0,0; humo -3 -4 .7','mujer -2.4 1.4 30 alarma','¿CON HUMO?','shake'),
+("El primer metro del mundo iba bajo tierra, con locomotoras que echaban humo.",'campo:dia','amplio,cara','anden 0 -5.6; loco 0 -7.2 1.1 >1.5,0,0','mujer -2.4 1.4 30 alarma','¿CON HUMO?','shake'),
 ("Es que las calles de Londres estaban siempre atascadas.",'ciudad:dia','dron,lado','coche -4 -2 .8; caballo 0 -3 .9; caballo 4 -1 .9','hombre -1.6 2 90 duda camina; noble 1.6 2.4 -90 alarma camina','1863'),
 ("Entonces alguien dijo: ¿y si metemos los trenes por debajo de la ciudad?",'interior:sala','cara,cerca','mapa 0 -2 1.2 @3.6; mesa 0 -1.4','ingeniero -1.5 .8 35 alivio señala','BAJO TIERRA'),
 ("Así que cavaron una zanja enorme en las calles, y luego la taparon.",'ciudad:tarde','grua,baja','muro -5 -5; muro 5 -5; casa -7 -9; casa 7 -9','obrero -1.6 .6 20 normal escribe; obrero 0 -.6 0 duda; obrero 1.6 .6 -20 normal escribe','LA ZANJA'),
-("Y el primer día se subieron decenas de miles de personas.",'cueva:sala','lado,amplio','tren 0 -5 1.2 >3,0,0','noble -2.6 1 180 alivio brazos; mujer -1 .4 180 sorpresa; hombre .8 1.2 180 alivio saluda; campesino 2.4 .6 180 sorpresa','+30.000'),
-("Pero había tanto humo, que costaba respirar.",'cueva:noche','cara,orbita','humo -2 -2 .9; humo 2 -2 .9; tren 0 -5','mujer -1.2 0 20 alarma; noble 1.2 0 -20 duda','TOSE, TOSE'),
-("Hasta que años después, por fin llegaron los trenes eléctricos.",'bunker:dia','cerca,amplio','tren 0 -3 1.1 >-2,0,0; boton -3 1 .7','ingeniero 2.4 1.4 -30 alivio saluda','ELÉCTRICO'),
-("Hoy lo usan millones de personas cada día. ¿Y tú, te habrías subido al primero?",'calle_nueva:tarde','heroe,amplio','tren 0 -5 .9; interrogacion 2.8 -1','','¿SUBIRÍAS?'),
+("Y el primer día se subieron decenas de miles de personas.",'campo:dia','lado,amplio','anden 0 -5.6; loco -1 -7.2 1.1 >1,0,0','noble -2.6 1 180 alivio brazos; mujer -1 .4 180 sorpresa; hombre .8 1.2 180 alivio saluda; campesino 2.4 .6 180 sorpresa','+30.000'),
+("Pero había tanto humo, que costaba respirar.",'campo:dia','cara,orbita','anden 0 -5.6; loco 1 -7.2 1.1; humo -2 -2 .7; humo 2 -2 .7','mujer -1.2 0 20 alarma; noble 1.2 0 -20 duda','TOSE, TOSE'),
+("Hasta que años después, por fin llegaron los trenes eléctricos.",'campo:dia','cerca,amplio','anden 0 -5.6; electrico 0 -7.2 1.15 >1,0,0','ingeniero 2.4 1.4 -30 alivio saluda','ELÉCTRICO'),
+("Hoy lo usan millones de personas cada día. ¿Y tú, te habrías subido al primero?",'campo:dia','heroe,amplio','anden 0 -5.6; loco 0 -7.2 1.1; interrogacion 2.4 1','','¿SUBIRÍAS?'),
 ])
 EP('v47-laki','1783','EL AÑO DE LA NIEBLA','Un volcán cubrió Europa de niebla 🌫️',['USGS: Laki eruption','Britannica: Laki'],[
 ("Un volcán de Islandia dejó a media Europa cubierta de niebla durante meses.",'montana:tormenta','amplio,cara','vesubio 0 -20 1.3; humo -6 -9 1.4; humo 6 -9 1.4','campesino 0 1 0 alarma','MESES','shake'),
