@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "El alfabeto que usan millones de personas ciegas lo creó un adolescente.",
-  "gap": 0.23,
+  "gap": 0.14,
   "dur": 3.96,
   "pal": [
    0,
@@ -21,33 +21,29 @@
  },
  {
   "id": "s1",
-  "t": "Se llamaba Louis Braille, y de niño se hirió un ojo con una herramienta de su papá.",
-  "gap": 0.44,
-  "dur": 4.04,
+  "t": "Y de niño se hirió un ojo con una herramienta de su papá.",
+  "gap": 0.25,
+  "dur": 2.683,
   "pal": [
    0,
-   0.15,
-   0.49,
-   0.781,
-   1.17,
-   1.53,
-   1.65,
-   1.87,
-   2.15,
-   2.37,
-   2.55,
-   2.73,
-   2.91,
-   3.05,
-   3.47,
-   3.57,
-   3.69
+   0.173,
+   0.293,
+   0.513,
+   0.793,
+   1.013,
+   1.193,
+   1.373,
+   1.553,
+   1.693,
+   2.113,
+   2.213,
+   2.333
   ]
  },
  {
   "id": "s2",
   "t": "A los cinco años, ya no veía nada.",
-  "gap": 0.45,
+  "gap": 0.25,
   "dur": 1.95,
   "pal": [
    0,
@@ -151,7 +147,7 @@
  {
   "id": "s7",
   "t": "Hoy se usa en todo el mundo. ¿Alguna vez lo has tocado?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 3.1,
   "pal": [
    0,

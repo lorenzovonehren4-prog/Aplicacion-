@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Durante décadas, varias mujeres juraron que eran una princesa desaparecida.",
-  "gap": 0.36,
+  "gap": 0.14,
   "dur": 4.38,
   "pal": [
    0,
@@ -20,7 +20,7 @@
  {
   "id": "s1",
   "t": "La princesa era Anastasia, una de las hijas del último zar de Rusia.",
-  "gap": 0.46,
+  "gap": 0.25,
   "dur": 3.95,
   "pal": [
    0,
@@ -41,7 +41,7 @@
  {
   "id": "s2",
   "t": "Después de la revolución, a toda la familia la encerraron lejos de la capital.",
-  "gap": 0.37,
+  "gap": 0.25,
   "dur": 3.91,
   "pal": [
    0,
@@ -153,7 +153,7 @@
  {
   "id": "s7",
   "t": "Así que el misterio quedó resuelto. ¿Y tú, le habrías creído?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 3.8,
   "pal": [
    0,

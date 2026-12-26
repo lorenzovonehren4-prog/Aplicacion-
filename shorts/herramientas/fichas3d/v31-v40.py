@@ -1,6 +1,6 @@
 EP('v31-klondike','1896','LA FIEBRE DEL ORO','Miles corrieron por oro y pocos se hicieron ricos ⛏️',['Britannica: Klondike gold rush','National Park Service: Klondike'],[
 ("Cien mil personas salieron a buscar oro, y muy pocas se hicieron ricas.",'nieve:dia','amplio,cara','oro 2 0 1; carpa -5 -5; carpa 5 -6','minero 0 0 0 sorpresa brazos','¡ORO!'),
-("Todo empezó en mil ochocientos noventa y seis, cuando encontraron oro en el Klondike, en Canadá.",'montana:dia','grua,lado','oro 2.4 0 .8; arbol -6 -5','obrero -.6 0 20 sorpresa señala; minero -2.6 -1 30 alivio','1896'),
+("Cuando encontraron oro en el Klondike, en Canadá,",'montana:dia','grua,lado','oro 2.4 0 .8; arbol -6 -5','obrero -.6 0 20 sorpresa señala; minero -2.6 -1 30 alivio','1896'),
 ("La noticia corrió por todos lados, y miles de personas lo dejaron todo.",'ciudad:dia','lado,amplio','carta 0 0 1 @3.4','hombre -1.6 1 90 alivio corre; obrero 0 0 90 normal corre; mujer 1.6 1.4 90 sorpresa corre','LO DEJARON TODO'),
 ("Pero para llegar había que cruzar montañas heladas, cargando cientos de kilos de provisiones.",'nieve:tormenta','dron,lado','barril -2 0 .8; cofre 1 -1 .9; barril 3 -2 .7','minero -1.4 1 90 duda camina; obrero .6 .6 90 alarma camina; minero 2.4 1.2 90 duda camina','UNA TONELADA'),
 ("Y cuando muchos por fin llegaron, los mejores terrenos ya tenían dueño.",'montana:tarde','cara,cerca','bandera -2.8 -1; bandera 3 -2','minero 0 0 0 alarma','TARDE'),
@@ -10,7 +10,7 @@ EP('v31-klondike','1896','LA FIEBRE DEL ORO','Miles corrieron por oro y pocos se
 ])
 EP('v32-braille','1824','EL ALFABETO DE UN NIÑO','Un adolescente ciego cambió millones de vidas ✋',['Britannica: Louis Braille','American Foundation for the Blind'],[
 ("El alfabeto que usan millones de personas ciegas lo creó un adolescente.",'interior:sala','amplio,cara','mesa 0 -1.6; braille 0 -1.6 .5 @1.5','nino 0 0 0 alivio','UN ADOLESCENTE'),
-("Se llamaba Louis Braille, y de niño se hirió un ojo con una herramienta de su papá.",'interior:noche','cerca,cara','mesa -2.6 -1.6; punzon -2.6 -1.6 .7 @1.5; fuego 3.6 -4 .5','nino 0 0 0 alarma; obrero 2.2 -1 -35 alarma','EL ACCIDENTE','shake'),
+("Y de niño se hirió un ojo con una herramienta de su papá.",'interior:noche','cerca,cara','mesa -2.6 -1.6; punzon -2.6 -1.6 .7 @1.5; fuego 3.6 -4 .5','nino 0 0 0 alarma; obrero 2.2 -1 -35 alarma','LOUIS BRAILLE','shake'),
 ("A los cinco años, ya no veía nada.",'campo:noche','cerca,lejos','casa -5 -8; luna 5 -22','nino 0 0 0 duda','SIN LUZ'),
 ("En su escuela para ciegos había muy pocos libros, y eran enormes y lentísimos de leer.",'interior:sala','lado,cara','mesa 0 -1.8; libro -.9 -1.8 1.2 @2; libro 1 -1.8 1 @2','nino -1.6 .4 30 duda; nina 1.6 .4 -30 duda','CASI SIN LIBROS'),
 ("Pero un día conoció un sistema militar de puntos, para leer mensajes en la oscuridad.",'campo:noche','grua,lado','carpa -4 -3; fuego 3 -2 .6','soldado -1.3 0 30 normal señala; nino 1.3 0 -30 sorpresa','PUNTOS'),
@@ -19,29 +19,25 @@ EP('v32-braille','1824','EL ALFABETO DE UN NIÑO','Un adolescente ciego cambió 
 ("Hoy se usa en todo el mundo. ¿Alguna vez lo has tocado?",'ciudad:dia','heroe,amplio','braille -2.6 -1 .7 @.4; interrogacion 2.6 -1','nina -1.2 1 15 alivio saluda','¿LO CONOCES?'),
 ])
 EP('v33-tesla','1901','LA TORRE DE TESLA','Quiso enviar energía sin cables ⚡',['Britannica: Nikola Tesla','Tesla Science Center at Wardenclyffe'],[
-("Este inventor construyó una torre para enviar señales, y hasta energía, sin ningún cable.",'campo:tormenta','amplio,baja','bobina 0 -9 1; nube 0 -14','noble 0 1 0 alivio brazos','SIN CABLES','shake'),
-("Era Nikola Tesla. Nació en lo que hoy es Croacia, y emigró a Estados Unidos.",'mar:tarde','grua,lado','vapor 0 -7 1.4 >3,0,0; sol 8 -30','noble 0 1.6 0 alivio saluda','TESLA'),
-("Ahí ayudó a que la corriente alterna llegara a las casas.",'calle_nueva:noche','dron,cerca','casa -5 -5; casa 5 -5','noble -1.4 1 20 alivio señala; mujer 1.4 1 -20 sorpresa','LA ELECTRICIDAD'),
-("Y en mil novecientos uno empezó su gran torre, Wardenclyffe, cerca de Nueva York.",'campo:dia','subir,amplio','bobina 0 -10 1.1; casa -7 -6','obrero -1.6 1 20 normal señala; ingeniero 1.6 1 -20 duda','1901'),
-("Un banquero le puso el dinero, pero después ya no quiso darle más.",'interior:sala','cara,orbita','mesa 0 -1.8; oro 0 -1.8 .5 @1.5','noble -1.4 0 30 alarma; noble 1.4 0 -30 duda','SIN DINERO'),
+("Este inventor construyó una torre para enviar señales, y hasta energía, sin ningún cable.",'campo:tormenta','amplio,baja','bobina 0 -9 1; nube 0 -14','noble 0 1 0 alivio brazos','','shake'),
+("Un banquero le puso el dinero, y Nikola Tesla empezó a levantarla cerca de Nueva York.",'campo:dia','subir,amplio','bobina 0 -10 1.1; casa -7 -6','obrero -1.6 1 20 normal señala; ingeniero 1.6 1 -20 duda','NIKOLA TESLA'),
+("Pero el banquero se cansó, y ya no quiso darle más.",'interior:sala','cara,orbita','mesa 0 -1.8; oro 0 -1.8 .5 @1.5','noble -1.4 0 30 alarma; noble 1.4 0 -30 duda','SIN DINERO'),
 ("Así que la torre nunca funcionó como él soñaba, y en mil novecientos diecisiete la demolieron.",'campo:tormenta','baja,lejos','bobina 0 -10 1; polvo 0 -7 .9; humo -3 -10','noble 0 2 180 alarma','DEMOLIDA','shake'),
 ("Tesla murió solo y casi sin dinero, en la habitación de un hotel.",'interior:noche','cerca,cara','cama 1.4 -1.6; paloma -2 0 .7 @-1','noble -1.2 0 20 duda','SOLO'),
 ("Y hoy tu teléfono funciona sin cables. ¿Tú crees que se adelantó demasiado?",'campo:tarde','heroe,amplio','bobina -3 -13 1; interrogacion 2.6 -1','noble -1.5 0 20 alivio saluda','¿SE ADELANTÓ?'),
 ])
 EP('v34-primer-globo','1783','EL PRIMER VUELO','Los primeros pasajeros fueron tres animales 🎈',['Britannica: Montgolfier brothers','Smithsonian National Air and Space Museum'],[
 ("Los primeros pasajeros de un globo fueron una oveja, un pato y un gallo.",'campo:dia','amplio,cara','montgolfier 0 -5 1.1 @1 >0,2,0; pollo -2 1 .9; pato 2.4 0 .7 @-1.6; oveja 3 -1 .7','','¿UN GALLO?'),
-("Es que los hermanos Montgolfier estaban haciendo pruebas con aire caliente.",'interior:sala','cara,cerca','montgolfier 2.4 -2 .4 @.2; mesa -2.6 -2; fuego 0 -3 .5','noble -1.4 0 30 alivio; noble 1.4 0 -30 sorpresa señala','1783'),
-("¿Y por qué sube un globo? Porque el aire caliente pesa menos, y empuja la tela hacia arriba.",'campo:tarde','cerca,subir','fuego 0 -3 1; montgolfier 0 -3 1.2 @0 >0,3,0','noble -2.6 1 30 sorpresa señala','AIRE CALIENTE'),
 ("Pero nadie sabía si allá arriba se podía respirar. Por eso probaron primero con animales.",'campo:dia','lado,cara','pollo -1.6 0 1; oveja 1.6 0 1; montgolfier 0 -10 1','cientifico -3 1 30 duda','LA PRUEBA'),
 ("Volaron unos minutos delante del rey, y los tres aterrizaron vivos.",'ciudad:dia','dron,amplio','montgolfier 0 -4 1 @5 >0,-4,0; castillo 0 -20','rey -2.4 1 180 sorpresa; reina 2.4 1 180 sorpresa brazos','¡VIVOS!'),
+("¿Y por qué sube un globo? Porque el aire caliente pesa menos, y empuja la tela hacia arriba.",'campo:tarde','cerca,subir','fuego 0 -3 1; montgolfier 0 -3 1.2 @0 >0,3,0','noble -2.6 1 30 sorpresa señala','AIRE CALIENTE'),
 ("Entonces, dos meses después, ya subieron dos personas.",'campo:dia','baja,grua','montgolfier 0 -3 1.3 >0,5,0','noble -2 1 20 alivio brazos; mujer 2 1 -20 sorpresa brazos; nino 0 2 180 sorpresa señala','AHORA HUMANOS'),
 ("Y por primera vez, alguien vio la ciudad desde el cielo.",'ciudad:tarde','dron,lejos','montgolfier 0 0 .8 @5 >3,.6,0','','DESDE EL CIELO'),
 ("¿Y tú, te habrías subido a ese primer globo?",'campo:tarde','heroe,amplio','montgolfier 2.4 -6 .9 @1; interrogacion -2.6 -1','','¿SUBIRÍAS?'),
 ])
 EP('v35-atenas-1896','1896','LOS PRIMEROS JUEGOS MODERNOS','Un aguador ganó la prueba más difícil 🥇',['Britannica: Spyridon Louis','Comité Olímpico Internacional: Atenas 1896'],[
 ("La primera maratón olímpica la ganó un hombre que repartía agua.",'campo:dia','amplio,cara','templo 0 -13 1.2; trofeo 2.4 .2 .8','campesino 0 0 0 alivio brazos','UN AGUADOR'),
-("Fue en Atenas, cuando volvieron los Juegos Olímpicos, después de siglos.",'ciudad:dia','grua,lado','templo 0 -15 1.4; bandera_azul -4 -3; bandera_blanca 4 -3','hombre -1.6 1 20 alivio brazos; mujer 1.6 1 -20 alivio brazos; noble 0 -1 0 normal','1896'),
-("Y Grecia todavía no había ganado ninguna carrera importante.",'ciudad:tarde','cara,cerca','casa -5 -5; casa 5 -5','hombre -1.2 0 30 duda; noble 1.2 0 -30 duda','SIN ORO'),
+("Grecia todavía no había ganado ninguna carrera importante.",'ciudad:tarde','cara,cerca','casa -5 -5; casa 5 -5','hombre -1.2 0 30 duda; noble 1.2 0 -30 duda','ATENAS, 1896'),
 ("Entonces salió a correr Spiridon Louis, y nadie lo tenía como favorito.",'campo:dia','lado,dron','arbol -6 -6; arbol 6 -7','campesino 1.6 1 90 normal corre; soldado_azul -.4 1.4 90 normal corre; marinero -2.2 .8 90 duda corre','SPIRIDON LOUIS'),
 ("Se dice que a mitad del camino hasta paró a tomarse un vaso de vino.",'campo:tarde','cara,orbita','mesa -2.4 -1; copa -2.4 -1 .7 @1.5','campesino 0 0 0 alivio saluda','¿VINO?'),
 ("Pero fue pasando a sus rivales, uno por uno, y entró primero al estadio.",'campo:dia','baja,cara','grada 0 -8 1; bandera_azul -3 -3; bandera_blanca 3 -3','campesino 0 .6 0 risa brazos','¡PRIMERO!','shake'),
@@ -60,8 +56,8 @@ EP('v36-viruela','1520','LA ENFERMEDAD QUE CONQUISTÓ','Un enemigo invisible ven
 ])
 EP('v37-sastre','1912','EL SASTRE VOLADOR','Saltó de la torre Eiffel con un paracaídas casero 🪂',['Britannica: Franz Reichelt','BBC History Extra: the flying tailor'],[
 ("Este sastre se hizo un traje paracaídas, y decidió probarlo él mismo.",'ciudad:dia','amplio,cara','torre_eiffel .4 -36 1.5; paracaidas -2 -1.6 .55','noble 0 0 0 alivio brazos','UN SASTRE'),
-("En esa época los aviones eran nuevos, y eran muy peligrosos.",'campo:dia','grua,lado','biplano -2 -9 .75 @5.4 >5,1,0; torre_eiffel -5 -34 1.3','mujer -1.6 1 20 alarma señala; hombre 1.6 1 -20 sorpresa','1912'),
-("Así que Franz Reichelt quería salvar a los pilotos, con un traje que se abriera en el aire.",'interior:sala','cara,cerca','mesa 0 -1.8; libro 0 -1.8 .7 @1.9; silla -3 -1','noble -1.3 0 30 duda piensa','LA IDEA'),
+("Quería salvar a los pilotos, porque en esa época volar era peligrosísimo.",'campo:dia','grua,lado','biplano -2 -9 .75 @5.4 >5,1,0; torre_eiffel -5 -34 1.3','mujer -1.6 1 20 alarma señala; hombre 1.6 1 -20 sorpresa','1912'),
+("Franz Reichelt soñaba con un traje que se abriera solo en el aire.",'interior:sala','cara,cerca','mesa 0 -1.8; libro 0 -1.8 .7 @1.9; silla -3 -1','noble -1.3 0 30 duda piensa','LA IDEA'),
 ("El problema es que las pruebas con muñecos habían fallado.",'interior:noche','lado,cerca','mesa -3 -3; muneco 1.9 -.6 1; muneco -1.9 -1.6 .9','noble 0 0 20 alarma','FALLARON'),
 ("Aun así, pidió permiso para lanzar un muñeco desde la torre Eiffel.",'ciudad:tormenta','baja,subir','torre_eiffel 0 -36 1.8','policia 1.8 1 180 duda; noble -1.4 1 180 alivio señala','LA TORRE'),
 ("Pero a última hora dijo que iba a saltar él, aunque todos le advirtieron que no lo hiciera.",'ciudad:tarde','cara,orbita','torre_eiffel -.6 -36 1.7','noble 0 0 0 alivio saluda; policia -2.2 -.6 30 alarma; periodista 2.2 -.6 -30 alarma brazos','SALTARÉ YO'),
@@ -70,8 +66,8 @@ EP('v37-sastre','1912','EL SASTRE VOLADOR','Saltó de la torre Eiffel con un par
 ])
 EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por un cerdo 🐷',['National Park Service: The Pig War','HistoryLink: San Juan Island Pig War'],[
 ("Dos países enormes estuvieron a punto de ir a la guerra por culpa de este cerdo.",'campo:dia','amplio,cara','cerdo 0 0 1.3; bandera -3 -2; bandera_azul 3 -2','','¿UN CERDO?'),
-("Es que había una isla, San Juan, que querían Estados Unidos y Gran Bretaña.",'playa:dia','grua,lado','bandera -3 -3; bandera_azul 3 -3; barco 0 -16','campesino -1.6 1 20 duda; noble 1.6 1 -20 duda','1859'),
-("Un día, un granjero estadounidense encontró un cerdo comiéndose sus papas.",'campo:tarde','cara,cerca','papas .2 1.2 .7; casa -6 -6; cerdo 1.7 0 1','campesino -1.3 0 35 alarma señala','SUS PAPAS'),
+("Y todo porque el cerdo se comió unas papas.",'campo:tarde','cara,cerca','papas .2 1.2 .7; casa -6 -6; cerdo 1.7 0 1','campesino -1.3 0 35 alarma señala','SUS PAPAS'),
+("Eran de un granjero estadounidense, en una isla que también querían los británicos.",'playa:dia','grua,lado','bandera -3 -3; bandera_azul 3 -3; barco 0 -16','campesino -1.6 1 20 duda; noble 1.6 1 -20 duda','1859'),
 ("Se enojó tanto, que le disparó.",'campo:tormenta','lado,cerca','cerdo 2.4 -1 1','campesino -1 0 60 alarma','¡PUM!','shake'),
 ("Pero resulta que el cerdo era de un empleado de una compañía británica.",'interior:sala','cara,orbita','mesa 0 -1.8','noble 1.2 0 -30 alarma señala; campesino -1.2 0 30 duda','ERA BRITÁNICO'),
 ("Y entonces los dos países mandaron soldados, y barcos de guerra.",'mar:tormenta','dron,amplio','barco -6 -5; barco 0 -9; barco 6 -5; barco -3 -14; barco 3 -15','','¿GUERRA?'),

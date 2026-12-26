@@ -56,7 +56,7 @@ def generar(path):
     for d,titulo,sub,yt,fuentes,esc in LISTA:
         D=os.path.join(SH,d); os.makedirs(D,exist_ok=True)
         guion=[{'id':f's{i}','t':x[0],'gap':.25 if i in(0,len(esc)-1) else .2} for i,x in enumerate(esc)]
-        guion[-1]['gap']=.5
+        guion[-1]['gap']=.12
         # dirección de audio escrita en la ficha: VOCES={'y21':'MMPN…'} (una letra por frase), PAUSAS={'y21':{4:.7}} (segundos tras esa frase, 0 = la primera), SONIDOS={'y21':{4:[('cerilla','llama')]}} (palabra de la frase, muestra de motor/muestras)
         k=d.split('-')[0]; VO=NS.get('VOCES',{}).get(k,''); PA=NS.get('PAUSAS',{}).get(k,{}); SO=NS.get('SONIDOS',{}).get(k)
         if VO and len(VO)!=len(esc): sys.exit(f'VOCES {k}: {len(VO)} letras para {len(esc)} frases')

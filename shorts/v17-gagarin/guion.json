@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "El primer viaje de un ser humano al espacio duró menos de dos horas, y éste es el hombre que lo hizo.",
-  "gap": 0.5,
+  "gap": 0.14,
   "dur": 5.26,
   "pal": [
    0,
@@ -31,28 +31,21 @@
  },
  {
   "id": "s1",
-  "t": "Se llama Yuri Gagarin, es piloto soviético, y sólo tiene veintisiete años.",
-  "gap": 0.47,
-  "dur": 4.35,
+  "t": "Y sólo tiene veintisiete años.",
+  "gap": 0.25,
+  "dur": 1.808,
   "pal": [
    0,
-   0.16,
-   0.38,
-   0.68,
-   1.4,
-   1.62,
-   1.88,
-   2.34,
-   2.74,
-   2.94,
-   3.24,
-   3.8
+   0.198,
+   0.398,
+   0.698,
+   1.258
   ]
  },
  {
   "id": "s2",
   "t": "Justo cuando el cohete empieza a subir, grita: ¡vámonos!",
-  "gap": 0.5,
+  "gap": 0.25,
   "dur": 3.15,
   "pal": [
    0,
@@ -160,7 +153,7 @@
  {
   "id": "s7",
   "t": "En ciento ocho minutos cambió la historia. ¿Y tú, qué habrías mirado primero?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 4.68,
   "pal": [
    0.01,

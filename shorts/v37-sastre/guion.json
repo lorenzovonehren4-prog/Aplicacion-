@@ -6,12 +6,12 @@
  },
  {
   "id": "s1",
-  "t": "En esa época los aviones eran nuevos, y eran muy peligrosos.",
+  "t": "Quería salvar a los pilotos, porque en esa época volar era peligrosísimo.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Así que Franz Reichelt quería salvar a los pilotos, con un traje que se abriera en el aire.",
+  "t": "Franz Reichelt soñaba con un traje que se abriera solo en el aire.",
   "gap": 0.2
  },
  {
@@ -39,6 +39,6 @@
  {
   "id": "s7",
   "t": "Hasta las ideas más valientes necesitan pruebas. ¿Y tú, lo habrías detenido?",
-  "gap": 0.5
+  "gap": 0.12
  }
 ]

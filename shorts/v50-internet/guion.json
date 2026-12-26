@@ -6,17 +6,17 @@
  },
  {
   "id": "s1",
-  "t": "Pasó en una universidad de California.",
+  "t": "Querían escribir una palabra entera, y la máquina no aguantó.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Querían conectar dos computadoras que estaban a cientos de kilómetros.",
+  "t": "Estaban conectando dos computadoras, a cientos de kilómetros una de la otra.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Entonces un estudiante empezó a escribir la palabra login.",
+  "t": "Un estudiante empezó a escribir la palabra login.",
   "gap": 0.2
  },
  {
@@ -37,6 +37,6 @@
  {
   "id": "s7",
   "t": "Y de esas dos letras salió todo lo que ves hoy. ¿Te acuerdas de cuál fue tu primer mensaje?",
-  "gap": 0.5
+  "gap": 0.12
  }
 ]

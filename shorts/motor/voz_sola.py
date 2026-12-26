@@ -63,7 +63,7 @@ def main(d):
     for i, s in enumerate(g):
         x0, x1 = max(0, I[i] - .03), min(len(b) / sr, F[i] + .07); y = b[int(x0 * sr):int(x1 * sr)].copy(); r = int(.012 * sr); y[:r] *= np.linspace(0, 1, r); y[-r:] *= np.linspace(1, 0, r)
         sf.write(f"{d}/voz/{s['id']}.wav", y, sr); s['dur'] = round(len(y) / sr, 3); s['pal'] = [round(max(0, min(ini[k] - x0, s['dur'])), 3) for k in range(len(tok)) if tok[k][0] == i]; s['pal'][0] = min(s['pal'][0], .06)
-        if i + 1 < len(g): nat = max(.06, I[i + 1] - F[i] - .1); q = s.get('gap', 0); s['gap'] = round(q if q >= .55 else min(nat, .5), 3)
+        if i + 1 < len(g): nat = max(.06, I[i + 1] - F[i] - .1); q = s.get('gap', 0); s['gap'] = round(q if q >= .55 else min(nat, .14 if i == 0 else .25 if i < 3 else .5), 3)
     json.dump(g, open(f'{d}/guion.json', 'w'), ensure_ascii=False, indent=1); os.remove(lim)
     print(d, 'voz %.1f s | x%.2f | palabras reconocidas %.0f %% | dudosas %d de %d' % (sum(s['dur'] + s.get('gap', 0) for s in g), v, cla * 100, sum(w.probability < .6 for w in W), len(W)))
     if cla < .8: raise SystemExit(f'MAL {d}: la voz no dice bien el guion')

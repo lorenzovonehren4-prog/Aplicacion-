@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Cien mil personas salieron a buscar oro, y muy pocas se hicieron ricas.",
-  "gap": 0.31,
+  "gap": 0.14,
   "dur": 4.36,
   "pal": [
    0,
@@ -22,26 +22,18 @@
  },
  {
   "id": "s1",
-  "t": "Todo empezó en mil ochocientos noventa y seis, cuando encontraron oro en el Klondike, en Canadá.",
+  "t": "Cuando encontraron oro en el Klondike, en Canadá,",
   "gap": 0.17,
-  "dur": 4.89,
+  "dur": 2.206,
   "pal": [
    0,
-   0.21,
-   0.75,
-   0.87,
-   1.092,
-   1.758,
-   2.202,
-   2.313,
-   2.59,
-   2.83,
-   3.41,
-   3.55,
-   3.71,
-   3.79,
-   4.43,
-   4.53
+   0.146,
+   0.726,
+   0.866,
+   1.026,
+   1.106,
+   1.746,
+   1.846
   ]
  },
  {
@@ -148,7 +140,7 @@
  {
   "id": "s7",
   "t": "¿Y tú, habrías ido por el oro, o habrías puesto una tienda?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 3.27,
   "pal": [
    0.03,

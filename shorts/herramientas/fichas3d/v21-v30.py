@@ -1,7 +1,7 @@
 EP('v21-47-ronin','1703','LOS 47 RONIN','Esperaron casi dos años para vengar a su señor 🗡️',['Britannica: Forty-seven ronin','World History Encyclopedia: 47 Ronin'],[
 ("Estos cuarenta y siete guerreros esperaron casi dos años para vengar a su señor.",'nieve:noche','amplio,cara','luna 6 -22; pagoda 0 -14','samurai -1.4 0 20 duda; samurai 1.4 0 -20 duda; samurai 0 -1.6 0 normal','47'),
-("Todo empezó en Japón, en mil setecientos uno, cuando el señor Asano atacó a un alto funcionario dentro del palacio.",'interior:sala','lado,cerca','corona 0 -40','samurai -1.3 0 70 alarma señala; mercader 1.4 0 -70 sorpresa','1701'),
-("Como castigo lo obligaron a quitarse la vida, y sus samuráis se quedaron sin amo.",'interior:noche','cara,orbita','mesa 0 -1.8; fuego 3.6 -4 .5','samurai -1.2 0 20 alarma; samurai 1.2 0 -20 alarma','SIN AMO'),
+("Su señor había atacado a un alto funcionario dentro del palacio, y eso se pagaba con la vida.",'interior:sala','lado,cerca','corona 0 -40','samurai -1.3 0 70 alarma señala; mercader 1.4 0 -70 sorpresa','JAPÓN, 1701'),
+("Lo obligaron a quitársela, y sus samuráis se quedaron sin amo.",'interior:noche','cara,orbita','mesa 0 -1.8; fuego 3.6 -4 .5','samurai -1.2 0 20 alarma; samurai 1.2 0 -20 alarma','SIN AMO'),
 ("Su líder, Oishi, hizo como que lo olvidaba todo, y fingió que llevaba una vida desordenada.",'ciudad:noche','lado,cara','barril -2.6 0; barril 2.8 -1','hombre 0 0 0 alivio brazos; mujer -2.4 -1 30 sorpresa','FINGIÓ'),
 ("Pero una noche de invierno, atacaron todos juntos la mansión de su enemigo.",'nieve:noche','grua,baja','casa -5 -8; casa 5 -8; pagoda 0 -13','samurai -1.6 1 180 alarma corre; samurai 0 .4 180 alarma corre; samurai 1.6 1 180 alarma corre; samurai 0 -2 180 alarma corre','EL ATAQUE','shake'),
 ("Y cuando cumplieron su venganza, se entregaron.",'nieve:dia','cerca,amplio','bandera_blanca 2.8 -1','samurai -1.4 0 15 alivio; samurai 0 -.6 0 alivio; samurai 1.4 0 -15 alivio','VENGANZA'),
@@ -10,7 +10,6 @@ EP('v21-47-ronin','1703','LOS 47 RONIN','Esperaron casi dos años para vengar a 
 ])
 EP('v22-pasteur','1885','LA PRIMERA VACUNA CONTRA LA RABIA','Un niño mordido fue su gran apuesta 🐕',['Institut Pasteur: Joseph Meister','Britannica: Louis Pasteur'],[
 ("A este niño lo mordió un perro con rabia, y por eso cambió la medicina.",'campo:tormenta','amplio,cara','perro 1.8 0 1.1 >-1,0,.5','nino -1 0 40 alarma','¡RABIA!','shake'),
-("Se llamaba Joseph Meister, y tenía nueve años.",'ciudad:dia','grua,cerca','casa -5 -5; casa 5 -5','nino 0 .4 0 duda; mujer -1.8 -.6 30 alarma','1885'),
 ("El problema es que cuando aparecían los síntomas de la rabia, casi siempre era mortal.",'interior:noche','cara,orbita','cama 1.4 -1.6; virus -3 -3 .5','nino 2 -.4 -20 duda tumbado; mujer -1.2 0 30 alarma','SIN CURA'),
 ("Así que su madre lo llevó con Louis Pasteur, un científico que estaba experimentando con una vacuna.",'interior:sala','lado,cara','mesa 0 -1.8; jeringa 0 -1.8 .5 @1.5','cientifico -1.4 0 40 normal saluda; mujer 1.2 0 -40 alarma; nino 2.4 .4 -40 duda','PASTEUR'),
 ("Pero Pasteur no era médico, y esa vacuna nunca se había probado así en una persona.",'interior:noche','cerca,cara','mesa -2.6 -1.6; jeringa -2.6 -1.6 .55 @1.5','cientifico 0 0 0 duda piensa','¿Y SI FALLA?'),
@@ -19,9 +18,7 @@ EP('v22-pasteur','1885','LA PRIMERA VACUNA CONTRA LA RABIA','Un niño mordido fu
 ("¿Y sabes qué es lo más bonito? Que años después, trabajó de conserje en el instituto de Pasteur. ¿Lo sabías?",'ciudad:tarde','heroe,amplio','templo 0 -13; interrogacion 2.6 -1','hombre -1.5 0 15 alivio saluda','CONSERJE'),
 ])
 EP('v23-houdini','1913','HOUDINI','Se encerraba bajo el agua para escapar 🔒',['Britannica: Harry Houdini','Library of Congress: Houdini Collection'],[
-("Este hombre se hacía encerrar boca abajo en un tanque lleno de agua, y tenía que escapar.",'interior:noche','amplio,cara','tanque 0 -1 1','noble 2.2 .4 -30 sorpresa; mujer -2.2 .4 30 alarma','BAJO EL AGUA'),
-("Era Harry Houdini, el escapista más famoso del mundo.",'interior:sala','cara,cerca','bandera -3.6 -4; bandera 3.6 -4','noble 0 0 0 alivio brazos','HOUDINI'),
-("Había nacido en Hungría, y creció en Estados Unidos, en una familia muy pobre.",'ciudad:dia','lado,cara','casa -6 -9','nino 0 0 0 duda; mujer -1.8 -.4 30 duda; sabio 1.8 -.4 -30 duda','MUY POBRE'),
+("Este hombre se hacía encerrar boca abajo en un tanque lleno de agua, y tenía que escapar.",'interior:noche','amplio,cara','tanque 0 -1 1','noble 2.2 .4 -30 sorpresa; mujer -2.2 .4 30 alarma','HOUDINI'),
 ("Se soltaba de esposas, de camisas de fuerza, y hasta de cajas cerradas.",'interior:sala','orbita,baja','grilletes 0 1.4 .75; cofre 0 -1 1.6','noble -2 .4 30 normal señala; policia 2 .4 -30 sorpresa','SIN LLAVE'),
 ("¿Cuál era su secreto? Mucho entrenamiento, mucha flexibilidad, y prepararlo todo antes.",'interior:noche','cerca,cara','libro 2.4 -1 1 @1.8; mesa 2.4 -1','noble -.8 0 15 duda escribe','EL SECRETO'),
 ("Porque en su truco más famoso, tenía que aguantar la respiración mientras se soltaba.",'interior:noche','amplio,cara','tanque 0 -.6 1.1','mujer -2.3 .5 35 alarma; hombre 2.3 .5 -35 miedo','SIN AIRE','shake'),
@@ -30,7 +27,6 @@ EP('v23-houdini','1913','HOUDINI','Se encerraba bajo el agua para escapar 🔒',
 ])
 EP('v24-panama','1914','EL CANAL DE PANAMÁ','Partieron un continente en dos 🚢',['Britannica: Panama Canal','Autoridad del Canal de Panamá'],[
 ("Para unir dos océanos, tuvieron que partir un continente en dos.",'selva:dia','amplio,cara','vapor 0 -8 1.3','obrero -1.3 0 20 sorpresa; ingeniero 1.3 0 -20 normal','PARTIDO EN DOS'),
-("Es que antes, los barcos tenían que darle la vuelta a toda Sudamérica.",'mar:tormenta','dron,lado','vapor -3 -5 1.2 >6,0,0; iceberg 9 -16','marinero 0 1 0 alarma','MILES DE KM'),
 ("Francia fue la primera que intentó hacer el canal, y fracasó.",'selva:tormenta','grua,cerca','carpa 3 -4; roca -3 -3 1.2','capitan 0 0 0 duda; obrero -2 -.6 30 duda','FRACASO'),
 ("La selva, los derrumbes y las enfermedades mataron a más de veinte mil trabajadores.",'selva:tormenta','cerca,baja','mosquito 2.4 -.6 .8; tumba -2 -2; tumba 0 -3; tumba 2 -3.4; tumba -3 -5; tumba 1 -6','','+20.000'),
 ("Después Estados Unidos retomó la obra, y lo primero que hizo fue combatir a los mosquitos.",'interior:sala','cerca,cara','mesa 0 -1.8; mosquito 0 -1.8 .6 @1.5','cientifico -1.2 0 25 normal señala; ingeniero 1.2 0 -25 duda','MOSQUITOS'),
@@ -40,9 +36,7 @@ EP('v24-panama','1914','EL CANAL DE PANAMÁ','Partieron un continente en dos �
 ])
 EP('v25-newton','1666','NEWTON Y LA PESTE','Se encerró por una epidemia y cambió la ciencia 🍎',['Britannica: Isaac Newton','National Trust: Woolsthorpe Manor'],[
 ("Una epidemia encerró a este estudiante en su casa, y ahí cambió la ciencia.",'campo:dia','amplio,cara','arbol 2 -2 1.3; casa -5 -7','nino 0 0 0 duda piensa','EN CUARENTENA'),
-("La peste había obligado a cerrar la universidad de Cambridge.",'ciudad:tormenta','grua,lado','reloj 0 -13 1.2; casa -5 -5; casa 5 -5','hombre 0 1 0 alarma camina','1665'),
-("Así que Isaac Newton, con veintidós años, se volvió a la casa de campo de su familia.",'campo:tarde','lado,cerca','casa -3 -6 1.3; arbol 4 -4 1.2; caballo -6 -2 .8','hombre 0 0 30 alivio camina','NEWTON'),
-("Y ahí, sin clases, se puso a pensar en la luz, en las matemáticas y en el movimiento.",'interior:sala','cara,cerca','mesa 0 -1.6; libro -.6 -1.6 .7 @1.9; sol 8 -20 .4','hombre 1.2 0 -30 duda escribe','PENSAR'),
+("Sin clases, se puso a pensar en la luz, en las matemáticas y en el movimiento.",'interior:sala','cara,cerca','mesa 0 -1.6; libro -.6 -1.6 .7 @1.9; sol 8 -20 .4','hombre 1.2 0 -30 duda escribe','ISAAC NEWTON'),
 ("Con un prisma demostró que la luz blanca esconde todos los colores.",'interior:noche','cerca,amplio','mesa 0 -1.2; prisma -.2 -1.2 .7 @1.5','hombre -2.2 -.2 40 sorpresa señala','COLORES'),
 ("Y él mismo contó que, al ver caer una manzana, se preguntó por qué caía siempre hacia abajo.",'campo:dia','baja,cara','manzana .7 .6 .75; arbol 1 -3 1.5','hombre -.8 0 20 sorpresa','¿POR QUÉ CAE?'),
 ("Entonces entendió algo enorme: la misma fuerza que la hacía caer, mantenía a la Luna girando.",'espacio:espacio','orbita,amplio','tierra -1 -4 1.2 @-.6; luna 3.6 -6 .6 @-3','','GRAVEDAD'),
@@ -60,7 +54,7 @@ EP('v26-plinio','79','EL HOMBRE QUE FUE HACIA EL VOLCÁN','Fue hacia la erupció
 ])
 EP('v27-marconi','1901','EL MENSAJE QUE CRUZÓ EL MAR','Tres puntos que cambiaron el mundo 📻',['Britannica: Guglielmo Marconi','Parks Canada: Signal Hill'],[
 ("Tres puntitos de sonido, nada más, cambiaron el mundo para siempre.",'interior:noche','cara,cerca','mesa 1.6 -.6; morse 1.6 -.6 .65 @1.5','cientifico -1.3 0 30 sorpresa','• • •'),
-("En mil novecientos uno, muchos creían que las ondas de radio no podían seguir la curva de la Tierra.",'espacio:espacio','orbita,amplio','tierra 0 -4 1.4 @-.8','','IMPOSIBLE'),
+("Muchos creían que las ondas de radio no podían seguir la curva de la Tierra.",'espacio:espacio','orbita,amplio','tierra 0 -4 1.4 @-.8','','1901'),
 ("Pero un joven italiano, Guillermo Marconi, quiso intentarlo de todos modos.",'interior:sala','cara,lado','mapa 0 -2 1.2 @3.6; mesa 0 -1.4','cientifico -1.4 .8 35 alivio señala','MARCONI'),
 ("Desde Inglaterra, sus compañeros enviaban la letra S en código Morse.",'laboratorio:noche','cerca,cara','mesa 2 -1; morse 2 -1 .65 @1.5; radio -3 -2','ingeniero -.6 0 15 normal escribe','LETRA S'),
 ("Y al otro lado del océano, en Canadá, él levantó una antena con una cometa.",'montana:tormenta','grua,baja','cometa 1 -4 1; torre -6 -12','cientifico -1 1 15 duda señala; marinero 1.4 .6 -20 alarma','UNA COMETA'),
@@ -70,7 +64,7 @@ EP('v27-marconi','1901','EL MENSAJE QUE CRUZÓ EL MAR','Tres puntos que cambiaro
 ])
 EP('v28-maraton','490 a.C.','LA PRIMERA MARATÓN','Corrió para dar una noticia y cayó muerto, según la leyenda 🏃',['Britannica: Battle of Marathon','Britannica: Pheidippides'],[
 ("Según la leyenda, la maratón nació porque este hombre murió al terminar de correr.",'campo:tarde','amplio,cara','templo 0 -13 1.2','romano -.4 0 90 alarma corre','42 KM'),
-("Todo empieza cuando los persas desembarcan cerca de Atenas.",'playa:tormenta','grua,lado','barco -7 -10; barco 0 -13; barco 7 -10','soldado_azul -1.4 1 180 alarma señala; romano 1.4 1 180 alarma','490 a.C.'),
+("Los persas desembarcan cerca de Atenas.",'playa:tormenta','grua,lado','barco -7 -10; barco 0 -13; barco 7 -10','soldado_azul -1.4 1 180 alarma señala; romano 1.4 1 180 alarma','490 a.C.'),
 ("Los atenienses eran muchos menos, pero les hicieron frente en un lugar llamado Maratón.",'campo:dia','dron,baja','bandera -4 -3; bandera_azul 4 -3','romano -1.6 1 90 alarma corre; romano -2.6 -1 90 normal corre; soldado_azul 1.6 1 -90 alarma corre; soldado_azul 2.6 -1 -90 normal corre','LA BATALLA','shake'),
 ("Y contra todo pronóstico, ganaron.",'campo:tarde','cara,orbita','bandera -3 -3','romano 0 0 0 alivio brazos; romano -2.2 -.8 30 alivio brazos; romano 2.2 -.8 -30 alivio brazos','GANARON'),
 ("Entonces un mensajero corrió hasta la ciudad para dar la noticia.",'campo:dia','lado,lejos','arbol -7 -6; arbol 6 -7; templo 0 -20','romano 0 1 90 duda corre','CORRIÓ'),
@@ -80,7 +74,7 @@ EP('v28-maraton','490 a.C.','LA PRIMERA MARATÓN','Corrió para dar una noticia 
 ])
 EP('v29-lago-nyos','1986','EL LAGO QUE EXPLOTÓ','Un lago mató en silencio mientras dormían 🌫️',['Smithsonian: Lake Nyos disaster','USGS: Lake Nyos'],[
 ("Este lago mató en silencio a más de mil personas, en una sola noche.",'mar:noche','amplio,baja','humo -4 -5 1.4; humo 0 -8 2; humo 4 -5 1.4; luna 6 -24','','EL LAGO'),
-("Es el lago Nyos, está en Camerún, y se veía completamente en calma.",'selva:tarde','grua,lado','casa -5 -8; casa 6 -9','campesino -1.2 0 20 alivio; mujer 1.2 0 -20 alivio; nino 0 1.4 0 alivio saluda','1986'),
+("Y lo raro es que el lago se veía completamente en calma.",'selva:tarde','grua,lado','casa -5 -8; casa 6 -9','campesino -1.2 0 20 alivio; mujer 1.2 0 -20 alivio; nino 0 1.4 0 alivio saluda','1986'),
 ("Pero en el fondo se había acumulado dióxido de carbono, durante muchos años.",'fondo:dia','cerca,amplio','bacteria 0 -3 .7','','BAJO EL AGUA'),
 ("Una noche algo lo movió, quizá un derrumbe, y todo ese gas salió de golpe.",'mar:noche','baja,subir','humo 0 -8 2.6; nube 0 -14 1; humo -3 -9 1.6; humo 3 -9 1.6','','¡EL GAS!','shake'),
 ("Y como pesa más que el aire, bajó por los valles sin que nadie lo viera.",'campo:noche','dron,lado','humo -4 -2 1; humo 0 -5 1.3; humo 4 -2 1; casa -4 -9; casa 4 -10','','INVISIBLE'),

@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Este volcán estaba estallando, y este hombre navegó directo hacia él.",
-  "gap": 0.5,
+  "gap": 0.14,
   "dur": 4.29,
   "pal": [
    0,
@@ -21,7 +21,7 @@
  {
   "id": "s1",
   "t": "Era el Vesubio, que empezó a lanzar una columna enorme de ceniza.",
-  "gap": 0.5,
+  "gap": 0.25,
   "dur": 3.81,
   "pal": [
    0,
@@ -41,7 +41,7 @@
  {
   "id": "s2",
   "t": "Y la vio desde el otro lado de la bahía Plinio el Viejo, el comandante de la flota romana.",
-  "gap": 0.5,
+  "gap": 0.25,
   "dur": 4.86,
   "pal": [
    0,
@@ -151,7 +151,7 @@
  {
   "id": "s7",
   "t": "Lo sabemos porque su sobrino lo escribió todo. ¿Y tú, habrías ido hacia el volcán?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 4.53,
   "pal": [
    0,

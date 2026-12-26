@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "El primer metro del mundo iba bajo tierra, con locomotoras que echaban humo.",
-  "gap": 0.28,
+  "gap": 0.14,
   "dur": 4.37,
   "pal": [
    0,
@@ -134,7 +134,7 @@
  {
   "id": "s7",
   "t": "Hoy lo usan millones de personas cada día. ¿Y tú, te habrías subido al primero?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 4.24,
   "pal": [
    0.02,

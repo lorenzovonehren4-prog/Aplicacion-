@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Estos cuarenta y siete guerreros esperaron casi dos años para vengar a su señor.",
-  "gap": 0.5,
+  "gap": 0.14,
   "dur": 4.39,
   "pal": [
    0,
@@ -23,54 +23,13 @@
  },
  {
   "id": "s1",
-  "t": "Todo empezó en Japón, en mil setecientos uno, cuando el señor Asano atacó a un alto funcionario dentro del palacio.",
-  "gap": 0.5,
-  "dur": 6.4,
-  "pal": [
-   0,
-   0.15,
-   0.51,
-   0.59,
-   0.97,
-   1.33,
-   1.626,
-   2.514,
-   2.81,
-   2.97,
-   3.11,
-   3.29,
-   3.67,
-   4.27,
-   4.35,
-   4.51,
-   4.71,
-   5.31,
-   5.67,
-   5.93
-  ]
+  "t": "Su señor había atacado a un alto funcionario dentro del palacio, y eso se pagaba con la vida.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Como castigo lo obligaron a quitarse la vida, y sus samuráis se quedaron sin amo.",
-  "gap": 0.5,
-  "dur": 4.18,
-  "pal": [
-   0,
-   0.15,
-   0.83,
-   0.89,
-   1.33,
-   1.47,
-   1.81,
-   1.91,
-   2.07,
-   2.51,
-   2.65,
-   3.05,
-   3.37,
-   3.69,
-   3.89
-  ]
+  "t": "Lo obligaron a quitársela, y sus samuráis se quedaron sin amo.",
+  "gap": 0.2
  },
  {
   "id": "s3",
@@ -156,7 +115,7 @@
  {
   "id": "s7",
   "t": "En Japón todavía los recuerdan cada año. ¿Para ti fue lealtad, o fue locura?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 4.93,
   "pal": [
    0.06,

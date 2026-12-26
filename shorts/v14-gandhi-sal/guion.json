@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Este hombre desafió a un imperio entero, y lo hizo recogiendo un puñado de sal.",
-  "gap": 0.5,
+  "gap": 0.14,
   "dur": 5.06,
   "pal": [
    0,
@@ -24,36 +24,28 @@
  },
  {
   "id": "s1",
-  "t": "Fue en la India, en mil novecientos treinta. El gobierno británico no dejaba que la gente hiciera su propia sal.",
-  "gap": 0.41,
-  "dur": 5.96,
+  "t": "El gobierno británico no dejaba que la gente hiciera su propia sal.",
+  "gap": 0.25,
+  "dur": 3.508,
   "pal": [
-   0,
-   0.18,
-   0.3,
-   0.44,
-   0.64,
-   1.16,
-   1.41,
-   2.16,
-   2.66,
-   2.86,
-   3.08,
-   3.72,
-   4.04,
-   4.38,
-   4.54,
-   4.64,
-   4.84,
-   5.2,
-   5.38,
-   5.56
+   0.208,
+   0.408,
+   0.628,
+   1.268,
+   1.588,
+   1.928,
+   2.088,
+   2.188,
+   2.388,
+   2.748,
+   2.928,
+   3.108
   ]
  },
  {
   "id": "s2",
   "t": "Y claro, todos necesitan sal, así que todos tenían que pagar un impuesto por ella.",
-  "gap": 0.5,
+  "gap": 0.25,
   "dur": 4.3,
   "pal": [
    0.01,
@@ -170,7 +162,7 @@
  {
   "id": "s7",
   "t": "La India logró su independencia en mil novecientos cuarenta y siete. ¿Y tú, habrías caminado con él?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 5.52,
   "pal": [
    0.06,

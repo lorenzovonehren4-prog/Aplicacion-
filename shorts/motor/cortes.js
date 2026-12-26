@@ -8,7 +8,7 @@ const CORTES={VOZ, plan(S,f,dur,i,n){ f=(f||'').toLowerCase(); const L=f.length|
   // qué objeto se nombra y cuándo
   let ob=null, to=0; for(const o of S.objs){ const r=VOZ[o.n]; if(!r||o.n==='interrogacion') continue; const m=f.match(r); if(m){ const t=m.index/L*dur; if(!ob||((NO.includes(ob.n)||ob.n==='mesa'||ob.n.startsWith('bandera'))&&!NO.includes(o.n)&&o.n!=='mesa')){ ob=o; to=t; } } }
   if(!ob){ ob=S.objs.find(o=>!NO.includes(o.n)&&o.n!=='mesa'&&!o.n.startsWith('bandera')&&o.z>-9)||null; to=dur*.45; }
-  const N=Math.max(2,Math.min(4,Math.round(dur/1.55))), T=[0]; for(let j=1;j<N;j++){ const x=cerca(dur*j/N); if(x-T[T.length-1]>.75&&dur-x>.7) T.push(x); }
+  const N=Math.max(2,Math.min(4,Math.round(dur/(i===1||i===2?1.2:1.55))))/* más cambios donde se va la gente: segundos 4-10 */, T=[0]; for(let j=1;j<N;j++){ const x=cerca(dur*j/N); if(x-T[T.length-1]>.75&&dur-x>.7) T.push(x); }
   if(ob&&to>.7&&dur-to>.7){ let b=1; for(let j=1;j<T.length;j++) if(Math.abs(T[j]-to)<Math.abs(T[b]-to)) b=j; if(T.length>1&&(b+1>=T.length||T[b+1]-to>.7)&&to-T[b-1]>.7) T[b]=Math.max(.6,to-.06); }
   const ge=S.gente.filter(o=>!['tumbado','camina','corre','cae','salta'].includes(o.gesto)&&!o.mv&&!o.via&&Math.cos(o.ry||0)>.1), cara=[...ge].sort((a,b)=>(FUERTE.indexOf(a.cara)+9)%9-(FUERTE.indexOf(b.cara)+9)%9)[0];
   const P=T.map((a,j)=>({a,b:T[j+1]??dur+.4,t:'grupo'})); let iob=-1; if(ob&&P.length>1){ iob=1; for(let j=1;j<P.length;j++) if(to>=P[j].a-.1&&to<P[j].b-.1) iob=j; P[iob].t='objeto'; P[iob].o=ob; }

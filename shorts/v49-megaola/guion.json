@@ -6,13 +6,12 @@
  },
  {
   "id": "s1",
-  "t": "Fue en la bahía Lituya, en Alaska, en mil novecientos cincuenta y ocho.",
-  "gap": 0.2,
-  "dur": 4.23
+  "t": "Y justo ahí, en esa bahía, había tres barcos pequeños.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Hubo un terremoto, y millones de toneladas de roca se cayeron al agua.",
+  "t": "De pronto tembló la tierra, y millones de toneladas de roca se cayeron al agua.",
   "gap": 0.2
  },
  {
@@ -27,7 +26,7 @@
  },
  {
   "id": "s5",
-  "t": "Justo ahí estaban pescando un padre y su hijo, y la ola levantó su barco.",
+  "t": "En uno de los barcos iban un padre y su hijo, y la ola los levantó.",
   "gap": 0.2
  },
  {

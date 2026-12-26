@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Un volcán de Islandia dejó a media Europa cubierta de niebla durante meses.",
-  "gap": 0.25,
+  "gap": 0.14,
   "dur": 4.06,
   "pal": [
    0,
@@ -22,34 +22,28 @@
  },
  {
   "id": "s1",
-  "t": "En mil setecientos ochenta y tres se abrió en el suelo una grieta de muchos kilómetros: el Laki.",
-  "gap": 0.28,
-  "dur": 4.99,
+  "t": "Se abrió en el suelo una grieta de muchos kilómetros: el Laki.",
+  "gap": 0.25,
+  "dur": 3.321,
   "pal": [
    0,
-   0.15,
-   0.313,
-   0.8,
-   1.125,
-   1.207,
-   1.41,
-   1.83,
-   2.01,
-   2.11,
-   2.21,
-   2.45,
-   2.61,
-   2.93,
-   3.07,
-   3.39,
-   4.43,
-   4.55
+   0.161,
+   0.341,
+   0.441,
+   0.541,
+   0.781,
+   0.941,
+   1.261,
+   1.401,
+   1.721,
+   2.761,
+   2.881
   ]
  },
  {
   "id": "s2",
   "t": "Y estuvo echando lava y gases venenosos durante ocho meses.",
-  "gap": 0.28,
+  "gap": 0.25,
   "dur": 3.43,
   "pal": [
    0.04,
@@ -146,7 +140,7 @@
  {
   "id": "s7",
   "t": "O sea que un volcán lejísimos puede cambiar tu cielo. ¿Te lo imaginabas?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 4.167,
   "pal": [
    0,

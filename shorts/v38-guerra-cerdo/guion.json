@@ -6,12 +6,12 @@
  },
  {
   "id": "s1",
-  "t": "Es que había una isla, San Juan, que querían Estados Unidos y Gran Bretaña.",
+  "t": "Y todo porque el cerdo se comió unas papas.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Un día, un granjero estadounidense encontró un cerdo comiéndose sus papas.",
+  "t": "Eran de un granjero estadounidense, en una isla que también querían los británicos.",
   "gap": 0.2
  },
  {
@@ -37,6 +37,6 @@
  {
   "id": "s7",
   "t": "Años después, un árbitro le dio la isla a Estados Unidos. ¿A ti te parece justo?",
-  "gap": 0.5
+  "gap": 0.12
  }
 ]

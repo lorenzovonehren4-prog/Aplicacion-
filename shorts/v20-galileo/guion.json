@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "A este hombre lo encerraron en su casa por decir que la Tierra se mueve.",
-  "gap": 0.29,
+  "gap": 0.14,
   "dur": 3.82,
   "pal": [
    0,
@@ -24,53 +24,28 @@
  },
  {
   "id": "s1",
-  "t": "Era Galileo Galilei, y todo empezó cuando mejoró un invento nuevo: el telescopio.",
-  "gap": 0.37,
-  "dur": 5.02,
+  "t": "Miró a Júpiter, y descubrió cuatro lunas que giraban a su alrededor.",
+  "gap": 0.25,
+  "dur": 3.64,
   "pal": [
-   0,
-   0.19,
-   0.65,
-   1.11,
-   1.43,
-   1.63,
-   2.11,
-   2.29,
-   2.89,
-   3.11,
-   3.57,
-   4.21,
-   4.35
+   0.04,
+   0.34,
+   0.44,
+   0.74,
+   1.14,
+   1.58,
+   1.94,
+   2.42,
+   2.54,
+   2.94,
+   3.04,
+   3.14
   ]
  },
  {
   "id": "s2",
-  "t": "En mil seiscientos diez miró a Júpiter, y descubrió cuatro lunas que giraban a su alrededor.",
-  "gap": 0.48,
-  "dur": 4.8,
-  "pal": [
-   0.02,
-   0.16,
-   0.358,
-   0.952,
-   1.2,
-   1.5,
-   1.6,
-   1.9,
-   2.3,
-   2.74,
-   3.1,
-   3.58,
-   3.7,
-   4.1,
-   4.2,
-   4.3
-  ]
- },
- {
-  "id": "s3",
   "t": "O sea que no todo giraba alrededor de la Tierra, como se creía.",
-  "gap": 0.4,
+  "gap": 0.25,
   "dur": 3.0,
   "pal": [
    0.02,
@@ -89,7 +64,7 @@
   ]
  },
  {
-  "id": "s4",
+  "id": "s3",
   "t": "El problema es que eso chocaba con lo que enseñaba la Iglesia en esa época.",
   "gap": 0.42,
   "dur": 3.61,
@@ -112,7 +87,7 @@
   ]
  },
  {
-  "id": "s5",
+  "id": "s4",
   "t": "Así que en mil seiscientos treinta y tres lo juzgaron, y lo obligaron a decir que estaba equivocado.",
   "gap": 0.39,
   "dur": 4.99,
@@ -138,7 +113,7 @@
   ]
  },
  {
-  "id": "s6",
+  "id": "s5",
   "t": "Pasó sus últimos años arrestado en su propia casa, y aun así siguió trabajando.",
   "gap": 0.45,
   "dur": 4.54,
@@ -160,9 +135,9 @@
   ]
  },
  {
-  "id": "s7",
+  "id": "s6",
   "t": "Y al final, tenía razón. ¿Y tú, habrías defendido tu idea como él?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 4.47,
   "pal": [
    0.02,

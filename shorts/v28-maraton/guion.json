@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Según la leyenda, la maratón nació porque este hombre murió al terminar de correr.",
-  "gap": 0.5,
+  "gap": 0.14,
   "dur": 4.8,
   "pal": [
    0,
@@ -23,25 +23,22 @@
  },
  {
   "id": "s1",
-  "t": "Todo empieza cuando los persas desembarcan cerca de Atenas.",
-  "gap": 0.5,
-  "dur": 2.85,
+  "t": "Los persas desembarcan cerca de Atenas.",
+  "gap": 0.25,
+  "dur": 2.045,
   "pal": [
    0,
-   0.14,
-   0.46,
-   0.7,
-   0.92,
-   1.3,
-   1.88,
-   2.14,
-   2.36
+   0.115,
+   0.495,
+   1.075,
+   1.335,
+   1.555
   ]
  },
  {
   "id": "s2",
   "t": "Los atenienses eran muchos menos, pero les hicieron frente en un lugar llamado Maratón.",
-  "gap": 0.5,
+  "gap": 0.25,
   "dur": 4.48,
   "pal": [
    0,
@@ -132,7 +129,7 @@
  {
   "id": "s7",
   "t": "Aun así, hoy millones de personas corren esos cuarenta y dos kilómetros. ¿Y tú, podrías?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 5.503,
   "pal": [
    0,

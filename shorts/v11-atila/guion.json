@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Este hombre era el terror de Europa. Iba camino a Roma, y de pronto se dio la vuelta.",
-  "gap": 0.41,
+  "gap": 0.14,
   "dur": 5.09,
   "pal": [
    0,
@@ -27,54 +27,22 @@
  },
  {
   "id": "s1",
-  "t": "Era Atila, el jefe de los hunos, unos jinetes famosos por su velocidad y por sus arcos.",
-  "gap": 0.49,
-  "dur": 5.66,
+  "t": "Atila invadió el norte de Italia.",
+  "gap": 0.25,
+  "dur": 1.722,
   "pal": [
    0,
-   0.26,
-   1.32,
-   1.34,
-   1.66,
-   1.78,
-   1.92,
-   2.7,
-   2.86,
-   3.3,
-   3.76,
-   4.02,
-   4.16,
-   4.66,
-   4.9,
-   5.04,
-   5.2
+   0.282,
+   0.742,
+   0.842,
+   1.122,
+   1.262
   ]
  },
  {
   "id": "s2",
-  "t": "En el año cuatrocientos cincuenta y dos, Atila invadió el norte de Italia.",
-  "gap": 0.3,
-  "dur": 3.71,
-  "pal": [
-   0,
-   0.13,
-   0.25,
-   0.41,
-   1.133,
-   1.65,
-   1.753,
-   1.96,
-   2.27,
-   2.73,
-   2.83,
-   3.11,
-   3.25
-  ]
- },
- {
-  "id": "s3",
   "t": "Y como Roma estaba débil, muchos pensaban que iba a caer.",
-  "gap": 0.5,
+  "gap": 0.25,
   "dur": 2.89,
   "pal": [
    0,
@@ -91,7 +59,7 @@
   ]
  },
  {
-  "id": "s4",
+  "id": "s3",
   "t": "Pero entonces salió a su encuentro una delegación, y la encabezaba el papa León primero.",
   "gap": 0.5,
   "dur": 4.95,
@@ -114,7 +82,7 @@
   ]
  },
  {
-  "id": "s5",
+  "id": "s4",
   "t": "Hablaron, y después de esa charla, Atila decidió retirarse.",
   "gap": 0.5,
   "dur": 3.44,
@@ -131,7 +99,7 @@
   ]
  },
  {
-  "id": "s6",
+  "id": "s5",
   "t": "¿Por qué? Quizá por el hambre, por las enfermedades en su ejército, o por miedo a otros enemigos.",
   "gap": 0.48,
   "dur": 5.33,
@@ -157,9 +125,9 @@
   ]
  },
  {
-  "id": "s7",
+  "id": "s6",
   "t": "Y apenas un año después, murió. Así que nadie lo sabe seguro. ¿Tú qué crees que le dijo el papa?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 5.92,
   "pal": [
    0.06,

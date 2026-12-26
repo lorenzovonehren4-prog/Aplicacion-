@@ -6,7 +6,7 @@
  },
  {
   "id": "s1",
-  "t": "Es el lago Nyos, está en Camerún, y se veía completamente en calma.",
+  "t": "Y lo raro es que el lago se veía completamente en calma.",
   "gap": 0.2
  },
  {
@@ -37,6 +37,6 @@
  {
   "id": "s7",
   "t": "La naturaleza guarda cada sorpresa. ¿Habías oído hablar de este lago?",
-  "gap": 0.5
+  "gap": 0.12
  }
 ]

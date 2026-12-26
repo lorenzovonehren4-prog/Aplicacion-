@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Este hombre se hacía encerrar boca abajo en un tanque lleno de agua, y tenía que escapar.",
-  "gap": 0.36,
+  "gap": 0.14,
   "dur": 5.02,
   "pal": [
    0,
@@ -26,47 +26,8 @@
  },
  {
   "id": "s1",
-  "t": "Era Harry Houdini, el escapista más famoso del mundo.",
-  "gap": 0.5,
-  "dur": 3.56,
-  "pal": [
-   0.06,
-   0.48,
-   0.86,
-   1.78,
-   1.82,
-   2.3,
-   2.66,
-   2.96,
-   3.2
-  ]
- },
- {
-  "id": "s2",
-  "t": "Había nacido en Hungría, y creció en Estados Unidos, en una familia muy pobre.",
-  "gap": 0.38,
-  "dur": 4.17,
-  "pal": [
-   0,
-   0.26,
-   0.54,
-   0.68,
-   0.98,
-   1.38,
-   1.7,
-   1.84,
-   2.04,
-   2.78,
-   2.86,
-   3.0,
-   3.38,
-   3.76
-  ]
- },
- {
-  "id": "s3",
   "t": "Se soltaba de esposas, de camisas de fuerza, y hasta de cajas cerradas.",
-  "gap": 0.46,
+  "gap": 0.25,
   "dur": 4.32,
   "pal": [
    0.06,
@@ -85,9 +46,9 @@
   ]
  },
  {
-  "id": "s4",
+  "id": "s2",
   "t": "¿Cuál era su secreto? Mucho entrenamiento, mucha flexibilidad, y prepararlo todo antes.",
-  "gap": 0.32,
+  "gap": 0.25,
   "dur": 5.4,
   "pal": [
    0.01,
@@ -105,7 +66,7 @@
   ]
  },
  {
-  "id": "s5",
+  "id": "s3",
   "t": "Porque en su truco más famoso, tenía que aguantar la respiración mientras se soltaba.",
   "gap": 0.5,
   "dur": 5.02,
@@ -127,7 +88,7 @@
   ]
  },
  {
-  "id": "s6",
+  "id": "s4",
   "t": "Murió en mil novecientos veintiséis de una apendicitis, poco después de recibir unos golpes en el abdomen.",
   "gap": 0.5,
   "dur": 5.4,
@@ -152,9 +113,9 @@
   ]
  },
  {
-  "id": "s7",
+  "id": "s5",
   "t": "Y su esposa intentó comunicarse con él durante diez años. ¿Tú crees que le respondió?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 4.37,
   "pal": [
    0,

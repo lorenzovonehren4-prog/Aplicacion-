@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Hace quinientos años, esta ciudad enorme estaba construida encima de un lago.",
-  "gap": 0.35,
+  "gap": 0.14,
   "dur": 4.58,
   "pal": [
    0,
@@ -22,7 +22,7 @@
  {
   "id": "s1",
   "t": "Era Tenochtitlan, la capital de los mexicas, justo donde hoy está Ciudad de México.",
-  "gap": 0.49,
+  "gap": 0.25,
   "dur": 4.74,
   "pal": [
    0,
@@ -44,7 +44,7 @@
  {
   "id": "s2",
   "t": "Tenía calzadas, canales y mercados, y se calcula que vivían ahí cientos de miles de personas.",
-  "gap": 0.5,
+  "gap": 0.25,
   "dur": 5.49,
   "pal": [
    0,
@@ -152,7 +152,7 @@
  {
   "id": "s7",
   "t": "Y sus restos siguen ahí, debajo de las calles. Todavía hoy encuentran templos. ¿Te imaginas uno bajo tu casa?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 6.14,
   "pal": [
    0,

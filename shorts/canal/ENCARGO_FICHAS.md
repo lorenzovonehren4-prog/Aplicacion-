@@ -48,3 +48,6 @@ Con personajes, el motor pone solo una cubierta de barco bajo sus pies; si la fr
 - Metro: `anden 0 -5.6` tapa el fondo entero (set `campo:dia`), con `loco` o `electrico` en z=-7.2.
 - La carpa de circo (`tienda`) no sirve para expediciones: usar `carpa`. Enfermedades: `virus` si es virus, `bacteria` sólo si es bacteria.
 - `python3 herramientas/cambia.py cambios.json` cambia escenas sin tocar el texto ni la voz; `reescribe.py` cambia el texto.
+
+## Segunda frase (obligatorio desde el 26-dic-2026)
+Nada de «Se llamaba…», «Era…», «Fue en mil…» en la frase 2: ahí se va más de la mitad de la gente que perdemos. La frase 2 sube la apuesta (qué peligro hay, qué salió mal, por qué parece imposible). El nombre, el año y el lugar van en `big` (rótulo). El nombre se dice cuando la historia ya engancha, en la 3 o después.

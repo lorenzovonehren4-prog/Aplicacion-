@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Tres puntitos de sonido, nada más, cambiaron el mundo para siempre.",
-  "gap": 0.36,
+  "gap": 0.14,
   "dur": 4.0,
   "pal": [
    0,
@@ -20,35 +20,31 @@
  },
  {
   "id": "s1",
-  "t": "En mil novecientos uno, muchos creían que las ondas de radio no podían seguir la curva de la Tierra.",
-  "gap": 0.32,
-  "dur": 4.86,
+  "t": "Muchos creían que las ondas de radio no podían seguir la curva de la Tierra.",
+  "gap": 0.25,
+  "dur": 3.545,
   "pal": [
-   0.0,
-   0.16,
-   0.404,
-   1.136,
-   1.38,
-   1.58,
-   1.96,
-   2.08,
-   2.22,
-   2.5,
-   2.62,
-   2.9,
-   3.2,
-   3.56,
-   3.78,
-   4.0,
-   4.26,
-   4.38,
-   4.48
+   0.065,
+   0.265,
+   0.645,
+   0.765,
+   0.905,
+   1.185,
+   1.305,
+   1.585,
+   1.885,
+   2.245,
+   2.465,
+   2.685,
+   2.945,
+   3.065,
+   3.165
   ]
  },
  {
   "id": "s2",
   "t": "Pero un joven italiano, Guillermo Marconi, quiso intentarlo de todos modos.",
-  "gap": 0.5,
+  "gap": 0.25,
   "dur": 4.15,
   "pal": [
    0,
@@ -148,7 +144,7 @@
  {
   "id": "s7",
   "t": "De ahí salió el mundo conectado que tienes en la mano. ¿Y tú, qué mensaje habrías enviado?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 4.9,
   "pal": [
    0,

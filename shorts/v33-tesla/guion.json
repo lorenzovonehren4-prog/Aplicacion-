@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Este inventor construyó una torre para enviar señales, y hasta energía, sin ningún cable.",
-  "gap": 0.4,
+  "gap": 0.14,
   "dur": 5.51,
   "pal": [
    0,
@@ -23,91 +23,16 @@
  },
  {
   "id": "s1",
-  "t": "Era Nikola Tesla. Nació en lo que hoy es Croacia, y emigró a Estados Unidos.",
-  "gap": 0.5,
-  "dur": 4.8,
-  "pal": [
-   0,
-   0.23,
-   0.71,
-   1.73,
-   1.97,
-   2.11,
-   2.19,
-   2.31,
-   2.47,
-   2.59,
-   2.93,
-   3.45,
-   3.79,
-   3.93,
-   4.21
-  ]
+  "t": "Un banquero le puso el dinero, y Nikola Tesla empezó a levantarla cerca de Nueva York.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Ahí ayudó a que la corriente alterna llegara a las casas.",
-  "gap": 0.5,
-  "dur": 3.09,
-  "pal": [
-   0.02,
-   0.26,
-   0.84,
-   0.92,
-   1.0,
-   1.12,
-   1.48,
-   1.92,
-   2.34,
-   2.48,
-   2.64
-  ]
+  "t": "Pero el banquero se cansó, y ya no quiso darle más.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Y en mil novecientos uno empezó su gran torre, Wardenclyffe, cerca de Nueva York.",
-  "gap": 0.5,
-  "dur": 4.7,
-  "pal": [
-   0,
-   0.13,
-   0.27,
-   0.438,
-   0.942,
-   1.11,
-   1.83,
-   1.99,
-   2.21,
-   2.59,
-   3.73,
-   3.97,
-   4.15,
-   4.33
-  ]
- },
- {
-  "id": "s4",
-  "t": "Un banquero le puso el dinero, pero después ya no quiso darle más.",
-  "gap": 0.5,
-  "dur": 3.37,
-  "pal": [
-   0,
-   0.14,
-   0.42,
-   0.58,
-   0.78,
-   0.92,
-   1.56,
-   1.76,
-   2.12,
-   2.4,
-   2.52,
-   2.76,
-   2.98
-  ]
- },
- {
-  "id": "s5",
   "t": "Así que la torre nunca funcionó como él soñaba, y en mil novecientos diecisiete la demolieron.",
   "gap": 0.5,
   "dur": 5.24,
@@ -131,7 +56,7 @@
   ]
  },
  {
-  "id": "s6",
+  "id": "s4",
   "t": "Tesla murió solo y casi sin dinero, en la habitación de un hotel.",
   "gap": 0.5,
   "dur": 3.64,
@@ -152,9 +77,9 @@
   ]
  },
  {
-  "id": "s7",
+  "id": "s5",
   "t": "Y hoy tu teléfono funciona sin cables. ¿Tú crees que se adelantó demasiado?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 4.14,
   "pal": [
    0.04,

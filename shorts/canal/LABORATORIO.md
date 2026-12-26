@@ -73,3 +73,11 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 - **Elegido: narrador 2 (Algenib), solo y de corrido.** `motor/voz_sola.py` lo hace para todos. Una toma más actuada subía el tono de 147 a 189 Hz y ya no parecía el mismo: no se usa. Los efectos bajan 6 dB más bajo la voz (antes unos 3).
 - Openverse (api.openverse.org) ya está permitido en la red, pero sin registro limita las búsquedas y el cupo parece compartido: pidió esperar entre 1,5 y 23 h. No insistir; buscar pocos sonidos y de uno en uno.
 - En la mezcla final de y21 (con música y efectos): 8 dudosas de 191. El dueño: «Haz lo mejor… Confía en ti» → se publica con este narrador. Orden de salida en la tarea diaria: primero y21 a y30 y los de Perú; los 57 con voces anteriores se reescriben y regraban a unas 8 por día (`herramientas/graba_fila.sh`).
+
+## 26-dic-2026: estudio de retención n.º 2 (56 vídeos con curva) — se nos va la gente al empezar la SEGUNDA frase
+Idea traída por el dueño (inicio / medio / final con fugas). Mediana del público que sigue mirando: seg. 1 → 1,25 · 3 → 1,17 · 4 → 1,16 · 5 → 1,06 · 6 → 0,93 · 8 → 0,72 · 10 → 0,63 · 15 → 0,54 · 20 → 0,46 · 30 → 0,40.
+- De toda la gente que se pierde: 9 % en los segundos 0-3, **55 % entre el 3 y el 10**, 27 % en el medio y 6 % en el último 10 %. El gancho aguanta y el final no es el problema.
+- La caída más fuerte empieza en el segundo 4 o 5 en 47 de 56 vídeos: es cuando acaba el gancho y empieza «Se llamaba…», «Era…», «Fue en mil…». Coincide en casi todos, pero aún no está probado que sea la causa: se comprueba con esta tanda.
+- **Regla:** la segunda frase nunca presenta. Avanza: peligro, consecuencia o rareza. Nombre, año y lugar van en el rótulo. `validar3d.py` avisa si no se cumple.
+- Hecho: 21 historias recortadas con `herramientas/recorta.py` (sin gastar voz), 8 reescritas para narrar el 27-dic; pausa tras la primera frase de 0,14 s como mucho; más cambios de imagen en las frases 2 y 3; cierre medio segundo más corto.
+- Se mide: público en el segundo 8 (ahora 0,72; meta 0,95) en v11-v50, a los 7 días de publicarse.

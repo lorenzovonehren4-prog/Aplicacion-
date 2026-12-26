@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Estos dos hombres hicieron una carrera hasta el fin del mundo, y uno de ellos no volvió.",
-  "gap": 0.5,
+  "gap": 0.14,
   "dur": 5.02,
   "pal": [
    0,
@@ -26,36 +26,32 @@
  },
  {
   "id": "s1",
-  "t": "Era mil novecientos once. El noruego Amundsen y el británico Scott querían ser los primeros en llegar al Polo Sur.",
-  "gap": 0.5,
-  "dur": 6.64,
+  "t": "El noruego Amundsen y el británico Scott querían ser los primeros en llegar al Polo Sur.",
+  "gap": 0.25,
+  "dur": 4.775,
   "pal": [
    0,
-   0.2,
-   0.512,
-   1.45,
-   1.84,
-   2.0,
-   2.32,
-   2.84,
-   3.2,
-   3.3,
-   3.8,
-   4.12,
-   4.68,
-   4.88,
-   5.04,
-   5.56,
-   5.68,
-   5.9,
-   6.1,
-   6.34
+   0.135,
+   0.455,
+   0.975,
+   1.335,
+   1.435,
+   1.935,
+   2.255,
+   2.815,
+   3.015,
+   3.175,
+   3.695,
+   3.815,
+   4.035,
+   4.235,
+   4.475
   ]
  },
  {
   "id": "s2",
   "t": "Amundsen llevó perros de trineo, y se vistió con pieles.",
-  "gap": 0.5,
+  "gap": 0.25,
   "dur": 3.08,
   "pal": [
    0,
@@ -164,7 +160,7 @@
  {
   "id": "s7",
   "t": "Porque llegar es sólo la mitad del viaje. ¿Y tú, a cuál de los dos admiras más?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 4.69,
   "pal": [
    0,

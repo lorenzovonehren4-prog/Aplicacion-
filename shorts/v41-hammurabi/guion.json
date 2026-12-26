@@ -6,12 +6,12 @@
  },
  {
   "id": "s1",
-  "t": "Era la ley en Babilonia, cuando reinaba Hammurabi.",
+  "t": "¿Y si moría el hijo del dueño? Entonces pagaba con su vida el hijo del constructor.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Este rey mandó grabar unas doscientas ochenta leyes en una piedra enorme.",
+  "t": "Lo ordenó Hammurabi, el rey de Babilonia, y lo mandó grabar con otras doscientas ochenta leyes en una piedra enorme.",
   "gap": 0.2
  },
  {
@@ -37,6 +37,6 @@
  {
   "id": "s7",
   "t": "¿Y cuál de nuestras leyes crees que les va a parecer una locura dentro de cuatro mil años?",
-  "gap": 0.5
+  "gap": 0.12
  }
 ]

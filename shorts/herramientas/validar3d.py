@@ -16,3 +16,7 @@ for f in sys.argv[1:]:
                 if not re.search(r'[\s{]'+g[0]+r':\{',src): bad.add('pers '+g[0])
     src=base
     print(os.path.basename(f),len(L),bad or 'ok')
+# La gente se va entre los segundos 4 y 8, cuando la segunda frase presenta (nombre, fecha, lugar) en vez de avanzar: estudio de retención del 26-dic-2026
+    for a in L:
+        t=a[5][1][0]
+        if re.match(r'(Era|Fue|Es|Son|Eran|Se llam|Pas[óo] en|Todo (empez|empiez|ocurr)|En (mil|el año|el siglo)|Ocurri|Corría|Est[áa]bamos)',t): print('  AVISO segunda frase de presentación:',a[0],'→',t[:80])

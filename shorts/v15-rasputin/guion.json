@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Se cuenta que a este hombre le dieron veneno para matar a varios, y no le hizo nada.",
-  "gap": 0.34,
+  "gap": 0.14,
   "dur": 4.97,
   "pal": [
    0,
@@ -27,28 +27,8 @@
  },
  {
   "id": "s1",
-  "t": "Se llamaba Rasputín, y era un campesino ruso con fama de sanador.",
-  "gap": 0.25,
-  "dur": 4.16,
-  "pal": [
-   0.05,
-   0.27,
-   0.67,
-   1.55,
-   1.97,
-   2.11,
-   2.21,
-   2.67,
-   3.03,
-   3.27,
-   3.57,
-   3.65
-  ]
- },
- {
-  "id": "s2",
   "t": "Se ganó la confianza de los zares, porque parecía que aliviaba la enfermedad de su hijo.",
-  "gap": 0.48,
+  "gap": 0.25,
   "dur": 4.01,
   "pal": [
    0.06,
@@ -70,7 +50,7 @@
   ]
  },
  {
-  "id": "s3",
+  "id": "s2",
   "t": "Pero tenía tanta influencia, que muchos nobles estaban furiosos.",
   "gap": 0.21,
   "dur": 3.98,
@@ -87,7 +67,7 @@
   ]
  },
  {
-  "id": "s4",
+  "id": "s3",
   "t": "Así que en diciembre de mil novecientos dieciséis, el príncipe Yusúpov lo invitó a su palacio.",
   "gap": 0.29,
   "dur": 5.03,
@@ -111,7 +91,7 @@
   ]
  },
  {
-  "id": "s5",
+  "id": "s4",
   "t": "Según el mismo príncipe, le dieron pasteles envenenados, y no le hicieron efecto.",
   "gap": 0.31,
   "dur": 4.79,
@@ -132,7 +112,7 @@
   ]
  },
  {
-  "id": "s6",
+  "id": "s5",
   "t": "Entonces le dispararon. Y la autopsia dice que murió de un tiro, así que lo del veneno puede ser leyenda.",
   "gap": 0.37,
   "dur": 5.29,
@@ -160,9 +140,9 @@
   ]
  },
  {
-  "id": "s7",
+  "id": "s6",
   "t": "Pero mira esto: poco después cayó la monarquía rusa. ¿Fue casualidad?",
-  "gap": 0.5,
+  "gap": 0.12,
   "dur": 5.1,
   "pal": [
    0,

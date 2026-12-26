@@ -1,7 +1,7 @@
 EP('v41-hammurabi','1754 a.C.','LAS PRIMERAS LEYES','Si tu casa se caía, el constructor pagaba 🏛️',['Britannica: Code of Hammurabi','Museo del Louvre'],[
 ("Hace casi cuatro mil años, si tu casa se caía y te mataba, el constructor lo pagaba con su vida.",'desierto:tarde','amplio,cara','ruina 0 -2 1; casa -5 -8; casa 5 -8','rey -1.4 0 25 duda; obrero 1.4 0 -25 alarma','¡CON SU VIDA!','shake'),
-("Era la ley en Babilonia, cuando reinaba Hammurabi.",'desierto:dia','grua,lado','templo 0 -13 1.3; palma -7 -6; palma 7 -7','rey 0 .4 0 alivio saluda','BABILONIA'),
-("Este rey mandó grabar unas doscientas ochenta leyes en una piedra enorme.",'interior:sala','cara,cerca','estela 0 -1.6 1.2','obrero -1.8 .2 45 normal escribe; rey 1.8 0 -35 normal señala','282 LEYES'),
+("¿Y si moría el hijo del dueño? Entonces pagaba con su vida el hijo del constructor.",'desierto:dia','grua,lado','ruina 0 -3 .9; palma -7 -6; palma 7 -7','obrero -1.6 .4 30 alarma; nino 1.2 .6 -20 duda','¿Y EL HIJO?'),
+("Lo ordenó Hammurabi, el rey de Babilonia, y lo mandó grabar con otras doscientas ochenta leyes en una piedra enorme.",'interior:sala','cara,cerca','estela 0 -1.6 1.2','obrero -1.8 .2 45 normal escribe; rey 1.8 0 -35 normal señala','BABILONIA'),
 ("Y muchas seguían la idea de ojo por ojo, y diente por diente.",'ciudad:tarde','lado,cara','casa -5 -5; casa 5 -5','campesino -1.2 0 40 alarma; mercader 1.2 0 -40 alarma señala','OJO POR OJO'),
 ("Pero el castigo cambiaba según quién eras: si eras rico, pobre o esclavo.",'interior:sala','amplio,cerca','oro -3 -1 1; barril 3 -1','noble -2 0 20 alivio; campesino 0 .4 0 duda; obrero 2 0 -20 alarma','NO ERA IGUAL'),
 ("También había reglas sobre los salarios, las deudas y la familia.",'ciudad:dia','dron,cara','mesa 0 -1.6; oro -.8 -1.6 .4 @1.5; carta 1 -1.6 .5 @1.8','mercader -1.6 0 30 normal; mujer 1.6 0 -30 normal','SALARIOS'),
@@ -30,7 +30,6 @@ EP('v43-chicago','1871','EL GRAN INCENDIO DE CHICAGO','Culparon a una vaca que n
 ])
 EP('v44-franklin','1845','LA EXPEDICIÓN PERDIDA','Dos barcos desaparecieron en el hielo 🧊',['Britannica: John Franklin','Parks Canada: Wrecks of Erebus and Terror'],[
 ("Ciento veintinueve hombres se metieron en el hielo, y ninguno volvió.",'nieve:tormenta','amplio,cara','barco 0 -7 1.4; iceberg -7 -8; iceberg 7 -9','capitan 0 1 0 alarma','129 HOMBRES','shake'),
-("Salieron de Inglaterra en mil ochocientos cuarenta y cinco, con John Franklin al mando.",'playa:dia','grua,lado','barco -5 -9 1.2; barco 4 -14 1.2','capitan 0 0 0 alivio saluda; marinero -2.4 1 20 alivio brazos; mujer 2.4 1 -20 duda saluda','1845'),
 ("Buscaban un camino por el norte, para pasar del Atlántico al Pacífico.",'mapamundi:dia','cara,cerca','','','EL PASO DEL NOROESTE','MAPA=-50,60,Atlántico>-80,73.9>-115,70>-168,65.5,Pacífico*Canada'),
 ("Pero sus dos barcos, el Erebus y el Terror, se quedaron atrapados.",'nieve:noche','lado,lejos','barco -4 -5; barco 5 -9; iceberg -9 -7; iceberg 0 -12; iceberg 9 -6; luna 6 -22','','ATRAPADOS'),
 ("Y así pasaron más de un invierno, encerrados, con frío y con enfermedades.",'interior:noche','cerca,cara','cama -3 -3; fuego 2.8 -2 .4; barril 3.6 -3','marinero -1.2 0 20 duda; marinero 1.2 0 -20 alarma; marinero 0 -1.4 0 duda tumbado','EL INVIERNO'),
@@ -60,7 +59,7 @@ EP('v46-metro','1863','EL PRIMER METRO','Viajaban bajo tierra entre humo de carb
 ])
 EP('v47-laki','1783','EL AÑO DE LA NIEBLA','Un volcán cubrió Europa de niebla 🌫️',['USGS: Laki eruption','Britannica: Laki'],[
 ("Un volcán de Islandia dejó a media Europa cubierta de niebla durante meses.",'montana:tormenta','amplio,cara','vesubio 0 -20 1.3; humo -6 -9 1.4; humo 6 -9 1.4','campesino 0 1 0 alarma','MESES','shake'),
-("En mil setecientos ochenta y tres se abrió en el suelo una grieta de muchos kilómetros: el Laki.",'montana:noche','grua,lado','fuego -6 -10 2; fuego -2 -9 2.4; fuego 2 -10 2.2; fuego 6 -9 2; vesubio 0 -28 1.2','','1783 ~ LAKI'),
+("Se abrió en el suelo una grieta de muchos kilómetros: el Laki.",'montana:noche','grua,lado','fuego -6 -10 2; fuego -2 -9 2.4; fuego 2 -10 2.2; fuego 6 -9 2; vesubio 0 -28 1.2','','1783'),
 ("Y estuvo echando lava y gases venenosos durante ocho meses.",'montana:tarde','cerca,baja','fuego -2.4 -3 2; fuego 2.4 -4 2; vesubio 0 -20 1.2','','8 MESES'),
 ("En Islandia murió gran parte del ganado, y después vino el hambre.",'campo:tormenta','lado,cara','tumba -3 -3; tumba 3 -4; vaca 2.2 -1 .9; humo -5 -8','campesino -1 0 20 duda; mujer -2.6 -.6 30 alarma','HAMBRE'),
 ("La nube llegó hasta Europa, y el sol se veía rojo.",'ciudad:tarde','subir,amplio','sol 0 -20 2.4 @-3; humo -6 -10; humo 6 -10; casa -5 -5; casa 5 -5','noble -1.3 1 180 sorpresa señala; mujer 1.3 1 180 alarma','SOL ROJO'),
@@ -80,19 +79,19 @@ EP('v48-wojtek-3d','1943','EL OSO QUE FUE SOLDADO','Cargaba munición y tenía n
 ])
 EP('v49-megaola','1958','LA OLA MÁS ALTA','Más alta que un rascacielos 🌊',['USGS: 1958 Lituya Bay tsunami','Smithsonian: Lituya Bay'],[
 ("Una vez, el agua llegó más alto que un rascacielos.",'mar:tormenta','amplio,baja','lancha 0 -2 .9 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),
-("Fue en la bahía Lituya, en Alaska, en mil novecientos cincuenta y ocho.",'montana:dia','grua,lado','lancha -3 -6 .8 >4,0,0; arbol -7 -5; arbol 7 -6','','ALASKA 1958'),
-("Hubo un terremoto, y millones de toneladas de roca se cayeron al agua.",'montana:tormenta','cerca,amplio','roca -2 -8 3 @8 >0,-8,0; roca 2 -9 4 @11 >0,-11,0; roca 0 -7 2.4 @13 >0,-13,0; polvo 0 -10 1','','EL DERRUMBE','shake'),
+("Y justo ahí, en esa bahía, había tres barcos pequeños.",'montana:dia','grua,lado','lancha -3 -6 .8 >4,0,0; arbol -7 -5; arbol 7 -6','','ALASKA 1958'),
+("De pronto tembló la tierra, y millones de toneladas de roca se cayeron al agua.",'montana:tormenta','cerca,amplio','roca -2 -8 3 @8 >0,-8,0; roca 2 -9 4 @11 >0,-11,0; roca 0 -7 2.4 @13 >0,-13,0; polvo 0 -10 1','','EL DERRUMBE','shake'),
 ("El golpe fue tan fuerte, que lanzó el agua contra la ladera de enfrente.",'mar:tormenta','subir,baja','ola 0 -9 1.2; lancha 0 0 .7','','LA OLA'),
 ("Y arrancó árboles que estaban a más de quinientos metros de altura.",'selva:tormenta','dron,lejos','roca -4 -3; roca 4 -4; ola 0 -13 1.2','','SIN ÁRBOLES'),
-("Justo ahí estaban pescando un padre y su hijo, y la ola levantó su barco.",'mar:noche','cara,cerca','lancha 0 -1.6 .9 >0,.8,0; luna -5 -22','marinero -1 2.4 0 alarma brazos; nino 1 2.4 0 alarma brazos','PADRE E HIJO','shake'),
+("En uno de los barcos iban un padre y su hijo, y la ola los levantó.",'mar:noche','cara,cerca','lancha 0 -1.6 .9 >0,.8,0; luna -5 -22','marinero -1 2.4 0 alarma brazos; nino 1 2.4 0 alarma brazos','PADRE E HIJO','shake'),
 ("Y aunque parezca increíble, sobrevivieron.",'playa:dia','amplio,cara','lancha 2 -6 .9; sol 8 -28','marinero -1 0 15 alivio brazos; nino 1 .4 -15 alivio brazos','¡VIVOS!'),
 ("La naturaleza no avisa. ¿Te imaginas verla venir?",'mar:tarde','heroe,amplio','lancha 2.4 -7 .9; interrogacion -2.6 -1','','¿LA IMAGINAS?'),
 ])
 EP('v50-internet','1969','EL NACIMIENTO DE INTERNET','El primer mensaje se cortó a la mitad 💻',['UCLA: the first Internet message','Internet Society: brief history'],[
 ("El primer mensaje de internet fueron sólo dos letras, porque todo se cayó.",'bunker:sala','amplio,cara','computadora 0 -2.2 1','cientifico -1 0 15 sorpresa; cientifica 1.2 0 -15 alarma','L... O...','shake'),
-("Pasó en una universidad de California.",'calle_nueva:dia','grua,lado','coche -5 -2; palma -7 -4; palma 7 -5','cientifico -1 1.4 90 alivio camina; cientifica 1.2 1.8 -90 alivio camina','1969'),
-("Querían conectar dos computadoras que estaban a cientos de kilómetros.",'espacio:espacio','orbita,amplio','tierra 0 -4 1.4 @-.8','','CONECTAR'),
-("Entonces un estudiante empezó a escribir la palabra login.",'interior:noche','cara,cerca','mesa 1.2 -.8; computadora 1.2 -.8 .6 @1.5; silla -.6 .4','cientifico -.8 .2 50 duda escribe','LOGIN'),
+("Querían escribir una palabra entera, y la máquina no aguantó.",'calle_nueva:dia','grua,lado','coche -5 -2; palma -7 -4; palma 7 -5','cientifico -1 1.4 90 alivio camina; cientifica 1.2 1.8 -90 alivio camina','1969'),
+("Estaban conectando dos computadoras, a cientos de kilómetros una de la otra.",'espacio:espacio','orbita,amplio','tierra 0 -4 1.4 @-.8','','CONECTAR'),
+("Un estudiante empezó a escribir la palabra login.",'interior:noche','cara,cerca','mesa 1.2 -.8; computadora 1.2 -.8 .6 @1.5; silla -.6 .4','cientifico -.8 .2 50 duda escribe','LOGIN'),
 ("Llegó la ele, luego llegó la o, y ahí el sistema se colgó.",'bunker:sala','cerca,baja','explosion 3 -4 .5; boton -3 -1','cientifico 0 0 0 alarma','¡SE CAYÓ!','shake'),
 ("Así que lo primero que se mandó en la historia fue: lo.",'interior:sala','cara,orbita','mesa 2.2 -1; computadora 2.2 -1 .6 @1.5','cientifico -.8 0 15 alivio brazos','LO'),
 ("Más o menos una hora después, ya lo habían arreglado.",'bunker:dia','lado,amplio','computadora -2.8 -2 .8; computadora 2.8 -2 .8','cientifico -1.3 0 20 alivio saluda; cientifica 1.3 0 -20 alivio brazos','ARREGLADO'),
