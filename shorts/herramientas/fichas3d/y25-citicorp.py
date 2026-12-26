@@ -4,7 +4,7 @@ INGENIO='y25'
 VOCES={'y25':'MSMMMMNNMMMNMMM'}
 PAUSAS={'y25':{0:.35,1:.3,3:.6,7:.3,8:.15,9:.15,11:.7,12:.35,13:.35}}
 SONIDOS={'y25':{0:[('soldadores','quemador'),('paredes','martillo')],1:[('oficinistas','teclas')],3:[('estudiante','telefono')],5:[('vecinos','murmullo')],6:[('huracán','viento')],7:[('diez','marcha')],11:[('contra','reloj')],14:[('durmió','noche')]}}
-EP('y25-citicorp','1978','LA TORRE DEL SECRETO','Soldaban un rascacielos EN SECRETO, de noche 🌩️',['The New Yorker (1995): The Fifty-Nine-Story Crisis, de Joe Morgenstern (copia de Duke University)','PBS, Building Big: Citicorp Center','NIST, Taking Measure: Blown Away, Revisiting a Famous Engineering Case','99% Invisible: Structural Integrity','Engineers Ireland: Citicorp Center Tower, how failure was averted'],[
+EP('y25-citicorp','1978','LA TORRE DEL SECRETO','Soldaban un rascacielos EN SECRETO, de noche 🌩️',['PBS, Building Big: Citicorp Center','NIST, Taking Measure: Blown Away, Revisiting a Famous Engineering Case','99% Invisible: Structural Integrity','Engineers Ireland: Citicorp Center Tower, how failure was averted'],[
 ("Cada noche, unos soldadores rompían las paredes de un rascacielos nuevo... y al amanecer, como si nada.",'oficina:noche','tajo1,tajo2','tajo 0 0','_sold -1.5 -1.5 30 normal señala #sale; _sold2 1.85 -1.0 -30 enojo golpea #sale','EN SECRETO'),
 ("¿Y a los oficinistas? Ni una palabra.",'oficina:dia','ofi1,ofi2','pared_dia 0 0; escritorio 0 .9; careta_olvidada .05 1.0 .7 @1.98','_ofi -1.3 -.5 25 sorpresa; _ofi2 1.35 -.5 -25 duda piensa',''),
 ("Nueva York, mil novecientos setenta y ocho: una torre sobre cuatro patas... y ninguna en las esquinas.",'calle78d:dia','torre1,patas','torre_tarde 0 -14; sin_esquinas 0 -14; taxi -4.5 -4.5 1 >9,0,0','','1978'),
