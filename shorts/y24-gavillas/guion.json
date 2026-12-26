@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Este hombre acaba de salvarse de un tsunami, y lo primero que hace es correr a prenderle fuego al arroz.",
-  "gap": 0.35,
+  "gap": 0.37,
   "v": "M",
   "pausa": 0.35,
   "son": [
@@ -10,20 +10,56 @@
     "fuego",
     "llama"
    ]
+  ],
+  "dur": 5.98,
+  "pal": [
+   0,
+   0.24,
+   0.52,
+   1.06,
+   1.32,
+   1.86,
+   1.96,
+   2.06,
+   2.6,
+   2.84,
+   2.94,
+   3.22,
+   3.42,
+   3.68,
+   4.04,
+   4.42,
+   4.62,
+   5.12,
+   5.32,
+   5.54
   ]
  },
  {
   "id": "s1",
   "t": "Encendió un montón de paja, luego otro, y otro más.",
-  "gap": 0.25,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.25,
-  "son": []
+  "son": [],
+  "dur": 3.41,
+  "pal": [
+   0.01,
+   0.51,
+   0.67,
+   0.93,
+   1.11,
+   1.69,
+   1.89,
+   2.63,
+   2.75,
+   2.97
+  ]
  },
  {
   "id": "s2",
   "t": "Estamos en Japón, en mil ochocientos cincuenta y cuatro. Es de noche, y el mar está entrando en el pueblo.",
-  "gap": 0.2,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.2,
   "son": [
@@ -31,12 +67,35 @@
     "mar",
     "ola"
    ]
+  ],
+  "dur": 5.76,
+  "pal": [
+   0,
+   0.25,
+   0.43,
+   1.07,
+   1.23,
+   1.449,
+   2.108,
+   2.656,
+   2.766,
+   3.15,
+   3.29,
+   3.41,
+   3.61,
+   4.05,
+   4.21,
+   4.35,
+   4.63,
+   5.05,
+   5.27,
+   5.39
   ]
  },
  {
   "id": "s3",
   "t": "Las casas flotan, ¿y a él se le ocurre encender hogueras?",
-  "gap": 0.25,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.25,
   "son": [
@@ -44,6 +103,20 @@
     "hogueras",
     "quemador"
    ]
+  ],
+  "dur": 3.45,
+  "pal": [
+   0,
+   0.21,
+   0.55,
+   0.99,
+   1.49,
+   1.63,
+   1.81,
+   1.95,
+   2.03,
+   2.43,
+   2.83
   ]
  },
  {
@@ -57,28 +130,73 @@
     "nadie",
     "latido"
    ]
+  ],
+  "dur": 3.62,
+  "pal": [
+   0,
+   0.15,
+   0.25,
+   0.41,
+   1.09,
+   1.17,
+   1.29,
+   2.21,
+   2.21,
+   2.63,
+   2.89,
+   3.13
   ]
  },
  {
   "id": "s5",
   "t": "Y entonces la vieron: una fila de fuego que subía hasta el santuario.",
-  "gap": 0.25,
+  "gap": 0.37,
   "v": "P",
   "pausa": 0.25,
-  "son": []
+  "son": [],
+  "dur": 4.35,
+  "pal": [
+   0,
+   0.16,
+   0.6,
+   0.92,
+   1.82,
+   2.08,
+   2.44,
+   2.54,
+   2.82,
+   3.1,
+   3.52,
+   3.7,
+   3.8
+  ]
  },
  {
   "id": "s6",
   "t": "Era como las lucecitas del suelo en un cine a oscuras.",
-  "gap": 0.2,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.2,
-  "son": []
+  "son": [],
+  "dur": 2.9,
+  "pal": [
+   0.06,
+   0.38,
+   0.6,
+   0.84,
+   1.32,
+   1.48,
+   1.8,
+   1.96,
+   2.06,
+   2.3,
+   2.44
+  ]
  },
  {
   "id": "s7",
   "t": "Esa noche se salvaron más de nueve de cada diez personas.",
-  "gap": 0.35,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.35,
   "son": [
@@ -86,20 +204,53 @@
     "salvaron",
     "campana"
    ]
+  ],
+  "dur": 3.63,
+  "pal": [
+   0,
+   0.32,
+   0.56,
+   1.04,
+   1.38,
+   1.6,
+   1.78,
+   2.24,
+   2.36,
+   2.64,
+   2.96
   ]
  },
  {
   "id": "s8",
   "t": "El cuento dice que quemó toda su cosecha, pero lo que pasó de verdad es mejor.",
-  "gap": 0.25,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.25,
-  "son": []
+  "son": [],
+  "dur": 4.35,
+  "pal": [
+   0,
+   0.12,
+   0.3,
+   0.54,
+   0.7,
+   0.98,
+   1.26,
+   1.48,
+   2.28,
+   2.48,
+   2.58,
+   2.66,
+   2.84,
+   2.98,
+   3.28,
+   3.78
+  ]
  },
  {
   "id": "s9",
   "t": "Goryo vendía salsa de soja, y con ese dinero levantó un dique frente al mar.",
-  "gap": 0.2,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.2,
   "son": [
@@ -107,12 +258,30 @@
     "dique",
     "pala"
    ]
+  ],
+  "dur": 4.25,
+  "pal": [
+   0,
+   0.36,
+   0.72,
+   1.04,
+   1.2,
+   1.88,
+   1.98,
+   2.14,
+   2.28,
+   2.6,
+   3.2,
+   3.38,
+   3.6,
+   3.8,
+   4.0
   ]
  },
  {
   "id": "s10",
   "t": "Primero estaba el viejo muro de piedra, después venían los pinos, y detrás, cinco metros de tierra.",
-  "gap": 0.3,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.3,
   "son": [
@@ -120,15 +289,45 @@
     "piedra",
     "roca"
    ]
+  ],
+  "dur": 5.71,
+  "pal": [
+   0,
+   0.3,
+   0.56,
+   0.7,
+   0.98,
+   1.22,
+   1.34,
+   2.08,
+   2.38,
+   2.7,
+   2.84,
+   3.08,
+   3.7,
+   4.1,
+   4.66,
+   5.12,
+   5.32
   ]
  },
  {
   "id": "s11",
   "t": "Pero murió sin verlo frenar un tsunami.",
-  "gap": 0.45,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.45,
-  "son": []
+  "son": [],
+  "dur": 1.95,
+  "pal": [
+   0,
+   0.16,
+   0.58,
+   0.78,
+   1.14,
+   1.44,
+   1.54
+  ]
  },
  {
   "id": "s12",
@@ -141,15 +340,50 @@
     "vuelve",
     "ola"
    ]
+  ],
+  "dur": 4.23,
+  "pal": [
+   0,
+   0.18,
+   0.32,
+   0.42,
+   0.613,
+   1.19,
+   1.623,
+   1.719,
+   1.96,
+   2.3,
+   2.48,
+   3.32,
+   3.44,
+   3.62
   ]
  },
  {
   "id": "s13",
   "t": "Fuera del dique hubo muertos, pero detrás, la mayor parte del pueblo quedó a salvo.",
-  "gap": 0.4,
+  "gap": 0.5,
   "v": "P",
   "pausa": 0.4,
-  "son": []
+  "son": [],
+  "dur": 5.02,
+  "pal": [
+   0,
+   0.21,
+   0.37,
+   0.67,
+   1.05,
+   1.89,
+   2.11,
+   2.81,
+   2.91,
+   3.17,
+   3.51,
+   3.71,
+   4.07,
+   4.55,
+   4.65
+  ]
  },
  {
   "id": "s14",
@@ -157,6 +391,20 @@
   "gap": 0.6,
   "v": "P",
   "pausa": 0.6,
-  "son": []
+  "son": [],
+  "dur": 4.43,
+  "pal": [
+   0,
+   0.003,
+   0.169,
+   0.5,
+   1.08,
+   1.46,
+   2.54,
+   2.7,
+   3.06,
+   3.7,
+   4.02
+  ]
  }
 ]

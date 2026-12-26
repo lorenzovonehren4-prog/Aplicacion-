@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Este contrabandista cortó la cuerda, y hundió su fortuna en el mar. ¡A propósito!",
-  "gap": 0.35,
+  "gap": 0.45,
   "v": "M",
   "pausa": 0.35,
   "son": [
@@ -10,32 +10,82 @@
     "hundió",
     "ola"
    ]
+  ],
+  "dur": 4.8,
+  "pal": [
+   0,
+   0.22,
+   0.98,
+   1.54,
+   1.68,
+   2.04,
+   2.3,
+   2.64,
+   2.82,
+   3.2,
+   3.32,
+   3.44,
+   3.58,
+   3.98
   ]
  },
  {
   "id": "s1",
   "t": "Son los años veinte. En Estados Unidos el alcohol está prohibido, y lo traen escondido, de noche.",
-  "gap": 0.2,
+  "gap": 0.21,
   "v": "M",
   "son": [
    [
     "noche",
     "noche"
    ]
+  ],
+  "dur": 5.11,
+  "pal": [
+   0,
+   0.21,
+   0.33,
+   0.51,
+   1.15,
+   1.29,
+   1.49,
+   1.87,
+   2.09,
+   2.31,
+   2.57,
+   3.13,
+   3.43,
+   3.53,
+   3.77,
+   4.27,
+   4.63
   ]
  },
  {
   "id": "s2",
   "t": "Pero de pronto se enciende un foco: ¡son los guardacostas!",
-  "gap": 0.1,
+  "gap": 0.22,
   "v": "E",
   "pausa": 0.1,
-  "son": []
+  "son": [],
+  "dur": 3.43,
+  "pal": [
+   0.06,
+   0.35,
+   0.47,
+   0.73,
+   0.99,
+   1.45,
+   1.59,
+   2.25,
+   2.37,
+   2.53
+  ]
  },
  {
   "id": "s3",
   "t": "Escapan con el motor a fondo, ¡pero se acercan cada vez más!",
-  "gap": 0.1,
+  "gap": 0.26,
   "v": "E",
   "pausa": 0.1,
   "son": [
@@ -43,12 +93,27 @@
     "acercan",
     "mar"
    ]
+  ],
+  "dur": 3.63,
+  "pal": [
+   0.06,
+   0.62,
+   0.8,
+   0.92,
+   1.16,
+   1.3,
+   2.02,
+   2.08,
+   2.24,
+   2.64,
+   2.98,
+   3.26
   ]
  },
  {
   "id": "s4",
   "t": "Entonces sueltan los sacos con todas las botellas, ¡y se van al fondo!",
-  "gap": 0.35,
+  "gap": 0.3,
   "v": "E",
   "pausa": 0.35,
   "son": [
@@ -56,6 +121,22 @@
     "fondo",
     "ola"
    ]
+  ],
+  "dur": 3.83,
+  "pal": [
+   0.06,
+   0.57,
+   1.05,
+   1.17,
+   1.49,
+   1.67,
+   1.97,
+   2.19,
+   2.63,
+   2.93,
+   3.11,
+   3.31,
+   3.49
   ]
  },
  {
@@ -68,26 +149,70 @@
     "encuentran",
     "puerta"
    ]
+  ],
+  "dur": 4.62,
+  "pal": [
+   0.06,
+   0.32,
+   0.6,
+   1.0,
+   1.14,
+   1.4,
+   1.76,
+   1.9,
+   2.36,
+   2.88,
+   3.34,
+   3.64,
+   3.96,
+   4.06
   ]
  },
  {
   "id": "s6",
   "t": "Sin botellas no hay pruebas. Pero tampoco hay negocio, ¿verdad?",
-  "gap": 0.25,
+  "gap": 0.31,
   "v": "C",
   "pausa": 0.25,
-  "son": []
+  "son": [],
+  "dur": 3.39,
+  "pal": [
+   0,
+   0.32,
+   0.88,
+   1.24,
+   1.44,
+   2.02,
+   2.22,
+   2.54,
+   2.72,
+   3.02
+  ]
  },
  {
   "id": "s7",
   "t": "Pues nadie se va: todos se quedan esperando en la orilla.",
-  "gap": 0.2,
+  "gap": 0.28,
   "v": "M",
   "son": [
    [
     "orilla",
     "mar"
    ]
+  ],
+  "dur": 3.1,
+  "pal": [
+   0.06,
+   0.36,
+   0.76,
+   0.96,
+   1.4,
+   1.64,
+   1.88,
+   2.1,
+   2.44,
+   2.7,
+   2.78
   ]
  },
  {
@@ -101,27 +226,83 @@
     "horas",
     "reloj"
    ]
+  ],
+  "dur": 5.54,
+  "pal": [
+   0.06,
+   0.46,
+   0.6,
+   0.9,
+   1.22,
+   1.4,
+   1.72,
+   2.22,
+   2.5,
+   2.68,
+   2.78,
+   3.14,
+   3.8,
+   4.0,
+   4.36,
+   4.74,
+   4.94
   ]
  },
  {
   "id": "s9",
   "t": "¿Cuál es el truco? Que adentro de cada saco también iban sal y corcho.",
-  "gap": 0.3,
+  "gap": 0.26,
   "v": "M",
   "pausa": 0.3,
-  "son": []
+  "son": [],
+  "dur": 4.23,
+  "pal": [
+   0.06,
+   0.43,
+   0.53,
+   0.63,
+   1.25,
+   1.37,
+   1.77,
+   1.91,
+   2.07,
+   2.47,
+   2.91,
+   3.19,
+   3.49,
+   3.81
+  ]
  },
  {
   "id": "s10",
   "t": "La sal pesa mucho, y hunde el saco. El corcho tira hacia arriba, pero no puede.",
-  "gap": 0.2,
+  "gap": 0.25,
   "v": "M",
-  "son": []
+  "son": [],
+  "dur": 4.38,
+  "pal": [
+   0.06,
+   0.24,
+   0.42,
+   0.64,
+   0.86,
+   1.24,
+   1.46,
+   1.6,
+   2.28,
+   2.38,
+   2.66,
+   2.92,
+   3.1,
+   3.54,
+   3.72,
+   3.98
+  ]
  },
  {
   "id": "s11",
   "t": "Hasta que el mar deshace la sal, igual que el azúcar en el café.",
-  "gap": 0.4,
+  "gap": 0.29,
   "v": "M",
   "pausa": 0.4,
   "son": [
@@ -129,12 +310,29 @@
     "deshace",
     "aire"
    ]
+  ],
+  "dur": 3.18,
+  "pal": [
+   0.06,
+   0.39,
+   0.53,
+   0.67,
+   0.77,
+   1.23,
+   1.39,
+   1.79,
+   2.07,
+   2.23,
+   2.35,
+   2.63,
+   2.81,
+   2.89
   ]
  },
  {
   "id": "s12",
   "t": "Entonces gana el corcho, y el saco sube solito.",
-  "gap": 0.3,
+  "gap": 0.33,
   "v": "M",
   "pausa": 0.3,
   "son": [
@@ -142,20 +340,66 @@
     "gana",
     "idea"
    ]
+  ],
+  "dur": 2.89,
+  "pal": [
+   0,
+   0.38,
+   0.84,
+   0.92,
+   1.2,
+   1.5,
+   1.62,
+   1.94,
+   2.26
   ]
  },
  {
   "id": "s13",
   "t": "Aunque a veces fallaba, y el saco acababa en la playa.",
-  "gap": 0.2,
+  "gap": 0.35,
   "v": "C",
-  "son": []
+  "son": [],
+  "dur": 2.49,
+  "pal": [
+   0.06,
+   0.36,
+   0.48,
+   0.6,
+   1.02,
+   1.3,
+   1.42,
+   1.66,
+   2.02,
+   2.08,
+   2.16
+  ]
  },
  {
   "id": "s14",
   "t": "Ahora el guardacostas eres tú. ¿A, registras la lancha, o B, vigilas el mar? Comenta tu letra.",
   "gap": 0.5,
   "v": "M",
-  "son": []
+  "son": [],
+  "dur": 6.27,
+  "pal": [
+   0.06,
+   0.44,
+   0.56,
+   1.24,
+   1.52,
+   2.14,
+   2.34,
+   3.04,
+   3.14,
+   3.58,
+   3.94,
+   4.44,
+   4.86,
+   4.98,
+   5.58,
+   5.8,
+   5.96
+  ]
  }
 ]
