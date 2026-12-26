@@ -81,3 +81,12 @@ Idea traída por el dueño (inicio / medio / final con fugas). Mediana del públ
 - **Regla:** la segunda frase nunca presenta. Avanza: peligro, consecuencia o rareza. Nombre, año y lugar van en el rótulo. `validar3d.py` avisa si no se cumple.
 - Hecho: 21 historias recortadas con `herramientas/recorta.py` (sin gastar voz), 8 reescritas para narrar el 27-dic; pausa tras la primera frase de 0,14 s como mucho; más cambios de imagen en las frases 2 y 3; cierre medio segundo más corto.
 - Se mide: público en el segundo 8 (ahora 0,72; meta 0,95) en v11-v50, a los 7 días de publicarse.
+
+## 26-dic-2026: arranque en acción, profundidad, cámara viva y luz de la hora (idea traída por el dueño: reel «5 frases para Claude»)
+Lo que se vio en v24, v25 y v19: los primeros 4-5 segundos eran una sola toma de gente parada, lejos y con la cámara casi quieta. Cambios en el motor (sirven para todas las fichas v y w, sin tocarlas; las historias con cámara propia, y21-y30, no cambian):
+- **Acción:** `auto3d.js` abre con la cara o la cosa de la que habla el gancho, ya en movimiento y con la cámara encima, y corta a la escena en la palabra más cercana al segundo 1,2. «Este hombre…» abre con la cara; «este volcán…» o «el alfabeto…», con la cosa.
+- **Profundidad:** en toda toma abierta hay algo borroso muy cerca (`PLANO.marco`: hojas, hielo, columna, toldo, vela, frascos, ventanilla) y cosas que vuelan junto al lente (`PLANO.vuelo`: hojas, copos, gotas, arena, chispas).
+- **Cámara:** todas las tomas giran y avanzan más, con un pulso leve de cámara en mano (`cortes.js`).
+- **Luz:** de tarde, sol bajo y grande; de noche, luna, su reflejo en el mar y un charco de luz cálida (`HORA`).
+- **Material:** ya se nota en madera, piedra y tela; los personajes no se cambian porque ese diseño lo eligió el dueño.
+- Se mide junto con el estudio n.º 2: público en los segundos 3 y 8, a los 7 días de publicarse. Van juntos, así que no se sabrá cuál de los cambios ayudó más.
