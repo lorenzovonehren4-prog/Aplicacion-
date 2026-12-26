@@ -1,7 +1,7 @@
 import sys,re,os
 sys.path.insert(0,os.path.dirname(__file__))
 from gen3d import objs,gente
-src='\n'.join(open(os.path.join(os.path.dirname(__file__),'..','motor',m)).read() for m in ('auto3d.js','objetos.js','animales.js'))
+src='\n'.join(open(os.path.join(os.path.dirname(__file__),'..','motor',m)).read() for m in ('auto3d.js','objetos.js','animales.js','historia.js'))
 for f in sys.argv[1:]:
     L=[]; exec(open(f).read(),{'EP':lambda *a:L.append(a)}); bad=set()
     base=src
