@@ -2,41 +2,185 @@
  {
   "id": "s0",
   "t": "Una epidemia encerró a este estudiante en su casa, y ahí cambió la ciencia.",
-  "gap": 0.25
+  "gap": 0.23,
+  "dur": 4.08,
+  "pal": [
+   0,
+   0.16,
+   0.7,
+   1.18,
+   1.28,
+   1.44,
+   1.88,
+   2.06,
+   2.16,
+   2.38,
+   2.76,
+   2.96,
+   3.4,
+   3.5
+  ]
  },
  {
   "id": "s1",
   "t": "La peste había obligado a cerrar la universidad de Cambridge.",
-  "gap": 0.2
+  "gap": 0.13,
+  "dur": 2.52,
+  "pal": [
+   0.06,
+   0.29,
+   0.55,
+   0.73,
+   1.11,
+   1.21,
+   1.41,
+   1.55,
+   1.99,
+   2.09
+  ]
  },
  {
   "id": "s2",
   "t": "Así que Isaac Newton, con veintidós años, se volvió a la casa de campo de su familia.",
-  "gap": 0.2
+  "gap": 0.31,
+  "dur": 4.27,
+  "pal": [
+   0.06,
+   0.3,
+   0.44,
+   0.68,
+   1.18,
+   1.36,
+   1.76,
+   2.44,
+   2.54,
+   2.8,
+   2.9,
+   2.98,
+   3.22,
+   3.36,
+   3.6,
+   3.74,
+   3.84
+  ]
  },
  {
   "id": "s3",
   "t": "Y ahí, sin clases, se puso a pensar en la luz, en las matemáticas y en el movimiento.",
-  "gap": 0.2
+  "gap": 0.22,
+  "dur": 4.66,
+  "pal": [
+   0.04,
+   0.14,
+   0.58,
+   0.68,
+   1.36,
+   1.46,
+   1.62,
+   1.76,
+   1.98,
+   2.16,
+   2.3,
+   2.82,
+   2.88,
+   2.98,
+   3.66,
+   3.9,
+   4.0,
+   4.08
+  ]
  },
  {
   "id": "s4",
   "t": "Con un prisma demostró que la luz blanca esconde todos los colores.",
-  "gap": 0.2
+  "gap": 0.36,
+  "dur": 3.91,
+  "pal": [
+   0.06,
+   0.34,
+   0.46,
+   0.78,
+   1.36,
+   1.48,
+   1.62,
+   1.88,
+   2.26,
+   2.8,
+   3.14,
+   3.4
+  ]
  },
  {
   "id": "s5",
   "t": "Y él mismo contó que, al ver caer una manzana, se preguntó por qué caía siempre hacia abajo.",
-  "gap": 0.2
+  "gap": 0.43,
+  "dur": 4.75,
+  "pal": [
+   0,
+   0.15,
+   0.25,
+   0.49,
+   0.87,
+   1.15,
+   1.27,
+   1.41,
+   1.69,
+   1.83,
+   2.47,
+   2.55,
+   2.97,
+   3.27,
+   3.43,
+   3.77,
+   4.17,
+   4.37
+  ]
  },
  {
   "id": "s6",
   "t": "Entonces entendió algo enorme: la misma fuerza que la hacía caer, mantenía a la Luna girando.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.54,
+  "pal": [
+   0,
+   0.67,
+   1.07,
+   1.29,
+   2.25,
+   2.35,
+   2.61,
+   2.97,
+   3.13,
+   3.25,
+   3.47,
+   3.79,
+   4.55,
+   4.65,
+   4.71,
+   5.03
+  ]
  },
  {
   "id": "s7",
   "t": "Eso sí, que le cayó en la cabeza es puro adorno. ¿Tú te la creías?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 3.83,
+  "pal": [
+   0.01,
+   0.23,
+   0.65,
+   0.75,
+   0.87,
+   1.11,
+   1.17,
+   1.23,
+   1.51,
+   1.97,
+   2.37,
+   3.13,
+   3.27,
+   3.31,
+   3.43
+  ]
  }
 ]
