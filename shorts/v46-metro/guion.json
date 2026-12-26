@@ -2,41 +2,156 @@
  {
   "id": "s0",
   "t": "El primer metro del mundo iba bajo tierra, con locomotoras que echaban humo.",
-  "gap": 0.25
+  "gap": 0.28,
+  "dur": 4.37,
+  "pal": [
+   0,
+   0.14,
+   0.42,
+   0.78,
+   0.96,
+   1.26,
+   1.56,
+   1.8,
+   2.54,
+   2.74,
+   3.38,
+   3.64,
+   3.98
+  ]
  },
  {
   "id": "s1",
   "t": "Es que las calles de Londres estaban siempre atascadas.",
-  "gap": 0.2
+  "gap": 0.24,
+  "dur": 2.92,
+  "pal": [
+   0,
+   0.15,
+   0.27,
+   0.47,
+   0.77,
+   0.87,
+   1.17,
+   1.53,
+   1.99
+  ]
  },
  {
   "id": "s2",
   "t": "Entonces alguien dijo: ¿y si metemos los trenes por debajo de la ciudad?",
-  "gap": 0.2
+  "gap": 0.17,
+  "dur": 3.63,
+  "pal": [
+   0,
+   0.31,
+   0.65,
+   1.37,
+   1.49,
+   1.59,
+   1.95,
+   2.17,
+   2.51,
+   2.67,
+   2.99,
+   3.13,
+   3.23
+  ]
  },
  {
   "id": "s3",
   "t": "Así que cavaron una zanja enorme en las calles, y luego la taparon.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.8,
+  "pal": [
+   0,
+   0.23,
+   0.39,
+   0.75,
+   0.97,
+   1.37,
+   1.85,
+   2.09,
+   2.25,
+   2.91,
+   3.01,
+   3.21,
+   3.37
+  ]
  },
  {
   "id": "s4",
   "t": "Y el primer día se subieron decenas de miles de personas.",
-  "gap": 0.2
+  "gap": 0.26,
+  "dur": 3.23,
+  "pal": [
+   0,
+   0.12,
+   0.26,
+   0.48,
+   0.74,
+   0.92,
+   1.26,
+   1.88,
+   2.12,
+   2.42,
+   2.6
+  ]
  },
  {
   "id": "s5",
   "t": "Pero había tanto humo, que costaba respirar.",
-  "gap": 0.2
+  "gap": 0.15,
+  "dur": 2.29,
+  "pal": [
+   0,
+   0.17,
+   0.43,
+   0.83,
+   1.25,
+   1.41,
+   1.77
+  ]
  },
  {
   "id": "s6",
   "t": "Hasta que años después, por fin llegaron los trenes eléctricos.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.12,
+  "pal": [
+   0,
+   0.23,
+   0.39,
+   0.65,
+   1.37,
+   1.47,
+   1.71,
+   2.03,
+   2.19,
+   2.51
+  ]
  },
  {
   "id": "s7",
   "t": "Hoy lo usan millones de personas cada día. ¿Y tú, te habrías subido al primero?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.24,
+  "pal": [
+   0.02,
+   0.14,
+   0.3,
+   0.58,
+   0.92,
+   1.22,
+   1.5,
+   1.78,
+   2.04,
+   2.54,
+   3.06,
+   3.12,
+   3.4,
+   3.72,
+   3.8
+  ]
  }
 ]
