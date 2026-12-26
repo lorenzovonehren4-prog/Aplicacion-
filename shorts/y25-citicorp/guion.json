@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "Cada noche, unos soldadores rompían las paredes de un rascacielos nuevo, y al amanecer lo dejaban como si nada.",
-  "gap": 0.35,
+  "gap": 0.42,
   "v": "M",
   "pausa": 0.35,
   "son": [
@@ -14,12 +14,34 @@
     "paredes",
     "martillo"
    ]
+  ],
+  "dur": 6.22,
+  "pal": [
+   0,
+   0.14,
+   0.86,
+   1.02,
+   1.52,
+   2.12,
+   2.32,
+   2.68,
+   2.8,
+   2.88,
+   3.44,
+   3.72,
+   4.2,
+   4.32,
+   4.74,
+   5.0,
+   5.38,
+   5.6,
+   5.82
   ]
  },
  {
   "id": "s1",
   "t": "¿Y a los oficinistas que trabajaban ahí? No les dijeron ni una palabra.",
-  "gap": 0.3,
+  "gap": 0.5,
   "v": "S",
   "pausa": 0.3,
   "son": [
@@ -27,14 +49,55 @@
     "oficinistas",
     "teclas"
    ]
+  ],
+  "dur": 3.51,
+  "pal": [
+   0,
+   0.1,
+   0.14,
+   0.24,
+   0.74,
+   0.88,
+   1.24,
+   1.46,
+   1.94,
+   2.12,
+   2.5,
+   2.74,
+   2.94
   ]
  },
  {
   "id": "s2",
   "t": "Era mil novecientos setenta y ocho, en Nueva York. La torre se apoyaba en cuatro patas, y ninguna estaba en las esquinas.",
-  "gap": 0.2,
+  "gap": 0.35,
   "v": "M",
-  "son": []
+  "son": [],
+  "dur": 6.44,
+  "pal": [
+   0,
+   0.15,
+   0.319,
+   0.826,
+   1.164,
+   1.249,
+   1.46,
+   1.77,
+   1.93,
+   2.67,
+   2.81,
+   3.07,
+   3.19,
+   3.53,
+   3.65,
+   3.95,
+   4.49,
+   4.83,
+   5.25,
+   5.65,
+   5.79,
+   5.89
+  ]
  },
  {
   "id": "s3",
@@ -47,43 +110,98 @@
     "estudiante",
     "telefono"
    ]
+  ],
+  "dur": 3.65,
+  "pal": [
+   0.06,
+   0.26,
+   0.66,
+   0.9,
+   1.4,
+   1.84,
+   2.0,
+   2.16,
+   2.68,
+   2.96,
+   3.12
   ]
  },
  {
   "id": "s4",
   "t": "Entonces repasó las cuentas, y descubrió que un temporal fuerte podía tumbarla.",
-  "gap": 0.2,
+  "gap": 0.36,
   "v": "M",
-  "son": []
+  "son": [],
+  "dur": 4.74,
+  "pal": [
+   0.06,
+   0.52,
+   1.14,
+   1.28,
+   1.74,
+   2.0,
+   2.4,
+   2.56,
+   2.74,
+   3.08,
+   3.56,
+   4.04
+  ]
  },
  {
   "id": "s5",
   "t": "Pero a los vecinos sólo les hablaron de unos simples refuerzos.",
-  "gap": 0.2,
+  "gap": 0.3,
   "v": "M",
   "son": [
    [
     "vecinos",
     "murmullo"
    ]
+  ],
+  "dur": 2.86,
+  "pal": [
+   0.02,
+   0.26,
+   0.34,
+   0.46,
+   0.78,
+   1.14,
+   1.32,
+   1.6,
+   1.72,
+   1.88,
+   2.2
   ]
  },
  {
   "id": "s6",
   "t": "Y con el arreglo a medias, apareció un huracán.",
-  "gap": 0.2,
+  "gap": 0.43,
   "v": "N",
   "son": [
    [
     "huracán",
     "viento"
    ]
+  ],
+  "dur": 2.81,
+  "pal": [
+   0.06,
+   0.26,
+   0.42,
+   0.54,
+   0.9,
+   1.02,
+   1.62,
+   2.18,
+   2.34
   ]
  },
  {
   "id": "s7",
   "t": "Había un plan secreto: vaciar diez calles a la redonda.",
-  "gap": 0.3,
+  "gap": 0.48,
   "v": "N",
   "pausa": 0.3,
   "son": [
@@ -92,30 +210,91 @@
     "marcha"
    ]
   ],
-  "dur": 2.703
+  "dur": 3.33,
+  "pal": [
+   0.06,
+   0.38,
+   0.5,
+   0.7,
+   1.54,
+   1.88,
+   2.22,
+   2.7,
+   2.78,
+   2.86
+  ]
  },
  {
   "id": "s8",
   "t": "¿Qué estaba fallando? Que el viento de esquina empuja dos caras del edificio a la vez.",
-  "gap": 0.15,
+  "gap": 0.21,
   "v": "M",
   "pausa": 0.15,
-  "son": []
+  "son": [],
+  "dur": 4.27,
+  "pal": [
+   0,
+   0.11,
+   0.41,
+   1.11,
+   1.27,
+   1.41,
+   1.67,
+   1.83,
+   2.23,
+   2.65,
+   2.93,
+   3.25,
+   3.39,
+   3.81,
+   3.89,
+   3.93
+  ]
  },
  {
   "id": "s9",
   "t": "Y las piezas estaban unidas con tornillos, en vez de soldadas.",
-  "gap": 0.15,
+  "gap": 0.25,
   "v": "M",
   "pausa": 0.15,
-  "son": []
+  "son": [],
+  "dur": 3.1,
+  "pal": [
+   0.01,
+   0.19,
+   0.35,
+   0.65,
+   0.97,
+   1.27,
+   1.47,
+   1.93,
+   2.31,
+   2.39,
+   2.51
+  ]
  },
  {
   "id": "s10",
   "t": "Es como un abrigo: la costura aguanta el jalón, pero los botones saltan.",
-  "gap": 0.2,
+  "gap": 0.35,
   "v": "M",
-  "son": []
+  "son": [],
+  "dur": 3.86,
+  "pal": [
+   0.06,
+   0.24,
+   0.4,
+   0.56,
+   1.2,
+   1.3,
+   1.66,
+   2.02,
+   2.14,
+   2.66,
+   2.78,
+   2.96,
+   3.32
+  ]
  },
  {
   "id": "s11",
@@ -128,24 +307,61 @@
     "contra",
     "reloj"
    ]
+  ],
+  "dur": 2.52,
+  "pal": [
+   0.05,
+   0.29,
+   0.43,
+   0.85,
+   1.25,
+   1.83,
+   2.01
   ]
  },
  {
   "id": "s12",
   "t": "Y a última hora, el huracán giró hacia el mar.",
-  "gap": 0.35,
+  "gap": 0.33,
   "v": "M",
   "pausa": 0.35,
   "son": [],
-  "dur": 2.282
+  "dur": 2.5,
+  "pal": [
+   0.06,
+   0.22,
+   0.3,
+   0.54,
+   1.08,
+   1.14,
+   1.5,
+   1.88,
+   2.06,
+   2.24
+  ]
  },
  {
   "id": "s13",
   "t": "Hoy se calcula que el riesgo era menor de lo que creían.",
-  "gap": 0.35,
+  "gap": 0.31,
   "v": "M",
   "pausa": 0.35,
-  "son": []
+  "son": [],
+  "dur": 2.61,
+  "pal": [
+   0.06,
+   0.29,
+   0.41,
+   0.79,
+   0.91,
+   1.03,
+   1.37,
+   1.51,
+   1.81,
+   1.99,
+   2.09,
+   2.17
+  ]
  },
  {
   "id": "s14",
@@ -157,6 +373,23 @@
     "durmió",
     "noche"
    ]
+  ],
+  "dur": 5.09,
+  "pal": [
+   0.05,
+   0.21,
+   0.49,
+   0.71,
+   0.99,
+   1.33,
+   1.93,
+   2.79,
+   2.97,
+   3.19,
+   3.77,
+   3.91,
+   4.39,
+   4.55
   ]
  }
 ]

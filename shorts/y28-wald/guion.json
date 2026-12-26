@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "El bombardero volvió como un colador, y este hombre quiso blindarlo justo donde no había agujeros.",
-  "gap": 0.35,
+  "gap": 0.43,
   "v": "M",
   "pausa": 0.35,
   "son": [
@@ -10,12 +10,31 @@
     "blindarlo",
     "martillo"
    ]
+  ],
+  "dur": 5.74,
+  "pal": [
+   0,
+   0.14,
+   0.68,
+   1.1,
+   1.36,
+   1.56,
+   2.46,
+   2.7,
+   2.88,
+   3.08,
+   3.36,
+   3.82,
+   4.22,
+   4.56,
+   4.86,
+   5.1
   ]
  },
  {
   "id": "s1",
   "t": "¿Cómo que donde no había? Sonaba a chiste.",
-  "gap": 0.25,
+  "gap": 0.5,
   "v": "C",
   "pausa": 0.25,
   "son": [
@@ -23,12 +42,23 @@
     "chiste",
     "risa"
    ]
+  ],
+  "dur": 2.21,
+  "pal": [
+   0,
+   0.15,
+   0.29,
+   0.47,
+   0.73,
+   1.45,
+   1.67,
+   1.67
   ]
  },
  {
   "id": "s2",
   "t": "El problema era serio: cada día salen bombarderos, y muchos no vuelven.",
-  "gap": 0.25,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.25,
   "son": [
@@ -36,24 +66,53 @@
     "salen",
     "avion"
    ]
+  ],
+  "dur": 4.45,
+  "pal": [
+   0,
+   0.16,
+   0.54,
+   0.84,
+   1.78,
+   1.92,
+   2.16,
+   2.44,
+   2.92,
+   3.22,
+   3.56,
+   3.96
   ]
  },
  {
   "id": "s3",
   "t": "Y forrarlos enteros de acero era imposible, porque no podrían despegar.",
-  "gap": 0.2,
+  "gap": 0.29,
   "v": "M",
   "son": [
    [
     "imposible",
     "error"
    ]
+  ],
+  "dur": 3.81,
+  "pal": [
+   0.01,
+   0.11,
+   0.57,
+   0.99,
+   1.09,
+   1.33,
+   1.63,
+   2.59,
+   2.83,
+   2.97,
+   3.29
   ]
  },
  {
   "id": "s4",
   "t": "Así que apuntan cada balazo que traen: en las alas, en el fuselaje, en la cola.",
-  "gap": 0.2,
+  "gap": 0.33,
   "v": "M",
   "pausa": 0.2,
   "son": [
@@ -61,27 +120,83 @@
     "apuntan",
     "pluma"
    ]
+  ],
+  "dur": 4.84,
+  "pal": [
+   0.06,
+   0.35,
+   0.51,
+   0.91,
+   1.27,
+   1.65,
+   1.79,
+   2.35,
+   2.49,
+   2.61,
+   3.27,
+   3.31,
+   3.43,
+   4.23,
+   4.29,
+   4.43
   ]
  },
  {
   "id": "s5",
   "t": "Y los militares lo ven clarísimo: hay que poner acero donde hay más agujeros.",
-  "gap": 0.2,
+  "gap": 0.5,
   "v": "C",
   "son": [
    [
     "acero",
     "cadena"
    ]
+  ],
+  "dur": 4.65,
+  "pal": [
+   0.06,
+   0.26,
+   0.38,
+   0.82,
+   1.0,
+   1.14,
+   2.26,
+   2.44,
+   2.56,
+   2.8,
+   3.14,
+   3.4,
+   3.68,
+   3.98
   ]
  },
  {
   "id": "s6",
   "t": "Pero Abraham Wald, un matemático que había huido de los nazis, se fijó en lo que faltaba.",
-  "gap": 0.25,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.25,
-  "son": []
+  "son": [],
+  "dur": 4.92,
+  "pal": [
+   0,
+   0.32,
+   0.54,
+   1.16,
+   1.28,
+   1.78,
+   1.94,
+   2.14,
+   2.42,
+   2.58,
+   2.68,
+   3.36,
+   3.46,
+   3.86,
+   3.96,
+   4.08,
+   4.24
+  ]
  },
  {
   "id": "s7",
@@ -89,20 +204,52 @@
   "gap": 0.55,
   "v": "M",
   "pausa": 0.55,
-  "son": []
+  "son": [],
+  "dur": 4.12,
+  "pal": [
+   0,
+   0.18,
+   0.34,
+   0.52,
+   0.92,
+   1.02,
+   1.52,
+   1.58,
+   1.78,
+   2.54,
+   2.66,
+   2.98,
+   3.28,
+   3.46,
+   3.76
+  ]
  },
  {
   "id": "s8",
   "t": "¿Por qué? Porque todos los aviones que estaban mirando habían vuelto.",
-  "gap": 0.25,
+  "gap": 0.3,
   "v": "M",
   "pausa": 0.25,
-  "son": []
+  "son": [],
+  "dur": 3.65,
+  "pal": [
+   0,
+   0.11,
+   0.73,
+   0.97,
+   1.35,
+   1.59,
+   1.85,
+   2.07,
+   2.29,
+   2.67,
+   3.15
+  ]
  },
  {
   "id": "s9",
   "t": "O sea que cada agujero quiere decir: aquí me dieron, y pude seguir volando.",
-  "gap": 0.35,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.35,
   "son": [
@@ -110,6 +257,23 @@
     "volando",
     "aire"
    ]
+  ],
+  "dur": 4.25,
+  "pal": [
+   0.06,
+   0.24,
+   0.48,
+   0.52,
+   0.78,
+   1.22,
+   1.44,
+   2.1,
+   2.34,
+   2.54,
+   2.76,
+   3.12,
+   3.42,
+   3.7
   ]
  },
  {
@@ -118,21 +282,36 @@
   "gap": 0.7,
   "v": "S",
   "pausa": 0.7,
-  "son": []
+  "son": [],
+  "dur": 1.42,
+  "pal": [
+   0,
+   0.13,
+   0.23,
+   0.47,
+   0.87,
+   1.01,
+   1.09
+  ]
  },
  {
   "id": "s11",
   "t": "Ésos no volvieron.",
-  "gap": 0.45,
+  "gap": 0.44,
   "v": "M",
   "pausa": 0.45,
   "son": [],
-  "dur": 0.971
+  "dur": 1.17,
+  "pal": [
+   0,
+   0.3,
+   0.62
+  ]
  },
  {
   "id": "s12",
   "t": "Es como preguntar en clase quién ha faltado: nadie va a levantar la mano.",
-  "gap": 0.3,
+  "gap": 0.41,
   "v": "M",
   "pausa": 0.3,
   "son": [
@@ -140,12 +319,29 @@
     "clase",
     "campana"
    ]
+  ],
+  "dur": 3.39,
+  "pal": [
+   0.05,
+   0.25,
+   0.37,
+   0.77,
+   0.87,
+   1.07,
+   1.39,
+   1.55,
+   2.21,
+   2.53,
+   2.65,
+   2.71,
+   3.01,
+   3.11
   ]
  },
  {
   "id": "s13",
   "t": "De esa escena casi no hay pruebas, pero sus ocho informes sí existen, y se usaron hasta en Vietnam.",
-  "gap": 0.35,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.35,
   "son": [
@@ -153,6 +349,28 @@
     "informes",
     "papel"
    ]
+  ],
+  "dur": 6.08,
+  "pal": [
+   0,
+   0.37,
+   0.55,
+   0.93,
+   1.25,
+   1.61,
+   1.71,
+   2.37,
+   2.53,
+   2.71,
+   2.95,
+   3.57,
+   3.87,
+   4.49,
+   4.71,
+   4.83,
+   5.19,
+   5.39,
+   5.53
   ]
  },
  {
@@ -160,6 +378,29 @@
   "t": "Ahora tú: un millonario dejó los estudios. ¿A, lo imitas, o B, preguntas por los que fracasaron? Comenta tu letra.",
   "gap": 0.5,
   "v": "M",
-  "son": []
+  "son": [],
+  "dur": 7.33,
+  "pal": [
+   0,
+   0.22,
+   0.88,
+   1.04,
+   1.48,
+   1.84,
+   1.96,
+   2.84,
+   3.34,
+   3.4,
+   4.1,
+   4.28,
+   4.86,
+   5.2,
+   5.32,
+   5.46,
+   5.56,
+   6.48,
+   6.82,
+   6.98
+  ]
  }
 ]

@@ -2,7 +2,7 @@
  {
   "id": "s0",
   "t": "El tsunami ya venía, y la compuerta que nadie había querido se quedó sin luz, a medio cerrar.",
-  "gap": 0.35,
+  "gap": 0.45,
   "v": "M",
   "pausa": 0.35,
   "son": [
@@ -10,20 +10,62 @@
     "tsunami",
     "mar"
    ]
+  ],
+  "dur": 5.53,
+  "pal": [
+   0,
+   0.16,
+   0.5,
+   0.92,
+   1.6,
+   1.72,
+   1.8,
+   2.2,
+   2.38,
+   2.68,
+   2.94,
+   3.3,
+   3.6,
+   3.84,
+   4.06,
+   4.5,
+   4.68,
+   4.98
   ]
  },
  {
   "id": "s1",
   "t": "Años antes, el alcalde Wamura se había empeñado en cerrar el valle con un muro de cinco pisos.",
-  "gap": 0.2,
+  "gap": 0.26,
   "v": "M",
   "pausa": 0.2,
-  "son": []
+  "son": [],
+  "dur": 5.33,
+  "pal": [
+   0.06,
+   0.4,
+   0.98,
+   1.06,
+   1.38,
+   1.76,
+   1.92,
+   2.08,
+   2.72,
+   2.86,
+   3.12,
+   3.26,
+   3.48,
+   3.72,
+   3.86,
+   4.06,
+   4.2,
+   4.64
+  ]
  },
  {
   "id": "s2",
   "t": "¿Cinco pisos, para un pueblito de pescadores? Muchos decían que era un derroche.",
-  "gap": 0.25,
+  "gap": 0.43,
   "v": "M",
   "pausa": 0.25,
   "son": [
@@ -31,12 +73,28 @@
     "derroche",
     "moneda"
    ]
+  ],
+  "dur": 4.2,
+  "pal": [
+   0.06,
+   0.53,
+   0.99,
+   1.27,
+   1.39,
+   1.81,
+   1.91,
+   2.79,
+   3.09,
+   3.33,
+   3.43,
+   3.51,
+   3.63
   ]
  },
  {
   "id": "s3",
   "t": "Tardaron doce años en terminarla, y el mar siguió en calma.",
-  "gap": 0.3,
+  "gap": 0.35,
   "v": "M",
   "pausa": 0.3,
   "son": [
@@ -44,6 +102,20 @@
     "años",
     "martillo"
    ]
+  ],
+  "dur": 3.61,
+  "pal": [
+   0.06,
+   0.6,
+   1.0,
+   1.42,
+   1.6,
+   2.4,
+   2.52,
+   2.62,
+   2.74,
+   3.2,
+   3.26
   ]
  },
  {
@@ -52,12 +124,26 @@
   "gap": 0.6,
   "v": "M",
   "pausa": 0.6,
-  "son": []
+  "son": [],
+  "dur": 2.95,
+  "pal": [
+   0.06,
+   0.3,
+   0.7,
+   1.08,
+   1.3,
+   1.62,
+   1.76,
+   1.92,
+   2.14,
+   2.48,
+   2.62
+  ]
  },
  {
   "id": "s5",
   "t": "Hasta que en dos mil once tiembla la tierra, y el mar se levanta.",
-  "gap": 0.2,
+  "gap": 0.42,
   "v": "B",
   "pausa": 0.2,
   "son": [
@@ -65,12 +151,29 @@
     "tiembla",
     "boom"
    ]
+  ],
+  "dur": 3.71,
+  "pal": [
+   0.01,
+   0.35,
+   0.49,
+   0.57,
+   0.804,
+   1.038,
+   1.33,
+   1.77,
+   1.89,
+   2.25,
+   2.63,
+   2.79,
+   3.03,
+   3.23
   ]
  },
  {
   "id": "s6",
   "t": "Las hojas de la compuerta empiezan a bajar, pero de pronto se corta la luz.",
-  "gap": 0.15,
+  "gap": 0.37,
   "v": "M",
   "pausa": 0.15,
   "son": [
@@ -78,12 +181,30 @@
     "luz",
     "error"
    ]
+  ],
+  "dur": 3.61,
+  "pal": [
+   0,
+   0.28,
+   0.48,
+   0.56,
+   0.64,
+   0.96,
+   1.32,
+   1.36,
+   1.88,
+   2.0,
+   2.12,
+   2.4,
+   2.72,
+   3.14,
+   3.24
   ]
  },
  {
   "id": "s7",
   "t": "Entonces, tres bomberos corrieron a cerrarla a mano.",
-  "gap": 0.1,
+  "gap": 0.34,
   "v": "D",
   "pausa": 0.1,
   "son": [
@@ -91,12 +212,23 @@
     "cerrarla",
     "reja"
    ]
+  ],
+  "dur": 2.93,
+  "pal": [
+   0,
+   0.68,
+   0.88,
+   1.36,
+   1.9,
+   2.04,
+   2.433,
+   2.52
   ]
  },
  {
   "id": "s8",
   "t": "Y mientras huían, escucharon cómo se partían los árboles detrás de ellos.",
-  "gap": 0.3,
+  "gap": 0.31,
   "v": "D",
   "pausa": 0.3,
   "son": [
@@ -104,6 +236,21 @@
     "árboles",
     "roca"
    ]
+  ],
+  "dur": 3.76,
+  "pal": [
+   0.05,
+   0.25,
+   0.45,
+   1.01,
+   1.39,
+   1.71,
+   1.93,
+   2.27,
+   2.41,
+   2.77,
+   3.23,
+   3.37
   ]
  },
  {
@@ -112,28 +259,80 @@
   "gap": 0.7,
   "v": "B",
   "pausa": 0.7,
-  "son": []
+  "son": [],
+  "dur": 3.93,
+  "pal": [
+   0.06,
+   0.4,
+   0.6,
+   0.8,
+   0.94,
+   1.12,
+   1.5,
+   2.18,
+   2.24,
+   2.34,
+   2.7,
+   3.02,
+   3.36
+  ]
  },
  {
   "id": "s10",
   "t": "¿Y por qué quince? Porque los abuelos contaban que una ola ya había llegado hasta ahí.",
-  "gap": 0.25,
+  "gap": 0.34,
   "v": "M",
   "pausa": 0.25,
-  "son": []
+  "son": [],
+  "dur": 4.16,
+  "pal": [
+   0,
+   0.11,
+   0.25,
+   0.35,
+   0.99,
+   1.17,
+   1.31,
+   1.65,
+   2.05,
+   2.23,
+   2.47,
+   2.73,
+   3.05,
+   3.31,
+   3.69,
+   3.89
+  ]
  },
  {
   "id": "s11",
   "t": "Pero el valle tiene forma de botella, y él le había puesto el corcho.",
-  "gap": 0.3,
+  "gap": 0.46,
   "v": "M",
   "pausa": 0.3,
-  "son": []
+  "son": [],
+  "dur": 3.46,
+  "pal": [
+   0.05,
+   0.31,
+   0.43,
+   0.59,
+   0.83,
+   1.07,
+   1.23,
+   1.55,
+   1.91,
+   2.09,
+   2.35,
+   2.55,
+   2.87,
+   3.05
+  ]
  },
  {
   "id": "s12",
   "t": "Así que el agua la saltó, pero ya sin fuerza, y se paró antes de llegar a las casas.",
-  "gap": 0.45,
+  "gap": 0.5,
   "v": "M",
   "pausa": 0.45,
   "son": [
@@ -141,6 +340,28 @@
     "agua",
     "ola"
    ]
+  ],
+  "dur": 4.43,
+  "pal": [
+   0,
+   0.17,
+   0.31,
+   0.45,
+   0.59,
+   0.73,
+   1.25,
+   1.37,
+   1.69,
+   1.87,
+   2.49,
+   2.61,
+   2.71,
+   2.97,
+   3.39,
+   3.57,
+   3.77,
+   3.89,
+   4.01
   ]
  },
  {
@@ -149,7 +370,25 @@
   "gap": 0.6,
   "v": "M",
   "pausa": 0.6,
-  "son": []
+  "son": [],
+  "dur": 3.94,
+  "pal": [
+   0.06,
+   0.29,
+   0.53,
+   0.73,
+   0.99,
+   1.45,
+   1.83,
+   2.15,
+   2.85,
+   2.89,
+   3.03,
+   3.25,
+   3.33,
+   3.43,
+   3.57
+  ]
  },
  {
   "id": "s14",
@@ -162,6 +401,22 @@
     "tumba",
     "campana"
    ]
+  ],
+  "dur": 3.98,
+  "pal": [
+   0.01,
+   0.09,
+   0.21,
+   0.47,
+   1.09,
+   1.65,
+   1.75,
+   2.09,
+   2.15,
+   2.85,
+   2.97,
+   3.27,
+   3.49
   ]
  }
 ]
