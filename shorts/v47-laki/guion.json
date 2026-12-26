@@ -2,41 +2,166 @@
  {
   "id": "s0",
   "t": "Un volcán de Islandia dejó a media Europa cubierta de niebla durante meses.",
-  "gap": 0.25
+  "gap": 0.25,
+  "dur": 4.06,
+  "pal": [
+   0,
+   0.12,
+   0.42,
+   0.54,
+   1.02,
+   1.38,
+   1.44,
+   1.6,
+   1.96,
+   2.56,
+   2.68,
+   3.0,
+   3.26
+  ]
  },
  {
   "id": "s1",
   "t": "En mil setecientos ochenta y tres se abrió en el suelo una grieta de muchos kilómetros: el Laki.",
-  "gap": 0.2
+  "gap": 0.28,
+  "dur": 4.99,
+  "pal": [
+   0,
+   0.15,
+   0.313,
+   0.8,
+   1.125,
+   1.207,
+   1.41,
+   1.83,
+   2.01,
+   2.11,
+   2.21,
+   2.45,
+   2.61,
+   2.93,
+   3.07,
+   3.39,
+   4.43,
+   4.55
+  ]
  },
  {
   "id": "s2",
   "t": "Y estuvo echando lava y gases venenosos durante ocho meses.",
-  "gap": 0.2
+  "gap": 0.28,
+  "dur": 3.43,
+  "pal": [
+   0.04,
+   0.12,
+   0.4,
+   0.7,
+   1.08,
+   1.24,
+   1.48,
+   2.1,
+   2.36,
+   2.9
+  ]
  },
  {
   "id": "s3",
   "t": "En Islandia murió gran parte del ganado, y después vino el hambre.",
-  "gap": 0.2
+  "gap": 0.39,
+  "dur": 3.33,
+  "pal": [
+   0.01,
+   0.13,
+   0.63,
+   0.95,
+   1.15,
+   1.35,
+   1.57,
+   1.93,
+   2.33,
+   2.63,
+   2.85,
+   2.99
+  ]
  },
  {
   "id": "s4",
   "t": "La nube llegó hasta Europa, y el sol se veía rojo.",
-  "gap": 0.2
+  "gap": 0.29,
+  "dur": 2.84,
+  "pal": [
+   0.05,
+   0.15,
+   0.35,
+   0.63,
+   0.85,
+   1.13,
+   1.59,
+   1.73,
+   1.87,
+   2.05,
+   2.35
+  ]
  },
  {
   "id": "s5",
   "t": "Mucha gente se enfermó al respirarla, y encima vino un invierno durísimo.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.68,
+  "pal": [
+   0.04,
+   0.26,
+   0.48,
+   0.68,
+   1.02,
+   1.1,
+   1.64,
+   2.02,
+   2.34,
+   2.56,
+   2.7,
+   3.0
+  ]
  },
  {
   "id": "s6",
   "t": "Entonces Benjamin Franklin sospechó que esa niebla podía venir de un volcán.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.95,
+  "pal": [
+   0,
+   0.35,
+   0.81,
+   1.25,
+   1.89,
+   1.99,
+   2.19,
+   2.49,
+   2.89,
+   3.19,
+   3.35,
+   3.47
+  ]
  },
  {
   "id": "s7",
   "t": "O sea que un volcán lejísimos puede cambiar tu cielo. ¿Te lo imaginabas?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.167,
+  "pal": [
+   0,
+   0.12,
+   0.28,
+   0.44,
+   0.56,
+   0.9,
+   1.48,
+   1.74,
+   2.08,
+   2.28,
+   3.14,
+   3.42,
+   3.5
+  ]
  }
 ]
