@@ -2,43 +2,163 @@
  {
   "id": "s0",
   "t": "Los primeros pasajeros de un globo fueron una oveja, un pato y un gallo.",
-  "gap": 0.3,
-  "dur": 4.119,
-  "voz": "C"
+  "gap": 0.5,
+  "dur": 4.66,
+  "voz": "C",
+  "pal": [
+   0,
+   0.18,
+   0.62,
+   1.1,
+   1.26,
+   1.4,
+   1.72,
+   2.14,
+   2.6,
+   3.34,
+   3.46,
+   3.88,
+   4.14,
+   4.32
+  ]
  },
  {
   "id": "s1",
   "t": "Es que los hermanos Montgolfier estaban haciendo pruebas con aire caliente.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.32,
+  "pal": [
+   0,
+   0.15,
+   0.25,
+   0.37,
+   0.73,
+   1.23,
+   1.67,
+   2.01,
+   2.41,
+   2.63,
+   2.77
+  ]
  },
  {
   "id": "s2",
   "t": "¿Y por qué sube un globo? Porque el aire caliente pesa menos, y empuja la tela hacia arriba.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.43,
+  "pal": [
+   0,
+   0.14,
+   0.34,
+   0.46,
+   0.76,
+   0.92,
+   1.84,
+   2.14,
+   2.34,
+   2.48,
+   2.9,
+   3.28,
+   3.48,
+   3.98,
+   4.38,
+   4.52,
+   4.76,
+   5.0
+  ]
  },
  {
   "id": "s3",
   "t": "Pero nadie sabía si allá arriba se podía respirar. Por eso probaron primero con animales.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.04,
+  "pal": [
+   0,
+   0.16,
+   0.52,
+   0.94,
+   1.16,
+   1.34,
+   1.66,
+   1.84,
+   2.1,
+   3.02,
+   3.22,
+   3.4,
+   3.8,
+   4.18,
+   4.44
+  ]
  },
  {
   "id": "s4",
   "t": "Volaron unos minutos delante del rey, y los tres aterrizaron vivos.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.85,
+  "pal": [
+   0,
+   0.35,
+   0.73,
+   1.15,
+   1.57,
+   1.75,
+   2.17,
+   2.39,
+   2.59,
+   2.77,
+   3.37
+  ]
  },
  {
   "id": "s5",
   "t": "Entonces, dos meses después, ya subieron dos personas.",
-  "gap": 0.2
+  "gap": 0.21,
+  "dur": 3.2,
+  "pal": [
+   0,
+   0.73,
+   0.87,
+   1.09,
+   1.73,
+   1.91,
+   2.33,
+   2.53
+  ]
  },
  {
   "id": "s6",
   "t": "Y por primera vez, alguien vio la ciudad desde el cielo.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.96,
+  "pal": [
+   0,
+   0.36,
+   0.54,
+   0.8,
+   1.08,
+   1.54,
+   1.78,
+   1.9,
+   2.18,
+   2.42,
+   2.58
+  ]
  },
  {
   "id": "s7",
   "t": "¿Y tú, te habrías subido a ese primer globo?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 2.56,
+  "pal": [
+   0,
+   0.11,
+   0.33,
+   0.91,
+   1.19,
+   1.55,
+   1.65,
+   1.81,
+   2.11
+  ]
  }
 ]
