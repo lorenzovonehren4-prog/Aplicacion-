@@ -2,7 +2,7 @@ ERA={'w01':'antigua','w02':'antigua','w03':'antigua','w04':'japon','w05':'antigu
 ALEGRE='w02 w03 w08'
 EP('w01-eclipse-guerra','585 a.C.','LA GUERRA Y EL ECLIPSE','El Sol se apagó y la guerra terminó 🌑',['Wikipedia: Eclipse of Thales','EBSCO Research Starters: Battle Is Stopped by Solar Eclipse','Astronomy.com: May 28, 585 B.C.E.'],[
 ("Una guerra terminó porque el Sol se apagó en plena batalla.",'campo:noche','amplio,cara','sol 0 -32 1.2; luna 0 -29 .95 @2.4','soldado -1.6 0 160 alarma; soldado_azul 1.6 0 200 alarma señala','¡SIN SOL!'),
-("Llevaban cinco años peleando, y ninguno de los dos bandos podía ganar.",'desierto:tarde','dron,lado','carpa -5 -6; carpa 5 -6; bandera -3 -3; bandera_azul 3 -3','soldado -1.4 0 40 duda; soldado_azul 1.4 0 -40 duda','5 AÑOS'),
+("Llevaban cinco años peleando, y ninguno de los dos bandos podía ganar.",'desierto:tarde','dron,lado','bandera -3 -3; bandera_azul 3 -3','soldado -1.4 0 40 duda; soldado_azul 1.4 0 -40 duda','5 AÑOS'),
 ("Eran los medos y los lidios, y en el sexto año volvieron a chocar.",'campo:dia','baja,amplio','sol 0 -32 1.2; luna 7 -29 .95 @2.4 >-4,0,0; bandera -4 -4; bandera_azul 4 -4','soldado -2 .4 80 alarma corre; soldado_azul 2 .4 -80 alarma corre','585 a.C.','shake'),
 ("Y entonces, en pleno día, todo se puso oscuro.",'campo:noche','subir,lejos','sol 0 -32 1.3; luna 3 -29 1 @2.6 >-3,0,0','soldado -1.5 0 180 sorpresa; soldado_azul 1.5 0 180 sorpresa','DE NOCHE'),
 ("Los soldados se quedaron mirando al cielo, y según Heródoto, los dos ejércitos quisieron la paz cuanto antes.",'campo:tarde','cara,orbita','bandera_blanca 0 -3 1.2','soldado -1.4 0 40 alivio saluda; soldado_azul 1.4 0 -40 alivio saluda','LA PAZ'),
@@ -12,7 +12,7 @@ EP('w01-eclipse-guerra','585 a.C.','LA GUERRA Y EL ECLIPSE','El Sol se apagó y 
 ])
 EP('w02-jerjes-mar','480 a.C.','EL REY CONTRA EL MAR','Castigó al mar con 300 latigazos 🌊',['Heródoto, Historias 7.33-35 (Perseus)','Encyclopaedia Iranica: Herodotus vii','World History Encyclopedia: Xerxes I'],[
 ("Este rey se enojó tanto con el mar, que mandó darle trescientos latigazos.",'playa:tormenta','amplio,cara','ola 0 -14 .8','rey 0 0 180 alarma señala; obrero -2 .4 180 duda','300 LATIGAZOS','shake'),
-("Y es que el mar le había arruinado la invasión más grande de su vida: quería conquistar Grecia.",'desierto:dia','grua,cara','carpa -5 -5; carpa 5 -6; bandera -3 -3; bandera 3 -3','rey 0 .4 0 normal señala; soldado -1.8 -.8 0; soldado 1.8 -.8 0','JERJES'),
+("Y es que el mar le había arruinado la invasión más grande de su vida: quería conquistar Grecia.",'desierto:dia','grua,cara','bandera -3 -3; bandera 3 -3','rey 0 .4 0 normal señala; soldado -1.8 -.8 0; soldado 1.8 -.8 0','JERJES'),
 ("Para cruzar de Asia a Europa, mandó construir unos puentes sobre el agua.",'mar:dia','dron,lado','barco -6 -8 .8; barco 0 -8 .8; barco 6 -8 .8','','EL PUENTE'),
 ("Pero llegó una tormenta, y los destrozó.",'mar:tormenta','baja,lejos','ola 0 -13 .9; barco -5 -6 .8 >-3,-3,0; barco 5 -6 .8 >3,-3,0; nube 0 -16','','DESTROZADO','shake'),
 ("Entonces Jerjes, el rey de Persia, ordenó azotar el agua y tirarle unos grilletes. Así lo cuenta Heródoto.",'playa:tarde','lado,cara','barco 0 -18','obrero -1.6 .4 180 duda señala; obrero 1.6 .4 180 duda señala; rey 0 -.8 0 alarma','¡CASTIGO!'),
@@ -21,24 +21,24 @@ EP('w02-jerjes-mar','480 a.C.','EL REY CONTRA EL MAR','Castigó al mar con 300 l
 ("¿Y tú, alguna vez le has gritado a algo que no te puede oír?",'playa:tarde','heroe,amplio','interrogacion 2.6 -1; barco 0 -20','','¿Y TÚ?'),
 ])
 EP('w03-estatua-juicio','TEÁGENES','LA ESTATUA ASESINA','Juzgaron a una estatua por asesinato 🗿',['Pausanias, Descripción de Grecia 6.11 (Perseus)','Perseus Project: Theagenes of Thasos','The Spectator: Ancient and modern (2002)'],[
-("En la antigua Grecia, una estatua mató a un hombre, y la llevaron a juicio.",'interior:sala','amplio,cara','estatua 0 -3.4 1','noble -2 .4 150 alarma señala; hombre 2 .4 210 alarma','¿CULPABLE?'),
-("Toda la isla adoraba esa estatua, porque era de un campeón olímpico. Toda, menos un hombre.",'ciudad:dia','grua,lado','estatua 0 -4 1.3; templo 0 -30 1.4','mujer -1.8 .6 160 alivio brazos; hombre 1.8 .6 200 alivio brazos','TEÁGENES'),
-("Cuando el campeón murió, ese enemigo iba cada noche a azotar su estatua.",'ciudad:noche','lado,cara','estatua 0 -3.4 1.1; luna 4 -30','hombre -1.6 .2 140 alarma señala','CADA NOCHE'),
-("Hasta que una noche, la estatua se le cayó encima.",'ciudad:noche','baja,cerca','estatua 0 -3 1 @5 >0,-5,0; polvo 0 -5 .6','hombre 0 .8 0 alarma','¡CAYÓ!','shake'),
-("Sus hijos la denunciaron por asesinato, y la declararon culpable. ¿El castigo? Tirarla al mar.",'mar:dia','amplio,lado','barco -4 -8 1; estatua 1.4 -5 .8 @3 >0,-6,0','','AL MAR'),
+("En la antigua Grecia, una estatua mató a un hombre, y la llevaron a juicio.",'interior:sala','amplio,cara','campeon 0 -3.4 1','noble -2 .4 150 alarma señala; hombre 2 .4 210 alarma','¿CULPABLE?'),
+("Toda la isla adoraba esa estatua, porque era de un campeón olímpico. Toda, menos un hombre.",'ciudad:dia','grua,lado','campeon 0 -4 1.3; templo 0 -30 1.4','mujer -1.8 .6 160 alivio brazos; hombre 1.8 .6 200 alivio brazos','TEÁGENES'),
+("Cuando el campeón murió, ese enemigo iba cada noche a azotar su estatua.",'ciudad:noche','lado,cara','campeon 0 -3.4 1.1; luna 4 -30','hombre -1.6 .2 140 alarma señala','CADA NOCHE'),
+("Hasta que una noche, la estatua se le cayó encima.",'ciudad:noche','baja,cerca','campeon 0 -3 1 @5 >0,-5,0; polvo 0 -5 .6','hombre 0 .8 0 alarma','¡CAYÓ!','shake'),
+("Sus hijos la denunciaron por asesinato, y la declararon culpable. ¿El castigo? Tirarla al mar.",'mar:dia','amplio,lado','barco -4 -8 1; campeon 1.4 -5 .8 @3 >0,-6,0','','AL MAR'),
 ("Pero después la tierra dejó de dar cosechas, y el oráculo les dijo que tenían que traerla de vuelta.",'desierto:tarde','cara,orbita','roca -3 -2 .8; cubo 2.6 -1 .8','campesino -1.2 0 25 alarma; mujer 1.2 0 -25 duda','SIN COSECHAS'),
-("Cuenta Pausanias que unos pescadores la sacaron con sus redes, y que acabaron adorándola como a un dios.",'playa:dia','subir,cara','estatua 0 -4 1.1; barco -4 -16','marinero -1.8 .6 160 sorpresa señala; marinero 1.8 .6 200 alivio brazos','¡UN DIOS!'),
-("¿Y tú, la habrías declarado culpable?",'ciudad:tarde','heroe,amplio','estatua -.4 -6 1.2; interrogacion 2.6 -1','','¿CULPABLE?'),
+("Cuenta Pausanias que unos pescadores la sacaron con sus redes, y que acabaron adorándola como a un dios.",'playa:dia','subir,cara','campeon 0 -4 1.1; barco -4 -16','marinero -1.8 .6 160 sorpresa señala; marinero 1.8 .6 200 alivio brazos','¡UN DIOS!'),
+("¿Y tú, la habrías declarado culpable?",'ciudad:tarde','heroe,amplio','campeon -.4 -6 1.2; interrogacion 2.6 -1','','¿CULPABLE?'),
 ])
 EP('w04-bueyes-fuego','279 a.C.','LOS BUEYES DE FUEGO','Mil bueyes en llamas salvaron una ciudad 🔥',['Sima Qian, Shiji: biografía de Tian Dan (ctext.org)','Wikipedia: Tian Dan'],[
-("Esta ciudad estaba rodeada, y se salvó con mil bueyes y mucho fuego.",'campo:noche','amplio,cara','vaca .4 -2 1.2; fuego -2 -2 .5 @1.2; muro 0 -10 1.4','','¿BUEYES?','shake'),
+("Esta ciudad estaba rodeada, y se salvó con mil bueyes y mucho fuego.",'campo:noche','amplio,cara','bueyguerra 0 -3 1.15; muro 0 -12 1.4','','¿BUEYES?','shake'),
 ("No les quedaba casi nada: de todo su reino, sólo resistían dos ciudades.",'montana:tarde','grua,lado','muro -5 -10 1.2; muro 5 -10 1.2; pagoda 0 -16 1.1','samurai 0 0 0 duda','SOLO DOS'),
-("Y el general que la defendía, Tian Dan, tuvo una idea muy rara.",'campo:dia','dron,cara','muro 0 -9 1.3; carpa -5 -3; carpa 5 -3; bandera_azul -3 -4','samurai 0 0 0 duda piensa','TIAN DAN'),
+("Y el general que la defendía, Tian Dan, tuvo una idea muy rara.",'campo:dia','dron,cara','muro 0 -9 1.3; bandera_azul -3 -4','samurai 0 0 0 duda piensa','TIAN DAN'),
 ("Pintó dragones de colores en más de mil bueyes, y les ató cuchillos en los cuernos.",'ciudad:tarde','cara,lado','vaca 0 -3 1.2; vaca 2.6 -6 1.1; vaca -2.6 -6 1.1','samurai -1.8 .4 40 normal señala; campesino 1.8 .4 -40 sorpresa','DRAGONES'),
-("Y de noche, les prendió fuego a unos juncos que llevaban atados a la cola.",'campo:noche','cerca,baja','vaca .6 -2 1.2; fuego -1.8 -2 .5 @1.2; muro 0 -9 1.3','campesino -2.2 1 60 alarma','FUEGO'),
-("Los enemigos se despertaron, y vieron unos monstruos en llamas que corrían hacia ellos, así que huyeron.",'campo:noche','lado,amplio','vaca -4 -3 1.2 >5,0,0; fuego -6.2 -3 .5 @1.2 >5,0,0; vaca -7 -6 1.2 >6,0,0; fuego -9.2 -6 .5 @1.2 >6,0,0; carpa 5 -5','samurai 1.8 .8 60 alarma corre','¡HUYAN!','shake'),
+("Y de noche, les prendió fuego a unos juncos que llevaban atados a la cola.",'campo:noche','cerca,baja','bueyguerra .4 -3 1.2; muro 0 -11 1.3','campesino -2.2 1 60 alarma','FUEGO'),
+("Los enemigos se despertaron, y vieron unos monstruos en llamas que corrían hacia ellos, así que huyeron.",'campo:noche','lado,amplio','bueyguerra -3 -3 1.15 >4,0,0; bueyguerra -6 -6 1.1 >5,0,0; bueyguerra 0 -8 1.1 >4,0,0; carpa 5 -5','samurai 1.8 .8 60 alarma corre','¡HUYAN!','shake'),
 ("Según el historiador Sima Qian, después de esa noche, el reino recuperó más de setenta ciudades.",'ciudad:dia','subir,cara','pagoda 0 -28 1.6; bandera -3 -4; bandera 3 -4','samurai 0 0 0 alivio brazos','70 CIUDADES'),
-("¿A ti te parece un plan genial, o muy cruel?",'campo:tarde','heroe,amplio','vaca -2.4 -3 1; interrogacion 2.4 -1','','¿GENIAL O CRUEL?'),
+("¿A ti te parece un plan genial, o muy cruel?",'campo:tarde','heroe,amplio','bueyguerra -2.4 -3.4 .95; interrogacion 2.4 -1','','¿GENIAL O CRUEL?'),
 ])
 EP('w05-pirro-teja','272 a.C.','EL REY Y LA TEJA','Venció a Roma y lo derribó una teja 🏠',['Plutarco, Vida de Pirro 32-34 (Perseus / LacusCurtius)','World History Encyclopedia: Pyrrhus','Wikipedia: Battle of Argos'],[
 ("Este rey le había ganado a Roma, y lo derribó una teja.",'ciudad:tarde','amplio,cara','teja 0 0 .8 @5.4 >0,-1.6,0; casa -5 -5','rey 0 0 0 alarma','¿UNA TEJA?','shake'),
@@ -55,7 +55,7 @@ EP('w06-elixir-xu-fu','219 a.C.','EL MAR DEL ELIXIR','3000 jóvenes al mar por u
 ("Tenía todo el oro de China, pero le aterraba la muerte.",'interior:noche','cara,cerca','oro -3 -2 .8; cofre 3 -2 .9','rey 0 0 0 alarma','QIN SHI HUANG'),
 ("Entonces un mago, Xu Fu, le dijo que había unas islas donde vivían inmortales.",'interior:sala','lado,cara','mapa 0 -4 .9 @3.6','monje -1.4 .2 35 normal señala; rey 1.4 .2 -35 sorpresa','LOS INMORTALES'),
 ("Y el emperador le creyó. Le dio barcos y, según las crónicas, tres mil chicos y chicas.",'mar:dia','dron,lado','barco -5 -8 1; barco 1 -6 1.1; barco 6 -11 1; barco -2 -16','','3000'),
-("Pero Xu Fu volvió con las manos vacías. Dijo que un pez gigante no los dejaba pasar.",'fondo:noche','cara,amplio','pez 0 -7 2.4','','¿UN PEZ?'),
+("Pero Xu Fu volvió con las manos vacías. Dijo que un pez gigante no los dejaba pasar.",'mar:tormenta','cara,amplio','cachalote -1 -4 1.1 >1,0,0; barco 4 -12 .9','','¿UN PEZ?'),
 ("Así que el emperador le dio arqueros. Xu Fu zarpó otra vez, y nunca regresó.",'mar:tarde','lado,lejos','barco 0 -6 1.2 >4,0,-18; sol -4 -34','','NUNCA VOLVIÓ'),
 ("Una leyenda dice que se quedó a vivir tranquilo en Japón.",'playa:dia','cara,orbita','pagoda 0 -12 1.1; casa -5 -8','monje 0 0 0 alivio saluda','¿EN JAPÓN?'),
 ("¿Y tú qué crees: fracasó, o fue la mejor huida de la historia?",'playa:noche','heroe,amplio','barco -2 -14; interrogacion 2.6 -1; luna 4 -28','','¿HUIDA?'),
@@ -71,14 +71,14 @@ EP('w07-fuego-griego','AÑO 670','EL FUEGO GRIEGO','El arma que ardía en el agu
 ("¿Y tú, qué secreto te llevarías a la tumba?",'mar:noche','heroe,amplio','fuego -2.4 -5 1.2; interrogacion 2.4 -1','','¿TU SECRETO?'),
 ])
 EP('w08-weinsberg','1140','MARIDOS A CUESTAS','Salieron del castillo con el marido a cuestas 🏰',['Wikipedia: Siege of Weinsberg','D. L. Ashliman, Univ. de Pittsburgh: The Women of Weinsberg'],[
-("Estas mujeres salvaron a sus maridos cargándolos en la espalda.",'campo:dia','amplio,cara','muneco 0 -.75 .75 @1.4; castillo 0 -16 1.4','mujer 0 0 0 alivio','¡A CUESTAS!'),
+("Estas mujeres salvaron a sus maridos cargándolos en la espalda.",'campo:dia','amplio,cerca','acuestas 0 0 1; castillo 0 -16 1.4','','¡A CUESTAS!'),
 ("Su castillo estaba rodeado, y afuera esperaba el ejército del rey.",'campo:tarde','dron,lado','castillo 0 -15 1.5; carpa -5 -5; carpa 5 -5; bandera 3 -3','rey 0 .4 180 normal señala','1140'),
-("Cuando ya no pudieron resistir más, los hombres se prepararon para morir.",'interior:noche','cara,cerca','barril -3 -2 .8','soldado -1.4 0 25 alarma; mujer 0 -.9 0 alarma; hombre 1.4 0 -25 alarma','SIN SALIDA'),
+("Cuando ya no pudieron resistir más, los hombres se prepararon para morir.",'interior:noche','cara,cerca','rejas 0 -4.5 1','soldado -1.4 0 25 alarma; mujer 0 -.9 0 alarma; hombre 1.4 0 -25 alarma','SIN SALIDA'),
 ("Pero el rey prometió que las mujeres podían irse, y llevarse lo que pudieran cargar.",'campo:dia','lado,cara','castillo 0 -15 1.4; bandera_blanca 3 -3','rey -1.4 0 40 normal saluda; mujer 1.4 0 -40 duda piensa','LA PROMESA'),
 ("Todos pensaban que iban a sacar joyas y ropa.",'campo:tarde','cerca,orbita','cofre -1.6 -1.4; oro 1.7 -1.2 .8; castillo 0 -16 1.4','','¿JOYAS?'),
-("Pero se abrieron las puertas, y cada una llevaba a su marido encima.",'campo:dia','subir,baja','castillo 0 -13 1.5; muneco -1.8 -.75 .75 @1.4; muneco 0 .05 .75 @1.4; muneco 1.8 -.75 .75 @1.4','mujer -1.8 0 0 alivio; mujer 0 .8 0 alivio; mujer 1.8 0 0 alivio','¡SORPRESA!','shake'),
+("Pero se abrieron las puertas, y cada una llevaba a su marido encima.",'campo:dia','subir,baja','castillo 0 -13 1.5; acuestas -2.6 -2 .9; acuestas 0 .2 .9; acuestas 2.6 -2 .9','','¡SORPRESA!','shake'),
 ("Se cuenta que el rey cumplió su palabra. Quizá sea una leyenda, pero ese castillo alemán todavía se llama Fidelidad de las Esposas.",'campo:tarde','cara,lejos','castillo 0 -15 1.5','rey 0 0 0 alivio brazos','¿LEYENDA?'),
-("¿Y tú, a quién habrías cargado?",'campo:tarde','heroe,amplio','cofre -2.4 -1; interrogacion 2.6 -1; castillo 0 -18 1.3','','¿A QUIÉN?'),
+("¿Y tú, a quién habrías cargado?",'campo:tarde','heroe,amplio','acuestas -2.2 -2.4 .9; interrogacion 2.6 -1; castillo 0 -18 1.3','','¿A QUIÉN?'),
 ])
 EP('w09-viento-divino','1281','EL VIENTO DIVINO','El verdadero origen de la palabra kamikaze 🌀',['World History Encyclopedia: The Mongol Invasions of Japan','Archaeology Magazine: Khubilai Khan Fleet','The Conversation: The original kamikaze'],[
 ("El primer kamikaze no fue un piloto. Fue una tormenta.",'mar:tormenta','amplio,baja','ola 0 -12 1; barco -3 -5 1; barco 4 -7 1; nube 0 -15','','UNA TORMENTA','shake'),

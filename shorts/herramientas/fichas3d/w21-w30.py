@@ -10,7 +10,7 @@ EP('w21-kanakuri','1912','54 AÑOS PARA LLEGAR','Tardó más de 54 años en acab
 ("Entonces lo invitaron a volver, y cruzó la meta con setenta y cinco años.",'campo:tarde','baja,amplio','bandera_azul -3 -1.6; bandera_azul 3 -1.6','sabio 0 .4 0 alivio corre','¡META!'),
 ("¿Y tú, qué dejaste sin terminar?",'campo:dia','heroe,amplio','interrogacion 0 -3','sabio -1.8 0 20 alivio saluda; nino 1.8 0 -20 sorpresa','¿Y TÚ?'),
 ])
-EP('w22-u1206','1945','EL INODORO FATAL','Un submarino de guerra perdido por un retrete 🚽',['Wikipedia: German submarine U-1206','uboat.net: patrol info for U-1206','Mental Floss: The toilet malfunction that sank a U-boat'],[
+EP('w22-u1206','1945','EL INODORO FATAL','Un submarino de guerra perdido por un inodoro 🚽',['Wikipedia: German submarine U-1206','uboat.net: patrol info for U-1206','Mental Floss: The toilet malfunction that sank a U-boat'],[
 ("Este submarino de guerra se perdió por culpa de su inodoro.",'fondo:dia','amplio,lado','submarino 0 -8 1.3; inodoro 0 -1 .85','','¿EL INODORO?'),
 ("Y eso que era un inodoro muy moderno, pensado sólo para submarinos.",'bunker:sala','dron,lado','inodoro 0 -1.2 1','capitan -2 .2 35 alivio señala','U-1206'),
 ("Se podía usar a mucha profundidad, donde el agua aprieta con muchísima fuerza.",'bunker:sala','cara,cerca','inodoro 0 -1.4 .9','ingeniero -2 .2 35 alivio señala; marinero 2 .2 -35 duda','ALTA PRESIÓN'),
@@ -31,33 +31,33 @@ EP('w23-peigneur','1980','EL LAGO QUE SE VACIÓ','Perforaron un lago… y se fue
 ("¿Y para ti, de quién fue la culpa?",'playa:dia','heroe,amplio','interrogacion 0 -3','ingeniero -1.8 0 25 duda; minero 1.8 0 -25 duda','¿QUIÉN FUE?'),
 ])
 EP('w24-skylab','1979','MULTA A LA NASA','Multaron a la NASA por tirar basura desde el espacio 🛰️',['NASA History: Skylab reenters Earth\'s atmosphere','Guinness World Records: first fine for littering from space','Mental Floss: NASA\'s unpaid $400 littering ticket'],[
-("A la NASA le pusieron una multa por tirar basura… desde el espacio.",'desierto:dia','amplio,cara','carta 0 0 1.1 @3.8; barril -3 -2 .8','policia -1.3 0 30 normal señala; ingeniero 1.3 0 -30 sorpresa','¡MULTA!'),
+("A la NASA le pusieron una multa por tirar basura… desde el espacio.",'desierto:dia','amplio,cara','multa 0 0 .85 @.1; barril -3 -2 .8','policia -1.3 0 30 normal señala; ingeniero 1.3 0 -30 sorpresa','¡MULTA!'),
 ("Su estación espacial, el Skylab, se estaba cayendo a la Tierra sin control.",'espacio:espacio','orbita,grua','tierra 0 -12 2 @-3; skylab 0 -3 .9 >.6,-1.2,0','','SKYLAB'),
 ("Pesaba más de setenta toneladas, y nadie sabía dónde iba a caer.",'bunker:noche','cara,lado','mapa 0 -5 1 @3.2','ingeniero -1.4 .2 25 alarma piensa; cientifica 1.4 .2 -25 duda','¿DÓNDE CAERÁ?'),
 ("Al final se rompió encima de Australia, en plena noche.",'desierto:noche','baja,lejos','skylab 0 -8 1 @7 >1.6,-4,0; explosion -3 -16 1 @11 >3,-6,0','','AUSTRALIA','shake'),
 ("Cayeron pedazos por todas partes, pero no hubo ningún herido.",'desierto:dia','dron,cerca','barril -2.6 -2 .8; barril 3 -3 .7; vaca 0 -2.4 1','campesino 0 .8 0 sorpresa brazos','CERO HERIDOS'),
 ("Un chico de diecisiete años agarró un pedazo, viajó a Estados Unidos, y un periódico le dio diez mil dólares.",'calle_nueva:dia','cara,lado','oro 2.8 -1 .8','hombre -1.1 .2 25 alivio brazos; periodista 1.1 .2 -25 sorpresa','10 000 $'),
-("Y el municipio le mandó la multa a la NASA: cuatrocientos dólares. La pagaron treinta años después los oyentes de una radio.",'interior:sala','cerca,cara','mesa 0 -1.8; radio 0 -1.8 .8 @1.45','hombre -1.5 .2 25 alivio; mujer 1.5 .2 -25 alivio saluda','400 $'),
+("Y el municipio le mandó la multa a la NASA: cuatrocientos dólares. La pagaron treinta años después los oyentes de una radio.",'interior:sala','cerca,cara','mesa 0 -1.8; radio .9 -1.8 .7 @1.45; multa -2.6 -2.6 .8 @.6','hombre -1.5 .2 25 alivio; mujer 1.5 .2 -25 alivio saluda','400 $'),
 ("¿A ti te parece que la NASA tenía que pagarla?",'espacio:espacio','heroe,amplio','tierra 0 -5 1.2 @-.4; interrogacion 2.4 -1 .9','','¿QUIÉN PAGA?'),
 ])
 EP('w25-radio','1928','CHICAS QUE BRILLABAN','Brillaban en la oscuridad y nadie les dijo por qué ☢️',['Library of Congress: Radium Girls, living dead women','NIST: New Jersey\'s Radium Girls','ORAU: Radium Girls'],[
-("Estas mujeres volvían del trabajo brillando en la oscuridad.",'calle_nueva:noche','amplio,cara','lampara -3 -2; luna 3 -26','mujer -1.3 .2 20 alivio saluda; mujer 1.3 .2 -20 alivio','BRILLABAN'),
-("Les parecía divertido, y nadie les había dicho que esa pintura era peligrosa.",'interior:sala','lado,cerca','mesa 0 -1.7; cubo -1 -1.7 .3 @1.45; lampara 3 -2','mujer -1.2 .2 20 normal escribe; mujer 1.2 .2 -20 normal escribe','RADIO'),
+("Estas mujeres volvían del trabajo brillando en la oscuridad.",'calle_nueva:noche','amplio,cara','lampara -3.4 -3; luna 3 -26; brillo -1.3 0 1; brillo 1.3 0 1','mujer -1.3 .2 20 alivio saluda; mujer 1.3 .2 -20 alivio','BRILLABAN'),
+("Les parecía divertido, y nadie les había dicho que esa pintura era peligrosa.",'interior:sala','lado,cerca','mesa 0 -1.7; relojito 0 -1.6 .5 @1.42; brillo 0 -1.6 .6 @1.3; lampara 3 -2','mujer -1.2 .2 20 normal escribe; mujer 1.2 .2 -20 normal escribe','RADIO'),
 ("Pintaban relojes con radio, y para afinar el pincel, les enseñaron a usar los labios.",'interior:sala','cara,cerca','mesa 0 -1.7; relojito 1.3 -1.6 .45 @1.42','mujer 0 .2 0 duda','CON LOS LABIOS'),
 ("Les decían que no pasaba nada, y algunas hasta se pintaban las uñas.",'interior:tarde','orbita,cara','mesa -3 -2.4 .8','noble 1.5 0 -30 alivio señala; mujer -.9 .2 25 alivio brazos','«ES SEGURO»'),
 ("Pero mientras tanto, los químicos de la empresa se protegían con pantallas de plomo.",'laboratorio:sala','lado,baja','muro 0 -4 .5','cientifico -1.4 0 25 duda; cientifico 1.4 0 -25 duda','CON PROTECCIÓN','shake'),
 ("Entonces empezaron a enfermarse. Se les rompían los huesos, y se les dañaba la mandíbula.",'interior:noche','cerca,cara','cama 0 -2 1.2','mujer -1.8 .4 30 alarma; enfermera 1.8 .4 -30 alarma','ENFERMAS'),
-("Cinco de ellas demandaron a la empresa, consiguieron un acuerdo, y su caso ayudó a cambiar las leyes.",'ciudad:dia','baja,amplio','carta 0 -.6 .9 @4','mujer -1.4 .3 15 normal; mujer 0 .8 0 alivio brazos; mujer 1.4 .3 -15 normal','CINCO MUJERES'),
-("¿Tú conocías su historia?",'calle_nueva:noche','heroe,amplio','interrogacion 0 -3; lampara 3 -2','mujer -1.8 0 20 alivio saluda','¿LO SABÍAS?'),
+("Cinco de ellas demandaron a la empresa, consiguieron un acuerdo, y su caso ayudó a cambiar las leyes.",'ciudad:dia','baja,amplio','','mujer -1.4 .3 15 normal; mujer 0 .8 0 alivio brazos; mujer 1.4 .3 -15 normal','CINCO MUJERES'),
+("¿Tú conocías su historia?",'calle_nueva:noche','heroe,amplio','interrogacion 0 -3; brillo -1.8 0 1','mujer -1.8 0 20 alivio saluda','¿LO SABÍAS?'),
 ])
 EP('w26-sugihara','1940','EL CÓNSUL','Desobedeció a su país y salvó miles de vidas ✍️',['Yad Vashem: Chiune Sugihara','USHMM Holocaust Encyclopedia: Chiune Sugihara','Jewish Virtual Library: Chiune Sugihara'],[
-("Con una pluma y un poco de tinta, este hombre salvó a miles de personas.",'interior:sala','amplio,cara','mesa 0 -1.5; carta 0 -1.5 .6 @2.2','noble 0 .2 0 normal escribe','UNA PLUMA'),
+("Con una pluma y un poco de tinta, este hombre salvó a miles de personas.",'interior:sala','amplio,cara','mesa 0 -1.5; visado 0 -1.5 .6 @1.45','noble 0 .2 0 normal escribe','UNA PLUMA'),
 ("Y para hacerlo, tuvo que desobedecer a su propio país.",'ciudad:dia','grua,lado','casa -5 -6; bandera_blanca 3 -3','noble 0 .4 0 normal saluda','1940'),
-("En su puerta, en Lituania, había cientos de refugiados judíos que necesitaban un visado para huir.",'ciudad:tarde','cara,dron','cofre -3 -1.4 .6','hombre -2 .4 20 alarma; mujer -.6 .8 10 alarma; nino .7 .9 -10 duda; sabio 2 .4 -20 alarma','SIN SALIDA'),
-("Era el cónsul de Japón, así que pidió permiso tres veces. Y las tres veces le dijeron que no.",'interior:noche','cerca,cara','mesa 0 -1.6; carta -.9 -1.6 .5 @2; carta 0 -1.6 .5 @2; carta .9 -1.6 .5 @2','noble 0 .3 0 alarma piensa','NO. NO. NO.','shake'),
-("Entonces decidió escribirlos igual, a mano, durante semanas, casi sin descansar.",'interior:noche','lado,cerca','mesa 0 -1.6; lampara 2.8 -1.8; libro 0 -1.6 .6 @1.8','noble -.8 .2 25 normal escribe','DESOBEDECIÓ'),
-("Se cuenta que siguió firmando hasta que su tren se puso en marcha.",'campo:tarde','amplio,lado','tren 0 -5 1.2 >5,0,0; carta 1.6 -1 .5 @3','hombre -1.6 .6 150 alarma señala; mujer 0 .8 180 alarma brazos','HASTA EL TREN'),
-("Se llamaba Chiune Sugihara. Casi treinta años después, un refugiado lo encontró, y todavía guardaba su visado.",'interior:sala','cara,orbita','carta 0 -.4 .8 @3.8','sabio -1.2 0 30 sorpresa; hombre 1.2 0 -30 alivio saluda','2000 VISADOS'),
+("En su puerta, en Lituania, había cientos de refugiados judíos que necesitaban un visado para huir.",'ciudad:tarde','cara,dron','casa -5 -6','hombre -2 .4 20 alarma; mujer -.6 .8 10 alarma; nino .7 .9 -10 duda; sabio 2 .4 -20 alarma','SIN SALIDA'),
+("Era el cónsul de Japón, así que pidió permiso tres veces. Y las tres veces le dijeron que no.",'interior:noche','cerca,cara','mesa 0 -1.6; carta 0 -1.6 .6 @2','noble 0 .3 0 alarma piensa','NO. NO. NO.','shake'),
+("Entonces decidió escribirlos igual, a mano, durante semanas, casi sin descansar.",'interior:noche','lado,cerca','mesa 0 -1.6; lampara 2.8 -1.8; visado .4 -1.6 .6 @1.45','noble -.8 .2 25 normal escribe','DESOBEDECIÓ'),
+("Se cuenta que siguió firmando hasta que su tren se puso en marcha.",'campo:tarde','amplio,lado','tren 0 -5 1.2 >5,0,0; visado 1.6 -1 .4 @2.6','hombre -1.6 .6 150 alarma señala; mujer 0 .8 180 alarma brazos','HASTA EL TREN'),
+("Se llamaba Chiune Sugihara. Casi treinta años después, un refugiado lo encontró, y todavía guardaba su visado.",'interior:sala','cara,orbita','visado 0 -.6 .7 @2.6','sabio -1.2 0 30 sorpresa; hombre 1.2 0 -30 alivio saluda','2000 VISADOS'),
 ("¿Tú habrías desobedecido?",'ciudad:noche','heroe,amplio','interrogacion 0 -3','noble -1.8 0 20 alivio','¿Y TÚ?'),
 ])
 EP('w27-krikaliov','1991','ATRAPADO EN ÓRBITA','Su país desapareció mientras él estaba en el espacio 🚀',['Discover Magazine: The Last Soviet Citizen','HistoryNet: Cosmonaut Sergei Krikalev','Wikipedia: Sergei Krikalev'],[
@@ -82,11 +82,11 @@ EP('w28-gimli','1983','AVIÓN SIN GASOLINA','Un avión sin combustible por confu
 ])
 EP('w29-caramelos','1948','LLUVIA DE CHOCOLATE','El piloto que bombardeó Berlín con chocolate 🍫',['PBS American Experience: Gail Halvorsen','Smithsonian Magazine: The Berlin Candy Bomber','U.S. Air Force: Candy Bomber'],[
 ("Este piloto bombardeó Berlín… con chocolate.",'ciudad:dia','amplio,cara','paracaidas -2.6 -3 .7 @5 >0,-3,0; paracaidas 2.6 -4 .7 @6 >0,-3,0; dulces -2 -.6 .8','capitan 0 0 0 alivio saluda','¿CHOCOLATE?'),
-("La ciudad estaba bloqueada, y la comida sólo podía llegar por el aire.",'ciudad:tormenta','grua,dron','muro 0 -9 .8; barril 2.4 -2 .7','mujer -1.3 .4 15 duda; nino .6 .8 0 duda','BLOQUEADA'),
+("La ciudad estaba bloqueada, y la comida sólo podía llegar por el aire.",'ciudad:tormenta','grua,dron','muro 0 -9 .8; avion -4 -10 .8 @7 >5,0,0','mujer -1.3 .4 15 duda; nino .6 .8 0 duda','BLOQUEADA'),
 ("Un día vio a unos treinta niños mirando detrás de la valla del aeropuerto.",'campo:dia','cara,lado','muro 0 -4 .4','nino -1.6 0 20 normal; nina 0 .2 0 alivio saluda; nino 1.6 0 -20 normal','30 NIÑOS'),
-("Sólo llevaba dos chicles. Se los dio, los partieron, y nadie se peleó.",'campo:tarde','cerca,cara','carta 0 0 .4 @3.4','capitan -1.5 0 35 alivio; nina .4 .4 -25 alivio; nino 1.9 0 -30 alivio','DOS CHICLES'),
+("Sólo llevaba dos chicles. Se los dio, los partieron, y nadie se peleó.",'campo:tarde','cerca,cara','dulces -.1 .9 .6 @.2','capitan -1.5 0 35 alivio; nina .4 .4 -25 alivio; nino 1.9 0 -30 alivio','DOS CHICLES'),
 ("Entonces les prometió más, y les dijo que iba a mover las alas para que lo reconocieran.",'campo:dia','orbita,baja','arbol -5 -7','capitan 0 0 0 alivio brazos','LA SEÑAL'),
-("Y empezó a lanzar dulces atados a pañuelos, en secreto, hasta que salió en el periódico.",'campo:dia','subir,amplio','paracaidas -2 -4 .6 @7 >0,-5,0; paracaidas 0 -6 .7 @9 >0,-6,0; paracaidas 2.4 -5 .6 @8 >0,-5,0','nino -1.2 1 180 sorpresa brazos; nina 1.2 1 180 sorpresa brazos','PARACAÍDAS'),
+("Y empezó a lanzar dulces atados a pañuelos, en secreto, hasta que salió en el periódico.",'campo:dia','subir,amplio','paracaidas -2 -4 .6 @7 >0,-5,0; paracaidas 0 -6 .7 @9 >0,-6,0; paracaidas 2.4 -5 .6 @8 >0,-5,0; periodico 3.4 -2.4 .7','nino -1.2 1 180 sorpresa brazos; nina 1.2 1 180 sorpresa brazos','PARACAÍDAS'),
 ("Creyó que lo iban a castigar, pero lo dejaron seguir. Y al final cayeron más de veinte toneladas de dulces.",'ciudad:dia','cara,dron','paracaidas -2.4 -4 .7 @7 >0,-4,0; paracaidas 0 -8 .8 @9 >0,-4,0; paracaidas 2.4 -5 .7 @8 >0,-4,0','capitan -1 .2 25 sorpresa; soldado 1 .2 -25 alivio señala','20 TONELADAS'),
 ("¿Y tú, qué dulce habrías lanzado?",'campo:tarde','heroe,amplio','interrogacion 0 -3; paracaidas 3 -5 .8 @4','nino -1.8 0 20 alivio saluda; nina 1.8 0 -20 alivio','¿CUÁL?'),
 ])

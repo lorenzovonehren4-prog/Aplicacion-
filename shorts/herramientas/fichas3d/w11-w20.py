@@ -78,25 +78,25 @@ EP('w18-ninos-vacuna','1803','LA VACUNA VIAJÓ EN NIÑOS','22 niños llevaron la
 ("Los niños eran huérfanos, y los cuidaba Isabel Zendal, que se subió al barco con su propio hijo.",'mar:dia','dron,lado','barco 0 -6 1.4 >4,0,0','','ISABEL ZENDAL'),
 ("Y si la cadena se rompía una sola vez, todo estaba perdido.",'mar:tormenta','baja,lejos','barco 0 -7 1.3; ola 0 -14 1; nube 5 -14','','SIN FALLOS','shake'),
 ("Pero funcionó. La vacuna llegó a América, y después hasta Filipinas.",'playa:tarde','cara,grua','barco 0 -15 1.1; bandera 3 -3','mujer -1.6 0 20 alivio brazos; nino 0 .4 0 alivio brazos; cientifico 1.6 0 -20 alivio brazos','¡FUNCIONÓ!'),
-("Esos niños ayudaron a salvar muchísimas vidas. ¿Tú habías oído hablar de ellos?",'playa:tarde','heroe,amplio','estatua -3 -4 .8; interrogacion 2.6 -1','','¿POR QUÉ?'),
+("Esos niños ayudaron a salvar muchísimas vidas. ¿Tú habías oído hablar de ellos?",'playa:tarde','heroe,amplio','interrogacion 2.6 -1; barco -3 -12 1','','¿POR QUÉ?'),
 ])
-EP('w19-vida-luna','1835','EL BULO DE LA LUNA','El periódico que vio hombres murciélago en la Luna 🦇',['Library of Congress: The Great Moon Hoax','Smithsonian Libraries: Great Moon Hoax 1835','JSTOR Daily: How The Sun Conned the World','Mental Floss: Beavers and Bat People'],[
-("Un periódico contó que en la Luna vivían hombres con alas de murciélago, y la gente se lo creyó.",'luna:espacio','amplio,cara','tierra 3 -16 .8 @5; cabra -2.6 -1.4 .9','hombre 0 -.4 0 alivio brazos','¿EN LA LUNA?'),
-("En las calles de Nueva York no se hablaba de otra cosa.",'ciudad:dia','grua,lado','coche -4 -6 .9; carta 0 -1 .9 @4','periodista 0 0 0 alivio brazos; mujer 2 .6 -30 sorpresa','1835'),
+EP('w19-vida-luna','1835','LA MENTIRA DE LA LUNA','El periódico que vio hombres murciélago en la Luna 🦇',['Library of Congress: The Great Moon Hoax','Smithsonian Libraries: Great Moon Hoax 1835','JSTOR Daily: How The Sun Conned the World','Mental Floss: Beavers and Bat People'],[
+("Un periódico contó que en la Luna vivían hombres con alas de murciélago, y la gente se lo creyó.",'luna:espacio','amplio,cara','tierra 4 -16 .8 @5; murcielago 0 -1.4 1.05','','¿EN LA LUNA?'),
+("En las calles de Nueva York no se hablaba de otra cosa.",'ciudad:dia','grua,lado','coche -4 -6 .9; periodico 0 -1.4 .9 @.9','periodista 0 0 0 alivio brazos; mujer 2 .6 -30 sorpresa','1835'),
 ("Decían que lo había visto un astrónomo famoso, con un telescopio gigantesco.",'campo:noche','cara,subir','telescopio 1.6 -2 1.7; luna -4 -24','sabio -1.4 0 40 sorpresa señala','HERSCHEL'),
-("Y cada día contaban algo mejor: bisontes, unicornios, y castores que caminaban en dos patas.",'luna:espacio','lado,cerca','vaca -2.2 -1.4 1; caballo 2 -2 1; osito 0 .4 1','','UN ZOO LUNAR'),
-("Así que todo el mundo quería comprar el siguiente.",'ciudad:tarde','lado,cara','mesa 3 -2 .8; carta 3 -2 .7 @2','hombre -2 .4 90 alivio; mujer -.6 .2 90 sorpresa; nino .8 .4 90 alivio','¡MÁS, MÁS!'),
+("Y cada día contaban algo mejor: bisontes, unicornios, y castores que caminaban en dos patas.",'luna:espacio','lado,cerca','unicornio 1.8 -3 1; osito -1.6 -.6 1; tierra -4 -18 .8 @5','','UN ZOO LUNAR'),
+("Así que todo el mundo quería comprar el siguiente.",'ciudad:tarde','lado,cara','mesa 3 -2 .8; periodico 2.6 -1.4 .8 @.9','hombre -2 .4 90 alivio; mujer -.6 .2 90 sorpresa; nino .8 .4 90 alivio','¡MÁS, MÁS!'),
 ("El problema es que el astrónomo existía, John Herschel, pero él no sabía nada.",'interior:noche','cara,cerca','telescopio -2.8 -2 .8; carta 2 -1.4 .8 @2.4; mesa 2 -1.6 .8','sabio 0 0 0 alarma','¿QUIÉN, YO?','shake'),
 ("Se lo había inventado todo un periodista, sentado en su escritorio.",'interior:sala','cerca,orbita','mesa 0 -1.6; libro 0 -1.6 .7 @1.9','periodista -1.4 .2 30 alivio escribe','INVENTADO'),
-("Y el periódico ganó miles de lectores. ¿Tú te lo habrías creído?",'luna:espacio','heroe,amplio','tierra -3 -14 .8 @4; interrogacion 2.6 -1','','¿TE LO CREES?'),
+("Y el periódico ganó miles de lectores. ¿Tú te lo habrías creído?",'luna:espacio','heroe,amplio','tierra -3 -14 .8 @4; murcielago -2.6 -3 .8; interrogacion 2.6 -1','','¿TE LO CREES?'),
 ])
 EP('w20-tycho-brahe','1566','EL ASTRÓNOMO SIN NARIZ','El genio de la nariz de metal y el alce borracho 🔭',['Scientific American: Tycho Brahe not poisoned','American Physical Society: APS News, octubre 2019','Mental Floss: Tycho Brahe','Live Science: Tycho Brahe death'],[
-("Este genio perdió la nariz en un duelo, y se puso una de metal.",'interior:noche','amplio,cara','lampara -3.2 -2.4 .9','noble -.6 0 15 normal','NARIZ DE METAL'),
+("Este genio perdió la nariz en un duelo, y se puso una de metal.",'interior:noche','amplio,cara','lampara -3.4 -2.6 .9; tycho 0 -1.6 1','','NARIZ DE METAL'),
 ("Se cuenta que la pelea fue por matemáticas, para ver quién sabía más.",'campo:noche','lado,cara','luna 4 -24; arbol -6 -7','noble -1.6 0 60 alarma señala; hombre 1.6 0 -60 alarma señala','EL DUELO','shake'),
 ("Pero era tan bueno mirando el cielo, que el rey de Dinamarca le regaló una isla entera.",'playa:dia','grua,dron','castillo 0 -13 1.1; bandera 3.4 -4','rey -1.6 0 30 alivio señala; noble 1.4 0 -30 sorpresa','UNA ISLA'),
 ("Y ahí, Tycho Brahe midió las estrellas como nadie, cuando todavía no existía el telescopio.",'campo:noche','subir,cara','torre 4 -14 1; luna -4 -24; mesa 2.2 -1.6 .7; libro 2.2 -1.6 .6 @1.4','noble -.8 0 30 alivio señala','SIN TELESCOPIO'),
 ("Eso sí, en sus cenas había un bufón debajo de la mesa.",'interior:sala','cerca,cara','mesa 0 -1.4; silla 3 -2 .9','noble -2 .2 40 alivio; hombre 0 0 0 alivio saluda','EL BUFÓN'),
 ("Y dicen que tenía un alce de mascota, que una noche tomó demasiada cerveza, y se cayó por las escaleras.",'interior:noche','lado,cara','alce .4 -1.2 .95; barril -2.8 -1.4 .9; cubo 3 0 .6','','EL ALCE'),
-("Él murió días después de un banquete. Según Kepler, se aguantó las ganas de ir al baño por educación.",'interior:sala','cara,cerca','mesa 0 -1.8; cubo 1.8 -1 .5','noble -.8 .2 10 alarma','POR EDUCACIÓN'),
-("Y con sus datos, Kepler descubrió cómo se mueven los planetas. ¿Qué te sorprende más?",'espacio:espacio','heroe,amplio','tierra -2.6 -5 .9; interrogacion 2.6 -1','','¿CUÁL ELIGES?'),
+("Él murió días después de un banquete. Según Kepler, se aguantó las ganas de ir al baño por educación.",'interior:sala','cara,cerca','mesa 2.8 -2.4 .8; tycho 0 -1.6 .95','','POR EDUCACIÓN'),
+("Y con sus datos, Kepler descubrió cómo se mueven los planetas. ¿Qué te sorprende más?",'espacio:espacio','heroe,amplio','tierra -2.8 -7 .9; tycho -.4 -2.8 .8; interrogacion 2.6 -1','','¿CUÁL ELIGES?'),
 ])

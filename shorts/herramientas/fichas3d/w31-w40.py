@@ -18,7 +18,7 @@ EP('w32-alejandro-copa-2','333 a. C.','EL ÚLTIMO TRAGO','Lo que hizo Alejandro 
 ("Entonces, según los autores antiguos, le dio la carta para que la leyera.",'interior:sala','lado,cara','carta 0 -.6 .8 @2.8','capitan -1.4 0 50 normal señala; sabio 1.4 0 -50 sorpresa','«LÉELA»'),
 ("Y mientras Filipo la leía, Alejandro se tomó la copa entera.",'interior:noche','cara,orbita','carta 1.6 -.8 .7 @4; copa .3 .4 .6 @1.4','capitan -1 .2 10 alivio piensa; sabio 1.4 0 -20 alarma','SE LA BEBIÓ','shake'),
 ("Al principio empeoró. Perdió la voz, y casi se desmayó.",'interior:noche','baja,cerca','cama 0 -2.6 1.1; lampara 3 -3 .8','sabio -1.6 .4 40 alarma brazos; soldado 1.8 .2 -40 alarma','EMPEORA'),
-("Todos pensaron que era veneno. Pero pocos días después se levantó, y salió a saludar a sus soldados.",'campo:dia','cara,grua','carpa -3 -6; carpa 4 -8; bandera 2.8 -3','capitan 0 -.4 0 alivio saluda; soldado -2 .8 150 alivio brazos; soldado 2 .8 210 alivio brazos','¡CURADO!'),
+("Todos pensaron que era veneno. Pero pocos días después se levantó, y salió a saludar a sus soldados.",'campo:dia','cara,grua','bandera 2.8 -3; bandera -2.8 -3','capitan 0 -.4 0 alivio saluda; soldado -2 .8 150 alivio brazos; soldado 2 .8 210 alivio brazos','¡CURADO!'),
 ("La carta estaba equivocada. Y ese mismo año, Alejandro derrotó al rey persa.",'campo:tarde','heroe,lado','caballo -3 -4 1.1; polvo 3.6 -9 .8; bandera 2.8 -3','capitan 0 0 0 alivio señala','VICTORIA EN ISSOS'),
 ("¿Tú confiarías tanto en un amigo?",'interior:sala','heroe,amplio','carta -2.6 -1.4 .9 @3; interrogacion 2.6 -1','','¿CONFIARÍAS?'),
 ])
@@ -57,18 +57,18 @@ EP('w35-marshal-1','1152','EL NIÑO REHÉN','El rey, la catapulta y el niño reh
 EP('w36-marshal-2','1152','EL REY Y EL NIÑO','El rey no pudo con aquel niño (Parte 2) 🏰',FM,[
 ("Este papá tenía que elegir: entregar su castillo, o arriesgar la vida de su hijo.",'campo:tarde','amplio,cara','castillo 0 -18 1.2','noble -1.4 0 25 alarma piensa; nino 1.2 .2 -10 duda','¿CASTILLO O HIJO?'),
 ("Y eligió el castillo.",'interior:noche','cara,cerca','bandera -3 -3','noble 0 0 0 normal brazos','NO SE RINDE','shake'),
-("Según la crónica de la familia, dijo que tenía el martillo y el yunque para hacer hijos mejores.",'interior:noche','cerca,lado','fuego 2.8 -2 .8; mesa -2.6 -2 .8','noble 0 0 0 normal señala','«MEJORES»'),
+("Según la crónica de la familia, dijo que tenía el martillo y el yunque para hacer hijos mejores.",'interior:noche','cerca,lado','fuego -3 -3 .6; yunque 1.6 -1 1','noble 0 0 0 normal señala','«MEJORES»'),
 ("Entonces el rey mandó preparar la catapulta.",'campo:tormenta','baja,cara','catapulta 0 -2.6 1.1; castillo 0 -20 1.1','rey -2 .4 40 alarma señala; soldado 2.2 .2 -30 alarma','LA CATAPULTA'),
-("Pero cuando tuvo al niño delante, no fue capaz.",'campo:tarde','cara,orbita','carpa -4 -6','rey -1.2 0 40 duda; nino 1.1 .2 -40 alivio saluda','NO PUDO'),
-("Se cuenta que hasta acabó jugando con él en su tienda.",'campo:tarde','cerca,cara','carpa 0 -5 1.6; perro -2.8 -1 .8','rey -1 0 40 alivio brazos; nino 1 .2 -40 alivio brazos','A JUGAR'),
-("Y ese niño, Guillermo Marshal, llegó a gobernar Inglaterra como regente, y con unos setenta años todavía ganó una batalla.",'campo:dia','heroe,lado','caballo 3 -3 1.1; castillo 0 -18 1.1; bandera -3 -3','sabio 0 0 0 alivio señala; soldado -1.9 -.6 20 normal','REGENTE'),
+("Pero cuando tuvo al niño delante, no fue capaz.",'campo:tarde','cara,orbita','catapulta 3.2 -6 .9','rey -1.2 0 40 duda; nino 1.1 .2 -40 alivio saluda','NO PUDO'),
+("Se cuenta que hasta acabó jugando con él en su tienda.",'campo:tarde','cerca,cara','perro 2.8 -1 .8','rey -1 0 40 alivio brazos; nino 1 .2 -40 alivio brazos','A JUGAR'),
+("Y ese niño, Guillermo Marshal, llegó a gobernar Inglaterra como regente, y con unos setenta años todavía ganó una batalla.",'campo:dia','heroe,lado','castillo 0 -18 1.1; bandera -3 -3; caballo 3.4 -6 1.1','sabio 0 0 0 alivio señala; soldado -1.9 -.6 20 normal','REGENTE'),
 ("¿Tú qué crees: su papá fue cruel, o sabía que el rey no se iba a atrever?",'campo:tarde','heroe,amplio','castillo 0 -18 1.2; interrogacion 2.8 -1','','¿CRUEL O LISTO?'),
 ])
 FL=['Encyclopedia.com (Dict. of Scientific Biography): Le Gentil','IOP Spark: Le Gentil’s journey','Wikipedia: Guillaume Le Gentil','The Conversation: Transit of Venus, a tale of two expeditions']
 EP('w37-le-gentil-1','1761','LA CITA CON VENUS','Cruzó el mundo por Venus y llegó tarde: ¿A o B? 🔭',FL,[
-("Este astrónomo cruzó medio mundo para ver a Venus, y llegó tarde.",'playa:dia','amplio,cara','telescopio -2 -1.4; sol 0 -26 1 @5','cientifico 0 0 0 alarma','¡TARDE!'),
+("Este astrónomo cruzó medio mundo para ver a Venus, y llegó tarde.",'playa:dia','amplio,cara','telescopio -2 -1.4; transito 2.4 -14 1 @4','cientifico 0 0 0 alarma','¡TARDE!'),
 ("Se subió a un barco en Francia más de un año antes, para no perdérselo.",'mar:dia','grua,lado','barco 0 -5 1.4 >4,0,0','','1760'),
-("Quería ver cómo Venus pasaba por delante del Sol, que es algo rarísimo.",'espacio:noche','lejos,heroe','sol 0 -14 1.5 @-6; luna -5 -6 .3 @4 >10,0,0','','VENUS Y EL SOL'),
+("Quería ver cómo Venus pasaba por delante del Sol, que es algo rarísimo.",'espacio:noche','lejos,heroe','transito 0 -5 1','','VENUS Y EL SOL'),
 ("Pero había guerra, y los ingleses tomaron la ciudad de la India a la que iba.",'playa:tarde','baja,cara','castillo 0 -15; canon -3 -2 .8; explosion 4 -11 .6','soldado_azul -1.3 0 30 alarma señala; soldado_azul 1.4 -.2 -20 normal','PONDICHERRY','shake'),
 ("Así que el gran día lo agarró en medio del mar.",'mar:tarde','dron,amplio','barco 0 -6 1.3; sol 0 -30 1 @5','','EN ALTA MAR'),
 ("Y como el barco se movía tanto, no pudo medir nada bien.",'mar:tarde','baja,lado','barco 0 -4 1.5','' ,'IMPOSIBLE','shake'),
@@ -76,10 +76,10 @@ EP('w37-le-gentil-1','1761','LA CITA CON VENUS','Cruzó el mundo por Venus y lle
 ("¿Tú qué harías? ¿A, volver a casa, o B, esperar ocho años? Comenta tu letra, y mira la parte dos.",'playa:tarde','heroe,amplio','barco 0 -18 1.1; telescopio -3 -2','','¿QUÉ HARÍAS?','AB=Volver a casa|Esperar ocho años'),
 ])
 EP('w38-le-gentil-2','1769','OCHO AÑOS ESPERANDO','Esperó ocho años a Venus… y llegó una nube (Parte 2) ☁️',FL,[
-("Este astrónomo esperó ocho años para ver a Venus, y le salió todavía peor.",'playa:tarde','amplio,cara','nube 0 -5 1; telescopio -2.2 -1.4','cientifico 0 0 0 alarma','8 AÑOS'),
+("Este astrónomo esperó ocho años para ver a Venus, y le salió todavía peor.",'playa:tarde','amplio,cara','transito 0 -8 1.1 @2; nube -3 -6 .8; telescopio -2.2 -1.4','cientifico 0 0 0 alarma','8 AÑOS'),
 ("En ese tiempo recorrió islas, dibujó mapas y estudió los vientos.",'selva:dia','lado,cara','mapa 2.4 -1.6 .8 @2.4','cientifico 0 0 20 alivio escribe','SE QUEDÓ'),
 ("Y hasta construyó un observatorio en la India, sólo para ese día.",'playa:noche','subir,cara','torre 0 -8 .8; telescopio 2 -1','cientifico -.6 0 20 alivio señala','SU OBSERVATORIO'),
-("Por fin llegó la mañana que estaba esperando.",'playa:dia','heroe,cerca','telescopio 1.4 -.4; sol 0 -28 1 @5','cientifico -.6 0 20 alivio brazos','EL GRAN DÍA'),
+("Por fin llegó la mañana que estaba esperando.",'playa:dia','heroe,cerca','telescopio 1.4 -.4; transito 0 -14 1 @4','cientifico -.6 0 20 alivio brazos','EL GRAN DÍA'),
 ("Y una nube tapó el Sol, justo mientras pasaba Venus.",'playa:tormenta','cara,baja','nube 0 -5 1.1; telescopio 1.8 -.6','cientifico 0 0 0 sorpresa','¡UNA NUBE!','shake'),
 ("Después tardó más de dos años en volver a Francia.",'mar:tormenta','dron,lado','barco 0 -6 1.3 >3,0,0','','EL REGRESO'),
 ("Y cuando llegó, lo daban por muerto. Su familia se estaba repartiendo la herencia, y otro tenía su puesto.",'interior:sala','cara,lado','cofre 0 -2 .9; oro 0 -.8 .4','noble -1.9 .2 30 alivio; cientifico 0 .6 0 sorpresa brazos; mujer 1.9 .2 -30 sorpresa','«¡ESTÁ VIVO!»'),
