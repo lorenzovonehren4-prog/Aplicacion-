@@ -49,23 +49,23 @@ EP('v15-rasputin','1916','RASPUTÍN','El hombre al que no podían matar, según 
 ("Pero mira esto: poco después cayó la monarquía rusa. ¿Fue casualidad?",'nieve:tormenta','heroe,lejos','corona 0 -1 1.1 @.4; interrogacion 2.6 -1.4','','¿CASUALIDAD?'),
 ])
 EP('v16-everest','1953','LA CIMA DEL MUNDO','Los primeros en pisar el Everest 🏔️',['Britannica: Mount Everest','Royal Geographical Society: Everest 1953'],[
-("Estos dos hombres llegaron al punto más alto del planeta, y sólo se quedaron quince minutos.",'montana:dia','amplio,cara','cumbre 0 -13 1.7; bandera 2.6 -2','explorador 0 0 0 alivio brazos; explorador -2 -.8 30 alivio saluda','15 MINUTOS'),
-("Era mil novecientos cincuenta y tres, y nadie había demostrado que se podía subir al Everest.",'montana:tormenta','grua,lejos','cumbre 0 -14 1.8; carpa -3 -3','explorador 0 1 180 duda señala','1953'),
-("Hicieron equipo Edmund Hillary, de Nueva Zelanda, y Tenzing Norgay, un sherpa.",'nieve:dia','cara,cerca','carpa 2.8 -4 1','explorador -1.1 0 20 alivio saluda; explorador 1.1 0 -20 alivio','HILLARY Y TENZING'),
-("El problema es que allá arriba hay muy poco oxígeno, y hace un frío extremo.",'nieve:tormenta','lado,cara','oxigeno -2.8 -1 .85; iceberg -8 -10; roca 5 -4 2','explorador -1 1 90 alarma camina; explorador 1.4 .4 90 duda camina','SIN OXÍGENO'),
-("Y encima, tuvieron que trepar una pared de roca casi vertical.",'montana:dia','baja,subir','roca 0 -3 3.6; roca 2 -4 4.6','explorador 0 0 180 alarma brazos','LA PARED','shake'),
-("Hasta que a las once y media del veintinueve de mayo, llegaron a la cima.",'nieve:dia','orbita,baja','roca 0 -4 2.4; bandera 2 -1; bandera_verde -2.4 -1.4','explorador -.8 0 10 alivio brazos; explorador .8 0 -10 alivio brazos','29 DE MAYO'),
-("Tenzing dejó unos dulces como ofrenda, y Hillary le tomó la famosa foto.",'nieve:dia','cerca,cara','dulces -.2 1.5 .7; bandera 2.4 -1.4','explorador .8 0 -20 alivio; explorador -1.2 .4 40 normal','LA FOTO'),
-("Desde entonces lo han intentado miles de personas. ¿Y tú, subirías?",'montana:tarde','heroe,lejos','cumbre 1 -13 1.7; interrogacion 2.6 -1','explorador -1.4 0 20 normal saluda','¿SUBIRÍAS?'),
+("Estos dos hombres llegaron al punto más alto del planeta, y sólo se quedaron quince minutos.",'antartida:dia','amplio,cara','cumbre 0 -13 1.7; bandera 2.6 -2','explorador 0 0 0 alivio brazos; explorador -2 -.8 30 alivio saluda','15 MINUTOS'),
+("Era mil novecientos cincuenta y tres, y nadie había demostrado que se podía subir al Everest.",'antartida:tormenta','grua,lejos','cumbre 0 -14 1.8; carpa -3 -3','explorador 0 1 180 duda señala','1953'),
+("Hicieron equipo Edmund Hillary, de Nueva Zelanda, y Tenzing Norgay, un sherpa.",'antartida:dia','cara,cerca','carpa 2.8 -4 1','explorador -1.1 0 20 alivio saluda; explorador 1.1 0 -20 alivio','HILLARY Y TENZING'),
+("El problema es que allá arriba hay muy poco oxígeno, y hace un frío extremo.",'antartida:tormenta','lado,cara','oxigeno -2.8 -1 .85; iceberg -8 -10; roca 5 -4 2','explorador -1 1 90 alarma camina; explorador 1.4 .4 90 duda camina','SIN OXÍGENO'),
+("Y encima, tuvieron que trepar una pared de roca casi vertical.",'antartida:dia','baja,subir','roca 0 -3 3.6; roca 2 -4 4.6','explorador 0 0 180 alarma brazos','LA PARED','shake'),
+("Hasta que a las once y media del veintinueve de mayo, llegaron a la cima.",'antartida:dia','orbita,baja','roca 0 -4 2.4; bandera 2 -1; bandera_verde -2.4 -1.4','explorador -.8 0 10 alivio brazos; explorador .8 0 -10 alivio brazos','29 DE MAYO'),
+("Tenzing dejó unos dulces como ofrenda, y Hillary le tomó la famosa foto.",'antartida:dia','cerca,cara','dulces -.2 1.5 .7; bandera 2.4 -1.4','explorador .8 0 -20 alivio; explorador -1.2 .4 40 normal','LA FOTO'),
+("Desde entonces lo han intentado miles de personas. ¿Y tú, subirías?",'antartida:tarde','heroe,lejos','cumbre 1 -13 1.7; interrogacion 2.6 -1','explorador -1.4 0 20 normal saluda','¿SUBIRÍAS?'),
 ])
 EP('v17-gagarin','1961','EL PRIMER HOMBRE EN EL ESPACIO','Dio la vuelta a la Tierra en menos de dos horas 🚀',['Britannica: Yuri Gagarin','ESA: Yuri Gagarin'],[
 ("El primer viaje de un ser humano al espacio duró menos de dos horas, y éste es el hombre que lo hizo.",'espacio:espacio','amplio,cerca','tierra 0 -5 1.5 @-1; cohete 2 -1 .5 >-4,1.5,0','','108 MINUTOS'),
-("Se llama Yuri Gagarin, es piloto soviético, y sólo tiene veintisiete años.",'interior:sala','cara,cerca','capsula 2.7 -2 .8; bandera -3.6 -3','astronauta 0 0 0 alivio saluda','YURI GAGARIN'),
+("Se llama Yuri Gagarin, es piloto soviético, y sólo tiene veintisiete años.",'campo:dia','cara,cerca','capsula 2.9 -2 .8; bandera -3.6 -3','astronauta 0 0 0 alivio saluda','YURI GAGARIN'),
 ("Justo cuando el cohete empieza a subir, grita: ¡vámonos!",'campo:dia','subir,baja','cohete 0 -5 1.8 >0,10,0; bandera -3.4 -3 1.2; humo -1.6 -4; humo 1.6 -4; fuego 0 -4 1.5','','¡VÁMONOS!','shake'),
 ("Su nave, la Vostok uno, le da la vuelta al planeta a unos veintisiete mil kilómetros por hora.",'espacio:espacio','lado,orbita','capsula -1.5 -1 .8 @1.4 >1.6,.3,0; tierra 0 -7 1.6 @-1','','VOSTOK 1'),
 ("Y así se convierte en la primera persona que ve la Tierra desde el espacio.",'espacio:espacio','cara,amplio','tierra 3.6 -6 1.2 @0','astronauta -.4 0 10 sorpresa','LA VIO'),
 ("Pero casi no pilotaba, porque casi todo se controlaba desde abajo.",'bunker:sala','amplio,cara','boton -3 -2; radio 3 -2','cientifico -1.2 0 20 duda escribe; cientifico 1.2 0 -20 alarma','CONTROL'),
-("Y para volver, saltó de la cápsula, y aterrizó en paracaídas en medio del campo.",'campo:tarde','grua,cara','paracaidas 0 -5 .8 @2 >0,-4,0; capsula 4 -8 .8; casa -7 -9','astronauta 0 1 0 alivio saluda; campesino -2.4 -.6 30 sorpresa; nina 2.4 -.4 -30 sorpresa','ATERRIZÓ'),
+("Y para volver, saltó de la cápsula, y aterrizó en paracaídas en medio del campo.",'campo:tarde','grua,cara','paracaidista 0 -4 1 @3 >0,-1.6,0; capsula 4 -8 .8; casa -7 -9','astronauta 0 1 0 alivio saluda; campesino -2.4 -.6 30 sorpresa; nina 2.4 -.4 -30 sorpresa','ATERRIZÓ'),
 ("En ciento ocho minutos cambió la historia. ¿Y tú, qué habrías mirado primero?",'espacio:espacio','heroe,amplio','tierra 0 -4 1.1 @-.4; interrogacion 2.4 -1','','¿QUÉ MIRARÍAS?'),
 ])
 EP('v18-amelia','1937','AMELIA EARHART','Desapareció sobre el océano y aún la buscan ✈️',['Britannica: Amelia Earhart','Smithsonian National Air and Space Museum: Amelia Earhart'],[
