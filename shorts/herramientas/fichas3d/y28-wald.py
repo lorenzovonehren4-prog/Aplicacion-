@@ -1,7 +1,7 @@
 # Modo «ingenio»: y28 Abraham Wald y los aviones que no volvieron (1943). Final con A/B.
 ERA={'y28':'xx'}
 INGENIO='y28'
-VOCES={'y28':'MCMMMCMMMMSCMMM'}
+VOCES={'y28':'MCMMMCMMMMSMMMM'}
 PAUSAS={'y28':{0:.35,1:.25,2:.25,4:.2,6:.25,7:.55,8:.25,9:.35,10:.7,11:.45,12:.3,13:.35}}
 SONIDOS={'y28':{0:[('blindarlo','martillo')],1:[('chiste','risa')],2:[('salen','avion')],3:[('imposible','error')],4:[('apuntan','pluma')],5:[('acero','cadena')],9:[('volando','aire')],12:[('clase','campana')],13:[('informes','papel')]}}
 EP('y28-wald','1943','DONDE NO HAY AGUJEROS','Blindó el avión donde NO había agujeros ✈️',['American Mathematical Society: The Legend of Abraham Wald (Feature Column, 2016)','Center for Naval Analyses, CRC 432 (1980): reimpresión de los ocho informes de Wald de 1943 (DTIC ADA091073)','Mangel y Samaniego (1984): Abraham Wald\'s Work on Aircraft Survivability, Journal of the American Statistical Association','MacTutor, University of St Andrews: Abraham Wald'],[
