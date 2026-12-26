@@ -11,7 +11,8 @@ Copiar el estilo, nunca la historia. Modelo: `herramientas/fichas3d/y02-y03.py` 
 8. **Honestidad**: en qué fallaba.
 9. **Pregunta con A o B** y «Comenta tu letra».
 Imagen: estilo tinta, objeto protagonista grande construido a medida, luz con contraste (oscuro + una fuente cálida), dos planos por frase, rótulo amarillo de una o dos palabras.
-Voz: `motor/voz_qwen.py` (gratis, local, sin cupo). La lista de voces está en `motor/voces/voces.json`; en `canal/reparto_voces.json` se escribe una letra por frase, elegida por lo que cuenta la historia (noticias → N, misterio → M o S, épico → P o B, humor → C o J, deporte → D, antiguo → A). Mezclar dos o tres, nunca al azar. Ella misma comprueba cada frase.
+Voz: **un solo narrador por vídeo, grabado de corrido** con `motor/voz_sola.py` (Algenib, elegido por el dueño el 26-dic-2026; Gemini TTS gratis, 10 tomas al día por modelo). Nada de mezclar voces ni grabar frase por frase: lo rechazó («aburrido, no se explica bien»). Guion como se le cuenta a un amigo: frases enteras con quién, dónde y por qué («Entonces Dodge hizo algo que parecía una locura…»), unidas con «entonces, pero, porque, así que»; nada de telegrama. Ejemplo: `canal/guion_nuevo_y21.json`.
+Sonido: `voz_sola.py` mide cuándo empieza cada palabra (`pal` en guion.json); subtítulos y efectos caen ahí. Cada muestra se coloca por donde empieza a oírse y baja bajo la voz (ideas de las skills Earshot y Real SFX que mandó el dueño). Pocos efectos y con sentido.
 Temas que encajan: inventos y trucos que salvaron vidas, engaños de guerra, construcciones imposibles, accidentes que cambiaron una norma. No repetir los de `canal/temas_usados.txt`, y añadir ahí los nuevos.
 Datos: dos fuentes por historia; lo dudoso va como «se cuenta».
 

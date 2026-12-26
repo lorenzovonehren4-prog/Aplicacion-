@@ -54,7 +54,7 @@ const TRES={ clamp,lerp,k01,eio,eout,rnd,texto,cartel,
 run(cfg){
   const TL=window.__TL__, segs=TL.segs, HOT=cfg.hot||/^$/; if(cfg.tinta) document.body.classList.add('tinta');
   segs.forEach((s,i)=>{ s.ini=i?segs[i-1].start+segs[i-1].dur+ (s.start-(segs[i-1].start+segs[i-1].dur))*.5:0; });
-  segs.forEach(s=>{ const ch=cfg.tinta?s.t.split(/\s+/).filter(Boolean):capChunks(s.t), tot=ch.reduce((a,x)=>a+x.length+2,0); let a=0; s.caps=ch.map(x=>{ const o={t0:s.start+s.dur*a/tot,txt:x}; a+=x.length+2; o.t1=s.start+s.dur*a/tot; return o; }); s.caps[s.caps.length-1].t1=s.start+s.dur+.12; });
+  segs.forEach(s=>{ const ch=cfg.tinta?s.t.split(/\s+/).filter(Boolean):capChunks(s.t), tot=ch.reduce((a,x)=>a+x.length+2,0); let a=0; s.caps=ch.map(x=>{ const o={t0:s.start+s.dur*a/tot,txt:x}; a+=x.length+2; o.t1=s.start+s.dur*a/tot; return o; }); if(cfg.tinta&&s.pal&&s.pal.length===s.caps.length) s.caps.forEach((c,k)=>{ c.t0=s.start+s.pal[k]; if(k) s.caps[k-1].t1=c.t0; }); s.caps[s.caps.length-1].t1=s.start+s.dur+.12; });
   const hl=(txt,on)=>txt.split(' ').map((w,i)=>{ const hot=HOT.test(w.replace(/[^\p{L}\p{N}.%]/gu,'').replace(/\.$/,'')); return i===on?`<span class="on">${w}</span>`:hot?`<b>${w}</b>`:w; }).join(' ');
   const R=new THREE.WebGLRenderer({canvas:$('gl'),antialias:true,preserveDrawingBuffer:true});
   R.setPixelRatio(cfg.ratio||(cfg.calidad?1.6:1)); R.setSize(W,H,false); R.outputColorSpace=THREE.SRGBColorSpace; R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=cfg.exposicion||1.05;

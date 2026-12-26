@@ -3,7 +3,7 @@ window.PROPS=({THREE,M,O,bx,put,cil,esf,cap,basic,halo,lienzo,P,rnd,clamp,lerp,k
  const NEG='#170d07', ORO='#d9ac4c', CEN='#2b2726', MAD='#e2b878', TG=.45, PI=Math.PI;
  const FU=['#4a1006','#e2340e','#ff7d16','#ffc62c','#fff3b4'];
  // momento (segundos dentro de la escena i) en que la voz dice una palabra; así los golpes siguen a cualquier voz
- const W=(i,p)=>{ const s=segs[i], n=s.t.toLowerCase().indexOf(p); return s.start-ini[i]+s.dur*Math.max(0,n)/s.t.length*.97; };
+ const W=(i,p)=>{ const s=segs[i], n=s.t.toLowerCase().indexOf(p); return s.start-ini[i]+(s.pal&&n>=0?s.pal[s.t.slice(0,n+1).trim().split(/\s+/).length-1]:s.dur*Math.max(0,n)/s.t.length*.97); };
  const dur=i=>(i<segs.length-1?ini[i+1]:segs[i].start+segs[i].dur+.6)-ini[i];
  const G=()=>new THREE.Group(), malla=(a,b)=>new THREE.Mesh(a,b), color=c=>new THREE.Color(c);
  // ---------- fuego ----------

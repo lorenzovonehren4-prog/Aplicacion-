@@ -70,3 +70,4 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 - Medido en y21 (whisper): 10 de 151 palabras dudosas. Causas: voz sintetizada frase por frase, hasta tres narradores en un mismo vídeo, tomas elegidas por exagerar el tono y guion telegráfico.
 - Prueba: UN narrador, guion entero de corrido (Gemini TTS, 10 peticiones al día por modelo), frases con «entonces, porque, así que» que dicen quién, dónde y por qué. Dudosas: 6-8 de unas 185.
 - Hasta que el dueño elija narrador: no grabar más vídeos con la voz de Qwen ni publicar y21, y23, y26 con la voz actual. Guion reescrito de ejemplo: `canal/guion_nuevo_y21.json`.
+- **Elegido: narrador 2 (Algenib), solo y de corrido.** `motor/voz_sola.py` lo hace para todos. Una toma más actuada subía el tono de 147 a 189 Hz y ya no parecía el mismo: no se usa. Los efectos bajan 6 dB más bajo la voz (antes unos 3).

@@ -67,10 +67,10 @@ def generar(path):
         try:
             old={o['id']:o for o in json.load(open(D+'/guion.json'))}
             for g in guion:
-                if g['id'] in old and old[g['id']]['t']==g['t'] and 'dur' in old[g['id']]: g.update(dur=old[g['id']]['dur'], gap=old[g['id']].get('gap', g['gap']), **({'voz':old[g['id']]['voz']} if 'voz' in old[g['id']] else {}))
+                if g['id'] in old and old[g['id']]['t']==g['t'] and 'dur' in old[g['id']]: g.update(dur=old[g['id']]['dur'], gap=old[g['id']].get('gap', g['gap']), **{k:old[g['id']][k] for k in ('voz','pal') if k in old[g['id']]})
         except Exception: pass
         for g in guion:
-            if 'pausa' in g: g['gap']=g['pausa']
+            if 'pausa' in g and 'pal' not in g: g['gap']=g['pausa']
         json.dump(guion,open(D+'/guion.json','w'),ensure_ascii=False,indent=1)
         hot=[]; escenas=[]
         for i,x in enumerate(esc):

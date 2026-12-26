@@ -202,6 +202,11 @@ for cue in P.get('cues', []):
 import os
 # sonidos reales (CC0, motor/muestras): suenan en la palabra que los nombra. Como mucho dos por frase y cada uno dos veces por vídeo, nunca pegados.
 MU = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'muestras'); usados, ult = {}, -9; HECHOS = []
+def tpal(s, c):  # segundo en que se dice la palabra que empieza en la letra c: medido (voz_sola.py) o, si no, calculado por letras
+    if s.get('pal'): return s['start'] + s['pal'][min(len(s['t'][:c + 1].split()) - 1, len(s['pal']) - 1)]
+    return s['start'] + s['dur'] * c / max(1, len(s['t'])) * .97
+def arranque(x, sr):  # cuándo empieza a oírse una muestra (−20 dB bajo su pico, hasta 0,4 s): así el golpe cae en la palabra y no después
+    e = np.abs(x if x.ndim == 1 else x.mean(1)); q = np.nonzero(e > e.max() * .1)[0]; return min(.4, q[0] / sr) if len(q) else 0
 if P.get('muestras', True) and os.path.exists(f'{MU}/lista.json'):
     LM = json.load(open(f'{MU}/lista.json')); antes = ''
     for s in g:
@@ -211,15 +216,15 @@ if P.get('muestras', True) and os.path.exists(f'{MU}/lista.json'):
             for w_, n_ in s['son']:
                 p_ = t_.lower().find(w_.lower())
                 if p_ < 0 or n_ not in LM: print('SONIDO MAL', s['id'], w_, n_); continue
-                HECHOS.append((max(0, s['start'] + s['dur'] * p_ / max(1, len(t_)) * .97 - .05), n_))
+                HECHOS.append((max(0, tpal(s, p_) - .03), n_))
             continue
         for n_, m_ in LM.items():
             q = re.search(m_['re'], t_, re.I) if m_['re'] else None
-            if q: H.append((s['start'] + s['dur'] * (q.start() / max(1, len(t_))) * .97, n_))
+            if q: H.append((tpal(s, q.start()), n_))
         k_ = 0
         for at, n_ in sorted(H):
             if k_ < 2 and usados.get(n_, 0) < LM[n_].get('max', 2) and at - ult > 1.1: HECHOS.append((max(0, at - .05), n_)); usados[n_] = usados.get(n_, 0) + 1; ult = at; k_ += 1
-    for at, n_ in HECHOS: x_, r_ = sf.read(f'{MU}/{n_}.ogg'); put(fx, x_, at, LM[n_]['v'] * 1.5)
+    for at, n_ in HECHOS: x_, r_ = sf.read(f'{MU}/{n_}.ogg'); put(fx, x_, max(0, at - arranque(x_, r_)), LM[n_]['v'] * 1.5)
     print('sonidos', ' '.join(f'{n_}@{at:.1f}' for at, n_ in HECHOS))
 # cortes dentro de la frase (render.mjs --tomas): un soplo muy corto, y un toque cuando aparece el objeto que nombra la voz
 if os.path.exists(f'{d}/tomas.json'):
@@ -245,7 +250,7 @@ cama = (music * BED + amb * P.get('amb', .3) * BED) * duck
 habla = hold > .08
 if habla.any():  # garantía: durante la narración el fondo queda al menos 16 dB por debajo de la voz
     rv = np.sqrt((voice[habla] ** 2).mean()); rb = np.sqrt((cama[habla] ** 2).mean()) + 1e-9; cama *= min(1, rv * 10 ** (-P.get('margen', 16) / 20) / rb)
-mix = voice + cama + fx * .6 * (1 - .45 * (1 - duck))
+mix = voice + cama + fx * .6 * (1 - .8 * (1 - duck))
 dl = int(.012 * SR); wide = np.concatenate([np.zeros(dl), (amb * .2 * duck + fx * .12)[:-dl]])
 out = np.stack([mix + wide, mix - wide], 1); f = int(.4 * SR); out[-f:] *= np.linspace(1, 0, f)[:, None]
 pk = np.abs(out).max(); out = out / pk * .95 if pk > .95 else out
