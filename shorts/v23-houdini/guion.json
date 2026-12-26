@@ -2,42 +2,176 @@
  {
   "id": "s0",
   "t": "Este hombre se hacía encerrar boca abajo en un tanque lleno de agua, y tenía que escapar.",
-  "gap": 0.25
+  "gap": 0.36,
+  "dur": 5.02,
+  "pal": [
+   0,
+   0.26,
+   0.5,
+   0.72,
+   0.96,
+   1.44,
+   1.8,
+   2.16,
+   2.34,
+   2.44,
+   2.82,
+   3.28,
+   3.38,
+   3.66,
+   4.14,
+   4.4,
+   4.54
+  ]
  },
  {
   "id": "s1",
   "t": "Era Harry Houdini, el escapista más famoso del mundo.",
-  "gap": 0.2,
-  "dur": 2.944
+  "gap": 0.5,
+  "dur": 3.56,
+  "pal": [
+   0.06,
+   0.48,
+   0.86,
+   1.78,
+   1.82,
+   2.3,
+   2.66,
+   2.96,
+   3.2
+  ]
  },
  {
   "id": "s2",
   "t": "Había nacido en Hungría, y creció en Estados Unidos, en una familia muy pobre.",
-  "gap": 0.2
+  "gap": 0.38,
+  "dur": 4.17,
+  "pal": [
+   0,
+   0.26,
+   0.54,
+   0.68,
+   0.98,
+   1.38,
+   1.7,
+   1.84,
+   2.04,
+   2.78,
+   2.86,
+   3.0,
+   3.38,
+   3.76
+  ]
  },
  {
   "id": "s3",
   "t": "Se soltaba de esposas, de camisas de fuerza, y hasta de cajas cerradas.",
-  "gap": 0.2
+  "gap": 0.46,
+  "dur": 4.32,
+  "pal": [
+   0.06,
+   0.31,
+   0.63,
+   0.75,
+   1.65,
+   1.75,
+   2.05,
+   2.23,
+   2.51,
+   3.05,
+   3.29,
+   3.47,
+   3.71
+  ]
  },
  {
   "id": "s4",
   "t": "¿Cuál era su secreto? Mucho entrenamiento, mucha flexibilidad, y prepararlo todo antes.",
-  "gap": 0.2
+  "gap": 0.32,
+  "dur": 5.4,
+  "pal": [
+   0.01,
+   0.21,
+   0.33,
+   0.49,
+   1.31,
+   1.71,
+   2.83,
+   3.01,
+   3.57,
+   4.03,
+   4.57,
+   4.79
+  ]
  },
  {
   "id": "s5",
   "t": "Porque en su truco más famoso, tenía que aguantar la respiración mientras se soltaba.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.02,
+  "pal": [
+   0,
+   0.39,
+   0.61,
+   0.75,
+   1.09,
+   1.35,
+   1.79,
+   2.41,
+   2.65,
+   3.09,
+   3.21,
+   3.85,
+   4.33,
+   4.55
+  ]
  },
  {
   "id": "s6",
   "t": "Murió en mil novecientos veintiséis de una apendicitis, poco después de recibir unos golpes en el abdomen.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.4,
+  "pal": [
+   0,
+   0.37,
+   0.51,
+   0.664,
+   1.126,
+   1.55,
+   1.97,
+   2.13,
+   3.09,
+   3.33,
+   3.67,
+   3.85,
+   4.13,
+   4.33,
+   4.73,
+   4.87,
+   4.97
+  ]
  },
  {
   "id": "s7",
   "t": "Y su esposa intentó comunicarse con él durante diez años. ¿Tú crees que le respondió?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.37,
+  "pal": [
+   0,
+   0.12,
+   0.22,
+   0.58,
+   1.0,
+   1.54,
+   1.68,
+   1.82,
+   2.18,
+   2.5,
+   3.36,
+   3.46,
+   3.7,
+   3.78,
+   3.84
+  ]
  }
 ]
