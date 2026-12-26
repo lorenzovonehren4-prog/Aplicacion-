@@ -1,0 +1,176 @@
+[
+ {
+  "id": "s0",
+  "t": "Cortó la cuerda… y hundió su fortuna en el mar. ¡A propósito!",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [
+   [
+    "hundió",
+    "ola"
+   ]
+  ],
+  "dur": 2.889
+ },
+ {
+  "id": "s1",
+  "t": "Años veinte. En Estados Unidos, el alcohol está prohibido, y llega de noche.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [
+   [
+    "noche",
+    "noche"
+   ]
+  ],
+  "dur": 4.675
+ },
+ {
+  "id": "s2",
+  "t": "¡Un foco! Los guardacostas.",
+  "gap": 0.1,
+  "v": "E",
+  "pausa": 0.1,
+  "son": [],
+  "dur": 2.437
+ },
+ {
+  "id": "s3",
+  "t": "Motor a fondo… ¡y se acercan!",
+  "gap": 0.1,
+  "v": "E",
+  "pausa": 0.1,
+  "son": [
+   [
+    "acercan",
+    "mar"
+   ]
+  ],
+  "dur": 1.649
+ },
+ {
+  "id": "s4",
+  "t": "Sueltan los sacos, con todas las botellas. ¡Al fondo!",
+  "gap": 0.35,
+  "v": "E",
+  "pausa": 0.35,
+  "son": [
+   [
+    "fondo",
+    "ola"
+   ]
+  ],
+  "dur": 3.709
+ },
+ {
+  "id": "s5",
+  "t": "Registran la lancha. ¿Y qué encuentran? Una cuerda, y cara de inocentes.",
+  "gap": 0.2,
+  "v": "C",
+  "son": [
+   [
+    "encuentran",
+    "puerta"
+   ]
+  ],
+  "dur": 5.36
+ },
+ {
+  "id": "s6",
+  "t": "Sin botellas, no hay pruebas. Pero tampoco hay negocio, ¿verdad?",
+  "gap": 0.25,
+  "v": "C",
+  "pausa": 0.25,
+  "son": [],
+  "dur": 4.283
+ },
+ {
+  "id": "s7",
+  "t": "Pues nadie se va: esperan en la orilla.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [
+   [
+    "orilla",
+    "mar"
+   ]
+  ],
+  "dur": 1.908
+ },
+ {
+  "id": "s8",
+  "t": "Pasan las horas. Nada. De repente… sube un saco. ¡Y otro!",
+  "gap": 0.65,
+  "v": "M",
+  "pausa": 0.65,
+  "son": [
+   [
+    "horas",
+    "reloj"
+   ]
+  ],
+  "dur": 5.999
+ },
+ {
+  "id": "s9",
+  "t": "¿El truco? Dentro iban también sal, y corcho.",
+  "gap": 0.3,
+  "v": "M",
+  "pausa": 0.3,
+  "son": [],
+  "dur": 3.24
+ },
+ {
+  "id": "s10",
+  "t": "La sal pesa, y hunde el saco. El corcho tira hacia arriba… y no puede.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [],
+  "dur": 4.558
+ },
+ {
+  "id": "s11",
+  "t": "Hasta que el mar deshace la sal, como azúcar en el café.",
+  "gap": 0.4,
+  "v": "M",
+  "pausa": 0.4,
+  "son": [
+   [
+    "deshace",
+    "aire"
+   ]
+  ],
+  "dur": 2.632
+ },
+ {
+  "id": "s12",
+  "t": "Entonces gana el corcho, y el saco sube solo.",
+  "gap": 0.3,
+  "v": "M",
+  "pausa": 0.3,
+  "son": [
+   [
+    "gana",
+    "idea"
+   ]
+  ],
+  "dur": 2.438
+ },
+ {
+  "id": "s13",
+  "t": "A veces fallaba, y el saco acababa en la playa.",
+  "gap": 0.2,
+  "v": "C",
+  "son": [],
+  "dur": 2.45
+ },
+ {
+  "id": "s14",
+  "t": "El guardacostas eres tú. ¿A, registras la lancha, o B, vigilas el mar? Comenta tu letra.",
+  "gap": 0.5,
+  "v": "M",
+  "son": [],
+  "dur": 6.892
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "id": "s0",
+  "t": "El tsunami ya venía, y la compuerta que nadie quiso se quedó sin luz... a medio cerrar.",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [
+   [
+    "tsunami",
+    "mar"
+   ]
+  ],
+  "dur": 3.939
+ },
+ {
+  "id": "s1",
+  "t": "Años antes, el alcalde Wamura se empeñó en cerrar el valle con un muro de cinco pisos.",
+  "gap": 0.2,
+  "v": "M",
+  "pausa": 0.2,
+  "son": [],
+  "dur": 4.192
+ },
+ {
+  "id": "s2",
+  "t": "¿Cinco pisos, para un pueblo de pescadores? Lo llamaron derroche.",
+  "gap": 0.25,
+  "v": "M",
+  "pausa": 0.25,
+  "son": [
+   [
+    "derroche",
+    "moneda"
+   ]
+  ],
+  "dur": 4.148
+ },
+ {
+  "id": "s3",
+  "t": "Tardaron doce años en terminarla... y el mar siguió en calma.",
+  "gap": 0.3,
+  "v": "M",
+  "pausa": 0.3,
+  "son": [
+   [
+    "años",
+    "martillo"
+   ]
+  ],
+  "dur": 2.767
+ },
+ {
+  "id": "s4",
+  "t": "Wamura murió sin saber si servía.",
+  "gap": 0.6,
+  "v": "M",
+  "pausa": 0.6,
+  "son": [],
+  "dur": 1.639
+ },
+ {
+  "id": "s5",
+  "t": "Dos mil once: tiembla la tierra, y el mar se levanta.",
+  "gap": 0.2,
+  "v": "B",
+  "pausa": 0.2,
+  "son": [
+   [
+    "tiembla",
+    "boom"
+   ]
+  ],
+  "dur": 2.906
+ },
+ {
+  "id": "s6",
+  "t": "Las hojas bajaban... y se cortó la luz.",
+  "gap": 0.15,
+  "v": "M",
+  "pausa": 0.15,
+  "son": [
+   [
+    "luz",
+    "error"
+   ]
+  ],
+  "dur": 1.952
+ },
+ {
+  "id": "s7",
+  "t": "¡Tres bomberos corrieron a cerrarla a mano!",
+  "gap": 0.1,
+  "v": "D",
+  "pausa": 0.1,
+  "son": [
+   [
+    "cerrarla",
+    "reja"
+   ]
+  ],
+  "dur": 1.983
+ },
+ {
+  "id": "s8",
+  "t": "Al huir, oyeron detrás los árboles partirse.",
+  "gap": 0.3,
+  "v": "D",
+  "pausa": 0.3,
+  "son": [
+   [
+    "árboles",
+    "roca"
+   ]
+  ],
+  "dur": 2.42
+ },
+ {
+  "id": "s9",
+  "t": "Venía una ola de veinte metros. La compuerta medía quince.",
+  "gap": 0.7,
+  "v": "B",
+  "pausa": 0.7,
+  "son": [],
+  "dur": 3.751
+ },
+ {
+  "id": "s10",
+  "t": "¿Por qué quince? Porque los abuelos contaban que una ola ya había llegado hasta ahí.",
+  "gap": 0.25,
+  "v": "M",
+  "pausa": 0.25,
+  "son": [],
+  "dur": 4.415
+ },
+ {
+  "id": "s11",
+  "t": "El valle es una botella... y él le puso el corcho.",
+  "gap": 0.3,
+  "v": "M",
+  "pausa": 0.3,
+  "son": [],
+  "dur": 2.388
+ },
+ {
+  "id": "s12",
+  "t": "El agua la saltó sin fuerza, y se paró antes de las casas.",
+  "gap": 0.45,
+  "v": "M",
+  "pausa": 0.45,
+  "son": [
+   [
+    "agua",
+    "ola"
+   ]
+  ],
+  "dur": 2.835
+ },
+ {
+  "id": "s13",
+  "t": "En el pueblo faltó un solo vecino, que había ido a ver su barca.",
+  "gap": 0.6,
+  "v": "M",
+  "pausa": 0.6,
+  "son": [],
+  "dur": 3.005
+ },
+ {
+  "id": "s14",
+  "t": "Los demás visitan la tumba de Wamura... para darle las gracias.",
+  "gap": 0.6,
+  "v": "M",
+  "pausa": 0.6,
+  "son": [
+   [
+    "tumba",
+    "campana"
+   ]
+  ],
+  "dur": 2.844
+ }
+]

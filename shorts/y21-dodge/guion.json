@@ -1,0 +1,177 @@
+[
+ {
+  "id": "s0",
+  "t": "Un muro de fuego estaba por alcanzarlo... y él sacó un fósforo.",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [
+   [
+    "fósforo",
+    "llama"
+   ]
+  ],
+  "dur": 2.953
+ },
+ {
+  "id": "s1",
+  "t": "Tenía quince hombres a su cargo.",
+  "gap": 0.2,
+  "v": "M",
+  "pausa": 0.2,
+  "son": [],
+  "dur": 1.441
+ },
+ {
+  "id": "s2",
+  "t": "Montana, mil novecientos cuarenta y nueve. Iban a apagar un incendio.",
+  "gap": 0.25,
+  "v": "M",
+  "pausa": 0.25,
+  "son": [],
+  "dur": 4.323
+ },
+ {
+  "id": "s3",
+  "t": "El fuego saltó más abajo, y les cerró la salida.",
+  "gap": 0.1,
+  "v": "P",
+  "pausa": 0.1,
+  "son": [
+   [
+    "saltó",
+    "quemador"
+   ]
+  ],
+  "dur": 2.608
+ },
+ {
+  "id": "s4",
+  "t": "Sólo quedaba correr cuesta arriba. Y las llamas corrían más.",
+  "gap": 0.3,
+  "v": "P",
+  "pausa": 0.3,
+  "son": [
+   [
+    "correr",
+    "marcha"
+   ]
+  ],
+  "dur": 3.785
+ },
+ {
+  "id": "s5",
+  "t": "Entonces Dodge, el jefe, se paró en seco... y quemó la hierba.",
+  "gap": 0.3,
+  "v": "M",
+  "pausa": 0.3,
+  "son": [
+   [
+    "quemó",
+    "llama"
+   ]
+  ],
+  "dur": 3.668
+ },
+ {
+  "id": "s6",
+  "t": "Los llamaba a su lado. Nadie lo entendió.",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [],
+  "dur": 2.907
+ },
+ {
+  "id": "s7",
+  "t": "Él entró en la ceniza, y se tumbó boca abajo.",
+  "gap": 0.3,
+  "v": "M",
+  "pausa": 0.3,
+  "son": [],
+  "dur": 2.187
+ },
+ {
+  "id": "s8",
+  "t": "Y el incendio se le vino encima.",
+  "gap": 0.8,
+  "v": "B",
+  "pausa": 0.8,
+  "son": [
+   [
+    "encima",
+    "boom"
+   ]
+  ],
+  "dur": 1.479
+ },
+ {
+  "id": "s9",
+  "t": "Trece de sus compañeros murieron. Otros dos escaparon por una grieta entre las rocas.",
+  "gap": 0.65,
+  "v": "M",
+  "pausa": 0.65,
+  "son": [
+   [
+    "murieron",
+    "campana"
+   ]
+  ],
+  "dur": 4.903
+ },
+ {
+  "id": "s10",
+  "t": "¿Y Dodge? El fuego, para avanzar, necesita algo que quemar.",
+  "gap": 0.2,
+  "v": "M",
+  "pausa": 0.2,
+  "son": [],
+  "dur": 4.062
+ },
+ {
+  "id": "s11",
+  "t": "Es como una fila de fósforos: si quitas algunos, la llama no pasa.",
+  "gap": 0.25,
+  "v": "M",
+  "pausa": 0.25,
+  "son": [],
+  "dur": 3.452
+ },
+ {
+  "id": "s12",
+  "t": "Eso era la ceniza: un hueco en el camino.",
+  "gap": 0.3,
+  "v": "M",
+  "pausa": 0.3,
+  "son": [],
+  "dur": 2.064
+ },
+ {
+  "id": "s13",
+  "t": "Las llamas lo rodearon, y siguieron de largo.",
+  "gap": 0.4,
+  "v": "P",
+  "pausa": 0.4,
+  "son": [
+   [
+    "rodearon",
+    "quemador"
+   ]
+  ],
+  "dur": 2.17
+ },
+ {
+  "id": "s14",
+  "t": "Cuando se abrió el humo, Dodge se levantó. Lo había salvado un fósforo.",
+  "gap": 0.6,
+  "v": "M",
+  "pausa": 0.6,
+  "son": [
+   [
+    "humo",
+    "viento"
+   ]
+  ],
+  "dur": 4.422
+ }
+]

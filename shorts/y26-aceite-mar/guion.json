@@ -1,0 +1,168 @@
+[
+ {
+  "id": "s0",
+  "t": "Quiso calmar un estanque revuelto… con una cucharadita de aceite.",
+  "gap": 0.35,
+  "v": "J",
+  "pausa": 0.35,
+  "son": [
+   [
+    "estanque",
+    "ola"
+   ]
+  ],
+  "dur": 3.071
+ },
+ {
+  "id": "s1",
+  "t": "Era Benjamin Franklin, el del rayo y la cometa.",
+  "gap": 0.2,
+  "v": "J",
+  "son": [],
+  "dur": 2.374
+ },
+ {
+  "id": "s2",
+  "t": "Años antes, en el mar, el viento rizaba cada estela… menos dos.",
+  "gap": 0.2,
+  "v": "J",
+  "son": [
+   [
+    "viento",
+    "viento"
+   ]
+  ],
+  "dur": 3.588
+ },
+ {
+  "id": "s3",
+  "t": "Preguntó, y el capitán lo miró con desprecio.",
+  "gap": 0.25,
+  "v": "C",
+  "pausa": 0.25,
+  "son": [],
+  "dur": 2.388
+ },
+ {
+  "id": "s4",
+  "t": "¡Los cocineros! Habían tirado su agua grasienta.",
+  "gap": 0.2,
+  "v": "C",
+  "son": [
+   [
+    "tirado",
+    "beber"
+   ]
+  ],
+  "dur": 3.23
+ },
+ {
+  "id": "s5",
+  "t": "No le hizo caso. Años después, en Londres, lo probó.",
+  "gap": 0.2,
+  "v": "J",
+  "son": [],
+  "dur": 3.925
+ },
+ {
+  "id": "s6",
+  "t": "Echó aceite donde la ola era más grande… ¡y el viento se lo devolvió!",
+  "gap": 0.3,
+  "v": "C",
+  "pausa": 0.3,
+  "son": [
+   [
+    "viento",
+    "viento"
+   ],
+   [
+    "devolvió",
+    "error"
+   ]
+  ],
+  "dur": 3.236
+ },
+ {
+  "id": "s7",
+  "t": "Cruzó al otro lado, donde nacen las olas. Una cucharadita.",
+  "gap": 0.75,
+  "v": "J",
+  "pausa": 0.75,
+  "son": [],
+  "dur": 3.855
+ },
+ {
+  "id": "s8",
+  "t": "El agua se alisó: casi ocho canchas de tenis, como un espejo.",
+  "gap": 0.35,
+  "v": "J",
+  "pausa": 0.35,
+  "son": [
+   [
+    "espejo",
+    "idea"
+   ]
+  ],
+  "dur": 3.458
+ },
+ {
+  "id": "s9",
+  "t": "¿El truco? El viento se agarra a las arruguitas del agua.",
+  "gap": 0.2,
+  "v": "J",
+  "son": [],
+  "dur": 3.336
+ },
+ {
+  "id": "s10",
+  "t": "El aceite se estira en una piel finísima, y las borra.",
+  "gap": 0.2,
+  "v": "J",
+  "son": [],
+  "dur": 2.612
+ },
+ {
+  "id": "s11",
+  "t": "Y el viento patina, como tú en calcetines sobre piso encerado.",
+  "gap": 0.3,
+  "v": "C",
+  "pausa": 0.3,
+  "son": [
+   [
+    "calcetines",
+    "risa"
+   ]
+  ],
+  "dur": 3.018
+ },
+ {
+  "id": "s12",
+  "t": "¿Y en el mar? Las olas grandes ni se enteraron.",
+  "gap": 0.3,
+  "v": "C",
+  "pausa": 0.3,
+  "son": [
+   [
+    "olas",
+    "ola"
+   ]
+  ],
+  "dur": 3.082
+ },
+ {
+  "id": "s13",
+  "t": "Aun así, paseaba con aceite escondido en el bastón.",
+  "gap": 0.2,
+  "v": "J",
+  "son": [],
+  "dur": 2.73
+ },
+ {
+  "id": "s14",
+  "t": "¿Le creerías al capitán? ¿A, a la primera, o B, tras probarlo? Comenta tu letra.",
+  "gap": 0.5,
+  "v": "J",
+  "son": [],
+  "dur": 6.3
+ }
+]

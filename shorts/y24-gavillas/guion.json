@@ -1,0 +1,177 @@
+[
+ {
+  "id": "s0",
+  "t": "Salió medio ahogado de un tsunami... y corrió a prenderle fuego al arroz.",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [
+   [
+    "fuego",
+    "llama"
+   ]
+  ],
+  "dur": 3.351
+ },
+ {
+  "id": "s1",
+  "t": "Una gavilla. Otra. Y otra.",
+  "gap": 0.25,
+  "v": "M",
+  "pausa": 0.25,
+  "son": [],
+  "dur": 3.047
+ },
+ {
+  "id": "s2",
+  "t": "Japón, mil ochocientos cincuenta y cuatro. De noche, el mar entra en el pueblo.",
+  "gap": 0.2,
+  "v": "M",
+  "pausa": 0.2,
+  "son": [
+   [
+    "mar",
+    "ola"
+   ]
+  ],
+  "dur": 4.798
+ },
+ {
+  "id": "s3",
+  "t": "Las casas flotan... ¿y él enciende hogueras?",
+  "gap": 0.25,
+  "v": "M",
+  "pausa": 0.25,
+  "son": [
+   [
+    "hogueras",
+    "quemador"
+   ]
+  ],
+  "dur": 2.034
+ },
+ {
+  "id": "s4",
+  "t": "Abajo, en lo negro, nadie sabía hacia dónde correr.",
+  "gap": 0.7,
+  "v": "M",
+  "pausa": 0.7,
+  "son": [
+   [
+    "nadie",
+    "latido"
+   ]
+  ],
+  "dur": 2.855
+ },
+ {
+  "id": "s5",
+  "t": "Entonces la vieron: una fila de fuego, subiendo al santuario.",
+  "gap": 0.25,
+  "v": "P",
+  "pausa": 0.25,
+  "son": [],
+  "dur": 3.126
+ },
+ {
+  "id": "s6",
+  "t": "Como las lucecitas del suelo en un cine a oscuras.",
+  "gap": 0.2,
+  "v": "M",
+  "pausa": 0.2,
+  "son": [],
+  "dur": 2.397
+ },
+ {
+  "id": "s7",
+  "t": "Se salvaron más de nueve de cada diez.",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [
+   [
+    "salvaron",
+    "campana"
+   ]
+  ],
+  "dur": 1.731
+ },
+ {
+  "id": "s8",
+  "t": "El cuento dice que quemó toda su cosecha. Lo real es mejor.",
+  "gap": 0.25,
+  "v": "M",
+  "pausa": 0.25,
+  "son": [],
+  "dur": 3.719
+ },
+ {
+  "id": "s9",
+  "t": "Goryo vendía salsa de soja. Y con ese dinero, levantó un dique frente al mar.",
+  "gap": 0.2,
+  "v": "M",
+  "pausa": 0.2,
+  "son": [
+   [
+    "dique",
+    "pala"
+   ]
+  ],
+  "dur": 4.765
+ },
+ {
+  "id": "s10",
+  "t": "Primero, el viejo muro de piedra. Después, pinos. Y detrás, cinco metros de tierra.",
+  "gap": 0.3,
+  "v": "M",
+  "pausa": 0.3,
+  "son": [
+   [
+    "piedra",
+    "roca"
+   ]
+  ],
+  "dur": 6.721
+ },
+ {
+  "id": "s11",
+  "t": "Murió sin verlo frenar un tsunami.",
+  "gap": 0.45,
+  "v": "M",
+  "pausa": 0.45,
+  "son": [],
+  "dur": 1.65
+ },
+ {
+  "id": "s12",
+  "t": "Mil novecientos cuarenta y seis. Antes del amanecer... el mar vuelve.",
+  "gap": 0.75,
+  "v": "P",
+  "pausa": 0.75,
+  "son": [
+   [
+    "vuelve",
+    "ola"
+   ]
+  ],
+  "dur": 4.129
+ },
+ {
+  "id": "s13",
+  "t": "Fuera del dique hubo muertos. Detrás, la mayor parte del pueblo quedó a salvo.",
+  "gap": 0.4,
+  "v": "P",
+  "pausa": 0.4,
+  "son": [],
+  "dur": 4.675
+ },
+ {
+  "id": "s14",
+  "t": "Noventa y dos años después, Goryo los salvó otra vez.",
+  "gap": 0.6,
+  "v": "P",
+  "pausa": 0.6,
+  "son": [],
+  "dur": 2.788
+ }
+]

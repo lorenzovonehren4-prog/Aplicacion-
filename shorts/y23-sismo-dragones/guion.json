@@ -1,0 +1,173 @@
+[
+ {
+  "id": "s0",
+  "t": "Un dragón escupió una bola, un sapo se la tragó, y eso significaba: ¡terremoto!",
+  "gap": 0.35,
+  "v": "E",
+  "pausa": 0.35,
+  "son": [
+   [
+    "tragó",
+    "campana"
+   ]
+  ],
+  "dur": 4.349
+ },
+ {
+  "id": "s1",
+  "t": "Pero en el palacio... no temblaba nada.",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [],
+  "dur": 1.869
+ },
+ {
+  "id": "s2",
+  "t": "China, siglo dos. Un astrónomo de la corte construyó esta vasija enorme.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [],
+  "dur": 4.584
+ },
+ {
+  "id": "s3",
+  "t": "Ocho dragones, ocho bolas, ocho sapos boquiabiertos.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [
+   [
+    "sapos",
+    "rata"
+   ]
+  ],
+  "dur": 2.99
+ },
+ {
+  "id": "s4",
+  "t": "Cada uno miraba a un lado del mundo, para señalar dónde temblaba.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [],
+  "dur": 2.97
+ },
+ {
+  "id": "s5",
+  "t": "Aquel día escupió el del oeste. Y nadie sintió nada.",
+  "gap": 0.3,
+  "v": "M",
+  "pausa": 0.3,
+  "son": [],
+  "dur": 3.375
+ },
+ {
+  "id": "s6",
+  "t": "Los sabios de la capital desconfiaron. ¿Estaría rota?",
+  "gap": 0.3,
+  "v": "C",
+  "pausa": 0.3,
+  "son": [
+   [
+    "desconfiaron",
+    "murmullo"
+   ]
+  ],
+  "dur": 3.429
+ },
+ {
+  "id": "s7",
+  "t": "Pasó un día. Pasó otro... Ninguna noticia.",
+  "gap": 0.45,
+  "v": "M",
+  "pausa": 0.45,
+  "son": [
+   [
+    "noticia",
+    "viento"
+   ]
+  ],
+  "dur": 4.0
+ },
+ {
+  "id": "s8",
+  "t": "¿Qué notó la vasija? La original se perdió, y aún se discute.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [],
+  "dur": 3.946
+ },
+ {
+  "id": "s9",
+  "t": "Se cree que dentro colgaba una pesa, como una lámpara del techo.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [],
+  "dur": 3.107
+ },
+ {
+  "id": "s10",
+  "t": "Llega un temblor débil. Tú ni lo notas, pero la lámpara se mece.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [],
+  "dur": 3.986
+ },
+ {
+  "id": "s11",
+  "t": "La pesa empuja una palanca, el dragón abre la boca, ¡y cae la bola!",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [
+   [
+    "palanca",
+    "cadena"
+   ],
+   [
+    "cae",
+    "moneda"
+   ]
+  ],
+  "dur": 3.373
+ },
+ {
+  "id": "s12",
+  "t": "Días después, se abren las puertas. ¡Un mensajero, al galope!",
+  "gap": 0.2,
+  "v": "E",
+  "pausa": 0.2,
+  "son": [
+   [
+    "puertas",
+    "puerta"
+   ],
+   [
+    "galope",
+    "marcha"
+   ]
+  ],
+  "dur": 4.231
+ },
+ {
+  "id": "s13",
+  "t": "Muy lejos, al oeste, la tierra había temblado.",
+  "gap": 0.7,
+  "v": "M",
+  "pausa": 0.7,
+  "son": [
+   [
+    "temblado",
+    "roca"
+   ]
+  ],
+  "dur": 2.662
+ },
+ {
+  "id": "s14",
+  "t": "El dragón tenía razón.",
+  "gap": 0.5,
+  "v": "B",
+  "son": [],
+  "dur": 1.124
+ }
+]

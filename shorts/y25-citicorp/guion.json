@@ -1,0 +1,175 @@
+[
+ {
+  "id": "s0",
+  "t": "Cada noche, unos soldadores rompían las paredes de un rascacielos nuevo... y al amanecer, como si nada.",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [
+   [
+    "soldadores",
+    "quemador"
+   ],
+   [
+    "paredes",
+    "martillo"
+   ]
+  ],
+  "dur": 5.132
+ },
+ {
+  "id": "s1",
+  "t": "¿Y a los oficinistas? Ni una palabra.",
+  "gap": 0.3,
+  "v": "S",
+  "pausa": 0.3,
+  "son": [
+   [
+    "oficinistas",
+    "teclas"
+   ]
+  ],
+  "dur": 2.651
+ },
+ {
+  "id": "s2",
+  "t": "Nueva York, mil novecientos setenta y ocho: una torre sobre cuatro patas... y ninguna en las esquinas.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [],
+  "dur": 4.968
+ },
+ {
+  "id": "s3",
+  "t": "Su ingeniero estaba tranquilo... hasta que un estudiante hizo una pregunta.",
+  "gap": 0.6,
+  "v": "M",
+  "pausa": 0.6,
+  "son": [
+   [
+    "estudiante",
+    "telefono"
+   ]
+  ],
+  "dur": 3.41
+ },
+ {
+  "id": "s4",
+  "t": "Repasó las cuentas: un temporal fuerte podía tumbarla.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [],
+  "dur": 2.808
+ },
+ {
+  "id": "s5",
+  "t": "A los vecinos les hablaron de simples refuerzos.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [
+   [
+    "vecinos",
+    "murmullo"
+   ]
+  ],
+  "dur": 2.149
+ },
+ {
+  "id": "s6",
+  "t": "Con el arreglo a medias, apareció un huracán.",
+  "gap": 0.2,
+  "v": "N",
+  "son": [
+   [
+    "huracán",
+    "viento"
+   ]
+  ],
+  "dur": 2.29
+ },
+ {
+  "id": "s7",
+  "t": "Había un plan secreto: vaciar diez calles a la redonda.",
+  "gap": 0.3,
+  "v": "N",
+  "pausa": 0.3,
+  "son": [
+   [
+    "diez",
+    "marcha"
+   ]
+  ],
+  "dur": 2.703
+ },
+ {
+  "id": "s8",
+  "t": "¿Qué fallaba? El viento de esquina empuja dos caras a la vez.",
+  "gap": 0.15,
+  "v": "M",
+  "pausa": 0.15,
+  "son": [],
+  "dur": 3.559
+ },
+ {
+  "id": "s9",
+  "t": "Y las uniones llevaban tornillos, no soldadura.",
+  "gap": 0.15,
+  "v": "M",
+  "pausa": 0.15,
+  "son": [],
+  "dur": 2.411
+ },
+ {
+  "id": "s10",
+  "t": "Como en un abrigo: la costura aguanta... los botones saltan.",
+  "gap": 0.2,
+  "v": "M",
+  "son": [],
+  "dur": 3.045
+ },
+ {
+  "id": "s11",
+  "t": "Así que soldaban placas, contra reloj.",
+  "gap": 0.7,
+  "v": "N",
+  "pausa": 0.7,
+  "son": [
+   [
+    "contra",
+    "reloj"
+   ]
+  ],
+  "dur": 2.124
+ },
+ {
+  "id": "s12",
+  "t": "Y a última hora, el huracán giró hacia el mar.",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [],
+  "dur": 2.282
+ },
+ {
+  "id": "s13",
+  "t": "Hoy se calcula que el riesgo era menor.",
+  "gap": 0.35,
+  "v": "M",
+  "pausa": 0.35,
+  "son": [],
+  "dur": 1.832
+ },
+ {
+  "id": "s14",
+  "t": "Se supo diecisiete años después. La ciudad durmió al lado... sin saberlo.",
+  "gap": 0.5,
+  "v": "M",
+  "son": [
+   [
+    "durmió",
+    "noche"
+   ]
+  ],
+  "dur": 4.593
+ }
+]
