@@ -1,5 +1,5 @@
 EP('v41-hammurabi','1754 a.C.','LAS PRIMERAS LEYES','Si tu casa se caía, el constructor pagaba 🏛️',['Britannica: Code of Hammurabi','Museo del Louvre'],[
-("Hace casi cuatro mil años, si tu casa se caía y te mataba, el constructor lo pagaba con su vida.",'desierto:tarde','amplio,cara','casa -4 -5; casa 4 -6; roca 0 -3 1.4','rey -1.4 0 25 duda; obrero 1.4 0 -25 alarma','¡CON SU VIDA!','shake'),
+("Hace casi cuatro mil años, si tu casa se caía y te mataba, el constructor lo pagaba con su vida.",'desierto:tarde','amplio,cara','ruina 0 -2 1; casa -5 -8; casa 5 -8','rey -1.4 0 25 duda; obrero 1.4 0 -25 alarma','¡CON SU VIDA!','shake'),
 ("Era la ley en Babilonia, cuando reinaba Hammurabi.",'desierto:dia','grua,lado','templo 0 -13 1.3; palma -7 -6; palma 7 -7','rey 0 .4 0 alivio saluda','BABILONIA'),
 ("Este rey mandó grabar unas doscientas ochenta leyes en una piedra enorme.",'interior:sala','cara,cerca','estela 0 -1.6 1.2','obrero -1.8 .2 45 normal escribe; rey 1.8 0 -35 normal señala','282 LEYES'),
 ("Y muchas seguían la idea de ojo por ojo, y diente por diente.",'ciudad:tarde','lado,cara','casa -5 -5; casa 5 -5','campesino -1.2 0 40 alarma; mercader 1.2 0 -40 alarma señala','OJO POR OJO'),
@@ -9,14 +9,14 @@ EP('v41-hammurabi','1754 a.C.','LAS PRIMERAS LEYES','Si tu casa se caía, el con
 ("¿Y cuál de nuestras leyes crees que les va a parecer una locura dentro de cuatro mil años?",'desierto:noche','heroe,amplio','templo 0 -14; luna 5 -22; interrogacion 2.6 -1','','¿Y LAS TUYAS?'),
 ])
 EP('v42-mascara-hierro','1698','LA MÁSCARA DE HIERRO','Un preso al que nadie podía ver la cara 🎭',['Britannica: the Man in the Iron Mask','Château de la Bastille: registros'],[
-("En Francia hubo un preso al que nadie, nadie, podía verle la cara.",'cueva:noche','amplio,cara','muro -5 -4; muro 5 -4; fuego 3 -2 .5','monje 0 0 0 duda','¿QUIÉN ERA?'),
-("Pasó más de treinta años encerrado, y lo iban cambiando de prisión.",'cueva:sala','cerca,orbita','muro 0 -5 1.3; cama -3 -2','monje 0 .4 0 duda piensa','+30 AÑOS'),
-("Hasta que en mil seiscientos noventa y ocho lo llevaron a la Bastilla.",'ciudad:noche','grua,baja','castillo 0 -14 1.5; coche -5 -1 .9 >3,0,0; luna 6 -24','soldado -2 1 90 alarma camina; monje 0 1 90 normal camina; soldado 2 1 90 duda camina','1698'),
-("Por cierto, la máscara parece que no era de hierro, sino de terciopelo negro.",'interior:sala','cara,baja','mesa 0 -1.8','noble -1.4 0 30 duda señala; monje 1.4 0 -30 normal','TERCIOPELO'),
+("En Francia hubo un preso al que nadie, nadie, podía verle la cara.",'interior:noche','amplio,cara','rejas 0 -2.4 1; fuego 3 -2 .5','monje 0 0 0 duda','¿QUIÉN ERA?'),
+("Pasó más de treinta años encerrado, y lo iban cambiando de prisión.",'interior:sala','cerca,orbita','rejas 0 -3 1; cama -3 -2','monje 0 .4 0 duda piensa','+30 AÑOS'),
+("Hasta que en mil seiscientos noventa y ocho lo llevaron a la Bastilla.",'ciudad:noche','grua,baja','castillo 0 -14 1.5; luna 6 -24','soldado -2 1 90 alarma camina; monje 0 1 90 normal camina; soldado 2 1 90 duda camina','1698'),
+("Por cierto, la máscara parece que no era de hierro, sino de terciopelo negro.",'interior:sala','cara,baja','mesa 0 -1.8; mascara 0 -1.8 .7 @1.5','noble -1.4 0 30 duda señala; monje 1.4 0 -30 normal','TERCIOPELO'),
 ("Y el que quería guardar el secreto era el mismo rey, Luis catorce.",'interior:sala','amplio,cara','corona 0 -1.6 .8 @3.4; oro -3.4 -2 1.2','rey 0 0 0 duda','EL REY'),
-("Se ha dicho que era un hermano del rey, pero de eso no hay pruebas.",'interior:noche','lado,cara','mesa -3 -2','rey -1.3 0 30 alarma; monje 1.3 0 -30 duda','¿SU HERMANO?','shake'),
+("Se ha dicho que era un hermano del rey, pero de eso no hay pruebas.",'interior:noche','lado,cara','corona -3 -2 .6 @1.5; mesa -3 -2','rey -1.3 0 30 alarma; monje 1.3 0 -30 duda','¿SU HERMANO?','shake'),
 ("Muchos historiadores creen que era un criado, llamado Eustache Dauger.",'interior:sala','cerca,cara','mesa 0 -1.6; libro 0 -1.6 .8 @1.9','sabio -1.5 0 40 duda escribe','EUSTACHE DAUGER'),
-("Pero nadie lo sabe con seguridad. ¿Y tú, quién crees que era?",'cueva:tarde','heroe,amplio','muro -5 -6; interrogacion 2.6 -1','monje -1.4 0 20 duda','¿TÚ QUÉ?'),
+("Pero nadie lo sabe con seguridad. ¿Y tú, quién crees que era?",'interior:tarde','heroe,amplio','mascara 1.6 .4 .8; rejas 0 -3 1; interrogacion 2.6 -1','monje -1.4 0 20 duda','¿TÚ QUÉ?'),
 ])
 EP('v43-chicago','1871','EL GRAN INCENDIO DE CHICAGO','Culparon a una vaca que no tuvo la culpa 🐄',['Britannica: Chicago fire of 1871','Chicago History Museum'],[
 ("Durante más de cien años le echaron la culpa a esta vaca de quemar una ciudad entera.",'ciudad:noche','amplio,cara','vaca 0 -2 1; fuego -5 -7 2; fuego 5 -8 2','mujer -2 1 25 alarma','¿UNA VACA?','shake'),
@@ -36,17 +36,17 @@ EP('v44-franklin','1845','LA EXPEDICIÓN PERDIDA','Dos barcos desaparecieron en 
 ("Y así pasaron más de un invierno, encerrados, con frío y con enfermedades.",'interior:noche','cerca,cara','cama -3 -3; fuego 2.8 -2 .4; barril 3.6 -3','marinero -1.2 0 20 duda; marinero 1.2 0 -20 alarma; marinero 0 -1.4 0 duda tumbado','EL INVIERNO'),
 ("Al final intentaron escapar caminando sobre la nieve.",'nieve:tormenta','dron,lado','cofre -2 0 .8; barco 4 -12','marinero -1 .6 90 duda camina; capitan .8 .2 90 alarma camina; marinero 2.6 1 90 duda camina','A PIE'),
 ("Los barcos no aparecieron hasta más de ciento sesenta años después.",'fondo:dia','amplio,cerca','barco 0 -5 1.2 @-.3; pez 0 -2 .8','','2014 · 2016'),
-("Y eso que los inuit habían contado dónde estaban. ¿Por qué crees que nadie les hizo caso?",'nieve:dia','heroe,amplio','interrogacion 2.6 -1; tienda -3 -4','indigena -1.6 0 20 duda señala','LOS INUIT'),
+("Y eso que los inuit habían contado dónde estaban. ¿Por qué crees que nadie les hizo caso?",'nieve:dia','heroe,amplio','interrogacion 2.6 -1; carpa -3 -4','indigena -1.6 0 20 duda señala','LOS INUIT'),
 ])
 EP('v45-cafe','1600','EL CAFÉ PROHIBIDO','Hubo un tiempo en que beberlo era un escándalo ☕',['Britannica: coffee history','National Coffee Association: history of coffee'],[
-("Hubo lugares donde tomarte un café te podía meter en problemas.",'ciudad:tarde','amplio,cara','mesa 0 -.8; cubo 0 -.8 .4 @1.5; humo 0 -.8 .2','mercader -1.6 .2 30 alivio; policia 1.6 .2 -30 alarma señala','PROHIBIDO','shake'),
+("Hubo lugares donde tomarte un café te podía meter en problemas.",'ciudad:tarde','amplio,cara','mesa 0 -.8; taza 0 -.8 .75 @1.5','mercader -1.6 .2 30 alivio; policia 1.6 .2 -30 alarma señala','PROHIBIDO','shake'),
 ("Según la leyenda, un pastor lo descubrió porque sus cabras no paraban de saltar.",'montana:dia','grua,lado','cabra -1.6 0 .9; cabra 1.8 -1 .8; arbol -5 -5','campesino 0 0 0 sorpresa','LAS CABRAS'),
-("Lo que sí es seguro, es que en Yemen ya lo tomaban hace unos quinientos años.",'desierto:tarde','cerca,dron','tienda -4 -3; palma 5 -5; fuego 0 -1 .5','mercader -1.3 0 30 alivio; monje 1.3 0 -30 alivio','YEMEN'),
+("Lo que sí es seguro, es que en Yemen ya lo tomaban hace unos quinientos años.",'desierto:tarde','cerca,dron','tienda -4 -3; palma 5 -5; taza 0 1.4 .7','mercader -1.3 0 30 alivio; monje 1.3 0 -30 alivio','YEMEN'),
 ("Pero en La Meca y en Estambul, algunos gobernantes cerraron las cafeterías.",'ciudad:noche','lado,cara','muro -5 -5; muro 5 -5','policia -1.4 1 25 alarma señala; mercader 1.4 1 -25 alarma','CERRADAS'),
-("¿Y por qué? Porque pensaban que la gente se juntaba ahí a conspirar.",'interior:sala','cara,orbita','mesa 0 -1.6; fuego 3.6 -4 .5','mercader -1.6 0 35 normal; noble 0 -1.8 0 duda; obrero 1.6 0 -35 sorpresa señala','CONSPIRAR'),
-("En Europa, algunos le pidieron al papa que lo prohibiera. Pero se cuenta que lo probó, y le gustó.",'interior:dia','cara,cerca','mesa 1.6 -.8; cubo 1.6 -.8 .4 @1.5','monje -.8 0 20 alivio','LO PROBÓ'),
+("¿Y por qué? Porque pensaban que la gente se juntaba ahí a conspirar.",'interior:sala','cara,orbita','mesa 0 -1.6; taza -.5 -1.6 .55 @1.5; taza .8 -1.6 .5 @1.5; fuego 3.6 -4 .5','mercader -1.6 0 35 normal; noble 0 -1.8 0 duda; obrero 1.6 0 -35 sorpresa señala','CONSPIRAR'),
+("En Europa, algunos le pidieron al papa que lo prohibiera. Pero se cuenta que lo probó, y le gustó.",'interior:dia','cara,cerca','mesa 1.6 -.8; taza 1.6 -.8 .75 @1.5','monje -.8 0 20 alivio','LO PROBÓ'),
 ("Y las cafeterías se llenaron de escritores, de comerciantes y de científicos.",'interior:sala','amplio,lado','mesa -2.6 -1.6; mesa 2.6 -1.6','noble -2 0 30 alivio; sabio 0 -1.4 0 sorpresa señala; mujer 2 0 -30 alivio','IDEAS'),
-("Hoy se toman miles de millones de tazas al día. ¿Y a ti cómo te gusta?",'ciudad:dia','heroe,amplio','mesa -2.6 -1; cubo -2.6 -1 .5 @1.5; interrogacion 2.6 -1','mujer -1 1 10 alivio saluda','¿Y LA TUYA?'),
+("Hoy se toman miles de millones de tazas al día. ¿Y a ti cómo te gusta?",'ciudad:dia','heroe,amplio','mesa -2.6 -1; taza -2.6 -1 .75 @1.5; interrogacion 2.6 -1','mujer -1 1 10 alivio saluda','¿Y LA TUYA?'),
 ])
 EP('v46-metro','1863','EL PRIMER METRO','Viajaban bajo tierra entre humo de carbón 🚇',['London Transport Museum','Britannica: London Underground'],[
 ("El primer metro del mundo iba bajo tierra, con locomotoras que echaban humo.",'cueva:sala','amplio,cara','tren 0 -2 1.1 >2,0,0; humo -3 -4 .7','mujer -2.4 1.4 30 alarma','¿CON HUMO?','shake'),
@@ -59,14 +59,14 @@ EP('v46-metro','1863','EL PRIMER METRO','Viajaban bajo tierra entre humo de carb
 ("Hoy lo usan millones de personas cada día. ¿Y tú, te habrías subido al primero?",'calle_nueva:tarde','heroe,amplio','tren 0 -5 .9; interrogacion 2.8 -1','','¿SUBIRÍAS?'),
 ])
 EP('v47-laki','1783','EL AÑO DE LA NIEBLA','Un volcán cubrió Europa de niebla 🌫️',['USGS: Laki eruption','Britannica: Laki'],[
-("Un volcán de Islandia dejó a media Europa cubierta de niebla durante meses.",'montana:tormenta','amplio,cara','volcan 0 -15 1.8; humo -6 -9 1.4; humo 6 -9 1.4','campesino 0 1 0 alarma','MESES','shake'),
-("En mil setecientos ochenta y tres se abrió en el suelo una grieta de muchos kilómetros: el Laki.",'montana:noche','grua,lado','fuego -6 -10 2; fuego -2 -9 2.4; fuego 2 -10 2.2; fuego 6 -9 2; volcan 0 -26 1.4','','1783 ~ LAKI'),
-("Y estuvo echando lava y gases venenosos durante ocho meses.",'cueva:tarde','cerca,baja','fuego -2.4 -3 2; fuego 2.4 -4 2; volcan 0 -16 .8','','8 MESES'),
-("En Islandia murió gran parte del ganado, y después vino el hambre.",'campo:tormenta','lado,cara','tumba -3 -3; tumba 3 -4; perro 2.2 0 .8; humo -5 -8','campesino -1 0 20 duda; mujer -2.6 -.6 30 alarma','HAMBRE'),
+("Un volcán de Islandia dejó a media Europa cubierta de niebla durante meses.",'montana:tormenta','amplio,cara','vesubio 0 -20 1.3; humo -6 -9 1.4; humo 6 -9 1.4','campesino 0 1 0 alarma','MESES','shake'),
+("En mil setecientos ochenta y tres se abrió en el suelo una grieta de muchos kilómetros: el Laki.",'montana:noche','grua,lado','fuego -6 -10 2; fuego -2 -9 2.4; fuego 2 -10 2.2; fuego 6 -9 2; vesubio 0 -28 1.2','','1783 ~ LAKI'),
+("Y estuvo echando lava y gases venenosos durante ocho meses.",'montana:tarde','cerca,baja','fuego -2.4 -3 2; fuego 2.4 -4 2; vesubio 0 -20 1.2','','8 MESES'),
+("En Islandia murió gran parte del ganado, y después vino el hambre.",'campo:tormenta','lado,cara','tumba -3 -3; tumba 3 -4; vaca 2.2 -1 .9; humo -5 -8','campesino -1 0 20 duda; mujer -2.6 -.6 30 alarma','HAMBRE'),
 ("La nube llegó hasta Europa, y el sol se veía rojo.",'ciudad:tarde','subir,amplio','sol 0 -20 2.4 @-3; humo -6 -10; humo 6 -10; casa -5 -5; casa 5 -5','noble -1.3 1 180 sorpresa señala; mujer 1.3 1 180 alarma','SOL ROJO'),
-("Mucha gente se enfermó al respirarla, y encima vino un invierno durísimo.",'nieve:tormenta','dron,cerca','casa -4 -6; casa 4 -7; cama 0 -1 .9','campesino -2 1 20 duda; monje 2 1 -20 alarma','EL INVIERNO'),
+("Mucha gente se enfermó al respirarla, y encima vino un invierno durísimo.",'nieve:tormenta','dron,cerca','casa -4 -6; casa 4 -7','campesino -2 1 20 duda; monje 2 1 -20 alarma','EL INVIERNO'),
 ("Entonces Benjamin Franklin sospechó que esa niebla podía venir de un volcán.",'interior:sala','cara,orbita','mesa 0 -1.8; libro 0 -1.8 .7 @1.9','sabio 0 0 0 duda piensa','FRANKLIN'),
-("O sea que un volcán lejísimos puede cambiar tu cielo. ¿Te lo imaginabas?",'montana:tarde','heroe,lejos','volcan -1 -15 1.6; interrogacion 2.8 -1','','¿LO IMAGINABAS?'),
+("O sea que un volcán lejísimos puede cambiar tu cielo. ¿Te lo imaginabas?",'montana:tarde','heroe,lejos','vesubio -1 -20 1.2; interrogacion 2.8 -1','','¿LO IMAGINABAS?'),
 ])
 EP('v48-wojtek-3d','1943','EL OSO QUE FUE SOLDADO','Cargaba munición y tenía número de soldado 🐻',['Imperial War Museums: Wojtek','Britannica: Wojtek'],[
 ("Este oso fue inscrito como soldado en la Segunda Guerra Mundial.",'campo:dia','amplio,cara','oso 0 -2.4 1.5; bandera -3.4 -1','soldado -2 1 25 sorpresa; soldado 2 1 -25 alivio saluda','¡UN OSO!'),
@@ -79,22 +79,22 @@ EP('v48-wojtek-3d','1943','EL OSO QUE FUE SOLDADO','Cargaba munición y tenía n
 ("Al final vivió en un zoológico de Escocia. ¿Tú ya conocías a Wojtek?",'campo:tarde','heroe,amplio','oso 1.8 -1 1.2; arbol -5 -6; interrogacion -2.8 -1','','¿LO CONOCÍAS?'),
 ])
 EP('v49-megaola','1958','LA OLA MÁS ALTA','Más alta que un rascacielos 🌊',['USGS: 1958 Lituya Bay tsunami','Smithsonian: Lituya Bay'],[
-("Una vez, el agua llegó más alto que un rascacielos.",'mar:tormenta','amplio,baja','vapor 0 -2 .8 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),
-("Fue en la bahía Lituya, en Alaska, en mil novecientos cincuenta y ocho.",'montana:dia','grua,lado','vapor -3 -6 .6 >4,0,0; arbol -7 -5; arbol 7 -6','','ALASKA 1958'),
+("Una vez, el agua llegó más alto que un rascacielos.",'mar:tormenta','amplio,baja','lancha 0 -2 .9 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),
+("Fue en la bahía Lituya, en Alaska, en mil novecientos cincuenta y ocho.",'montana:dia','grua,lado','lancha -3 -6 .8 >4,0,0; arbol -7 -5; arbol 7 -6','','ALASKA 1958'),
 ("Hubo un terremoto, y millones de toneladas de roca se cayeron al agua.",'montana:tormenta','cerca,amplio','roca -2 -8 3 @8 >0,-8,0; roca 2 -9 4 @11 >0,-11,0; roca 0 -7 2.4 @13 >0,-13,0; polvo 0 -10 1','','EL DERRUMBE','shake'),
-("El golpe fue tan fuerte, que lanzó el agua contra la ladera de enfrente.",'mar:tormenta','subir,baja','ola 0 -9 1.2; vapor 0 0 .6','','LA OLA'),
+("El golpe fue tan fuerte, que lanzó el agua contra la ladera de enfrente.",'mar:tormenta','subir,baja','ola 0 -9 1.2; lancha 0 0 .7','','LA OLA'),
 ("Y arrancó árboles que estaban a más de quinientos metros de altura.",'selva:tormenta','dron,lejos','roca -4 -3; roca 4 -4; ola 0 -13 1.2','','SIN ÁRBOLES'),
-("Justo ahí estaban pescando un padre y su hijo, y la ola levantó su barco.",'mar:noche','cara,cerca','vapor 0 -1.4 .8 >0,.8,0; luna -5 -22','marinero -1 2.4 0 alarma brazos; nino 1 2.4 0 alarma brazos','PADRE E HIJO','shake'),
-("Y aunque parezca increíble, sobrevivieron.",'playa:dia','amplio,cara','vapor 2 -7 .8; bandera_blanca -3 -2; sol 8 -28','marinero -1 0 15 alivio brazos; nino 1 .4 -15 alivio brazos','¡VIVOS!'),
-("La naturaleza no avisa. ¿Te imaginas verla venir?",'mar:tarde','heroe,amplio','vapor 3 -8 .7; interrogacion -2.6 -1','','¿LA IMAGINAS?'),
+("Justo ahí estaban pescando un padre y su hijo, y la ola levantó su barco.",'mar:noche','cara,cerca','lancha 0 -1.6 .9 >0,.8,0; luna -5 -22','marinero -1 2.4 0 alarma brazos; nino 1 2.4 0 alarma brazos','PADRE E HIJO','shake'),
+("Y aunque parezca increíble, sobrevivieron.",'playa:dia','amplio,cara','lancha 2 -6 .9; sol 8 -28','marinero -1 0 15 alivio brazos; nino 1 .4 -15 alivio brazos','¡VIVOS!'),
+("La naturaleza no avisa. ¿Te imaginas verla venir?",'mar:tarde','heroe,amplio','lancha 2.4 -7 .9; interrogacion -2.6 -1','','¿LA IMAGINAS?'),
 ])
 EP('v50-internet','1969','EL NACIMIENTO DE INTERNET','El primer mensaje se cortó a la mitad 💻',['UCLA: the first Internet message','Internet Society: brief history'],[
-("El primer mensaje de internet fueron sólo dos letras, porque todo se cayó.",'bunker:sala','amplio,cara','boton -3 -1; radio 3 -1','cientifico -1 0 15 sorpresa; cientifica 1.2 0 -15 alarma','L... O...','shake'),
+("El primer mensaje de internet fueron sólo dos letras, porque todo se cayó.",'bunker:sala','amplio,cara','computadora 0 -2.2 1','cientifico -1 0 15 sorpresa; cientifica 1.2 0 -15 alarma','L... O...','shake'),
 ("Pasó en una universidad de California.",'calle_nueva:dia','grua,lado','coche -5 -2; palma -7 -4; palma 7 -5','cientifico -1 1.4 90 alivio camina; cientifica 1.2 1.8 -90 alivio camina','1969'),
 ("Querían conectar dos computadoras que estaban a cientos de kilómetros.",'espacio:espacio','orbita,amplio','tierra 0 -4 1.4 @-.8','','CONECTAR'),
-("Entonces un estudiante empezó a escribir la palabra login.",'interior:noche','cara,cerca','mesa 1.2 -.8; radio 1.2 -.8 .9 @1.45; silla -.6 .4','cientifico -.8 .2 50 duda escribe','LOGIN'),
+("Entonces un estudiante empezó a escribir la palabra login.",'interior:noche','cara,cerca','mesa 1.2 -.8; computadora 1.2 -.8 .6 @1.5; silla -.6 .4','cientifico -.8 .2 50 duda escribe','LOGIN'),
 ("Llegó la ele, luego llegó la o, y ahí el sistema se colgó.",'bunker:sala','cerca,baja','explosion 3 -4 .5; boton -3 -1','cientifico 0 0 0 alarma','¡SE CAYÓ!','shake'),
-("Así que lo primero que se mandó en la historia fue: lo.",'interior:sala','cara,orbita','mesa 2.4 -1; radio 2.4 -1 .8 @1.45','cientifico -.8 0 15 alivio brazos','LO'),
-("Más o menos una hora después, ya lo habían arreglado.",'bunker:dia','lado,amplio','radio -3 -1; radio 3 -1','cientifico -1.3 0 20 alivio saluda; cientifica 1.3 0 -20 alivio brazos','ARREGLADO'),
-("Y de esas dos letras salió todo lo que ves hoy. ¿Te acuerdas de cuál fue tu primer mensaje?",'calle_nueva:noche','heroe,amplio','tierra -3 -3 .5 @1; interrogacion 2.6 -1','hombre -1.6 .6 20 alivio saluda','¿Y EL TUYO?'),
+("Así que lo primero que se mandó en la historia fue: lo.",'interior:sala','cara,orbita','mesa 2.2 -1; computadora 2.2 -1 .6 @1.5','cientifico -.8 0 15 alivio brazos','LO'),
+("Más o menos una hora después, ya lo habían arreglado.",'bunker:dia','lado,amplio','computadora -2.8 -2 .8; computadora 2.8 -2 .8','cientifico -1.3 0 20 alivio saluda; cientifica 1.3 0 -20 alivio brazos','ARREGLADO'),
+("Y de esas dos letras salió todo lo que ves hoy. ¿Te acuerdas de cuál fue tu primer mensaje?",'calle_nueva:tarde','heroe,amplio','tierra -3 -3 .5 @1; interrogacion 2.6 -1','hombre -1.6 .6 20 alivio saluda','¿Y EL TUYO?'),
 ])

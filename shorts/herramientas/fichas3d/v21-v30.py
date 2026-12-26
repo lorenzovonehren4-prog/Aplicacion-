@@ -85,7 +85,7 @@ EP('v29-lago-nyos','1986','EL LAGO QUE EXPLOTÓ','Un lago mató en silencio mien
 ("Una noche algo lo movió, quizá un derrumbe, y todo ese gas salió de golpe.",'mar:noche','baja,subir','humo 0 -8 2.6; nube 0 -14 1; humo -3 -9 1.6; humo 3 -9 1.6','','¡EL GAS!','shake'),
 ("Y como pesa más que el aire, bajó por los valles sin que nadie lo viera.",'campo:noche','dron,lado','humo -4 -2 1; humo 0 -5 1.3; humo 4 -2 1; casa -4 -9; casa 4 -10','','INVISIBLE'),
 ("Murieron más de mil setecientas personas, y miles de animales.",'campo:tormenta','lejos,orbita','tumba -3 -3; tumba 0 -4; tumba 3 -3; tumba -2 -7; tumba 2 -7; casa -6 -12; casa 6 -12','','+1.700'),
-("Por eso hoy hay unos tubos que van sacando el gas, poquito a poco.",'mar:dia','cara,cerca','torre 0 -9 .7; sol 8 -28','cientifico -1.3 1 20 alivio señala; ingeniero 1.3 1 -20 alivio','LA SOLUCIÓN'),
+("Por eso hoy hay unos tubos que van sacando el gas, poquito a poco.",'mar:dia','cara,cerca','chorro 0 -6 1; sol 8 -28','cientifico -1.3 1 20 alivio señala; ingeniero 1.3 1 -20 alivio','LA SOLUCIÓN'),
 ("La naturaleza guarda cada sorpresa. ¿Habías oído hablar de este lago?",'selva:dia','heroe,amplio','interrogacion 0 -3 1.6','cientifica -1.8 0 20 normal saluda','¿LO SABÍAS?'),
 ])
 EP('v30-anastasia','1918','LA PRINCESA PERDIDA','Muchas dijeron ser ella durante décadas 👑',['Britannica: Anastasia','Smithsonian Magazine: The fate of the Romanovs'],[
