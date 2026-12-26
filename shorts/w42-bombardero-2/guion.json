@@ -1,45 +1,38 @@
 [
  {
   "id": "s0",
-  "t": "Un piloto alemán tenía a tiro un bombardero destrozado: ¿derribarlo o dejarlo escapar?",
-  "gap": 0.34,
-  "dur": 5.253
+  "t": "Podía derribar a su enemigo, y en vez de eso, lo protegió.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "No disparó. Se puso a su lado.",
-  "gap": 0.2,
-  "dur": 2.178
+  "t": "Franz Stigler no disparó. Se puso a su lado, casi ala con ala.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Lo acompañó hasta el mar, lejos de los cañones alemanes.",
-  "gap": 0.2,
-  "dur": 3.067
+  "t": "Y voló con él hasta el mar, para que los cañones alemanes no le dispararan.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Después saludó al piloto, Charlie Brown, y dio la vuelta.",
-  "gap": 0.2,
-  "dur": 3.712
+  "t": "Después saludó al piloto americano, y se dio la vuelta.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "El bombardero llegó a Inglaterra. Stigler calló ante sus jefes: podía costarle la vida.",
-  "gap": 0.2,
-  "dur": 5.404
+  "t": "El bombardero llegó a Inglaterra. Y Stigler no se lo contó a sus jefes, porque le podía costar la vida.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Décadas más tarde, Brown puso un anuncio para buscarlo.",
-  "gap": 0.2,
-  "dur": 2.813
+  "t": "Décadas más tarde, el americano, Charlie Brown, puso un anuncio para buscarlo.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "En mil novecientos noventa llegó una carta: era él. Fueron amigos hasta morir, el mismo año.",
-  "gap": 0.2,
-  "dur": 6.001
+  "t": "Y un día le llegó una carta: era él. Fueron amigos hasta que murieron, el mismo año.",
+  "gap": 0.2
  },
  {
   "id": "s7",

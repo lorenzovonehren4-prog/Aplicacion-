@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Un periódico anunció que en la Luna vivían hombres con alas de murciélago.",
+  "t": "Un periódico contó que en la Luna vivían hombres con alas de murciélago, y la gente se lo creyó.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "El diario se llamaba The Sun.",
+  "t": "En las calles de Nueva York no se hablaba de otra cosa.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Decía que el astrónomo John Herschel tenía un telescopio gigantesco.",
+  "t": "Decían que lo había visto un astrónomo famoso, con un telescopio gigantesco.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Cada día contaba algo mejor: bisontes, unicornios y castores que andaban a dos patas.",
+  "t": "Y cada día contaban algo mejor: bisontes, unicornios, y castores que caminaban en dos patas.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Los lectores querían saber cómo seguía aquella historia increíble.",
+  "t": "Así que todo el mundo quería comprar el siguiente.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "El problema: Herschel existía, pero no sabía nada.",
+  "t": "El problema es que el astrónomo existía, John Herschel, pero él no sabía nada.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Todo salió de la imaginación del editor, Richard Adams Locke.",
+  "t": "Se lo había inventado todo un periodista, sentado en su escritorio.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "El periódico ganó miles de lectores. ¿Tú te lo habrías creído?",
-  "gap": 0.5
+  "t": "Y el periódico ganó miles de lectores. ¿Tú te lo habrías creído?",
+  "gap": 0.12
  }
 ]

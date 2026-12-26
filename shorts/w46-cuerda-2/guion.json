@@ -1,45 +1,38 @@
 [
  {
   "id": "s0",
-  "t": "Un alpinista sujetaba a su amigo sobre el vacío: ¿aguantar hasta caer, o cortar la cuerda?",
-  "gap": 0.34,
-  "dur": 5.886
+  "t": "Simon tenía a su amigo colgando de una cuerda, y la cortó.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Tras más de una hora, Simon la cortó.",
-  "gap": 0.2,
-  "dur": 2.417
+  "t": "Aguantó más de una hora, hasta que él también se estaba resbalando.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Al día siguiente vio una grieta enorme, y lo dio por muerto.",
-  "gap": 0.2,
-  "dur": 2.933
+  "t": "Al día siguiente vio una grieta enorme, y pensó que Joe estaba muerto.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Pero Joe había caído sobre un puente de nieve, dentro de la grieta. Estaba vivo.",
-  "gap": 0.2,
-  "dur": 4.358
+  "t": "Pero Joe había caído dentro de la grieta, sobre un puente de nieve, y estaba vivo.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Salió, y se arrastró tres días con la pierna rota, casi sin comida ni agua.",
-  "gap": 0.2,
-  "dur": 4.856
+  "t": "Salió, y se arrastró durante tres días con la pierna rota, casi sin comida ni agua.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Llegó al campamento horas antes de que Simon se marchara.",
-  "gap": 0.2,
-  "dur": 2.349
+  "t": "Y llegó al campamento unas horas antes de que Simon se fuera.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "¿Y qué le dijo al verlo? Gracias. Siempre lo defendió.",
-  "gap": 0.34,
-  "dur": 3.502
+  "t": "¿Y sabes qué hizo cuando lo vio? Le dio las gracias. Y siempre lo defendió.",
+  "gap": 0.2
  },
  {
   "id": "s7",

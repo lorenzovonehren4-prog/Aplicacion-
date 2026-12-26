@@ -1,21 +1,18 @@
 [
  {
   "id": "s0",
-  "t": "Un piloto alemán tenía a tiro un bombardero que casi no podía defenderse.",
-  "gap": 0.34,
-  "dur": 4.215
+  "t": "Este piloto alemán tenía enfrente un avión enemigo que casi no se podía defender.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Diciembre de mil novecientos cuarenta y tres. El avión americano volvía de atacar Bremen.",
-  "gap": 0.2,
-  "dur": 3.985
+  "t": "El avión americano volvía destrozado de un ataque, y todavía tenía que cruzar el mar.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Tenía el morro roto, motores dañados y varios heridos.",
-  "gap": 0.2,
-  "dur": 3.26
+  "t": "Tenía la nariz rota, los motores dañados, y varios heridos adentro.",
+  "gap": 0.2
  },
  {
   "id": "s3",
@@ -25,26 +22,22 @@
  },
  {
   "id": "s4",
-  "t": "Otro derribo lo acercaba a una medalla.",
-  "gap": 0.2,
-  "dur": 2.161
+  "t": "Porque si derribaba uno más, estaba muy cerca de ganar una medalla.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Se acercó. Según contó, por los agujeros vio a los heridos.",
-  "gap": 0.2,
-  "dur": 3.588
+  "t": "Pero se acercó, y según contó, por los agujeros vio a los heridos.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Recordó una norma de su jefe: nunca dispares a alguien en paracaídas.",
-  "gap": 0.2,
-  "dur": 4.315
+  "t": "Y se acordó de lo que le había dicho su jefe: nunca le dispares a alguien en paracaídas.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué harías tú? ¿A, derribarlo, o B, dejarlo escapar? Comenta tu letra y mira la parte dos.",
-  "gap": 0.5,
-  "dur": 5.346
+  "t": "¿Tú qué harías? ¿A, derribarlo, o B, dejarlo escapar? Comenta tu letra, y mira la parte dos.",
+  "gap": 0.12
  }
 ]

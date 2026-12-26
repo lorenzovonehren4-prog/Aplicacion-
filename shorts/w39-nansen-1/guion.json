@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Dos hombres ven alejarse sus kayaks en el Ártico, con todo lo que tienen.",
-  "gap": 0.34,
-  "dur": 4.206
+  "t": "Estos dos hombres ven cómo se alejan sus kayaks en el Ártico, con todo lo que tienen.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Son Nansen y Johansen, en junio de mil ochocientos noventa y seis.",
-  "gap": 0.2,
-  "dur": 2.944
+  "t": "Están solos, y nadie en el mundo sabe dónde están.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Habían intentado llegar al Polo Norte, sin conseguirlo.",
-  "gap": 0.2,
-  "dur": 2.896
+  "t": "Habían intentado llegar al Polo Norte, y no lo consiguieron.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Pasaron el invierno en una cabaña diminuta.",
-  "gap": 0.2,
-  "dur": 2.104
+  "t": "Así que pasaron todo el invierno en una cabaña diminuta.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Ahora viajaban hacia el sur con dos kayaks atados.",
-  "gap": 0.2,
-  "dur": 2.824
+  "t": "Y ahora iban hacia el sur, con los dos kayaks atados.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Bajaron a mirar el terreno, y la cuerda se soltó.",
-  "gap": 0.2,
-  "dur": 2.321
+  "t": "Pero se bajaron un momento a mirar el terreno, y la cuerda se soltó.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Comida, armas y ropa flotan hacia mar abierto.",
-  "gap": 0.2,
-  "dur": 3.152
+  "t": "La comida, las armas y la ropa se están yendo hacia el mar abierto.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué harías tú? ¿A, nadar, o B, quedarte en el hielo? Comenta tu letra y mira la parte dos.",
-  "gap": 0.5,
-  "dur": 4.954
+  "t": "¿Tú qué harías? ¿A, nadar, o B, quedarte en el hielo? Comenta tu letra, y mira la parte dos.",
+  "gap": 0.12
  }
 ]

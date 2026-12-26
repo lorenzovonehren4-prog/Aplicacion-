@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Un rey amenaza con lanzar a un niño con una catapulta.",
-  "gap": 0.34,
-  "dur": 2.692
+  "t": "Este rey amenaza con lanzar a un niño con una catapulta.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Inglaterra, año mil ciento cincuenta y dos: el rey Esteban asedia un castillo.",
-  "gap": 0.2,
-  "dur": 3.873
+  "t": "Quiere que el papá del niño le entregue su castillo, y lo tiene rodeado.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Su dueño, Juan Marshal, pide una tregua.",
-  "gap": 0.2,
-  "dur": 2.672
+  "t": "El papá, Juan Marshal, le había pedido una tregua.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Como garantía entrega a su hijo Guillermo, de unos cinco años.",
-  "gap": 0.2,
-  "dur": 2.767
+  "t": "Y como garantía, le entregó a su hijo Guillermo, que tenía unos cinco años.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Pero usa la tregua para meter comida y soldados.",
-  "gap": 0.2,
-  "dur": 4.037
+  "t": "Pero era una trampa, porque usó la tregua para meter comida y soldados.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "El rey, furioso, exige la rendición, o el niño morirá.",
-  "gap": 0.2,
-  "dur": 3.064
+  "t": "El rey se puso furioso, y le dijo que se rindiera, o el niño iba a morir.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Todo depende de su padre.",
-  "gap": 0.2,
-  "dur": 1.819
+  "t": "Así que ahora todo depende del papá.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué harías tú? ¿A, rendir el castillo, o B, resistir? Comenta tu letra y mira la parte dos.",
-  "gap": 0.5,
-  "dur": 5.655
+  "t": "¿Tú qué harías? ¿A, entregar el castillo, o B, resistir? Comenta tu letra, y mira la parte dos.",
+  "gap": 0.12
  }
 ]

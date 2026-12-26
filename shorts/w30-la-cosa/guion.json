@@ -1,58 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Unos niños le regalaron un micrófono espía a un embajador.",
-  "gap": 0.3,
-  "dur": 3.748,
-  "voz": "P"
+  "t": "Unos niños le regalaron un micrófono espía a un embajador, y él lo colgó en su pared.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Era un escudo de Estados Unidos, tallado en madera.",
-  "gap": 0.2,
-  "dur": 3.24,
-  "voz": "M"
+  "t": "Parecía un regalo precioso: el escudo de Estados Unidos, tallado en madera.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Lo colgó en su despacho, y nadie sospechó nada.",
-  "gap": 0.2,
-  "dur": 2.992,
-  "voz": "M"
+  "t": "Lo puso en su despacho de Moscú, y nadie sospechó nada.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Pero dentro había un aparato escondido, que transmitía las conversaciones.",
-  "gap": 0.2,
-  "dur": 4.512,
-  "voz": "M"
+  "t": "Pero adentro había un aparato escondido, que transmitía todas las conversaciones.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "No tenía cables ni pilas. Por eso era casi imposible de encontrar.",
-  "gap": 0.3,
-  "dur": 4.19,
-  "voz": "M"
+  "t": "Y no tenía cables ni pilas, así que era casi imposible de encontrar.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Solo despertaba cuando los espías le enviaban ondas de radio desde fuera.",
-  "gap": 0.3,
-  "dur": 4.713,
-  "voz": "P"
+  "t": "Porque sólo se encendía cuando los espías le mandaban ondas de radio desde afuera.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Funcionó siete años. Pasaron varios embajadores, y nadie lo supo hasta mil novecientos cincuenta y dos.",
-  "gap": 0.3,
-  "dur": 5.882,
-  "voz": "N"
+  "t": "Funcionó siete años. Pasaron varios embajadores, y nadie se dio cuenta.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Lo llamaron La Cosa. ¿Tú habrías desconfiado de unos niños?",
-  "gap": 0.5,
-  "dur": 3.732,
-  "voz": "M"
+  "t": "Cuando lo encontraron, lo llamaron La Cosa. ¿Tú habrías desconfiado de unos niños?",
+  "gap": 0.12
  }
 ]

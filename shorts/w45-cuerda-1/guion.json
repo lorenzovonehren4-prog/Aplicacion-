@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Su amigo colgaba en el vacío, y la nieve cedía bajo sus pies.",
-  "gap": 0.34,
-  "dur": 3.631
+  "t": "Su amigo cuelga en el vacío, y él está a punto de caerse también.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Perú, mil novecientos ochenta y cinco. Joe Simpson y Simon Yates coronan el Siula Grande.",
-  "gap": 0.2,
-  "dur": 5.403
+  "t": "Y eso que todo iba bien. Acababan de llegar a la cima del Siula Grande, en el Perú.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Al bajar, Joe se rompe una pierna.",
-  "gap": 0.2,
-  "dur": 1.626
+  "t": "Pero al bajar, Joe se rompe una pierna.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Allí arriba, nadie vendrá.",
-  "gap": 0.2,
-  "dur": 1.693
+  "t": "Y ahí arriba, nadie los va a ir a rescatar.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Simon ata dos cuerdas, y lo baja poco a poco.",
-  "gap": 0.2,
-  "dur": 2.452
+  "t": "Así que Simon ata dos cuerdas, y lo va bajando poco a poco.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "De noche, sin verlo, lo baja por un precipicio.",
-  "gap": 0.2,
-  "dur": 2.681
+  "t": "Pero se hace de noche, no ve nada, y lo baja por un precipicio.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "No lo oye, no puede subirlo, y resbala.",
-  "gap": 0.2,
-  "dur": 2.634
+  "t": "No lo oye, no lo puede subir, y la nieve se deshace debajo de él.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué harías tú? ¿A, seguir sujetando, o B, cortar la cuerda? Comenta tu letra y mira la parte dos.",
-  "gap": 0.5,
-  "dur": 6.406
+  "t": "¿Tú qué harías? ¿A, seguir aguantando, o B, cortar la cuerda? Comenta tu letra, y mira la parte dos.",
+  "gap": 0.12
  }
 ]

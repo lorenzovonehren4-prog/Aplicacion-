@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Le Gentil perdió su cita con Venus. ¿Volver a casa, o esperar ocho años?",
-  "gap": 0.34,
-  "dur": 4.642
+  "t": "Este astrónomo esperó ocho años para ver a Venus, y le salió todavía peor.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Se quedó. Recorrió islas, dibujó mapas y estudió los vientos.",
-  "gap": 0.2,
-  "dur": 4.066
+  "t": "En ese tiempo recorrió islas, dibujó mapas y estudió los vientos.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Después levantó un observatorio en Pondicherry, en la India.",
-  "gap": 0.2,
-  "dur": 3.431
+  "t": "Y hasta construyó un observatorio en la India, sólo para ese día.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Y llegó el gran día de mil setecientos sesenta y nueve.",
-  "gap": 0.2,
-  "dur": 2.753
+  "t": "Por fin llegó la mañana que estaba esperando.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Una nube tapó el Sol durante todo el paso.",
-  "gap": 0.2,
-  "dur": 2.499
+  "t": "Y una nube tapó el Sol, justo mientras pasaba Venus.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Tardó más de dos años en volver a Francia.",
-  "gap": 0.2,
-  "dur": 2.002
+  "t": "Después tardó más de dos años en volver a Francia.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Allí lo daban por muerto: sus parientes se repartían su herencia, y otro ocupaba su puesto.",
-  "gap": 0.2,
-  "dur": 4.957
+  "t": "Y cuando llegó, lo daban por muerto. Su familia se estaba repartiendo la herencia, y otro tenía su puesto.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Recuperó su puesto, y se casó. ¿Tú habrías esperado?",
-  "gap": 0.5,
-  "dur": 3.045
+  "t": "Al final recuperó el puesto, y se casó. ¿Tú habrías esperado esos ocho años?",
+  "gap": 0.12
  }
 ]

@@ -6,37 +6,37 @@
  },
  {
   "id": "s1",
-  "t": "Marzo de mil novecientos sesenta y cinco. Alexéi Leonov despega.",
+  "t": "Y todavía no lo sabía. Afuera, todo iba perfecto.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Flota doce minutos, unido por un cable.",
+  "t": "Alexéi Leonov flotó doce minutos, atado a la nave con un cable.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Pero en el vacío, su traje se infla como un globo.",
+  "t": "Pero en el vacío, su traje se empezó a inflar como un globo.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Está tan rígido que no logra entrar por la esclusa.",
+  "t": "Se puso tan duro, que ya no podía meterse por la entrada.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "En unos cinco minutos quedará a oscuras.",
+  "t": "Y en unos cinco minutos, se iba a quedar a oscuras.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Puede soltar oxígeno por una válvula, pero es peligroso.",
+  "t": "Podía soltar un poco de oxígeno por una válvula, pero era muy peligroso.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué harías tú? ¿A, avisar a la Tierra, o B, abrir la válvula? Comenta tu letra y mira la parte dos.",
-  "gap": 0.5
+  "t": "¿Tú qué harías? ¿A, avisar a la Tierra, o B, abrir la válvula? Comenta tu letra, y mira la parte dos.",
+  "gap": 0.12
  }
 ]

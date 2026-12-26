@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Justiniano duda: ¿huir de Constantinopla en barco, o quedarse mientras su pueblo se rebela?",
-  "gap": 0.34,
-  "dur": 5.344
+  "t": "El emperador quería escapar, y su esposa lo dejó sin palabras delante de todos.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Su esposa Teodora habló delante de todos.",
-  "gap": 0.2,
-  "dur": 2.453
+  "t": "Afuera, el pueblo se había rebelado, y ya había coronado a otro.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Según el historiador Procopio, dijo que ahí estaban los barcos, pero que ella se quedaba.",
-  "gap": 0.2,
-  "dur": 5.189
+  "t": "Según el historiador Procopio, Teodora le dijo: ahí están los barcos, pero yo me quedo.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Para ella, quien ha reinado no puede vivir como fugitivo.",
-  "gap": 0.2,
-  "dur": 2.854
+  "t": "Porque para ella, alguien que ha reinado no puede vivir escondido.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Justiniano se quedó, y envió a sus generales al hipódromo.",
-  "gap": 0.2,
-  "dur": 3.191
+  "t": "Así que Justiniano se quedó, y mandó a sus generales al hipódromo.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "La revuelta fue aplastada. Procopio habla de treinta mil muertos.",
-  "gap": 0.2,
-  "dur": 3.476
+  "t": "Aplastaron la revuelta, y fue terrible. Procopio habla de treinta mil muertos.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Sobre las cenizas levantó Santa Sofía, que todavía sigue en pie.",
-  "gap": 0.2,
-  "dur": 4.077
+  "t": "Y donde todo se había quemado, levantó Santa Sofía, que hoy sigue en pie.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Teodora salvó el imperio, o fue demasiado lejos?",
-  "gap": 0.5,
-  "dur": 2.838
+  "t": "¿Tú qué crees: Teodora salvó el imperio, o fue demasiado lejos?",
+  "gap": 0.12
  }
 ]

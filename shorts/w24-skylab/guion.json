@@ -6,37 +6,37 @@
  },
  {
   "id": "s1",
-  "t": "En mil novecientos setenta y nueve, su estación Skylab caía sin control.",
+  "t": "Su estación espacial, el Skylab, se estaba cayendo a la Tierra sin control.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Pesaba más de setenta toneladas, y nadie sabía dónde caería.",
+  "t": "Pesaba más de setenta toneladas, y nadie sabía dónde iba a caer.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Se rompió sobre Australia, en plena noche.",
+  "t": "Al final se rompió encima de Australia, en plena noche.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Cayeron trozos por todas partes, pero no hubo heridos.",
+  "t": "Cayeron pedazos por todas partes, pero no hubo ningún herido.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Un chico de diecisiete años llevó un pedazo a un periódico de Estados Unidos, y ganó diez mil dólares.",
+  "t": "Un chico de diecisiete años agarró un pedazo, viajó a Estados Unidos, y un periódico le dio diez mil dólares.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "El municipio de Esperance envió la multa: cuatrocientos dólares. Treinta años después, la pagaron los oyentes de una radio.",
+  "t": "Y el municipio le mandó la multa a la NASA: cuatrocientos dólares. La pagaron treinta años después los oyentes de una radio.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Debió pagarla la NASA?",
-  "gap": 0.5
+  "t": "¿A ti te parece que la NASA tenía que pagarla?",
+  "gap": 0.12
  }
 ]

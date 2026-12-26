@@ -1,27 +1,27 @@
 [
  {
   "id": "s0",
-  "t": "Con una pluma y tinta, este hombre salvó a miles de personas.",
+  "t": "Con una pluma y un poco de tinta, este hombre salvó a miles de personas.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Chiune Sugihara era cónsul de Japón en Lituania.",
+  "t": "Y para hacerlo, tuvo que desobedecer a su propio país.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Su puerta se llenó de refugiados judíos. Necesitaban un visado para huir.",
+  "t": "En su puerta, en Lituania, había cientos de refugiados judíos que necesitaban un visado para huir.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Pidió permiso a Tokio tres veces. Tres veces le dijeron que no.",
+  "t": "Era el cónsul de Japón, así que pidió permiso tres veces. Y las tres veces le dijeron que no.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Entonces desobedeció, y empezó a escribirlos a mano, sin parar.",
+  "t": "Entonces decidió escribirlos igual, a mano, durante semanas, casi sin descansar.",
   "gap": 0.2
  },
  {
@@ -31,12 +31,12 @@
  },
  {
   "id": "s6",
-  "t": "Dio más de dos mil visados. En mil novecientos sesenta y ocho, un refugiado lo encontró, y aún guardaba el suyo.",
+  "t": "Se llamaba Chiune Sugihara. Casi treinta años después, un refugiado lo encontró, y todavía guardaba su visado.",
   "gap": 0.2
  },
  {
   "id": "s7",
   "t": "¿Tú habrías desobedecido?",
-  "gap": 0.5
+  "gap": 0.12
  }
 ]

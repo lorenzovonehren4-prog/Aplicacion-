@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Un rey de Francia creía que su cuerpo era de cristal.",
+  "t": "Este rey de Francia creía que su cuerpo era de cristal, y que se podía romper.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Era Carlos Sexto, coronado con once años.",
+  "t": "Y eso que al principio la gente lo quería mucho. Lo coronaron con once años.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Pero en mil trescientos noventa y dos, atacó a sus propios hombres. Los creyó traidores.",
+  "t": "Pero un día, cruzando un bosque, atacó a sus propios hombres, porque creyó que eran traidores.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Meses después, en un baile, una antorcha prendió los disfraces.",
+  "t": "Meses después, en un baile, una antorcha les prendió fuego a los disfraces.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Murieron cuatro bailarines. Al rey lo salvó la falda de su tía.",
+  "t": "Murieron cuatro bailarines, y el rey se salvó porque su tía lo tapó con la falda.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Con el tiempo, creyó ser de cristal, y temía romperse.",
+  "t": "Con el tiempo empezó a creer que era de cristal, y le daba terror que lo tocaran.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Se cuenta que llevaba varillas de hierro en la ropa, por si alguien lo tocaba.",
+  "t": "Se cuenta que hasta se puso varillas de hierro en la ropa, para no romperse.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Reinó cuarenta y dos años. ¿Quién crees que mandaba de verdad?",
-  "gap": 0.5
+  "t": "Y aun así, reinó cuarenta y dos años. ¿Quién crees que mandaba de verdad?",
+  "gap": 0.12
  }
 ]

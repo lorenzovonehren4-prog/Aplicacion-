@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Unas mujeres salvaron a sus maridos llevándolos a cuestas.",
+  "t": "Estas mujeres salvaron a sus maridos cargándolos en la espalda.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "El rey Conrado Tercero sitiaba el castillo alemán de Weinsberg.",
+  "t": "Su castillo estaba rodeado, y afuera esperaba el ejército del rey.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Se acabó la resistencia, y los hombres esperaban la muerte.",
+  "t": "Cuando ya no pudieron resistir más, los hombres se prepararon para morir.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "El rey prometió dejar salir a las mujeres, con lo que pudieran cargar.",
+  "t": "Pero el rey prometió que las mujeres podían irse, y llevarse lo que pudieran cargar.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Todos esperaban ver joyas y ropa.",
+  "t": "Todos pensaban que iban a sacar joyas y ropa.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Pero se abrieron las puertas, y cada una cargaba a su marido.",
+  "t": "Pero se abrieron las puertas, y cada una llevaba a su marido encima.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Se cuenta que el rey cumplió su palabra. Muchos sospechan que es leyenda, pero el castillo aún se llama Fidelidad de las Esposas.",
+  "t": "Se cuenta que el rey cumplió su palabra. Quizá sea una leyenda, pero ese castillo alemán todavía se llama Fidelidad de las Esposas.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Y tú, ¿a quién habrías cargado?",
-  "gap": 0.5
+  "t": "¿Y tú, a quién habrías cargado?",
+  "gap": 0.12
  }
 ]

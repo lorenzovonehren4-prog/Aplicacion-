@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "En la antigua Grecia juzgaron a una estatua por asesinato.",
+  "t": "En la antigua Grecia, una estatua mató a un hombre, y la llevaron a juicio.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Representaba a Teágenes, campeón olímpico de la isla de Tasos.",
+  "t": "Toda la isla adoraba esa estatua, porque era de un campeón olímpico. Toda, menos un hombre.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Cuando murió, un enemigo iba cada noche a azotar su estatua.",
+  "t": "Cuando el campeón murió, ese enemigo iba cada noche a azotar su estatua.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Hasta que la estatua se le cayó encima.",
+  "t": "Hasta que una noche, la estatua se le cayó encima.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Los hijos del muerto la denunciaron. ¿La condena? Tirarla al mar.",
+  "t": "Sus hijos la denunciaron por asesinato, y la declararon culpable. ¿El castigo? Tirarla al mar.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Entonces la tierra dejó de dar cosechas, y el oráculo exigió su regreso.",
+  "t": "Pero después la tierra dejó de dar cosechas, y el oráculo les dijo que tenían que traerla de vuelta.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Cuenta Pausanias que unos pescadores la sacaron en sus redes. Y acabaron adorándola como a un dios.",
+  "t": "Cuenta Pausanias que unos pescadores la sacaron con sus redes, y que acabaron adorándola como a un dios.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Tú la habrías declarado culpable?",
-  "gap": 0.5
+  "t": "¿Y tú, la habrías declarado culpable?",
+  "gap": 0.12
  }
 ]

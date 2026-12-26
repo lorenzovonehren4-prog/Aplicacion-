@@ -1,17 +1,17 @@
 [
  {
   "id": "s0",
-  "t": "Un submarino de guerra se perdió por culpa de su retrete.",
+  "t": "Este submarino de guerra se perdió por culpa de su inodoro.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Era alemán, y patrullaba cerca de Escocia.",
+  "t": "Y eso que era un inodoro muy moderno, pensado sólo para submarinos.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Tenía un modelo nuevo, que podía usarse a gran profundidad.",
+  "t": "Se podía usar a mucha profundidad, donde el agua aprieta con muchísima fuerza.",
   "gap": 0.2
  },
  {
@@ -26,17 +26,17 @@
  },
  {
   "id": "s5",
-  "t": "El agua llegó a las baterías, y se formó gas de cloro.",
+  "t": "El agua llegó a las baterías, y se empezó a formar un gas tóxico.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Tuvo que subir. Lo atacaron desde el aire, y la tripulación lo hundió.",
+  "t": "Así que tuvieron que subir. Ahí los atacó un avión, y la tripulación hundió el submarino.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Error del capitán, o mal diseño?",
-  "gap": 0.5
+  "t": "¿Para ti, de quién fue la culpa: de quien lo usó, o de quien lo diseñó?",
+  "gap": 0.12
  }
 ]

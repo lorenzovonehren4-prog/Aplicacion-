@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Un astrónomo cruzó medio mundo para ver a Venus, y llegó tarde.",
-  "gap": 0.34,
-  "dur": 4.474
+  "t": "Este astrónomo cruzó medio mundo para ver a Venus, y llegó tarde.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Guillaume Le Gentil salió de Francia en mil setecientos sesenta.",
-  "gap": 0.2,
-  "dur": 3.292
+  "t": "Se subió a un barco en Francia más de un año antes, para no perdérselo.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Quería ver a Venus pasar ante el Sol.",
-  "gap": 0.2,
-  "dur": 1.77
+  "t": "Quería ver cómo Venus pasaba por delante del Sol, que es algo rarísimo.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Pero había guerra, y los ingleses tomaron su destino en la India.",
-  "gap": 0.2,
-  "dur": 3.398
+  "t": "Pero había guerra, y los ingleses tomaron la ciudad de la India a la que iba.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "El gran día lo sorprendió en alta mar.",
-  "gap": 0.2,
-  "dur": 2.033
+  "t": "Así que el gran día lo agarró en medio del mar.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Con el barco moviéndose, no pudo medir bien.",
-  "gap": 0.2,
-  "dur": 2.09
+  "t": "Y como el barco se movía tanto, no pudo medir nada bien.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "El siguiente paso sería ocho años después. Luego, más de un siglo.",
-  "gap": 0.2,
-  "dur": 4.506
+  "t": "La siguiente oportunidad era en ocho años. Y después de esa, había que esperar más de un siglo.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué harías tú? ¿A, volver a casa, o B, esperar ocho años? Comenta tu letra y mira la parte dos.",
-  "gap": 0.5,
-  "dur": 7.29
+  "t": "¿Tú qué harías? ¿A, volver a casa, o B, esperar ocho años? Comenta tu letra, y mira la parte dos.",
+  "gap": 0.12
  }
 ]

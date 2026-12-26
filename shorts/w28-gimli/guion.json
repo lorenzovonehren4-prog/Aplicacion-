@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Un avión con sesenta y un pasajeros se quedó sin combustible en pleno vuelo.",
+  "t": "Este avión se quedó sin combustible en pleno vuelo, con sesenta y un pasajeros.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Era nuevo, y volaba sobre Canadá, a doce mil metros.",
+  "t": "Iba a doce mil metros de altura, cruzando Canadá, y todavía le faltaba mucho para llegar.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "De pronto, se apagaron los dos motores.",
+  "t": "Y de pronto, se apagaron los dos motores.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "¿El motivo? Al cargarlo, confundieron las libras con los kilos. Llevaba la mitad.",
+  "t": "¿Cómo pasó? Cuando lo cargaron, confundieron las libras con los kilos, y llevaba la mitad.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Por suerte, el comandante era aficionado a los planeadores.",
+  "t": "Pero tuvieron mucha suerte, porque el comandante sabía volar planeadores.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Apuntó a una vieja base militar. Pero la pista ahora era un circuito, y estaba lleno de familias.",
+  "t": "Apuntó a una base militar vieja, pero la pista ahora era un circuito de carreras, y estaba llena de familias.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Aterrizó sin motores, arrastrando el morro, y todos sobrevivieron.",
+  "t": "Aterrizó sin motores, arrastrando la nariz del avión, y no murió nadie.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Volverías a subirte a ese avión?",
-  "gap": 0.5
+  "t": "¿Tú volverías a subirte a ese avión?",
+  "gap": 0.12
  }
 ]

@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Una guerra entre Francia y México lleva el nombre de unos pasteles.",
+  "t": "Hubo una guerra entre Francia y México, y le pusieron el nombre de unos pasteles.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Un pastelero francés aseguraba que unos oficiales mexicanos destrozaron su local, sin pagar.",
+  "t": "Un pastelero francés decía que unos oficiales mexicanos le destrozaron el local, y se fueron sin pagar.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Otros franceses también reclamaban daños.",
+  "t": "Y no era el único, porque otros franceses también reclamaban daños.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Francia pidió seiscientos mil pesos por todo, y México se negó.",
+  "t": "Entonces Francia pidió seiscientos mil pesos por todo, y México dijo que no.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "En mil ochocientos treinta y ocho, los barcos franceses bloquearon Veracruz.",
+  "t": "Así que llegaron los barcos franceses, y bloquearon el puerto de Veracruz.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "El general Santa Anna perdió una pierna por un cañonazo.",
+  "t": "En la pelea, un cañonazo le costó una pierna al general Santa Anna.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Años después, ya presidente, hizo enterrar su pierna con honores de Estado.",
+  "t": "Y años después, cuando ya era presidente, enterró esa pierna con honores de Estado.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "México acabó aceptando pagar. ¿Qué te parece más raro, la guerra o el funeral?",
-  "gap": 0.5
+  "t": "Al final, México aceptó pagar. ¿Y a ti qué te parece más raro: la guerra, o el funeral?",
+  "gap": 0.12
  }
 ]

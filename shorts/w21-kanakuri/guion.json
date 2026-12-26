@@ -6,37 +6,37 @@
  },
  {
   "id": "s1",
-  "t": "Shizo Kanakuri corrió por Japón en los Juegos de Estocolmo.",
+  "t": "Empezó como todos, corriendo en las Olimpiadas de Estocolmo.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Hacía más de treinta grados, y muchos corredores abandonaron.",
+  "t": "Pero ese día hacía más de treinta grados, y muchos corredores abandonaron.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Agotado, paró en casa de una familia, bebió algo y se quedó dormido.",
+  "t": "Él estaba agotado, así que paró en la casa de una familia, tomó algo, y se quedó dormido.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Regresó a Japón sin avisar a nadie, y en Suecia lo dieron por desaparecido.",
+  "t": "Le dio tanta vergüenza que volvió a Japón sin avisar, y en Suecia lo dieron por desaparecido.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Décadas después, un periodista lo encontró: era profesor de geografía.",
+  "t": "Décadas después, un periodista lo encontró. Se llamaba Shizo Kanakuri, y era profesor de geografía.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "En mil novecientos sesenta y siete volvió, y cruzó la meta con setenta y cinco años.",
+  "t": "Entonces lo invitaron a volver, y cruzó la meta con setenta y cinco años.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué dejaste tú sin terminar?",
-  "gap": 0.5
+  "t": "¿Y tú, qué dejaste sin terminar?",
+  "gap": 0.12
  }
 ]

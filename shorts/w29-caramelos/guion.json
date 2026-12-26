@@ -6,37 +6,37 @@
  },
  {
   "id": "s1",
-  "t": "Berlín estaba bloqueada, y la comida llegaba por aire.",
+  "t": "La ciudad estaba bloqueada, y la comida sólo podía llegar por el aire.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Gail Halvorsen vio a unos treinta niños tras la valla del aeropuerto.",
+  "t": "Un día vio a unos treinta niños mirando detrás de la valla del aeropuerto.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Solo llevaba dos chicles. Los partieron, y nadie se peleó.",
+  "t": "Sólo llevaba dos chicles. Se los dio, los partieron, y nadie se peleó.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Les prometió más. Para reconocerlo, movería las alas.",
+  "t": "Entonces les prometió más, y les dijo que iba a mover las alas para que lo reconocieran.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Lanzaba dulces atados a pañuelos, en secreto, hasta que salió en el periódico.",
+  "t": "Y empezó a lanzar dulces atados a pañuelos, en secreto, hasta que salió en el periódico.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Creyó que lo castigarían. Pero lo dejaron seguir, y cayeron más de veinte toneladas de dulces.",
+  "t": "Creyó que lo iban a castigar, pero lo dejaron seguir. Y al final cayeron más de veinte toneladas de dulces.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué dulce habrías lanzado tú?",
-  "gap": 0.5
+  "t": "¿Y tú, qué dulce habrías lanzado?",
+  "gap": 0.12
  }
 ]

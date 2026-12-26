@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Una ciudad sitiada se salvó con mil bueyes y mucho fuego.",
+  "t": "Esta ciudad estaba rodeada, y se salvó con mil bueyes y mucho fuego.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "En la antigua China, al reino de Qi solo le quedaban dos ciudades.",
+  "t": "No les quedaba casi nada: de todo su reino, sólo resistían dos ciudades.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "En una de ellas, Jimo, resistía Tian Dan, rodeado de enemigos.",
+  "t": "Y el general que la defendía, Tian Dan, tuvo una idea muy rara.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Pintó dragones en más de mil bueyes, y les ató armas a los cuernos.",
+  "t": "Pintó dragones de colores en más de mil bueyes, y les ató cuchillos en los cuernos.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "De noche, les prendió fuego a unos juncos atados a la cola.",
+  "t": "Y de noche, les prendió fuego a unos juncos que llevaban atados a la cola.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Los enemigos despertaron, y vieron monstruos ardiendo que corrían hacia ellos.",
+  "t": "Los enemigos se despertaron, y vieron unos monstruos en llamas que corrían hacia ellos, así que huyeron.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Según el historiador Sima Qian, Qi recuperó después más de setenta ciudades.",
+  "t": "Según el historiador Sima Qian, después de esa noche, el reino recuperó más de setenta ciudades.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Te parece un plan genial, o cruel?",
-  "gap": 0.5
+  "t": "¿A ti te parece un plan genial, o muy cruel?",
+  "gap": 0.12
  }
 ]

@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Con el traje inflado y sin poder entrar en la nave, ¿avisar a la Tierra, o abrir la válvula?",
+  "t": "Este astronauta se salvó en el espacio, y casi lo pierde todo en un bosque.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Leonov abrió la válvula sin avisar, para no alarmar a nadie.",
+  "t": "Su traje se había inflado, y no podía entrar, así que abrió la válvula sin avisarle a nadie.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Sintió un hormigueo, mala señal, pero el traje cedió y entró.",
+  "t": "Sintió un hormigueo, que era mala señal, pero el traje cedió, y pudo entrar.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "No había terminado. Falló el sistema automático de regreso.",
+  "t": "Y no había terminado, porque después falló el sistema para volver a la Tierra.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Frenaron a mano, y cayeron muy lejos de lo previsto.",
+  "t": "Tuvieron que frenar a mano, y cayeron lejísimos de donde los esperaban.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Era un bosque helado, tierra de lobos y osos.",
+  "t": "Era un bosque congelado, con lobos y osos.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Tras dos noches de frío, salieron esquiando hasta un helicóptero.",
+  "t": "Pasaron dos noches de frío, y salieron esquiando hasta un helicóptero.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué te daría más miedo: el espacio, o ese bosque?",
-  "gap": 0.5
+  "t": "¿A ti qué te daría más miedo: el espacio, o ese bosque?",
+  "gap": 0.12
  }
 ]

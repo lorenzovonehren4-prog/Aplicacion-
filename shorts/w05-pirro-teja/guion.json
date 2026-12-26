@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "A un rey que había vencido a Roma lo derribó una teja.",
+  "t": "Este rey le había ganado a Roma, y lo derribó una teja.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Era Pirro, y llevaba elefantes a la guerra.",
+  "t": "Sus enemigos le tenían pánico, porque llevaba elefantes a la guerra.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Ganaba perdiendo tantos hombres, que aún decimos «victoria pírrica».",
+  "t": "Pero Pirro ganaba perdiendo a muchísimos de sus hombres. Por eso, cuando ganar te sale carísimo, se dice victoria pírrica.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Una noche entró en la ciudad de Argos.",
+  "t": "Una noche, entró con su ejército en la ciudad de Argos.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Su elefante más grande cayó en la puerta, y bloqueó la salida.",
+  "t": "Pero su elefante más grande se cayó en la puerta, y ya no podían salir.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "En plena lucha, Pirro atacó a un soldado. Pero su madre miraba desde un tejado.",
+  "t": "En plena pelea, Pirro atacó a un soldado, sin saber que la madre del soldado lo estaba viendo desde un tejado.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Cuenta Plutarco que ella le lanzó una teja a la nuca. Pirro cayó, y allí murió.",
+  "t": "Entonces ella agarró una teja, y se la tiró a la cabeza. Pirro cayó, y ahí murió. Así lo cuenta Plutarco.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Quién ganó aquella batalla: el ejército o una madre?",
-  "gap": 0.5
+  "t": "¿Y para ti, quién ganó esa batalla: el ejército, o la madre?",
+  "gap": 0.12
  }
 ]

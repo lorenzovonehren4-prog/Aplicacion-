@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Un rey castigó al mar con trescientos latigazos.",
+  "t": "Este rey se enojó tanto con el mar, que mandó darle trescientos latigazos.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Era Jerjes, rey de Persia, y quería invadir Grecia con un ejército enorme.",
+  "t": "Y es que el mar le había arruinado la invasión más grande de su vida: quería conquistar Grecia.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Para pasar de Asia a Europa, mandó tender puentes sobre el estrecho.",
+  "t": "Para cruzar de Asia a Europa, mandó construir unos puentes sobre el agua.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Pero una tormenta los destrozó.",
+  "t": "Pero llegó una tormenta, y los destrozó.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Según Heródoto, Jerjes ordenó azotar el agua, y arrojarle unos grilletes.",
+  "t": "Entonces Jerjes, el rey de Persia, ordenó azotar el agua y tirarle unos grilletes. Así lo cuenta Heródoto.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "El mar ni se enteró. Pero los encargados del puente pagaron con la cabeza.",
+  "t": "El mar, claro, ni se enteró. Pero a los encargados del puente les cortaron la cabeza.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Después unieron cientos de barcos, y el ejército cruzó durante siete días.",
+  "t": "Después lo intentó otra vez, uniendo cientos de barcos, y su ejército cruzó durante siete días.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Tú también le has gritado a algo que no puede oírte?",
-  "gap": 0.5
+  "t": "¿Y tú, alguna vez le has gritado a algo que no te puede oír?",
+  "gap": 0.12
  }
 ]

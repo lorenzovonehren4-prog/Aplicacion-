@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "El primer kamikaze no fue un piloto, sino una tormenta.",
+  "t": "El primer kamikaze no fue un piloto. Fue una tormenta.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "En mil doscientos setenta y cuatro, Kublai Kan atacó Japón, y tuvo que retirarse.",
+  "t": "Los mongoles ya habían atacado Japón una vez, y tuvieron que retirarse.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Los japoneses sabían que volvería. Levantaron kilómetros de muralla junto al mar.",
+  "t": "Pero los japoneses sabían que iban a volver, así que levantaron una muralla de kilómetros junto al mar.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "En mil doscientos ochenta y uno llegó una flota gigantesca, con miles de barcos.",
+  "t": "Y volvieron. Siete años después, apareció una flota gigantesca, con miles de barcos.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Los samuráis aguantaron semanas, y hasta asaltaban los barcos de noche.",
+  "t": "Los samuráis aguantaron durante semanas, y de noche hasta asaltaban los barcos.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Entonces llegó un tifón, y destrozó la flota.",
+  "t": "Y entonces llegó un tifón, y destrozó la flota.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Lo llamaron kamikaze: viento divino. Hoy los arqueólogos encuentran aquellos barcos bajo el mar.",
+  "t": "A ese viento lo llamaron kamikaze, que significa viento divino. Y hoy todavía encuentran esos barcos en el fondo del mar.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué salvó a Japón: el viento o la muralla?",
-  "gap": 0.5
+  "t": "¿Y tú qué crees que salvó a Japón: el viento, o la muralla?",
+  "gap": 0.12
  }
 ]

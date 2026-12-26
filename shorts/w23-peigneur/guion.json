@@ -6,37 +6,37 @@
  },
  {
   "id": "s1",
-  "t": "Una petrolera perforaba el fondo del lago Peigneur, en Luisiana.",
+  "t": "Lo hizo una petrolera, que estaba perforando el fondo sin saber lo que venía.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Pero debajo había una mina de sal, llena de galerías y de gente trabajando.",
+  "t": "Porque debajo del lago había una mina de sal, llena de túneles y de gente trabajando.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "El taladro la tocó. El agua disolvía la sal, y el agujero crecía sin parar.",
+  "t": "El taladro tocó la mina, el agua empezó a deshacer la sal, y el agujero crecía sin parar.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Los cincuenta y cinco mineros corrieron hacia la salida.",
+  "t": "Los mineros tuvieron que correr hacia la salida.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Arriba, un remolino gigante se tragaba barcazas y árboles enteros.",
+  "t": "Y arriba se formó un remolino gigante, que se tragaba barcos y árboles enteros.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Hasta un canal invirtió su curso, y llenó el lago con agua salada. Nadie murió.",
+  "t": "Hasta un canal empezó a correr al revés, y llenó el lago con agua salada. Por suerte, no murió nadie.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿De quién fue la culpa?",
-  "gap": 0.5
+  "t": "¿Y para ti, de quién fue la culpa?",
+  "gap": 0.12
  }
 ]

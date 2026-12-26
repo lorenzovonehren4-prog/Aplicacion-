@@ -6,37 +6,37 @@
  },
  {
   "id": "s1",
-  "t": "Las mujeres tenían prohibido subir a barcos de la Marina.",
+  "t": "Porque en esa época, las mujeres tenían prohibido subirse a un barco de la Marina.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Jeanne Baret se vendó el pecho, y se presentó como Jean.",
+  "t": "Así que Jeanne Baret se vendó el pecho, se puso ropa de marinero, y dijo que se llamaba Jean.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Era la ayudante del botánico Commerson, y cargaba con plantas y armas.",
+  "t": "Trabajaba con el botánico de la expedición, y cargaba las plantas, los libros y las armas.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "En el barco crecían los rumores.",
+  "t": "Pero en el barco ya se empezaba a sospechar.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Según el capitán Bougainville, la descubrieron los habitantes de Tahití.",
+  "t": "Y según el capitán, los que la descubrieron fueron los habitantes de Tahití, apenas la vieron.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "No la castigaron. Años después, la Marina le dio una pensión, y la llamó mujer extraordinaria.",
+  "t": "No la castigaron. Es más, años después la Marina le dio una pensión, y la llamó mujer extraordinaria.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Completó la vuelta sin hacer ruido. ¿Conocías su nombre?",
-  "gap": 0.5
+  "t": "Y completó la vuelta al mundo sin hacer ruido. ¿Tú conocías su nombre?",
+  "gap": 0.12
  }
 ]

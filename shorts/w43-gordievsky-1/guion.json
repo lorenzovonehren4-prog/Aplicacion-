@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "El hombre elegido para dirigir el KGB en Londres trabajaba en secreto para los británicos.",
-  "gap": 0.34,
-  "dur": 4.975
+  "t": "Iba a ser el jefe de los espías rusos en Londres, y trabajaba en secreto para los británicos.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Oleg Gordievsky llevaba más de diez años pasando secretos.",
-  "gap": 0.2,
-  "dur": 2.835
+  "t": "Llevaba más de diez años pasando secretos, y nadie se había dado cuenta.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Mayo de mil novecientos ochenta y cinco. Llega un telegrama: debe volver a Moscú.",
-  "gap": 0.2,
-  "dur": 4.598
+  "t": "Hasta que un día le llega un telegrama: tiene que volver a Moscú.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Oficialmente, para confirmar su ascenso.",
-  "gap": 0.2,
-  "dur": 1.884
+  "t": "Le dicen que es para confirmar su ascenso.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Pero sospechó. ¿Y si alguien lo había delatado?",
-  "gap": 0.34,
-  "dur": 2.866
+  "t": "Pero él empieza a sospechar. ¿Y si alguien lo delató?",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Si se quedaba, estaba a salvo, pero perdía el puesto soñado.",
-  "gap": 0.2,
-  "dur": 3.589
+  "t": "Si se queda en Londres, está a salvo, pero pierde el puesto por el que trabajó tanto.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Si volvía y lo sabían, moriría.",
-  "gap": 0.2,
-  "dur": 2.145
+  "t": "Y si vuelve, y ya lo saben, lo van a matar.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué harías tú? ¿A, volver a Moscú, o B, quedarte en Londres? Comenta tu letra y mira la parte dos.",
-  "gap": 0.5,
-  "dur": 5.992
+  "t": "¿Tú qué harías? ¿A, volver a Moscú, o B, quedarte en Londres? Comenta tu letra, y mira la parte dos.",
+  "gap": 0.12
  }
 ]

@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Tres barcos de guerra se hundieron en un día, y no por el enemigo.",
-  "gap": 0.34,
-  "dur": 3.983
+  "t": "Tres barcos de guerra se hundieron en un solo día, y el enemigo no tuvo nada que ver.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Diciembre de mil novecientos cuarenta y cuatro. Un tifón atrapa a la flota americana.",
-  "gap": 0.2,
-  "dur": 4.468
+  "t": "Los hundió un tifón, y la flota americana se había metido justo adentro.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "El pequeño Tabberer aguanta, pero pierde mástil y antenas.",
-  "gap": 0.2,
-  "dur": 3.582
+  "t": "Uno de los barcos más pequeños aguanta, pero se queda sin mástil y sin antenas.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Al anochecer, aparece un hombre en el agua.",
-  "gap": 0.2,
-  "dur": 2.222
+  "t": "Y cuando está anocheciendo, ven a un hombre en el agua.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Su barco se ha hundido.",
-  "gap": 0.2,
-  "dur": 1.314
+  "t": "Lo suben, y les cuenta que su barco se hundió.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Puede haber más, entre olas y tiburones.",
-  "gap": 0.2,
-  "dur": 2.274
+  "t": "Entonces puede haber muchos más, entre las olas y los tiburones.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Pero la orden es clara: todos a puerto.",
-  "gap": 0.2,
-  "dur": 2.502
+  "t": "Pero la orden es clara: todos los barcos tienen que volver a puerto.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué harías tú? ¿A, volver a puerto, o B, seguir buscando? Comenta tu letra y mira la parte dos.",
-  "gap": 0.5,
-  "dur": 6.997
+  "t": "¿Tú qué harías? ¿A, volver a puerto, o B, seguir buscando? Comenta tu letra, y mira la parte dos.",
+  "gap": 0.12
  }
 ]

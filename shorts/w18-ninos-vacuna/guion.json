@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "En mil ochocientos tres, una vacuna cruzó el océano dentro de veintidós niños.",
+  "t": "Hace más de doscientos años, una vacuna cruzó el océano dentro de veintidós niños.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "La viruela mataba en América, y no existían neveras para conservar la vacuna.",
+  "t": "La viruela estaba matando a muchísima gente en América, y no había neveras para llevar la vacuna.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "El médico Francisco Balmis pensó en una cadena humana.",
+  "t": "Entonces al médico Francisco Balmis se le ocurrió una cadena humana.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Vacunaban a un niño, y con el líquido de sus ampollas, vacunaban al siguiente.",
+  "t": "Vacunaban a un niño, le salían unas ampollas, y con ese líquido vacunaban al siguiente.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Eran huérfanos. Los cuidaba Isabel Zendal, que embarcó con su propio hijo.",
+  "t": "Los niños eran huérfanos, y los cuidaba Isabel Zendal, que se subió al barco con su propio hijo.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Si se rompía la cadena, todo estaba perdido.",
+  "t": "Y si la cadena se rompía una sola vez, todo estaba perdido.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Y funcionó. La vacuna llegó a América, y después a Filipinas.",
+  "t": "Pero funcionó. La vacuna llegó a América, y después hasta Filipinas.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Aquellos niños salvaron miles de vidas. ¿Por qué casi nadie los recuerda?",
-  "gap": 0.5
+  "t": "Esos niños ayudaron a salvar muchísimas vidas. ¿Tú habías oído hablar de ellos?",
+  "gap": 0.12
  }
 ]

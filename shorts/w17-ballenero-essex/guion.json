@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Una ballena hundió un barco a golpes, y lo peor vino después.",
+  "t": "Una ballena hundió este barco a golpes, y lo peor vino después.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "El Essex cazaba cachalotes en el Pacífico, en mil ochocientos veinte.",
+  "t": "Los marineros habían salido a cazar ballenas, y ese día se cambiaron los papeles.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Un cachalote enorme embistió el barco. Dos veces.",
+  "t": "Un cachalote enorme embistió el barco. Se alejó, tomó impulso, y lo embistió otra vez.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Veinte hombres quedaron en tres botes, en mitad del océano.",
+  "t": "Veinte hombres quedaron en tres botes, en medio del Pacífico.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "El capitán propuso ir hacia las islas más cercanas.",
+  "t": "El capitán quería ir hacia las islas más cercanas.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "La tripulación se negó: temía que allí hubiera caníbales.",
+  "t": "Pero la tripulación no quiso, porque tenía miedo de que ahí hubiera caníbales.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Tomaron la ruta larga. Sin comida, acabaron siendo ellos los caníbales.",
+  "t": "Así que tomaron la ruta más larga. Se quedaron sin comida, y acabaron siendo ellos los caníbales.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Solo ocho se salvaron, y su historia inspiró Moby Dick. ¿Tú habrías ido a las islas?",
-  "gap": 0.5
+  "t": "Sólo se salvaron ocho, y su historia inspiró Moby Dick. ¿Tú habrías ido a las islas?",
+  "gap": 0.12
  }
 ]

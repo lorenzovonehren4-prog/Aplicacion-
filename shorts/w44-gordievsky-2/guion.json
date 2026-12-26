@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "El KGB llamó a Moscú a su espía doble: ¿volver, o quedarse a salvo en Londres?",
-  "gap": 0.34,
-  "dur": 5.255
+  "t": "Este espía doble escapó de Rusia en el maletero de un coche.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Volvió. Y era una trampa.",
-  "gap": 0.2,
-  "dur": 2.231
+  "t": "Lo habían llamado a Moscú, él volvió, y era una trampa.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Lo drogaron y lo interrogaron durante cinco horas. No confesó.",
-  "gap": 0.2,
-  "dur": 4.095
+  "t": "Lo drogaron y lo interrogaron durante unas cinco horas, pero no confesó.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Vigilado, activó un plan: esperar en una esquina, con una bolsa de supermercado.",
-  "gap": 0.2,
-  "dur": 4.766
+  "t": "Así que puso en marcha un plan de escape: pararse en una esquina, con una bolsa de supermercado.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Despistó al KGB, y se escondió en el maletero de un coche británico.",
-  "gap": 0.2,
-  "dur": 3.305
+  "t": "Los británicos vieron la señal. Él se les escapó a los que lo vigilaban, y se escondió en el maletero.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "En la frontera había perros. La esposa de un agente cambió un pañal encima del maletero.",
-  "gap": 0.2,
-  "dur": 4.765
+  "t": "En la frontera había perros, y la esposa de un agente cambió un pañal encima del maletero, para despistarlos.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Funcionó. Llegó a Finlandia, pero tardó seis años en reunirse con su familia.",
-  "gap": 0.2,
-  "dur": 4.497
+  "t": "Y funcionó. Llegó a Finlandia, pero tardó seis años en volver a ver a su familia.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Valió la pena volver?",
-  "gap": 0.5,
-  "dur": 1.147
+  "t": "¿Tú habrías vuelto a Moscú?",
+  "gap": 0.12
  }
 ]

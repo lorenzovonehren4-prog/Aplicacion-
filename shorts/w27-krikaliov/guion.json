@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Este astronauta despegó de un país, y cuando volvió, ya no existía.",
+  "t": "Este astronauta despegó de un país, y cuando volvió, ese país ya no existía.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "En mayo de mil novecientos noventa y uno, Serguéi Krikaliov salió de la Unión Soviética hacia la estación Mir.",
+  "t": "Serguéi Krikaliov salió de la Unión Soviética hacia la estación Mir.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Iban a ser unos cinco meses.",
+  "t": "Y sólo iba a quedarse unos cinco meses.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Pero faltaba dinero, y recortaron vuelos. Le pidieron que se quedara.",
+  "t": "Pero en su país faltaba dinero, recortaron los vuelos, y le pidieron que se quedara.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Podía bajar en una cápsula, pero la estación habría quedado vacía.",
+  "t": "Él podía bajar en una cápsula, pero la estación se habría quedado vacía. Así que se quedó.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "En diciembre, allá abajo, la Unión Soviética dejó de existir.",
+  "t": "Y mientras daba vueltas allá arriba, la Unión Soviética dejó de existir.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Volvió tras trescientos once días. Aterrizó en Kazajistán, que ya era otro país, y tuvieron que ayudarlo a caminar.",
+  "t": "Volvió después de trescientos once días. Aterrizó en Kazajistán, que ya era otro país, y tuvieron que ayudarlo a caminar.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Tú te habrías quedado allí arriba?",
-  "gap": 0.5
+  "t": "¿Y tú, te habrías quedado allá arriba?",
+  "gap": 0.12
  }
 ]

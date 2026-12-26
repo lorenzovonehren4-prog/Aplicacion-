@@ -1,45 +1,38 @@
 [
  {
   "id": "s0",
-  "t": "Alejandro Magno, muy enfermo, duda: ¿su médico quiere curarlo, o envenenarlo?",
-  "gap": 0.34,
-  "dur": 5.917
+  "t": "Alejandro Magno tiene una copa delante, y una carta que dice que está envenenada.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Tiene la copa delante, y en la mano, la carta que acusa a Filipo.",
-  "gap": 0.2,
-  "dur": 3.12
+  "t": "El que se la preparó es Filipo, su médico, y está ahí mismo, esperando.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Según los autores antiguos, le entregó la carta al médico.",
-  "gap": 0.2,
-  "dur": 3.006
+  "t": "Entonces, según los autores antiguos, le dio la carta para que la leyera.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Y mientras Filipo la leía, Alejandro bebió hasta el fondo.",
-  "gap": 0.2,
-  "dur": 3.548
+  "t": "Y mientras Filipo la leía, Alejandro se tomó la copa entera.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Al principio empeoró: perdió la voz, y casi el sentido.",
-  "gap": 0.2,
-  "dur": 3.142
+  "t": "Al principio empeoró. Perdió la voz, y casi se desmayó.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Parecía veneno. Pero pocos días después se levantó, y saludó a sus soldados.",
-  "gap": 0.2,
-  "dur": 4.451
+  "t": "Todos pensaron que era veneno. Pero pocos días después se levantó, y salió a saludar a sus soldados.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "La carta se equivocaba. Ese mismo año derrotó al rey persa en Issos.",
-  "gap": 0.2,
-  "dur": 4.145
+  "t": "La carta estaba equivocada. Y ese mismo año, Alejandro derrotó al rey persa.",
+  "gap": 0.2
  },
  {
   "id": "s7",

@@ -6,37 +6,37 @@
  },
  {
   "id": "s1",
-  "t": "Medos y lidios llevaban cinco años de guerra, sin un ganador.",
+  "t": "Llevaban cinco años peleando, y ninguno de los dos bandos podía ganar.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "En el sexto año, volvieron a chocar en el campo de batalla.",
+  "t": "Eran los medos y los lidios, y en el sexto año volvieron a chocar.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Y de pronto, el día se volvió noche.",
+  "t": "Y entonces, en pleno día, todo se puso oscuro.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Según Heródoto, los dos ejércitos dejaron de luchar y quisieron la paz cuanto antes.",
+  "t": "Los soldados se quedaron mirando al cielo, y según Heródoto, los dos ejércitos quisieron la paz cuanto antes.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "La sellaron con una boda entre los hijos de los dos reyes.",
+  "t": "Y para sellarla, casaron a los hijos de los dos reyes.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Se cuenta que el sabio Tales lo había predicho. Muchos historiadores lo dudan.",
+  "t": "Dicen que un sabio, Tales de Mileto, ya había predicho el eclipse, pero muchos historiadores lo dudan.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué harías tú si el día se apagara de golpe?",
-  "gap": 0.5
+  "t": "¿Y tú, qué harías si el día se apagara de golpe?",
+  "gap": 0.12
  }
 ]

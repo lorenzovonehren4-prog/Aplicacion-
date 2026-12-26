@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "En Inglaterra hicieron medallas de una victoria que nunca ocurrió.",
+  "t": "En Inglaterra hicieron medallas para celebrar una victoria que nunca pasó.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "En ellas, el español Blas de Lezo se arrodillaba ante el almirante Vernon.",
+  "t": "En las medallas, el español Blas de Lezo se arrodillaba delante del almirante inglés.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "La realidad fue muy distinta. Cartagena de Indias, mil setecientos cuarenta y uno.",
+  "t": "Pero la realidad fue muy distinta, y pasó en Cartagena de Indias.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Una flota inglesa enorme rodeó la ciudad.",
+  "t": "Los ingleses llegaron con una de las flotas más grandes de su época.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Lezo tenía solo seis navíos, y había perdido una pierna en combate.",
+  "t": "Y Lezo sólo tenía seis navíos. Además, había perdido una pierna en otra batalla.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Los defensores resistieron, y el asalto final fracasó.",
+  "t": "Pero los defensores aguantaron, y el asalto final fracasó.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "La enfermedad hizo el resto: murieron miles de atacantes, y la flota se retiró.",
+  "t": "Las enfermedades hicieron el resto. Murieron miles de atacantes, y la flota se tuvo que ir.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Pero las medallas ya estaban hechas. ¿Tú las habrías escondido?",
-  "gap": 0.5
+  "t": "El problema es que las medallas ya estaban hechas. ¿Tú las habrías escondido?",
+  "gap": 0.12
  }
 ]

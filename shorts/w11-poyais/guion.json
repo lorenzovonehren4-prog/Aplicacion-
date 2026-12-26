@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Un hombre vendió tierras de un país que no existía, y cientos viajaron hasta allí.",
+  "t": "Este hombre vendió tierras de un país que no existía, y la gente viajó hasta allá.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "El escocés Gregor MacGregor se presentaba en Londres como príncipe de Poyais.",
+  "t": "En Londres se presentaba como un príncipe, y todos le creían.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Tenía mapas, billetes propios y hasta una guía escrita por un explorador inventado.",
+  "t": "Tenía mapas, billetes propios, y hasta un libro sobre el país, escrito por un explorador inventado.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Unas doscientas cincuenta personas embarcaron con sus ahorros.",
+  "t": "Así que unas doscientas cincuenta personas se subieron a los barcos, con todos sus ahorros.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Buscaron la gran capital que les habían prometido.",
+  "t": "Pero cuando llegaron, buscaron la gran ciudad que les habían prometido, y no estaba.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Solo había selva. Más de la mitad murió, casi todos por enfermedades.",
+  "t": "Sólo había selva. Más de la mitad murió, casi todos por enfermedades.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "¿Y el príncipe? Se fue a Francia e intentó vender Poyais otra vez.",
+  "t": "¿Y el príncipe? Se llamaba Gregor MacGregor, y se fue a Francia a intentarlo otra vez.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Nunca fue condenado. ¿Tú habrías comprado un terreno?",
-  "gap": 0.5
+  "t": "Y nunca lo condenaron. ¿Tú le habrías comprado un terreno?",
+  "gap": 0.12
  }
 ]

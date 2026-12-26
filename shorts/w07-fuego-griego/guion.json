@@ -1,42 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Hubo un fuego que ardía sobre el agua, y nadie sabe hoy cómo hacerlo.",
+  "t": "Hubo un fuego que ardía encima del agua, y hoy nadie sabe cómo se hacía.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Hacia el año seiscientos setenta, una flota árabe amenazaba Constantinopla.",
+  "t": "Y apareció justo a tiempo, porque una flota enorme amenazaba Constantinopla.",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Según las crónicas, un refugiado llamado Calínico trajo una receta secreta.",
+  "t": "Según las crónicas, un refugiado llamado Calínico trajo la receta secreta.",
   "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Los bizantinos la disparaban con tubos, y el mar se cubría de llamas.",
+  "t": "Los bizantinos lanzaban el fuego con unos tubos, y el mar se llenaba de llamas.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "La flota ardió, y la ciudad resistió.",
+  "t": "Así que la flota enemiga ardió, y la ciudad se salvó.",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Siglos después, los búlgaros capturaron los tubos y el líquido. No les sirvió: faltaba el secreto.",
+  "t": "Siglos después, los búlgaros capturaron los tubos y hasta el líquido, pero no les sirvió, porque no sabían usarlo.",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Lo guardaron tan bien, que hasta ellos lo perdieron.",
+  "t": "Y guardaron tan bien el secreto, que al final también lo perdieron ellos.",
   "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué secreto te llevarías tú a la tumba?",
-  "gap": 0.5
+  "t": "¿Y tú, qué secreto te llevarías a la tumba?",
+  "gap": 0.12
  }
 ]

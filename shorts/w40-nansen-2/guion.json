@@ -1,45 +1,38 @@
 [
  {
   "id": "s0",
-  "t": "Los kayaks de Nansen se alejan en el Ártico. ¿Nadar en agua helada, o quedarse?",
-  "gap": 0.34,
-  "dur": 4.423
+  "t": "Sus kayaks se van en el Ártico, y si no los alcanza, los dos se mueren.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Le dio su reloj a Johansen, se quitó algo de ropa, y saltó.",
-  "gap": 0.2,
-  "dur": 2.844
+  "t": "Entonces Nansen le dio su reloj a su compañero, se quitó algo de ropa, y saltó al agua helada.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "El frío lo iba dejando sin fuerzas.",
-  "gap": 0.2,
-  "dur": 2.11
+  "t": "Con cada brazada, el frío lo dejaba con menos fuerza.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Alcanzó los kayaks, y logró subir, agotado.",
-  "gap": 0.2,
-  "dur": 2.457
+  "t": "Pero llegó a los kayaks, y logró subirse, agotado.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Aquella noche cenaron dos aves, que él mismo había cazado.",
-  "gap": 0.2,
-  "dur": 3.427
+  "t": "Y esa noche cenaron dos aves que él mismo cazó en el camino de vuelta.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Días después encontró por casualidad a otro explorador: el inglés Jackson.",
-  "gap": 0.2,
-  "dur": 4.096
+  "t": "Días después, se encontró por pura casualidad con otro explorador, un inglés.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Y su barco, el Fram, salió del hielo el mismo día que él llegó a Noruega.",
-  "gap": 0.2,
-  "dur": 4.068
+  "t": "Y su barco, que llevaba casi tres años atrapado en el hielo, quedó libre el mismo día que él llegó a Noruega.",
+  "gap": 0.2
  },
  {
   "id": "s7",

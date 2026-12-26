@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Un emperador tiene los barcos listos para huir de su propia capital.",
-  "gap": 0.34,
-  "dur": 3.866
+  "t": "Este emperador tiene los barcos listos para escapar de su propia ciudad.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Constantinopla, año quinientos treinta y dos. Todo empezó en las carreras de carros.",
-  "gap": 0.2,
-  "dur": 3.901
+  "t": "Y todo empezó por unas carreras de caballos, en Constantinopla.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Las dos aficiones rivales se unieron contra Justiniano.",
-  "gap": 0.2,
-  "dur": 3.02
+  "t": "Había dos hinchadas que se odiaban, pero ese día se unieron contra él.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Durante días ardió buena parte del centro.",
-  "gap": 0.2,
-  "dur": 2.324
+  "t": "Durante días quemaron buena parte del centro.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "En el hipódromo, la multitud coronó a otro emperador.",
-  "gap": 0.2,
-  "dur": 2.849
+  "t": "Y en el hipódromo, la gente coronó a otro emperador.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Los consejeros de Justiniano hablaban de escapar por mar.",
-  "gap": 0.2,
-  "dur": 2.203
+  "t": "Los consejeros de Justiniano le decían que escapara por mar.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Entonces tomó la palabra su esposa, Teodora, antigua actriz.",
-  "gap": 0.2,
-  "dur": 3.851
+  "t": "Pero entonces habló su esposa, Teodora, que antes había sido actriz.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "¿Qué harías tú? ¿A, huir en barco, o B, quedarte y luchar? Comenta tu letra y mira la parte dos.",
-  "gap": 0.5,
-  "dur": 4.983
+  "t": "¿Tú qué harías? ¿A, escapar en barco, o B, quedarte y luchar? Comenta tu letra, y mira la parte dos.",
+  "gap": 0.12
  }
 ]
