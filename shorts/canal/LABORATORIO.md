@@ -65,3 +65,8 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 
 - Prueba adelantada («La fórmula»): y21-y25 terminan cerrando la escena, sin pregunta (la pregunta va en el comentario fijado); y26-y30 terminan con A o B. Lo demás, igual: voces, pausas y sonidos dirigidos en la ficha.
 - Se espera: que y21-y25 se vean hasta el final un poco más y y26-y30 tengan más comentarios. Mirar los segundos finales de la curva y los comentarios por cada mil vistas.
+
+## 26-dic-2026 · El dueño rechaza la voz de y21, y23 y y26 («increíble el video, pero los audios no», aburrida, no se entiende, no explica bien)
+- Medido en y21 (whisper): 10 de 151 palabras dudosas. Causas: voz sintetizada frase por frase, hasta tres narradores en un mismo vídeo, tomas elegidas por exagerar el tono y guion telegráfico.
+- Prueba: UN narrador, guion entero de corrido (Gemini TTS, 10 peticiones al día por modelo), frases con «entonces, porque, así que» que dicen quién, dónde y por qué. Dudosas: 6-8 de unas 185.
+- Hasta que el dueño elija narrador: no grabar más vídeos con la voz de Qwen ni publicar y21, y23, y26 con la voz actual. Guion reescrito de ejemplo: `canal/guion_nuevo_y21.json`.
