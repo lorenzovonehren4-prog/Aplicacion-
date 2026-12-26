@@ -93,8 +93,8 @@ EP('v20-galileo','1610','GALILEO','Miró al cielo y casi le cuesta todo 🔭',['
 ("Era Galileo Galilei, y todo empezó cuando mejoró un invento nuevo: el telescopio.",'interior:sala','cara,cerca','telescopio 1.8 -.6 1.1; libro -2.8 -2 1 @1.8; mesa -2.8 -2','sabio -.8 0 15 alivio señala','GALILEO'),
 ("En mil seiscientos diez miró a Júpiter, y descubrió cuatro lunas que giraban a su alrededor.",'campo:noche','baja,grua','jupiter 1.5 -12 1.2 @3.4; telescopio -1.8 0 1','sabio 1 .6 -150 sorpresa','4 LUNAS'),
 ("O sea que no todo giraba alrededor de la Tierra, como se creía.",'espacio:espacio','orbita,amplio','sol 0 -10 1.4 @-5; tierra 3 -5 .55 @0; luna -4 -6 .5 @-4','','EL SOL AL CENTRO'),
-("El problema es que eso chocaba con lo que enseñaba la Iglesia en esa época.",'interior:sala','lado,cara','bandera 3.6 -4; estatua -5 -5','sabio 0 0 0 duda; monje -2.2 -.6 40 duda señala; monje 2.2 -.6 -40 normal','LA IGLESIA'),
-("Así que en mil seiscientos treinta y tres lo juzgaron, y lo obligaron a decir que estaba equivocado.",'interior:tormenta','dron,cerca','mesa 0 -2.4; libro 0 -2.4 .6 @1.6; muro 0 -5','sabio 0 .6 0 alarma; monje -1.6 -3.4 10; rey 0 -3.6 0 duda; monje 1.6 -3.4 -10','1633','shake'),
+("El problema es que eso chocaba con lo que enseñaba la Iglesia en esa época.",'interior:sala','lado,cara','libro 0 1.6 .8 @1; bandera 3.6 -4','sabio 0 0 0 duda; monje -2.2 -.6 40 duda señala; monje 2.2 -.6 -40 normal','LA IGLESIA'),
+("Así que en mil seiscientos treinta y tres lo juzgaron, y lo obligaron a decir que estaba equivocado.",'interior:tormenta','dron,cerca','mesa 0 -2.4; libro 0 -2.4 .6 @1.6; muro 0 -5','sabio 0 .6 0 alarma; monje -1.6 -3.4 10 enojo; monje 0 -3.6 0 duda; monje 1.6 -3.4 -10 enojo','1633','shake'),
 ("Pasó sus últimos años arrestado en su propia casa, y aun así siguió trabajando.",'interior:noche','cerca,orbita','mesa 0 -1.6; libro 0 -1.6 .7 @1.9; fuego 3.6 -4 .5; cama -4 -3','sabio -1.4 0 40 alivio escribe','ARRESTADO'),
 ("Y al final, tenía razón. ¿Y tú, habrías defendido tu idea como él?",'espacio:espacio','heroe,amplio','tierra 0 -4 1.1 @-.4; interrogacion 2.4 -1','','¿Y TÚ?'),
 ])
