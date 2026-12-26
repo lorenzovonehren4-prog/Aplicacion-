@@ -2,76 +2,316 @@
  {
   "id": "s0",
   "t": "Estas personas ataron una estatua de cuatro toneladas, y la hicieron caminar.",
-  "gap": 0.25
+  "gap": 0.5,
+  "dur": 4.45,
+  "pal": [
+   0,
+   0.29,
+   0.77,
+   1.31,
+   1.55,
+   1.99,
+   2.13,
+   2.45,
+   3.03,
+   3.49,
+   3.61,
+   3.93
+  ]
  },
  {
   "id": "s1",
   "t": "Y la llevaban de pie, como cuando mueves una refrigeradora.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.87,
+  "pal": [
+   0,
+   0.1,
+   0.24,
+   0.58,
+   0.76,
+   1.0,
+   1.36,
+   1.64,
+   1.9,
+   2.1
+  ]
  },
  {
   "id": "s2",
   "t": "La idea viene de Rapa Nui, la isla de Pascua, en medio del Pacífico.",
-  "gap": 0.2
+  "gap": 0.37,
+  "dur": 3.68,
+  "pal": [
+   0,
+   0.16,
+   0.36,
+   0.6,
+   0.8,
+   1.211,
+   1.54,
+   1.62,
+   1.84,
+   1.96,
+   2.62,
+   2.7,
+   2.9,
+   3.1
+  ]
  },
  {
   "id": "s3",
   "t": "Ahí hay casi mil moáis, y alguno pesa como doce elefantes.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.27,
+  "pal": [
+   0.06,
+   0.45,
+   0.65,
+   0.87,
+   1.31,
+   1.73,
+   2.29,
+   2.69,
+   2.97,
+   3.17,
+   3.55
+  ]
  },
  {
   "id": "s4",
   "t": "¿Y cómo llegaron hasta la costa? Pues la tradición de la isla dice que caminando.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.47,
+  "pal": [
+   0,
+   0.12,
+   0.36,
+   0.74,
+   0.96,
+   1.06,
+   1.94,
+   2.12,
+   2.28,
+   2.7,
+   2.84,
+   2.94,
+   3.24,
+   3.58,
+   3.78
+  ]
  },
  {
   "id": "s5",
   "t": "Muchos expertos no lo creían. Pensaban que los llevaron echados, sobre troncos.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.29,
+  "pal": [
+   0.05,
+   0.43,
+   0.91,
+   1.07,
+   1.19,
+   1.89,
+   2.27,
+   2.41,
+   2.53,
+   2.89,
+   3.25,
+   3.73
+  ]
  },
  {
   "id": "s6",
   "t": "Pero junto a los caminos había moáis rotos, como si se hubieran caído mientras andaban.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.56,
+  "pal": [
+   0,
+   0.12,
+   0.34,
+   0.5,
+   0.6,
+   1.02,
+   1.36,
+   1.8,
+   2.5,
+   2.74,
+   2.94,
+   3.12,
+   3.36,
+   3.72,
+   4.0
+  ]
  },
  {
   "id": "s7",
   "t": "Y ésos tienen algo raro: están inclinados hacia adelante.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.3,
+  "pal": [
+   0,
+   0.15,
+   0.35,
+   0.63,
+   0.85,
+   1.57,
+   1.83,
+   2.55,
+   2.77
+  ]
  },
  {
   "id": "s8",
   "t": "Así, el propio peso los empuja, y la base redondeada los deja girar.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.87,
+  "pal": [
+   0.06,
+   0.45,
+   0.79,
+   0.99,
+   1.31,
+   1.47,
+   1.93,
+   2.17,
+   2.29,
+   2.49,
+   3.05,
+   3.25,
+   3.49
+  ]
  },
  {
   "id": "s9",
   "t": "Entonces tiras de un lado, y el otro da un pasito. Tiras del otro, y da otro pasito.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.83,
+  "pal": [
+   0,
+   0.43,
+   0.87,
+   0.95,
+   1.03,
+   1.27,
+   1.57,
+   1.67,
+   1.83,
+   1.99,
+   2.09,
+   2.89,
+   3.25,
+   3.39,
+   3.63,
+   3.97,
+   4.07,
+   4.31
+  ]
  },
  {
   "id": "s10",
   "t": "Y con una cuerda atrás lo sujetan, para que no se caiga de cara.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.99,
+  "pal": [
+   0,
+   0.11,
+   0.25,
+   0.43,
+   0.73,
+   0.95,
+   1.17,
+   1.59,
+   1.95,
+   2.09,
+   2.19,
+   2.31,
+   2.55,
+   2.69
+  ]
  },
  {
   "id": "s11",
   "t": "Los arqueólogos Hunt y Lipo hicieron una réplica, y lo probaron.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.47,
+  "pal": [
+   0,
+   0.14,
+   0.7,
+   1.02,
+   1.22,
+   1.46,
+   1.94,
+   2.1,
+   2.56,
+   2.86,
+   2.98
+  ]
  },
  {
   "id": "s12",
   "t": "Y dieciocho personas la movieron cien metros en cuarenta minutos.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.49,
+  "pal": [
+   0,
+   0.12,
+   0.52,
+   1.06,
+   1.26,
+   1.6,
+   1.92,
+   2.3,
+   2.58,
+   2.84
+  ]
  },
  {
   "id": "s13",
   "t": "¿Entonces ya está resuelto? No. Esto prueba que se podía hacer, no que lo hicieran así.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.17,
+  "pal": [
+   0,
+   0.32,
+   0.6,
+   0.78,
+   1.76,
+   2.32,
+   2.58,
+   2.84,
+   3.04,
+   3.18,
+   3.44,
+   4.16,
+   4.26,
+   4.4,
+   4.5,
+   4.86
+  ]
  },
  {
   "id": "s14",
   "t": "¿Y tú, qué crees? ¿A, que caminaron, o B, que los arrastraron? Comenta tu letra.",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.87,
+  "pal": [
+   0,
+   0.12,
+   0.44,
+   0.5,
+   1.18,
+   1.66,
+   1.7,
+   2.2,
+   2.58,
+   2.92,
+   2.94,
+   3.06,
+   4.08,
+   4.36,
+   4.52
+  ]
  }
 ]
