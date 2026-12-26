@@ -11,7 +11,8 @@
     "ola"
    ]
   ],
-  "dur": 3.071
+  "dur": 3.6,
+  "voz": "J"
  },
  {
   "id": "s1",
@@ -19,12 +20,13 @@
   "gap": 0.2,
   "v": "J",
   "son": [],
-  "dur": 2.374
+  "dur": 2.825,
+  "voz": "J"
  },
  {
   "id": "s2",
   "t": "Años antes, en el mar, el viento rizaba cada estela… menos dos.",
-  "gap": 0.2,
+  "gap": 0.3,
   "v": "J",
   "son": [
    [
@@ -32,7 +34,8 @@
     "viento"
    ]
   ],
-  "dur": 3.588
+  "dur": 4.121,
+  "voz": "J"
  },
  {
   "id": "s3",
@@ -41,12 +44,13 @@
   "v": "C",
   "pausa": 0.25,
   "son": [],
-  "dur": 2.388
+  "dur": 2.546,
+  "voz": "C"
  },
  {
   "id": "s4",
   "t": "¡Los cocineros! Habían tirado su agua grasienta.",
-  "gap": 0.2,
+  "gap": 0.3,
   "v": "C",
   "son": [
    [
@@ -54,15 +58,17 @@
     "beber"
    ]
   ],
-  "dur": 3.23
+  "dur": 2.928,
+  "voz": "C"
  },
  {
   "id": "s5",
   "t": "No le hizo caso. Años después, en Londres, lo probó.",
-  "gap": 0.2,
+  "gap": 0.3,
   "v": "J",
   "son": [],
-  "dur": 3.925
+  "dur": 3.06,
+  "voz": "J"
  },
  {
   "id": "s6",
@@ -80,7 +86,8 @@
     "error"
    ]
   ],
-  "dur": 3.236
+  "dur": 3.894,
+  "voz": "C"
  },
  {
   "id": "s7",
@@ -89,7 +96,8 @@
   "v": "J",
   "pausa": 0.75,
   "son": [],
-  "dur": 3.855
+  "dur": 3.498,
+  "voz": "J"
  },
  {
   "id": "s8",
@@ -103,23 +111,26 @@
     "idea"
    ]
   ],
-  "dur": 3.458
+  "dur": 3.699,
+  "voz": "J"
  },
  {
   "id": "s9",
   "t": "¿El truco? El viento se agarra a las arruguitas del agua.",
-  "gap": 0.2,
+  "gap": 0.3,
   "v": "J",
   "son": [],
-  "dur": 3.336
+  "dur": 3.241,
+  "voz": "J"
  },
  {
   "id": "s10",
   "t": "El aceite se estira en una piel finísima, y las borra.",
-  "gap": 0.2,
+  "gap": 0.3,
   "v": "J",
   "son": [],
-  "dur": 2.612
+  "dur": 3.183,
+  "voz": "J"
  },
  {
   "id": "s11",
@@ -133,7 +144,8 @@
     "risa"
    ]
   ],
-  "dur": 3.018
+  "dur": 3.519,
+  "voz": "C"
  },
  {
   "id": "s12",
@@ -147,7 +159,8 @@
     "ola"
    ]
   ],
-  "dur": 3.082
+  "dur": 2.666,
+  "voz": "C"
  },
  {
   "id": "s13",
@@ -155,7 +168,8 @@
   "gap": 0.2,
   "v": "J",
   "son": [],
-  "dur": 2.73
+  "dur": 2.955,
+  "voz": "J"
  },
  {
   "id": "s14",
@@ -163,6 +177,7 @@
   "gap": 0.5,
   "v": "J",
   "son": [],
-  "dur": 6.3
+  "dur": 5.243,
+  "voz": "J"
  }
 ]
