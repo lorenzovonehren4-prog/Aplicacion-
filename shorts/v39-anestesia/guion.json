@@ -1,58 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Antes las operaciones se hacían con el paciente despierto.",
-  "gap": 0.3,
-  "dur": 3.677,
-  "voz": "M"
+  "t": "Hubo una época en que te operaban despierto, sintiéndolo todo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Los mejores cirujanos eran los más rápidos.",
-  "gap": 0.2,
-  "dur": 2.715,
-  "voz": "M"
+  "t": "Por eso los mejores cirujanos eran los más rápidos.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "En mil ochocientos cuarenta y seis, en Boston, un dentista probó algo nuevo.",
-  "gap": 0.2,
-  "dur": 4.807,
-  "voz": "M"
+  "t": "Pero en mil ochocientos cuarenta y seis, en Boston, un dentista probó algo nuevo.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "William Morton hizo que un paciente respirara éter antes de operarlo.",
-  "gap": 0.2,
-  "dur": 4.282,
-  "voz": "M"
+  "t": "Se llamaba William Morton, e hizo que un paciente respirara éter antes de la operación.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "El cirujano cortó, y el paciente no gritó.",
-  "gap": 0.3,
-  "dur": 2.663,
-  "voz": "M"
+  "t": "Entonces el cirujano cortó, y el paciente no gritó.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Se cuenta que el cirujano dijo: señores, esto no es ningún engaño.",
-  "gap": 0.3,
-  "dur": 4.391,
-  "voz": "P"
+  "t": "Se cuenta que el cirujano miró a todos y dijo: señores, esto no es ningún engaño.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "La noticia cruzó el océano en pocas semanas.",
-  "gap": 0.3,
-  "dur": 2.504,
-  "voz": "N"
+  "t": "Y la noticia cruzó el océano en pocas semanas.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Gracias a ese día puedes dormir en un quirófano. ¿Lo habías pensado?",
-  "gap": 0.5,
-  "dur": 4.304,
-  "voz": "M"
+  "t": "Gracias a ese día, hoy te duermes cuando te operan. ¿Lo habías pensado alguna vez?",
+  "gap": 0.5
  }
 ]

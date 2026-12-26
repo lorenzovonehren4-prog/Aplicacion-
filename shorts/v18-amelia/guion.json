@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Una de las aviadoras más famosas desapareció sin dejar rastro.",
-  "gap": 0.188,
-  "dur": 4.493
+  "t": "Esta mujer era una de las aviadoras más famosas del mundo, y desapareció sin dejar rastro.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Amelia Earhart fue la primera mujer en cruzar sola el Atlántico en avión.",
-  "gap": 0.276,
-  "dur": 4.178
+  "t": "Se llamaba Amelia Earhart, y fue la primera mujer en cruzar sola el Atlántico en avión.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "En mil novecientos treinta y siete quiso dar la vuelta al mundo.",
-  "gap": 0.248,
-  "dur": 3.248
+  "t": "Pero ella quería más, y en mil novecientos treinta y siete salió a darle la vuelta al mundo.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Ya llevaba recorrida la mayor parte del camino, con su navegante Fred Noonan.",
-  "gap": 0.292,
-  "dur": 3.958
+  "t": "Ya había hecho la mayor parte del camino, junto a su navegante, Fred Noonan.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Debían aterrizar en una isla diminuta en medio del Pacífico.",
-  "gap": 0.308,
-  "dur": 3.265
+  "t": "Ahora les tocaba aterrizar en una isla diminuta, en medio del Pacífico.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Sus últimos mensajes decían que no veían la isla y que quedaba poco combustible.",
-  "gap": 0.344,
-  "dur": 4.328
+  "t": "Pero en sus últimos mensajes dijo que no veían la isla, y que les quedaba poco combustible.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "La buscaron con barcos y aviones, sin encontrarla.",
-  "gap": 0.364,
-  "dur": 3.167
+  "t": "La buscaron con barcos y con aviones, y no la encontraron.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Muchos creen que cayó al mar. ¿Cuál es tu teoría?",
-  "gap": 0.5,
-  "dur": 3.546
+  "t": "Muchos creen que cayó al mar, pero nadie lo ha podido probar. ¿Tú qué crees que pasó?",
+  "gap": 0.5
  }
 ]

@@ -1,58 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "El alfabeto que usan millones de ciegos lo creó un adolescente.",
-  "gap": 0.3,
-  "dur": 4.003,
-  "voz": "M"
+  "t": "El alfabeto que usan millones de personas ciegas lo creó un adolescente.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Louis Braille se hirió un ojo de niño, con una herramienta de su padre.",
-  "gap": 0.2,
-  "dur": 4.493,
-  "voz": "M"
+  "t": "Se llamaba Louis Braille, y de niño se hirió un ojo con una herramienta de su papá.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "A los cinco años ya no veía nada.",
-  "gap": 0.2,
-  "dur": 2.088,
-  "voz": "M"
+  "t": "A los cinco años, ya no veía nada.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "En su escuela para ciegos, había muy pocos libros, enormes y lentísimos de leer.",
-  "gap": 0.2,
-  "dur": 5.369,
-  "voz": "M"
+  "t": "En su escuela para ciegos había muy pocos libros, y eran enormes y lentísimos de leer.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Conoció un sistema militar de puntos, para leer mensajes en la oscuridad.",
-  "gap": 0.3,
-  "dur": 4.53,
-  "voz": "M"
+  "t": "Pero un día conoció un sistema militar de puntos, para leer mensajes en la oscuridad.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Lo simplificó a solo seis puntos. Lo terminó con unos quince años.",
-  "gap": 0.3,
-  "dur": 3.762,
-  "voz": "E"
+  "t": "Entonces lo simplificó a sólo seis puntos, y lo terminó cuando tenía unos quince años.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Su escuela tardó años en aceptarlo oficialmente.",
-  "gap": 0.3,
-  "dur": 3.048,
-  "voz": "M"
+  "t": "Y aunque funcionaba, su propia escuela tardó años en aceptarlo.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Hoy se usa en todo el mundo. ¿Lo habías tocado alguna vez?",
-  "gap": 0.5,
-  "dur": 3.327,
-  "voz": "E"
+  "t": "Hoy se usa en todo el mundo. ¿Alguna vez lo has tocado?",
+  "gap": 0.5
  }
 ]

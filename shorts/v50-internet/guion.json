@@ -1,7 +1,7 @@
 [
  {
   "id": "s0",
-  "t": "El primer mensaje de internet fue solo dos letras, porque todo se cayó.",
+  "t": "El primer mensaje de internet fueron sólo dos letras, porque todo se cayó.",
   "gap": 0.25
  },
  {
@@ -11,38 +11,32 @@
  },
  {
   "id": "s2",
-  "t": "Querían conectar dos computadoras separadas por cientos de kilómetros.",
-  "gap": 0.2,
-  "dur": 3.29
+  "t": "Querían conectar dos computadoras que estaban a cientos de kilómetros.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Un estudiante empezó a escribir la palabra login.",
-  "gap": 0.2,
-  "dur": 2.258
+  "t": "Entonces un estudiante empezó a escribir la palabra login.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Llegó la ele. Luego la o. Y el sistema se colgó.",
-  "gap": 0.2,
-  "dur": 4.35
+  "t": "Llegó la ele, luego llegó la o, y ahí el sistema se colgó.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Así que lo primero que se envió fue: lo.",
-  "gap": 0.2,
-  "dur": 2.029
+  "t": "Así que lo primero que se mandó en la historia fue: lo.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Una hora después, ya lo habían arreglado.",
-  "gap": 0.2,
-  "dur": 2.18
+  "t": "Más o menos una hora después, ya lo habían arreglado.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "De esas dos letras salió todo lo que ves hoy. ¿Cuál fue tu primer mensaje?",
-  "gap": 0.5,
-  "dur": 4.25
+  "t": "Y de esas dos letras salió todo lo que ves hoy. ¿Te acuerdas de cuál fue tu primer mensaje?",
+  "gap": 0.5
  }
 ]

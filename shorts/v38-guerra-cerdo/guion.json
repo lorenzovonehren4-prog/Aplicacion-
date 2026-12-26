@@ -1,58 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Dos potencias estuvieron a punto de ir a la guerra por un cerdo.",
-  "gap": 0.3,
-  "dur": 3.605,
-  "voz": "C"
+  "t": "Dos países enormes estuvieron a punto de ir a la guerra por culpa de este cerdo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "La isla de San Juan la reclamaban Estados Unidos y Gran Bretaña.",
-  "gap": 0.2,
-  "dur": 3.655,
-  "voz": "C"
+  "t": "Es que había una isla, San Juan, que querían Estados Unidos y Gran Bretaña.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Un granjero estadounidense encontró un cerdo comiéndose sus patatas.",
-  "gap": 0.2,
-  "dur": 3.882,
-  "voz": "C"
+  "t": "Un día, un granjero estadounidense encontró un cerdo comiéndose sus papas.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Se enfadó, y le disparó.",
-  "gap": 0.2,
-  "dur": 1.37,
-  "voz": "C"
+  "t": "Se enojó tanto, que le disparó.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "El cerdo era de un empleado de una compañía británica.",
-  "gap": 0.3,
-  "dur": 3.076,
-  "voz": "C"
+  "t": "Pero resulta que el cerdo era de un empleado de una compañía británica.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Los dos países enviaron soldados y barcos de guerra.",
-  "gap": 0.3,
-  "dur": 2.768,
-  "voz": "N"
+  "t": "Y entonces los dos países mandaron soldados, y barcos de guerra.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Pero los mandos ordenaron no disparar. La única víctima fue el cerdo.",
-  "gap": 0.2,
-  "dur": 3.938,
-  "voz": "C"
+  "t": "Por suerte, los jefes ordenaron no disparar. Y la única víctima fue el cerdo.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Años después, un árbitro dio la isla a Estados Unidos. ¿Qué te parece?",
-  "gap": 0.5,
-  "dur": 4.0,
-  "voz": "C"
+  "t": "Años después, un árbitro le dio la isla a Estados Unidos. ¿A ti te parece justo?",
+  "gap": 0.5
  }
 ]

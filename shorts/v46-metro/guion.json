@@ -1,58 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "El primer metro del mundo funcionaba con locomotoras de humo, bajo tierra.",
-  "gap": 0.3,
-  "dur": 4.224,
-  "voz": "E"
+  "t": "El primer metro del mundo iba bajo tierra, con locomotoras que echaban humo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Las calles de Londres estaban siempre atascadas.",
-  "gap": 0.2,
-  "dur": 2.507,
-  "voz": "E"
+  "t": "Es que las calles de Londres estaban siempre atascadas.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "La idea fue mover los trenes por debajo de la ciudad.",
-  "gap": 0.2,
-  "dur": 2.775,
-  "voz": "E"
+  "t": "Entonces alguien dijo: ¿y si metemos los trenes por debajo de la ciudad?",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Cavaron una zanja enorme en las calles y luego la taparon.",
-  "gap": 0.3,
-  "dur": 2.996,
-  "voz": "E"
+  "t": "Así que cavaron una zanja enorme en las calles, y luego la taparon.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "El primer día subieron decenas de miles de personas.",
-  "gap": 0.3,
-  "dur": 2.913,
-  "voz": "N"
+  "t": "Y el primer día se subieron decenas de miles de personas.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "El humo era tan molesto que costaba respirar.",
-  "gap": 0.2,
-  "dur": 2.46,
-  "voz": "E"
+  "t": "Pero había tanto humo, que costaba respirar.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Años después llegaron los trenes eléctricos.",
-  "gap": 0.2,
-  "dur": 2.377,
-  "voz": "E"
+  "t": "Hasta que años después, por fin llegaron los trenes eléctricos.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Hoy millones lo usan cada día. ¿Habrías viajado en el primero?",
-  "gap": 0.5,
-  "dur": 3.533,
-  "voz": "E"
+  "t": "Hoy lo usan millones de personas cada día. ¿Y tú, te habrías subido al primero?",
+  "gap": 0.5
  }
 ]

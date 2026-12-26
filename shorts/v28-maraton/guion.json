@@ -1,21 +1,18 @@
 [
  {
   "id": "s0",
-  "t": "La maratón nació de un hombre que, según la leyenda, murió al terminar de correr.",
-  "gap": 0.34,
-  "dur": 4.809
+  "t": "Según la leyenda, la maratón nació porque este hombre murió al terminar de correr.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Los persas desembarcan cerca de Atenas.",
-  "gap": 0.2,
-  "dur": 2.251
+  "t": "Todo empieza cuando los persas desembarcan cerca de Atenas.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Los atenienses, mucho menos numerosos, les hicieron frente en Maratón.",
-  "gap": 0.2,
-  "dur": 3.929
+  "t": "Los atenienses eran muchos menos, pero les hicieron frente en un lugar llamado Maratón.",
+  "gap": 0.2
  },
  {
   "id": "s3",
@@ -25,26 +22,22 @@
  },
  {
   "id": "s4",
-  "t": "Un mensajero corrió hasta la ciudad para dar la noticia.",
-  "gap": 0.2,
-  "dur": 2.757
+  "t": "Entonces un mensajero corrió hasta la ciudad para dar la noticia.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Llegó, dijo: hemos vencido, y cayó muerto.",
-  "gap": 0.2,
-  "dur": 2.623
+  "t": "Llegó, dijo: ¡hemos vencido!, y cayó muerto.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Esa escena se escribió siglos después, así que probablemente es leyenda.",
-  "gap": 0.2,
-  "dur": 4.252
+  "t": "Pero ojo, esa escena se escribió siglos después, así que probablemente es una leyenda.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Aun así, hoy millones corren esos cuarenta y dos kilómetros. ¿Tú podrías?",
-  "gap": 0.5,
-  "dur": 4.611
+  "t": "Aun así, hoy millones de personas corren esos cuarenta y dos kilómetros. ¿Y tú, podrías?",
+  "gap": 0.5
  }
 ]

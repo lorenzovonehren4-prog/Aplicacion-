@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Una epidemia encerró a un estudiante en casa, y él cambió la ciencia.",
-  "gap": 0.34,
-  "dur": 4.683
+  "t": "Una epidemia encerró a este estudiante en su casa, y ahí cambió la ciencia.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "La peste obligó a cerrar la universidad de Cambridge.",
-  "gap": 0.2,
-  "dur": 2.038
+  "t": "La peste había obligado a cerrar la universidad de Cambridge.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Isaac Newton, con veintidós años, volvió a la casa de campo de su familia.",
-  "gap": 0.2,
-  "dur": 4.385
+  "t": "Así que Isaac Newton, con veintidós años, se volvió a la casa de campo de su familia.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Allí pensó en la luz, en las matemáticas y en el movimiento.",
-  "gap": 0.2,
-  "dur": 3.418
+  "t": "Y ahí, sin clases, se puso a pensar en la luz, en las matemáticas y en el movimiento.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Con un prisma, mostró que la luz blanca esconde todos los colores.",
-  "gap": 0.2,
-  "dur": 4.08
+  "t": "Con un prisma demostró que la luz blanca esconde todos los colores.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Según contó él mismo, ver caer una manzana lo hizo preguntarse por qué caía hacia abajo.",
-  "gap": 0.2,
-  "dur": 4.734
+  "t": "Y él mismo contó que, al ver caer una manzana, se preguntó por qué caía siempre hacia abajo.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "La misma fuerza que la hacía caer mantenía la Luna girando.",
-  "gap": 0.2,
-  "dur": 3.315
+  "t": "Entonces entendió algo enorme: la misma fuerza que la hacía caer, mantenía a la Luna girando.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "La idea de que le cayó en la cabeza es un adorno. ¿Tú te la creías?",
-  "gap": 0.5,
-  "dur": 3.063
+  "t": "Eso sí, que le cayó en la cabeza es puro adorno. ¿Tú te la creías?",
+  "gap": 0.5
  }
 ]

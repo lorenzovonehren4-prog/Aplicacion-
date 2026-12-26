@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que se cuenta que un hombre sobrevivió a un veneno capaz de matar a varios?",
-  "gap": 0.25,
-  "dur": 4.225
+  "t": "Se cuenta que a este hombre le dieron veneno para matar a varios, y no le hizo nada.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Se llamaba Rasputín, un campesino ruso con fama de sanador.",
-  "gap": 0.2,
-  "dur": 3.693
+  "t": "Se llamaba Rasputín, y era un campesino ruso con fama de sanador.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Ganó la confianza de los zares porque parecía aliviar la enfermedad de su hijo.",
-  "gap": 0.2,
-  "dur": 4.054
+  "t": "Se ganó la confianza de los zares, porque parecía que aliviaba la enfermedad de su hijo.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Su influencia enfureció a muchos nobles.",
-  "gap": 0.2,
-  "dur": 2.276
+  "t": "Pero tenía tanta influencia, que muchos nobles estaban furiosos.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "En diciembre de mil novecientos dieciséis, el príncipe Yusúpov lo invitó a su palacio.",
-  "gap": 0.2,
-  "dur": 4.977
+  "t": "Así que en diciembre de mil novecientos dieciséis, el príncipe Yusúpov lo invitó a su palacio.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Según el propio príncipe, le dieron pasteles envenenados, y no le hicieron efecto.",
-  "gap": 0.2,
-  "dur": 4.969
+  "t": "Según el mismo príncipe, le dieron pasteles envenenados, y no le hicieron efecto.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Entonces le dispararon. La autopsia indica que murió de un tiro, así que mucho es leyenda.",
-  "gap": 0.2,
-  "dur": 6.086
+  "t": "Entonces le dispararon. Y la autopsia dice que murió de un tiro, así que lo del veneno puede ser leyenda.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Poco después cayó la monarquía rusa. ¿Casualidad?",
-  "gap": 0.5,
-  "dur": 3.647
+  "t": "Pero mira esto: poco después cayó la monarquía rusa. ¿Fue casualidad?",
+  "gap": 0.5
  }
 ]

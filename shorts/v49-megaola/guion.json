@@ -1,7 +1,7 @@
 [
  {
   "id": "s0",
-  "t": "Una vez se levantó una ola más alta que un rascacielos.",
+  "t": "Una vez, el agua llegó más alto que un rascacielos.",
   "gap": 0.25
  },
  {
@@ -12,33 +12,28 @@
  },
  {
   "id": "s2",
-  "t": "Un terremoto hizo caer millones de toneladas de roca al agua.",
-  "gap": 0.2,
-  "dur": 3.429
+  "t": "Hubo un terremoto, y millones de toneladas de roca se cayeron al agua.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "El golpe lanzó el agua hasta la ladera de enfrente.",
-  "gap": 0.2,
-  "dur": 2.686
+  "t": "El golpe fue tan fuerte, que lanzó el agua contra la ladera de enfrente.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Arrancó árboles hasta una altura de más de quinientos metros.",
-  "gap": 0.2,
-  "dur": 3.449
+  "t": "Y arrancó árboles que estaban a más de quinientos metros de altura.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Un padre y su hijo estaban pescando en un barco, y la ola los levantó.",
-  "gap": 0.2,
-  "dur": 4.019
+  "t": "Justo ahí estaban pescando un padre y su hijo, y la ola levantó su barco.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Increíblemente, sobrevivieron.",
-  "gap": 0.2,
-  "dur": 2.033
+  "t": "Y aunque parezca increíble, sobrevivieron.",
+  "gap": 0.2
  },
  {
   "id": "s7",

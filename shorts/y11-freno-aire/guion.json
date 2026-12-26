@@ -1,92 +1,328 @@
 [
  {
   "id": "s0",
-  "t": "Se rompe la manguera del freno… y el tren se para solo.",
-  "gap": 0.37,
-  "dur": 3.788
+  "t": "A este tren se le acaba de romper la manguera del freno… y el tren se para solo.",
+  "gap": 0.5,
+  "dur": 4.18,
+  "pal": [
+   0,
+   0.12,
+   0.32,
+   0.62,
+   0.88,
+   0.98,
+   1.16,
+   1.34,
+   1.64,
+   1.84,
+   2.28,
+   2.46,
+   2.82,
+   3.22,
+   3.34,
+   3.52,
+   3.66,
+   3.8
+  ]
  },
  {
   "id": "s1",
-  "t": "¿No debería quedarse sin frenos?",
-  "gap": 0.301,
-  "dur": 1.456
+  "t": "¿Pero no debería quedarse sin frenos?",
+  "gap": 0.5,
+  "dur": 1.99,
+  "pal": [
+   0,
+   0.18,
+   0.6,
+   0.92,
+   1.34,
+   1.58
+  ]
  },
  {
   "id": "s2",
-  "t": "Durante años, para frenar, unos hombres corrían por los techos,",
-  "gap": 0.155,
-  "dur": 3.445
+  "t": "Mira, durante años, para frenar un tren, unos hombres tenían que correr por los techos,",
+  "gap": 0.15,
+  "dur": 4.63,
+  "pal": [
+   0,
+   0.63,
+   0.73,
+   1.43,
+   1.49,
+   1.75,
+   1.87,
+   2.39,
+   2.53,
+   2.77,
+   3.07,
+   3.31,
+   3.73,
+   3.97,
+   4.17
+  ]
  },
  {
   "id": "s3",
-  "t": "girando una rueda en cada vagón. Con lluvia, y en marcha.",
-  "gap": 0.282,
-  "dur": 3.838
+  "t": "girando una rueda en cada vagón. Con lluvia, y con el tren en marcha.",
+  "gap": 0.38,
+  "dur": 4.01,
+  "pal": [
+   0,
+   0.39,
+   0.59,
+   1.01,
+   1.15,
+   1.37,
+   2.11,
+   2.35,
+   2.71,
+   3.01,
+   3.19,
+   3.31,
+   3.47,
+   3.63
+  ]
  },
  {
   "id": "s4",
-  "t": "Un oficio tranquilo, vamos.",
-  "gap": 0.31,
-  "dur": 1.533
+  "t": "Un trabajo tranquilo, vamos.",
+  "gap": 0.39,
+  "dur": 1.37,
+  "pal": [
+   0.02,
+   0.14,
+   0.4,
+   1.02
+  ]
  },
  {
   "id": "s5",
-  "t": "En mil ochocientos sesenta y nueve, George Westinghouse propuso frenar con aire.",
-  "gap": 0.301,
-  "dur": 3.781
+  "t": "Entonces, en mil ochocientos sesenta y nueve, George Westinghouse propuso frenar con aire.",
+  "gap": 0.45,
+  "dur": 4.72,
+  "pal": [
+   0.04,
+   0.86,
+   0.96,
+   1.15,
+   1.72,
+   2.1,
+   2.195,
+   2.48,
+   2.64,
+   3.2,
+   3.64,
+   4.06,
+   4.26
+  ]
  },
  {
   "id": "s6",
-  "t": "Se cuenta que, en el primer viaje, había un carro cruzado en la vía. Paró a unos pasos.",
-  "gap": 0.377,
-  "dur": 5.329
+  "t": "Se cuenta que en el primer viaje había un carro cruzado en la vía, y el tren paró a unos pasos.",
+  "gap": 0.48,
+  "dur": 4.98,
+  "pal": [
+   0,
+   0.15,
+   0.35,
+   0.53,
+   0.65,
+   0.73,
+   0.95,
+   1.25,
+   1.63,
+   1.83,
+   2.11,
+   2.63,
+   2.75,
+   2.83,
+   3.05,
+   3.57,
+   3.71,
+   3.87,
+   4.19,
+   4.31,
+   4.47
+  ]
  },
  {
   "id": "s7",
-  "t": "Pero tenía trampa. Para apretar las ruedas, había que mandar aire por un tubo.",
-  "gap": 0.316,
-  "dur": 4.183
+  "t": "Pero tenía una trampa: para apretar las ruedas, había que mandar aire por un tubo.",
+  "gap": 0.46,
+  "dur": 4.31,
+  "pal": [
+   0,
+   0.17,
+   0.53,
+   0.75,
+   1.37,
+   1.63,
+   2.05,
+   2.17,
+   2.71,
+   2.87,
+   3.03,
+   3.29,
+   3.55,
+   3.79,
+   3.93
+  ]
  },
  {
   "id": "s8",
-  "t": "¿Y si el tubo se rompía? Adiós, frenos.",
-  "gap": 0.364,
-  "dur": 2.691
+  "t": "¿Y si el tubo se rompía? Te quedabas sin frenos.",
+  "gap": 0.38,
+  "dur": 2.54,
+  "pal": [
+   0,
+   0.14,
+   0.26,
+   0.36,
+   0.58,
+   0.68,
+   1.46,
+   1.58,
+   1.96,
+   2.12
+  ]
  },
  {
   "id": "s9",
-  "t": "Tres años después, le dio la vuelta: cada vagón, con su propio depósito de aire.",
-  "gap": 0.297,
-  "dur": 4.485
+  "t": "Así que tres años después le dio la vuelta a la idea: puso en cada vagón su propio depósito de aire.",
+  "gap": 0.44,
+  "dur": 5.46,
+  "pal": [
+   0.06,
+   0.32,
+   0.46,
+   0.68,
+   0.9,
+   1.24,
+   1.58,
+   1.72,
+   1.84,
+   2.22,
+   2.38,
+   2.42,
+   3.14,
+   3.34,
+   3.52,
+   3.72,
+   4.06,
+   4.22,
+   4.5,
+   5.02,
+   5.14
+  ]
  },
  {
   "id": "s10",
-  "t": "El tubo va siempre lleno, y mientras empuja, una válvula deja las ruedas libres.",
-  "gap": 0.31,
-  "dur": 4.133
+  "t": "Ahora el tubo va siempre lleno, y mientras empuja, una válvula deja las ruedas libres.",
+  "gap": 0.46,
+  "dur": 4.72,
+  "pal": [
+   0.06,
+   0.4,
+   0.58,
+   0.86,
+   0.98,
+   1.26,
+   2.08,
+   2.18,
+   2.42,
+   3.04,
+   3.2,
+   3.52,
+   3.78,
+   3.92,
+   4.28
+  ]
  },
  {
   "id": "s11",
-  "t": "Si el aire se escapa, la válvula baja, y el depósito aprieta el freno.",
-  "gap": 0.313,
-  "dur": 3.785
+  "t": "Pero si el aire se escapa, la válvula baja, y el depósito aprieta el freno.",
+  "gap": 0.5,
+  "dur": 3.87,
+  "pal": [
+   0,
+   0.16,
+   0.3,
+   0.42,
+   0.58,
+   0.76,
+   1.36,
+   1.42,
+   1.72,
+   1.98,
+   2.32,
+   2.42,
+   2.92,
+   3.42,
+   3.52
+  ]
  },
  {
   "id": "s12",
-  "t": "¿Manguera rota? Frena. ¿Vagón suelto? También frena.",
-  "gap": 0.332,
-  "dur": 3.424
+  "t": "¿Se rompe la manguera? Frena. ¿Se suelta un vagón? También frena.",
+  "gap": 0.33,
+  "dur": 3.76,
+  "pal": [
+   0.01,
+   0.11,
+   0.35,
+   0.47,
+   0.73,
+   1.79,
+   1.97,
+   2.27,
+   2.37,
+   2.93,
+   3.21
+  ]
  },
  {
   "id": "s13",
-  "t": "Más de un siglo después, los trenes aún usan esa idea.",
-  "gap": 0.37,
-  "dur": 3.507
+  "t": "Y más de un siglo después, los trenes todavía usan esa idea.",
+  "gap": 0.46,
+  "dur": 3.41,
+  "pal": [
+   0.06,
+   0.28,
+   0.46,
+   0.6,
+   0.72,
+   0.94,
+   1.54,
+   1.64,
+   2.02,
+   2.3,
+   2.8,
+   2.98
+  ]
  },
  {
   "id": "s14",
-  "t": "¿Qué trabajo eliges? ¿A, maquinista, o B, correr por los techos? Comenta tu letra.",
+  "t": "¿Y tú, qué trabajo eliges? ¿A, maquinista, o B, correr por los techos? Comenta tu letra.",
   "gap": 0.5,
-  "dur": 5.29
+  "dur": 6.03,
+  "pal": [
+   0,
+   0.13,
+   0.25,
+   0.65,
+   0.91,
+   1.79,
+   1.91,
+   3.17,
+   3.25,
+   3.81,
+   4.09,
+   4.25,
+   4.41,
+   4.75,
+   5.55,
+   5.71
+  ]
  }
 ]

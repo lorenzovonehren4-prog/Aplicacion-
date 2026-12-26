@@ -1,58 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "El arma más mortal de la conquista de América era invisible.",
-  "gap": 0.3,
-  "dur": 3.999,
-  "voz": "B"
+  "t": "El arma más mortal de la conquista de América no la podía ver nadie.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Era la viruela, una enfermedad que no existía en el continente.",
-  "gap": 0.2,
-  "dur": 3.985,
-  "voz": "M"
+  "t": "Era la viruela, una enfermedad que no existía en este continente.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "En Europa llevaba siglos circulando, y muchos adultos ya la habían superado.",
-  "gap": 0.2,
-  "dur": 4.814,
-  "voz": "M"
+  "t": "En Europa llevaba siglos dando vueltas, y muchos adultos ya la habían superado.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "En América nadie tenía defensas contra ella.",
-  "gap": 0.3,
-  "dur": 2.77,
-  "voz": "M"
+  "t": "Pero en América, nadie tenía defensas contra ella.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Llegó en mil quinientos veinte a México, y se extendió más rápido que los ejércitos.",
-  "gap": 0.2,
-  "dur": 5.467,
-  "voz": "B"
+  "t": "Llegó a México en mil quinientos veinte, y avanzó más rápido que los ejércitos.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Mató a una parte enorme de la población, incluido el gobernante de los mexicas.",
-  "gap": 0.3,
-  "dur": 5.28,
-  "voz": "B"
+  "t": "Mató a una parte enorme de la población, y también al gobernante de los mexicas.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "En mil novecientos ochenta se declaró erradicada de todo el planeta, gracias a las vacunas.",
-  "gap": 0.2,
-  "dur": 5.493,
-  "voz": "M"
+  "t": "Hasta que en mil novecientos ochenta, gracias a las vacunas, se declaró eliminada en todo el planeta.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Es la única enfermedad humana que hemos eliminado. ¿Lo sabías?",
-  "gap": 0.5,
-  "dur": 3.932,
-  "voz": "M"
+  "t": "Es la única enfermedad humana que hemos logrado eliminar. ¿Lo sabías?",
+  "gap": 0.5
  }
 ]

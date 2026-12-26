@@ -1,98 +1,325 @@
 [
  {
   "id": "s0",
-  "t": "Levantan un hotel entero del suelo, con los huéspedes dentro.",
-  "gap": 0.34,
-  "dur": 3.275
+  "t": "Esta gente está levantando un hotel entero del suelo, con los huéspedes adentro.",
+  "gap": 0.5,
+  "dur": 4.65,
+  "pal": [
+   0,
+   0.24,
+   0.58,
+   0.86,
+   1.42,
+   1.58,
+   1.86,
+   2.38,
+   2.62,
+   2.96,
+   3.4,
+   3.62,
+   4.12
+  ]
  },
  {
   "id": "s1",
-  "t": "¿Por qué? Porque Chicago era puro barro.",
-  "gap": 0.34,
-  "dur": 2.381
+  "t": "¿Y por qué? Porque la ciudad de Chicago era puro barro.",
+  "gap": 0.5,
+  "dur": 3.4,
+  "pal": [
+   0,
+   0.14,
+   0.32,
+   0.94,
+   1.22,
+   1.38,
+   1.62,
+   1.82,
+   2.14,
+   2.38,
+   2.92
+  ]
  },
  {
   "id": "s2",
-  "t": "Contaban que, si veías un sombrero en el lodo, debajo había un señor. Y su caballo.",
-  "gap": 0.2,
-  "dur": 5.296
+  "t": "La gente bromeaba con que, si veías un sombrero en el lodo, debajo había un señor. Y debajo, su caballo.",
+  "gap": 0.5,
+  "dur": 5.86,
+  "pal": [
+   0,
+   0.13,
+   0.35,
+   0.77,
+   0.97,
+   1.35,
+   1.45,
+   1.73,
+   1.91,
+   2.25,
+   2.41,
+   2.53,
+   3.15,
+   3.35,
+   3.53,
+   3.75,
+   3.99,
+   4.57,
+   4.93,
+   5.35
+  ]
  },
  {
   "id": "s3",
-  "t": "Y, sin alcantarillas, llegaba el cólera.",
-  "gap": 0.2,
-  "dur": 2.427
+  "t": "Y como no había alcantarillas, llegaba el cólera.",
+  "gap": 0.5,
+  "dur": 2.69,
+  "pal": [
+   0,
+   0.12,
+   0.28,
+   0.46,
+   0.68,
+   1.66,
+   2.0,
+   2.18
+  ]
  },
  {
   "id": "s4",
-  "t": "Cavar no servía: estaban casi al nivel del lago.",
-  "gap": 0.2,
-  "dur": 2.716
+  "t": "Tampoco servía cavar, porque estaban casi al nivel del lago.",
+  "gap": 0.5,
+  "dur": 2.92,
+  "pal": [
+   0,
+   0.26,
+   0.7,
+   0.9,
+   1.32,
+   1.62,
+   1.96,
+   2.18,
+   2.36,
+   2.54
+  ]
  },
  {
   "id": "s5",
-  "t": "Así que pusieron los tubos sobre la calle, y los taparon con tierra.",
-  "gap": 0.2,
-  "dur": 3.242
+  "t": "Así que pusieron los tubos encima de la calle, y los taparon con tierra.",
+  "gap": 0.5,
+  "dur": 3.58,
+  "pal": [
+   0,
+   0.25,
+   0.41,
+   0.75,
+   0.93,
+   1.23,
+   1.63,
+   1.79,
+   1.87,
+   2.13,
+   2.49,
+   2.65,
+   2.97,
+   3.17
+  ]
  },
  {
   "id": "s6",
-  "t": "Genial. Ahora, la puerta quedaba enterrada.",
-  "gap": 0.2,
-  "dur": 2.822
+  "t": "Genial, pero ahora la puerta de tu casa quedaba enterrada.",
+  "gap": 0.5,
+  "dur": 3.24,
+  "pal": [
+   0,
+   0.76,
+   0.94,
+   1.18,
+   1.32,
+   1.62,
+   1.82,
+   1.92,
+   2.16,
+   2.54
+  ]
  },
  {
   "id": "s7",
-  "t": "¿La solución? Subir los edificios. De ladrillo y todo.",
-  "gap": 0.34,
-  "dur": 3.989
+  "t": "¿Y cuál fue la solución? Subir los edificios, con ladrillo y todo.",
+  "gap": 0.5,
+  "dur": 3.94,
+  "pal": [
+   0,
+   0.12,
+   0.26,
+   0.44,
+   0.54,
+   1.36,
+   1.8,
+   1.96,
+   2.78,
+   2.96,
+   3.38,
+   3.56
+  ]
  },
  {
   "id": "s8",
-  "t": "Metían vigas debajo. Y, bajo las vigas, gatos de tornillo.",
-  "gap": 0.2,
-  "dur": 3.532
+  "t": "Metían vigas por debajo, y debajo de las vigas, unos gatos de tornillo.",
+  "gap": 0.5,
+  "dur": 3.94,
+  "pal": [
+   0,
+   0.32,
+   0.74,
+   0.88,
+   1.24,
+   1.58,
+   1.86,
+   2.0,
+   2.12,
+   2.48,
+   2.84,
+   3.24,
+   3.4
+  ]
  },
  {
   "id": "s9",
-  "t": "Mucha vuelta, poca subida. Así, un hombre mueve toneladas.",
-  "gap": 0.2,
-  "dur": 4.511
+  "t": "Das muchas vueltas y sube muy poquito, pero así un solo hombre mueve toneladas.",
+  "gap": 0.5,
+  "dur": 5.23,
+  "pal": [
+   0.01,
+   0.17,
+   0.53,
+   1.01,
+   1.31,
+   1.51,
+   1.79,
+   2.59,
+   2.83,
+   3.07,
+   3.43,
+   3.67,
+   3.93,
+   4.31
+  ]
  },
  {
   "id": "s10",
-  "t": "A la señal, todos giraban a la vez, sólo un poco.",
-  "gap": 0.2,
-  "dur": 2.869
+  "t": "Entonces, a la señal, todos giraban a la vez, sólo un poco.",
+  "gap": 0.36,
+  "dur": 3.55,
+  "pal": [
+   0,
+   0.59,
+   0.67,
+   0.73,
+   1.43,
+   1.59,
+   2.05,
+   2.17,
+   2.21,
+   2.75,
+   3.01,
+   3.21
+  ]
  },
  {
   "id": "s11",
-  "t": "Si uno iba por su cuenta, adiós pared.",
-  "gap": 0.2,
-  "dur": 2.239
+  "t": "Porque si uno iba por su cuenta, adiós pared.",
+  "gap": 0.5,
+  "dur": 2.52,
+  "pal": [
+   0,
+   0.24,
+   0.4,
+   0.6,
+   0.76,
+   0.92,
+   1.08,
+   1.3,
+   2.08
+  ]
  },
  {
   "id": "s12",
   "t": "En mil ochocientos sesenta subieron media manzana, con seis mil gatos, en cinco días.",
-  "gap": 0.2,
-  "dur": 5.087
+  "gap": 0.48,
+  "dur": 5.25,
+  "pal": [
+   0,
+   0.13,
+   0.293,
+   0.783,
+   1.11,
+   1.71,
+   2.09,
+   2.89,
+   3.11,
+   3.388,
+   3.61,
+   4.03,
+   4.43,
+   4.77
+  ]
  },
  {
   "id": "s13",
-  "t": "Y las tiendas, abiertas, con gente comprando.",
-  "gap": 0.2,
-  "dur": 2.25
+  "t": "Y las tiendas seguían abiertas, con gente comprando.",
+  "gap": 0.5,
+  "dur": 2.54,
+  "pal": [
+   0,
+   0.1,
+   0.24,
+   0.56,
+   0.88,
+   1.32,
+   1.62,
+   1.9
+  ]
  },
  {
   "id": "s14",
-  "t": "¿Y las casas de madera? Rodando por la calle.",
-  "gap": 0.34,
-  "dur": 2.294
+  "t": "¿Y las casas de madera? Ésas se las llevaban rodando por la calle.",
+  "gap": 0.5,
+  "dur": 3.32,
+  "pal": [
+   0,
+   0.11,
+   0.23,
+   0.49,
+   0.59,
+   1.23,
+   1.53,
+   1.71,
+   1.79,
+   2.17,
+   2.65,
+   2.83,
+   2.97
+  ]
  },
  {
   "id": "s15",
-  "t": "¿Dónde estarías? ¿A, dentro, o B, mirando de lejos? Comenta tu letra.",
+  "t": "¿Y tú, dónde estarías? ¿A, adentro, o B, mirando de lejos? Comenta tu letra.",
   "gap": 0.5,
-  "dur": 4.704
+  "dur": 5.72,
+  "pal": [
+   0,
+   0.1,
+   0.62,
+   0.78,
+   1.78,
+   2.26,
+   3.06,
+   3.16,
+   3.68,
+   3.94,
+   4.1,
+   4.9,
+   5.2,
+   5.38
+  ]
  }
 ]

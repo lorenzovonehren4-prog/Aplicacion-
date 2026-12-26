@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Mientras un volcán estallaba, un hombre navegó directo hacia él.",
-  "gap": 0.34,
-  "dur": 3.895
+  "t": "Este volcán estaba estallando, y este hombre navegó directo hacia él.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "El Vesubio empezó a lanzar una columna enorme de ceniza.",
-  "gap": 0.2,
-  "dur": 2.425
+  "t": "Era el Vesubio, que empezó a lanzar una columna enorme de ceniza.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Plinio el Viejo, comandante de la flota romana, la vio desde el otro lado de la bahía.",
-  "gap": 0.2,
-  "dur": 4.758
+  "t": "Y la vio desde el otro lado de la bahía Plinio el Viejo, el comandante de la flota romana.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Primero quiso estudiarla. Luego recibió una petición de ayuda.",
-  "gap": 0.2,
-  "dur": 2.874
+  "t": "Al principio sólo quería estudiarla, pero entonces le llegó una petición de ayuda.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Ordenó zarpar con los barcos para rescatar a la gente.",
-  "gap": 0.2,
-  "dur": 3.124
+  "t": "Así que ordenó zarpar con los barcos, para rescatar a la gente.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Caía ceniza y piedras, y aun así siguió adelante.",
-  "gap": 0.2,
-  "dur": 3.235
+  "t": "Le caían encima ceniza y piedras, y aun así siguió adelante.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Murió en la playa, probablemente por los gases y su mala salud.",
-  "gap": 0.2,
-  "dur": 3.881
+  "t": "Murió en la playa, probablemente por los gases, y porque ya estaba mal de salud.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Su sobrino lo escribió todo. ¿Tú habrías ido hacia el volcán?",
-  "gap": 0.5,
-  "dur": 2.827
+  "t": "Lo sabemos porque su sobrino lo escribió todo. ¿Y tú, habrías ido hacia el volcán?",
+  "gap": 0.5
  }
 ]

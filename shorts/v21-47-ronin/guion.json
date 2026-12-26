@@ -1,39 +1,33 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que cuarenta y siete guerreros esperaron casi dos años para vengar a su señor?",
-  "gap": 0.34,
-  "dur": 5.066
+  "t": "Estos cuarenta y siete guerreros esperaron casi dos años para vengar a su señor.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Japón, mil setecientos uno. El señor Asano atacó a un alto funcionario dentro del palacio.",
-  "gap": 0.2,
-  "dur": 5.693
+  "t": "Todo empezó en Japón, en mil setecientos uno, cuando el señor Asano atacó a un alto funcionario dentro del palacio.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Como castigo, lo obligaron a quitarse la vida, y sus samuráis quedaron sin amo.",
-  "gap": 0.2,
-  "dur": 4.36
+  "t": "Como castigo lo obligaron a quitarse la vida, y sus samuráis se quedaron sin amo.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Su líder, Oishi, fingió olvidarlo todo y llevar una vida desordenada.",
-  "gap": 0.2,
-  "dur": 3.765
+  "t": "Su líder, Oishi, hizo como que lo olvidaba todo, y fingió que llevaba una vida desordenada.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Una noche de invierno atacaron juntos la mansión de su enemigo.",
-  "gap": 0.2,
-  "dur": 3.31
+  "t": "Pero una noche de invierno, atacaron todos juntos la mansión de su enemigo.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Cumplieron su venganza y luego se entregaron.",
-  "gap": 0.2,
-  "dur": 2.368
+  "t": "Y cuando cumplieron su venganza, se entregaron.",
+  "gap": 0.2
  },
  {
   "id": "s6",
@@ -43,8 +37,7 @@
  },
  {
   "id": "s7",
-  "t": "Japón todavía los recuerda cada año. ¿Lealtad o locura?",
-  "gap": 0.5,
-  "dur": 4.348
+  "t": "En Japón todavía los recuerdan cada año. ¿Para ti fue lealtad, o fue locura?",
+  "gap": 0.5
  }
 ]

@@ -1,38 +1,28 @@
 [
  {
   "id": "s0",
-  "t": "Ciento veintinueve hombres entraron en el hielo y ninguno volvió.",
-  "gap": 0.3,
-  "dur": 4.344,
-  "voz": "B"
+  "t": "Ciento veintinueve hombres se metieron en el hielo, y ninguno volvió.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "En mil ochocientos cuarenta y cinco, John Franklin partió desde Inglaterra.",
-  "gap": 0.2,
-  "dur": 4.748,
-  "voz": "M"
+  "t": "Salieron de Inglaterra en mil ochocientos cuarenta y cinco, con John Franklin al mando.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Buscaba una ruta por el norte entre el Atlántico y el Pacífico.",
-  "gap": 0.2,
-  "dur": 3.875,
-  "voz": "M"
+  "t": "Buscaban un camino por el norte, para pasar del Atlántico al Pacífico.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Los dos barcos, el Erebus y el Terror, quedaron atrapados.",
-  "gap": 0.3,
-  "dur": 3.723,
-  "voz": "M"
+  "t": "Pero sus dos barcos, el Erebus y el Terror, se quedaron atrapados.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Pasaron más de un invierno encerrados, con frío y enfermedades.",
-  "gap": 0.2,
-  "dur": 4.186,
-  "voz": "S"
+  "t": "Y así pasaron más de un invierno, encerrados, con frío y con enfermedades.",
+  "gap": 0.2
  },
  {
   "id": "s5",
@@ -43,16 +33,12 @@
  },
  {
   "id": "s6",
-  "t": "Los barcos no se encontraron hasta más de ciento sesenta años después.",
-  "gap": 0.3,
-  "dur": 4.72,
-  "voz": "B"
+  "t": "Los barcos no aparecieron hasta más de ciento sesenta años después.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Los inuit habían contado dónde estaban. ¿Por qué nadie les hizo caso?",
-  "gap": 0.5,
-  "dur": 4.371,
-  "voz": "M"
+  "t": "Y eso que los inuit habían contado dónde estaban. ¿Por qué crees que nadie les hizo caso?",
+  "gap": 0.5
  }
 ]

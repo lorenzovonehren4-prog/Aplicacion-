@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que un viajero contó cosas tan increíbles que muchos pensaron que mentía?",
-  "gap": 0.25,
-  "dur": 3.721
+  "t": "Este viajero contó cosas tan increíbles, que muchos pensaron que estaba mintiendo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Marco Polo salió de Venecia en mil doscientos setenta y uno, cuando era un adolescente.",
-  "gap": 0.2,
-  "dur": 4.063
+  "t": "Se llamaba Marco Polo, y salió de Venecia en mil doscientos setenta y uno, cuando era un adolescente.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Viajó con su padre y su tío por desiertos y montañas hacia China.",
-  "gap": 0.2,
-  "dur": 3.086
+  "t": "Viajó con su padre y con su tío, por desiertos y montañas, hasta llegar a China.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Allí conoció a Kublai Kan, el emperador más poderoso de su tiempo.",
-  "gap": 0.2,
-  "dur": 3.455
+  "t": "Y ahí conoció a Kublai Kan, el emperador más poderoso de su tiempo.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Vio papel usado como dinero, y carbón, piedras negras que ardían.",
-  "gap": 0.2,
-  "dur": 3.595
+  "t": "Vio que usaban papel como dinero, y que quemaban unas piedras negras. Era carbón.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Volvió a Venecia más de veinte años después.",
-  "gap": 0.2,
-  "dur": 2.103
+  "t": "Más de veinte años después, por fin volvió a Venecia.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Estando preso, dictó sus aventuras a un compañero de celda.",
-  "gap": 0.2,
-  "dur": 3.129
+  "t": "Pero terminó preso, y en la cárcel le dictó sus aventuras a un compañero de celda.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Su libro inspiró a otros exploradores, como Colón. ¿Tú le habrías creído?",
-  "gap": 0.5,
-  "dur": 4.592
+  "t": "Ese libro inspiró a otros exploradores, como Colón. ¿Y tú, le habrías creído?",
+  "gap": 0.5
  }
 ]

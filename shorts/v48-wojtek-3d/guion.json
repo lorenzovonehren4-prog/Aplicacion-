@@ -1,48 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Un oso fue inscrito como soldado en la Segunda Guerra Mundial.",
+  "t": "Este oso fue inscrito como soldado en la Segunda Guerra Mundial.",
   "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Soldados polacos lo encontraron en Irán cuando era apenas un cachorro.",
-  "gap": 0.2,
-  "dur": 3.337
+  "t": "Unos soldados polacos lo encontraron en Irán, cuando era apenas un cachorro.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Lo criaron con leche y creció junto a ellos.",
-  "gap": 0.2,
-  "dur": 2.265
+  "t": "Le dieron leche, lo criaron, y creció junto a ellos.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Para poder llevarlo en vapor a Italia, lo alistaron oficialmente.",
+  "t": "Pero para subirlo al barco que iba a Italia, tuvieron que alistarlo oficialmente.",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Le dieron nombre, rango y número.",
-  "gap": 0.2,
-  "dur": 1.76
+  "t": "Así que le dieron nombre, rango y número.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "En la batalla de Montecassino ayudó a cargar cajas de munición.",
-  "gap": 0.2,
-  "dur": 2.922
+  "t": "Y en la batalla de Montecassino, ayudó a cargar cajas de munición.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Su unidad adoptó como emblema un oso llevando un proyectil.",
-  "gap": 0.2,
-  "dur": 2.795
+  "t": "Por eso su unidad puso en su emblema a un oso llevando un proyectil.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Terminó sus días en un zoológico de Escocia. ¿Conocías a Wojtek?",
-  "gap": 0.5,
-  "dur": 4.047
+  "t": "Al final vivió en un zoológico de Escocia. ¿Tú ya conocías a Wojtek?",
+  "gap": 0.5
  }
 ]

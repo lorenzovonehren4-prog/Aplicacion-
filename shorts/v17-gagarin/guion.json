@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "El primer viaje al espacio duró menos de dos horas.",
-  "gap": 0.292,
-  "dur": 3.27
+  "t": "El primer viaje de un ser humano al espacio duró menos de dos horas, y éste es el hombre que lo hizo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Yuri Gagarin, piloto soviético, tiene veintisiete años.",
-  "gap": 0.359,
-  "dur": 3.518
+  "t": "Se llama Yuri Gagarin, es piloto soviético, y sólo tiene veintisiete años.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Antes del despegue, gritó: ¡vámonos!",
-  "gap": 0.356,
-  "dur": 2.404
+  "t": "Justo cuando el cohete empieza a subir, grita: ¡vámonos!",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Su nave, la Vostok uno, daba la vuelta al planeta a unos veintisiete mil kilómetros por hora.",
-  "gap": 0.402,
-  "dur": 5.513
+  "t": "Su nave, la Vostok uno, le da la vuelta al planeta a unos veintisiete mil kilómetros por hora.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Fue el primer ser humano en ver la Tierra desde el espacio.",
-  "gap": 0.374,
-  "dur": 2.752
+  "t": "Y así se convierte en la primera persona que ve la Tierra desde el espacio.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "No pilotaba: casi todo se controlaba desde abajo.",
-  "gap": 0.42,
-  "dur": 2.75
+  "t": "Pero casi no pilotaba, porque casi todo se controlaba desde abajo.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Al final saltó de la cápsula y aterrizó en paracaídas, en un campo.",
-  "gap": 0.42,
-  "dur": 3.568
+  "t": "Y para volver, saltó de la cápsula, y aterrizó en paracaídas en medio del campo.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Cambió la historia en ciento ocho minutos. ¿Qué habrías mirado primero?",
-  "gap": 0.5,
-  "dur": 4.415
+  "t": "En ciento ocho minutos cambió la historia. ¿Y tú, qué habrías mirado primero?",
+  "gap": 0.5
  }
 ]

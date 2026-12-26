@@ -1,21 +1,18 @@
 [
  {
   "id": "s0",
-  "t": "Para unir dos océanos hubo que partir un continente en dos.",
-  "gap": 0.34,
-  "dur": 3.96
+  "t": "Para unir dos océanos, tuvieron que partir un continente en dos.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Antes, los barcos tenían que rodear toda Sudamérica.",
-  "gap": 0.2,
-  "dur": 2.875
+  "t": "Es que antes, los barcos tenían que darle la vuelta a toda Sudamérica.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Francia intentó construir el canal primero, y fracasó.",
-  "gap": 0.2,
-  "dur": 2.943
+  "t": "Francia fue la primera que intentó hacer el canal, y fracasó.",
+  "gap": 0.2
  },
  {
   "id": "s3",
@@ -25,26 +22,22 @@
  },
  {
   "id": "s4",
-  "t": "Estados Unidos retomó la obra y primero combatió a los mosquitos.",
-  "gap": 0.2,
-  "dur": 3.658
+  "t": "Después Estados Unidos retomó la obra, y lo primero que hizo fue combatir a los mosquitos.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "En lugar de cortar todo a nivel del mar, subieron los barcos con esclusas.",
-  "gap": 0.2,
-  "dur": 3.953
+  "t": "Y en vez de cortar la montaña hasta el nivel del mar, decidieron subir los barcos con esclusas.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "El canal abrió en mil novecientos catorce.",
-  "gap": 0.2,
-  "dur": 2.606
+  "t": "Por fin, en mil novecientos catorce, el canal abrió.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Hoy pasan por ahí miles de barcos al año. ¿Valió la pena?",
-  "gap": 0.5,
-  "dur": 3.035
+  "t": "Hoy pasan por ahí miles de barcos cada año. ¿Tú crees que valió la pena?",
+  "gap": 0.5
  }
 ]

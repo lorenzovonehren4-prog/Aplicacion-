@@ -1,27 +1,23 @@
 [
  {
   "id": "s0",
-  "t": "Un sastre creó un traje paracaídas y decidió probarlo él mismo.",
-  "gap": 0.34,
-  "dur": 4.303
+  "t": "Este sastre se hizo un traje paracaídas, y decidió probarlo él mismo.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Los aviones eran nuevos y muy peligrosos.",
-  "gap": 0.2,
-  "dur": 3.06
+  "t": "En esa época los aviones eran nuevos, y eran muy peligrosos.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Franz Reichelt quería salvar a los pilotos con un traje que se abriera en el aire.",
-  "gap": 0.2,
-  "dur": 4.534
+  "t": "Así que Franz Reichelt quería salvar a los pilotos, con un traje que se abriera en el aire.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Las pruebas con muñecos habían fallado.",
-  "gap": 0.2,
-  "dur": 2.144
+  "t": "El problema es que las pruebas con muñecos habían fallado.",
+  "gap": 0.2
  },
  {
   "id": "s4",
@@ -31,9 +27,8 @@
  },
  {
   "id": "s5",
-  "t": "Pero a última hora dijo que saltaría él, a pesar de las advertencias.",
-  "gap": 0.2,
-  "dur": 4.131
+  "t": "Pero a última hora dijo que iba a saltar él, aunque todos le advirtieron que no lo hiciera.",
+  "gap": 0.2
  },
  {
   "id": "s6",
@@ -43,8 +38,7 @@
  },
  {
   "id": "s7",
-  "t": "Las ideas valientes también necesitan pruebas. ¿Tú lo habrías detenido?",
-  "gap": 0.5,
-  "dur": 3.934
+  "t": "Hasta las ideas más valientes necesitan pruebas. ¿Y tú, lo habrías detenido?",
+  "gap": 0.5
  }
 ]

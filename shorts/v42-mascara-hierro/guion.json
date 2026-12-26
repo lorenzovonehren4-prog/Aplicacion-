@@ -1,58 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "En Francia hubo un preso al que nadie podía verle la cara.",
-  "gap": 0.3,
-  "dur": 3.369,
-  "voz": "S"
+  "t": "En Francia hubo un preso al que nadie, nadie, podía verle la cara.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Pasó más de treinta años encerrado, en varias prisiones.",
-  "gap": 0.2,
-  "dur": 3.68,
-  "voz": "M"
+  "t": "Pasó más de treinta años encerrado, y lo iban cambiando de prisión.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "En mil seiscientos noventa y ocho lo llevaron a la Bastilla.",
-  "gap": 0.2,
-  "dur": 3.788,
-  "voz": "M"
+  "t": "Hasta que en mil seiscientos noventa y ocho lo llevaron a la Bastilla.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "La máscara, en realidad, parece que era de terciopelo negro, no de hierro.",
-  "gap": 0.2,
-  "dur": 4.691,
-  "voz": "M"
+  "t": "Por cierto, la máscara parece que no era de hierro, sino de terciopelo negro.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "El rey Luis catorce quería mantener el secreto.",
-  "gap": 0.2,
-  "dur": 2.974,
-  "voz": "M"
+  "t": "Y el que quería guardar el secreto era el mismo rey, Luis catorce.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Se ha dicho que era un hermano del rey, pero no hay pruebas.",
-  "gap": 0.3,
-  "dur": 3.789,
-  "voz": "M"
+  "t": "Se ha dicho que era un hermano del rey, pero de eso no hay pruebas.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Muchos historiadores creen que era un criado llamado Eustache Dauger.",
-  "gap": 0.3,
-  "dur": 4.112,
-  "voz": "S"
+  "t": "Muchos historiadores creen que era un criado, llamado Eustache Dauger.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "El secreto sigue abierto. ¿Tú quién crees que era?",
-  "gap": 0.5,
-  "dur": 3.182,
-  "voz": "M"
+  "t": "Pero nadie lo sabe con seguridad. ¿Y tú, quién crees que era?",
+  "gap": 0.5
  }
 ]

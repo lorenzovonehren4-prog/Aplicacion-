@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que Atila, el terror de Europa, se dio la vuelta cuando iba hacia Roma?",
-  "gap": 0.25,
-  "dur": 4.801
+  "t": "Este hombre era el terror de Europa. Iba camino a Roma, y de pronto se dio la vuelta.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Atila dirigía a los hunos, jinetes famosos por su velocidad y sus arcos.",
-  "gap": 0.2,
-  "dur": 4.397
+  "t": "Era Atila, el jefe de los hunos, unos jinetes famosos por su velocidad y por sus arcos.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "En el año cuatrocientos cincuenta y dos invadió el norte de Italia.",
-  "gap": 0.2,
-  "dur": 3.582
+  "t": "En el año cuatrocientos cincuenta y dos, Atila invadió el norte de Italia.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Roma estaba débil y muchos pensaban que caería.",
-  "gap": 0.2,
-  "dur": 2.736
+  "t": "Y como Roma estaba débil, muchos pensaban que iba a caer.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Entonces salió a su encuentro una delegación, encabezada por el papa León primero.",
-  "gap": 0.2,
-  "dur": 4.733
+  "t": "Pero entonces salió a su encuentro una delegación, y la encabezaba el papa León primero.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Hablaron, y Atila decidió retirarse.",
-  "gap": 0.2,
-  "dur": 2.459
+  "t": "Hablaron, y después de esa charla, Atila decidió retirarse.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Quizá influyeron el hambre, las enfermedades en su ejército y la amenaza de otros enemigos.",
-  "gap": 0.2,
-  "dur": 5.3
+  "t": "¿Por qué? Quizá por el hambre, por las enfermedades en su ejército, o por miedo a otros enemigos.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Murió apenas un año después. ¿Qué crees que le dijo el papa?",
-  "gap": 0.5,
-  "dur": 4.167
+  "t": "Y apenas un año después, murió. Así que nadie lo sabe seguro. ¿Tú qué crees que le dijo el papa?",
+  "gap": 0.5
  }
 ]

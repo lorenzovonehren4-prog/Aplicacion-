@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "A un hombre lo encerraron en su casa por decir que la Tierra se mueve.",
-  "gap": 0.245,
-  "dur": 4.085
+  "t": "A este hombre lo encerraron en su casa por decir que la Tierra se mueve.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Galileo Galilei mejoró un invento nuevo: el telescopio.",
-  "gap": 0.256,
-  "dur": 3.867
+  "t": "Era Galileo Galilei, y todo empezó cuando mejoró un invento nuevo: el telescopio.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "En mil seiscientos diez descubrió cuatro lunas girando alrededor de Júpiter.",
-  "gap": 0.234,
-  "dur": 4.685
+  "t": "En mil seiscientos diez miró a Júpiter, y descubrió cuatro lunas que giraban a su alrededor.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "No todo giraba alrededor de la Tierra.",
-  "gap": 0.282,
-  "dur": 2.459
+  "t": "O sea que no todo giraba alrededor de la Tierra, como se creía.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Sus ideas chocaban con lo que enseñaba la Iglesia en esa época.",
-  "gap": 0.252,
-  "dur": 2.802
+  "t": "El problema es que eso chocaba con lo que enseñaba la Iglesia en esa época.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "En mil seiscientos treinta y tres lo juzgaron y lo obligaron a retractarse.",
-  "gap": 0.311,
-  "dur": 4.355
+  "t": "Así que en mil seiscientos treinta y tres lo juzgaron, y lo obligaron a decir que estaba equivocado.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Pasó sus últimos años bajo arresto en su casa, y siguió trabajando.",
-  "gap": 0.334,
-  "dur": 3.378
+  "t": "Pasó sus últimos años arrestado en su propia casa, y aun así siguió trabajando.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Tenía razón. ¿Habrías defendido tu idea como él?",
-  "gap": 0.5,
-  "dur": 3.164
+  "t": "Y al final, tenía razón. ¿Y tú, habrías defendido tu idea como él?",
+  "gap": 0.5
  }
 ]

@@ -1,92 +1,311 @@
 [
  {
   "id": "s0",
-  "t": "Dieciséis caballos tiran de una bola vacía para abrirla. Y no pueden.",
-  "gap": 0.355,
-  "dur": 4.442
+  "t": "Dieciséis caballos están tirando de esta bola para abrirla, y no pueden. Y eso que está vacía.",
+  "gap": 0.21,
+  "dur": 5.64,
+  "pal": [
+   0,
+   0.62,
+   1.16,
+   1.44,
+   1.82,
+   2.02,
+   2.28,
+   2.5,
+   2.74,
+   3.22,
+   3.56,
+   3.76,
+   4.54,
+   4.68,
+   4.88,
+   5.0,
+   5.16
+  ]
  },
  {
   "id": "s1",
-  "t": "Eran dos medias esferas de cobre. Sin cerrojo ni pegamento.",
-  "gap": 0.251,
-  "dur": 3.654
+  "t": "Eran dos medias esferas de cobre, sin cerrojo y sin pegamento.",
+  "gap": 0.2,
+  "dur": 4.11,
+  "pal": [
+   0.06,
+   0.47,
+   0.73,
+   1.15,
+   1.57,
+   1.69,
+   2.25,
+   2.43,
+   2.91,
+   3.29,
+   3.49
+  ]
  },
  {
   "id": "s2",
-  "t": "El alcalde de Magdeburgo, Otto von Guericke, quería fabricar… nada.",
-  "gap": 0.264,
-  "dur": 4.101
+  "t": "Todo empezó porque el alcalde de Magdeburgo, Otto von Guericke, quería fabricar… nada.",
+  "gap": 0.23,
+  "dur": 5.14,
+  "pal": [
+   0.06,
+   0.38,
+   0.78,
+   1.02,
+   1.2,
+   1.56,
+   1.62,
+   2.4,
+   2.58,
+   2.78,
+   3.48,
+   3.66,
+   4.2
+  ]
  },
  {
   "id": "s3",
-  "t": "Un hueco sin aire. Muchos sabios decían que era imposible.",
-  "gap": 0.303,
-  "dur": 3.744
+  "t": "O sea, un hueco sin aire. Y muchos sabios decían que eso era imposible.",
+  "gap": 0.26,
+  "dur": 4.55,
+  "pal": [
+   0.05,
+   0.13,
+   0.67,
+   0.71,
+   1.05,
+   1.39,
+   2.11,
+   2.29,
+   2.51,
+   2.83,
+   3.21,
+   3.37,
+   3.65,
+   3.85
+  ]
  },
  {
   "id": "s4",
-  "t": "Primero, probó a vaciar un barril de agua. El aire se coló por la madera.",
-  "gap": 0.282,
-  "dur": 3.967
+  "t": "Primero probó a vaciar un barril de agua, pero el aire se colaba por la madera.",
+  "gap": 0.2,
+  "dur": 3.92,
+  "pal": [
+   0.06,
+   0.52,
+   0.84,
+   0.92,
+   1.2,
+   1.34,
+   1.62,
+   1.74,
+   2.22,
+   2.4,
+   2.56,
+   2.72,
+   2.94,
+   3.28,
+   3.46,
+   3.56
+  ]
  },
  {
   "id": "s5",
-  "t": "Después, una esfera de cobre. ¡Crac! Se arrugó, como una lata pisada.",
-  "gap": 0.264,
-  "dur": 4.328
+  "t": "Después probó con una esfera de cobre, y ¡crac!, se arrugó como una lata pisada.",
+  "gap": 0.23,
+  "dur": 5.08,
+  "pal": [
+   0.06,
+   0.46,
+   1.06,
+   1.22,
+   1.38,
+   1.68,
+   1.84,
+   2.18,
+   2.52,
+   3.22,
+   3.46,
+   3.84,
+   4.02,
+   4.24,
+   4.54
+  ]
  },
  {
   "id": "s6",
-  "t": "Así que hizo dos mitades más gruesas, y sacó el aire.",
-  "gap": 0.234,
-  "dur": 2.735
+  "t": "Así que hizo dos mitades más gruesas, las juntó, y les sacó el aire.",
+  "gap": 0.23,
+  "dur": 4.04,
+  "pal": [
+   0.06,
+   0.35,
+   0.49,
+   0.69,
+   0.95,
+   1.31,
+   1.65,
+   2.29,
+   2.47,
+   2.79,
+   3.13,
+   3.25,
+   3.61,
+   3.75
+  ]
  },
  {
   "id": "s7",
-  "t": "En mil seiscientos cincuenta y siete, enganchó los caballos. Ocho por lado.",
-  "gap": 0.217,
-  "dur": 3.861
+  "t": "Y en mil seiscientos cincuenta y siete enganchó los caballos, ocho por cada lado.",
+  "gap": 0.25,
+  "dur": 4.45,
+  "pal": [
+   0.06,
+   0.34,
+   0.48,
+   0.621,
+   1.045,
+   1.398,
+   1.468,
+   1.68,
+   2.48,
+   2.64,
+   3.34,
+   3.66,
+   3.86,
+   4.1
+  ]
  },
  {
   "id": "s8",
   "t": "Tiraban, resoplaban… ¡y nada!",
-  "gap": 0.277,
-  "dur": 2.402
+  "gap": 0.23,
+  "dur": 2.49,
+  "pal": [
+   0.06,
+   0.86,
+   1.38,
+   1.92
+  ]
  },
  {
   "id": "s9",
-  "t": "¿El secreto? El aire siempre empuja. Con aire dentro, se compensa.",
-  "gap": 0.234,
-  "dur": 4.058
+  "t": "¿Cuál es el secreto? Que el aire siempre está empujando. Si la bola tiene aire dentro, se compensa.",
+  "gap": 0.16,
+  "dur": 5.72,
+  "pal": [
+   0.06,
+   0.42,
+   0.52,
+   0.64,
+   1.46,
+   1.54,
+   1.72,
+   1.88,
+   2.36,
+   2.68,
+   3.68,
+   3.8,
+   3.92,
+   4.08,
+   4.32,
+   4.56,
+   5.14,
+   5.22
+  ]
  },
  {
   "id": "s10",
-  "t": "Pero si la vacías, dentro ya casi nada empuja.",
-  "gap": 0.243,
-  "dur": 2.575
+  "t": "Pero si la vacías, por dentro ya casi nada empuja.",
+  "gap": 0.19,
+  "dur": 3.01,
+  "pal": [
+   0.06,
+   0.3,
+   0.46,
+   0.58,
+   0.98,
+   1.34,
+   1.62,
+   1.84,
+   2.08,
+   2.44
+  ]
  },
  {
   "id": "s11",
-  "t": "Y fuera, el aire aprieta con unas dos toneladas.",
-  "gap": 0.26,
-  "dur": 2.709
+  "t": "Y por fuera, el aire la aprieta con unas dos toneladas.",
+  "gap": 0.27,
+  "dur": 3.34,
+  "pal": [
+   0.06,
+   0.24,
+   0.4,
+   0.64,
+   1.08,
+   1.28,
+   1.46,
+   1.86,
+   2.04,
+   2.26,
+   2.6
+  ]
  },
  {
   "id": "s12",
-  "t": "Luego abrió la válvula. El aire volvió a entrar…",
-  "gap": 0.295,
-  "dur": 2.358
+  "t": "Luego abrió la válvula, y el aire volvió a entrar…",
+  "gap": 0.33,
+  "dur": 2.83,
+  "pal": [
+   0.06,
+   0.35,
+   0.71,
+   0.83,
+   1.19,
+   1.55,
+   1.71,
+   1.85,
+   2.39,
+   2.47
+  ]
  },
  {
   "id": "s13",
   "t": "y entonces, hasta un niño podía separarlas.",
-  "gap": 0.282,
-  "dur": 2.063
+  "gap": 0.3,
+  "dur": 2.72,
+  "pal": [
+   0,
+   0.13,
+   0.45,
+   1.15,
+   1.41,
+   1.75,
+   2.05
+  ]
  },
  {
   "id": "s14",
-  "t": "¿Qué le engancharías? ¿A, un tractor, o B, dos elefantes? Comenta tu letra.",
+  "t": "¿Y tú, qué le engancharías? ¿A, un tractor, o B, dos elefantes? Comenta tu letra.",
   "gap": 0.5,
-  "dur": 4.574
+  "dur": 5.59,
+  "pal": [
+   0.06,
+   0.27,
+   0.37,
+   0.77,
+   0.89,
+   1.79,
+   2.31,
+   2.39,
+   2.57,
+   3.19,
+   3.71,
+   3.83,
+   4.73,
+   5.09,
+   5.25
+  ]
  }
 ]

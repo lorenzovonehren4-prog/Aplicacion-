@@ -1,58 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Hubo lugares donde beber café podía meterte en problemas.",
-  "gap": 0.3,
-  "dur": 3.486,
-  "voz": "A"
+  "t": "Hubo lugares donde tomarte un café te podía meter en problemas.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Según la leyenda, un pastor notó que sus cabras no paraban de saltar.",
-  "gap": 0.2,
-  "dur": 4.311,
-  "voz": "A"
+  "t": "Según la leyenda, un pastor lo descubrió porque sus cabras no paraban de saltar.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Lo seguro es que en Yemen ya se bebía hace unos quinientos años.",
-  "gap": 0.2,
-  "dur": 3.985,
-  "voz": "A"
+  "t": "Lo que sí es seguro, es que en Yemen ya lo tomaban hace unos quinientos años.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "En La Meca y en Estambul, algunos gobernantes cerraron las cafeterías.",
-  "gap": 0.2,
-  "dur": 4.378,
-  "voz": "A"
+  "t": "Pero en La Meca y en Estambul, algunos gobernantes cerraron las cafeterías.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Pensaban que allí la gente se reunía a conspirar.",
-  "gap": 0.3,
-  "dur": 3.065,
-  "voz": "A"
+  "t": "¿Y por qué? Porque pensaban que la gente se juntaba ahí a conspirar.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "En Europa algunos pidieron al papa que lo prohibiera. Según se cuenta, lo probó y le gustó.",
-  "gap": 0.3,
-  "dur": 5.2,
-  "voz": "C"
+  "t": "En Europa, algunos le pidieron al papa que lo prohibiera. Pero se cuenta que lo probó, y le gustó.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Las cafeterías se llenaron de escritores, comerciantes y científicos.",
-  "gap": 0.2,
-  "dur": 4.324,
-  "voz": "A"
+  "t": "Y las cafeterías se llenaron de escritores, de comerciantes y de científicos.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Hoy se beben miles de millones de tazas al día. ¿La tuya cómo es?",
-  "gap": 0.5,
-  "dur": 4.05,
-  "voz": "A"
+  "t": "Hoy se toman miles de millones de tazas al día. ¿Y a ti cómo te gusta?",
+  "gap": 0.5
  }
 ]

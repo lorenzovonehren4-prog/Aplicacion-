@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Dos hombres hicieron una carrera hasta el fin del mundo, y uno no volvió.",
-  "gap": 0.307,
-  "dur": 4.664
+  "t": "Estos dos hombres hicieron una carrera hasta el fin del mundo, y uno de ellos no volvió.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "En mil novecientos once, el noruego Amundsen y el británico Scott querían llegar al Polo Sur.",
-  "gap": 0.291,
-  "dur": 5.054
+  "t": "Era mil novecientos once. El noruego Amundsen y el británico Scott querían ser los primeros en llegar al Polo Sur.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Amundsen usó perros de trineo y ropa de pieles.",
-  "gap": 0.252,
-  "dur": 2.622
+  "t": "Amundsen llevó perros de trineo, y se vistió con pieles.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Scott confió en ponis y motores, que fallaron, y sus hombres arrastraron los trineos.",
-  "gap": 0.334,
-  "dur": 5.324
+  "t": "Scott confió en ponis y en motores, pero le fallaron, y sus hombres tuvieron que arrastrar los trineos.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Amundsen llegó primero, el catorce de diciembre.",
-  "gap": 0.38,
-  "dur": 2.606
+  "t": "Así que Amundsen llegó primero, el catorce de diciembre.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Un mes después, Scott encontró la bandera noruega.",
-  "gap": 0.404,
-  "dur": 2.966
+  "t": "Y cuando Scott llegó, un mes después, lo que encontró fue la bandera de Noruega.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "En el regreso, él y sus cuatro compañeros murieron por el frío y el hambre.",
-  "gap": 0.42,
-  "dur": 4.249
+  "t": "Lo peor vino en el regreso: él y sus cuatro compañeros murieron de frío y de hambre.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Llegar es solo la mitad del viaje. ¿A cuál de los dos admiras más?",
-  "gap": 0.5,
-  "dur": 3.984
+  "t": "Porque llegar es sólo la mitad del viaje. ¿Y tú, a cuál de los dos admiras más?",
+  "gap": 0.5
  }
 ]

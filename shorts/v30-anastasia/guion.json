@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "Durante décadas varias mujeres aseguraron ser una princesa desaparecida.",
-  "gap": 0.34,
-  "dur": 4.452
+  "t": "Durante décadas, varias mujeres juraron que eran una princesa desaparecida.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Era Anastasia, hija del último zar de Rusia.",
-  "gap": 0.2,
-  "dur": 2.904
+  "t": "La princesa era Anastasia, una de las hijas del último zar de Rusia.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Tras la revolución, la familia fue encerrada lejos de la capital.",
-  "gap": 0.2,
-  "dur": 3.425
+  "t": "Después de la revolución, a toda la familia la encerraron lejos de la capital.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "En julio de mil novecientos dieciocho fueron ejecutados.",
-  "gap": 0.2,
-  "dur": 2.654
+  "t": "Y en julio de mil novecientos dieciocho, los ejecutaron.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Como no aparecieron todos los cuerpos, surgió el rumor de que ella escapó.",
-  "gap": 0.2,
-  "dur": 4.081
+  "t": "Pero como no aparecieron todos los cuerpos, empezó el rumor de que ella había escapado.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "La más famosa, Anna Anderson, insistió toda su vida.",
-  "gap": 0.2,
-  "dur": 3.182
+  "t": "La más famosa de todas, Anna Anderson, lo aseguró hasta el final de su vida.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Años después, el ADN demostró que no era ella, y se identificaron los restos de la familia.",
-  "gap": 0.2,
-  "dur": 5.466
+  "t": "Hasta que años después, el ADN demostró que no era ella, y se identificaron los restos de la familia.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "El misterio quedó resuelto. ¿Tú lo habrías creído?",
-  "gap": 0.5,
-  "dur": 2.735
+  "t": "Así que el misterio quedó resuelto. ¿Y tú, le habrías creído?",
+  "gap": 0.5
  }
 ]

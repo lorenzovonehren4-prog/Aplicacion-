@@ -1,50 +1,42 @@
 [
  {
   "id": "s0",
-  "t": "¿Sabías que dos hombres pisaron el punto más alto del planeta, y solo se quedaron quince minutos?",
-  "gap": 0.25,
-  "dur": 4.593
+  "t": "Estos dos hombres llegaron al punto más alto del planeta, y sólo se quedaron quince minutos.",
+  "gap": 0.25
  },
  {
   "id": "s1",
-  "t": "Mil novecientos cincuenta y tres. El Everest nunca había sido conquistado.",
-  "gap": 0.2,
-  "dur": 4.398
+  "t": "Era mil novecientos cincuenta y tres, y nadie había demostrado que se podía subir al Everest.",
+  "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Edmund Hillary, de Nueva Zelanda, y Tenzing Norgay, un sherpa, formaron equipo.",
-  "gap": 0.2,
-  "dur": 4.542
+  "t": "Hicieron equipo Edmund Hillary, de Nueva Zelanda, y Tenzing Norgay, un sherpa.",
+  "gap": 0.2
  },
  {
   "id": "s3",
-  "t": "Arriba hay muy poco oxígeno y un frío extremo.",
-  "gap": 0.2,
-  "dur": 2.243
+  "t": "El problema es que allá arriba hay muy poco oxígeno, y hace un frío extremo.",
+  "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Tuvieron que superar una pared de roca casi vertical.",
-  "gap": 0.2,
-  "dur": 2.427
+  "t": "Y encima, tuvieron que trepar una pared de roca casi vertical.",
+  "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "A las once y media del veintinueve de mayo, llegaron a la cima.",
-  "gap": 0.2,
-  "dur": 3.089
+  "t": "Hasta que a las once y media del veintinueve de mayo, llegaron a la cima.",
+  "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Tenzing dejó una ofrenda de dulces, y Hillary tomó la famosa foto.",
-  "gap": 0.2,
-  "dur": 3.393
+  "t": "Tenzing dejó unos dulces como ofrenda, y Hillary le tomó la famosa foto.",
+  "gap": 0.2
  },
  {
   "id": "s7",
-  "t": "Hoy miles lo han intentado. ¿Tú subirías?",
-  "gap": 0.5,
-  "dur": 2.998
+  "t": "Desde entonces lo han intentado miles de personas. ¿Y tú, subirías?",
+  "gap": 0.5
  }
 ]
