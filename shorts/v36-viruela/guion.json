@@ -2,41 +2,168 @@
  {
   "id": "s0",
   "t": "El arma más mortal de la conquista de América no la podía ver nadie.",
-  "gap": 0.25
+  "gap": 0.08,
+  "dur": 4.17,
+  "pal": [
+   0,
+   0.14,
+   0.38,
+   0.78,
+   1.18,
+   1.3,
+   1.4,
+   1.8,
+   1.94,
+   2.28,
+   2.78,
+   2.96,
+   3.3,
+   3.6
+  ]
  },
  {
   "id": "s1",
   "t": "Era la viruela, una enfermedad que no existía en este continente.",
-  "gap": 0.2
+  "gap": 0.32,
+  "dur": 3.43,
+  "pal": [
+   0.06,
+   0.39,
+   0.57,
+   1.43,
+   1.51,
+   1.91,
+   2.01,
+   2.17,
+   2.61,
+   2.71,
+   2.85
+  ]
  },
  {
   "id": "s2",
   "t": "En Europa llevaba siglos dando vueltas, y muchos adultos ya la habían superado.",
-  "gap": 0.2
+  "gap": 0.35,
+  "dur": 3.79,
+  "pal": [
+   0.0,
+   0.12,
+   0.34,
+   0.76,
+   1.26,
+   1.48,
+   1.9,
+   2.22,
+   2.44,
+   2.9,
+   3.04,
+   3.12,
+   3.3
+  ]
  },
  {
   "id": "s3",
   "t": "Pero en América, nadie tenía defensas contra ella.",
-  "gap": 0.2
+  "gap": 0.22,
+  "dur": 2.72,
+  "pal": [
+   0,
+   0.14,
+   0.26,
+   0.58,
+   1.18,
+   1.64,
+   2.14,
+   2.34
+  ]
  },
  {
   "id": "s4",
   "t": "Llegó a México en mil quinientos veinte, y avanzó más rápido que los ejércitos.",
-  "gap": 0.2
+  "gap": 0.27,
+  "dur": 4.24,
+  "pal": [
+   0.06,
+   0.42,
+   0.5,
+   0.76,
+   1.02,
+   1.165,
+   1.565,
+   1.82,
+   2.28,
+   2.64,
+   2.94,
+   3.4,
+   3.54,
+   3.68
+  ]
  },
  {
   "id": "s5",
   "t": "Mató a una parte enorme de la población, y también al gobernante de los mexicas.",
-  "gap": 0.2
+  "gap": 0.44,
+  "dur": 4.08,
+  "pal": [
+   0.01,
+   0.31,
+   0.39,
+   0.51,
+   0.75,
+   1.21,
+   1.39,
+   1.47,
+   1.83,
+   2.25,
+   2.57,
+   2.75,
+   3.31,
+   3.43,
+   3.55
+  ]
  },
  {
   "id": "s6",
   "t": "Hasta que en mil novecientos ochenta, gracias a las vacunas, se declaró eliminada en todo el planeta.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 5.1,
+  "pal": [
+   0,
+   0.19,
+   0.35,
+   0.49,
+   0.697,
+   1.317,
+   1.73,
+   2.01,
+   2.17,
+   2.27,
+   2.85,
+   2.99,
+   3.41,
+   3.97,
+   4.11,
+   4.41,
+   4.61
+  ]
  },
  {
   "id": "s7",
   "t": "Es la única enfermedad humana que hemos logrado eliminar. ¿Lo sabías?",
-  "gap": 0.5
+  "gap": 0.5,
+  "dur": 4.16,
+  "pal": [
+   0.06,
+   0.31,
+   0.49,
+   0.89,
+   1.45,
+   1.89,
+   2.01,
+   2.23,
+   2.75,
+   3.59,
+   3.69
+  ]
  }
 ]
