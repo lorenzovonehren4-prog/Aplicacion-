@@ -45,7 +45,7 @@ for (let k = 0; k < K; k++) if (!fs.existsSync(tramo(k))) cola.push(k);
 async function obrero(pg) {
   while (cola.length) {
     const k = cola.shift(), tmp = tramo(k) + '.parte';
-    const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-pix_fmt', 'yuv420p', '-f', 'mp4', tmp], { stdio: ['pipe', 'inherit', 'inherit'] });
+    const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '10M', '-bufsize', '20M', '-pix_fmt', 'yuv420p', '-f', 'mp4', tmp], { stdio: ['pipe', 'inherit', 'inherit'] });
     const fin = cierra(ff);
     for (let i = k * LT; i < Math.min(n, (k + 1) * LT); i++) {
       await pg.evaluate(t => window.setT(t), i / FPS);
