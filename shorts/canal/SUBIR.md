@@ -23,3 +23,16 @@ def estado(vid,publicar=None):   # publicar='2026-12-26T15:00:00Z' programa; Non
     s.update({'privacyStatus':'private','publishAt':publicar} if publicar else {'privacyStatus':'public'})
     return proxy_execute('PUT','/videos','youtube',query_params={'part':'status'},body={'id':vid,'status':s})
 ```
+
+## Portadas (pedidas por el dueño el 27-dic-2026)
+
+Cada vídeo terminado tiene `<episodio>/portada.jpg` en la rama. Ponerla justo después de subir y programar el vídeo:
+
+```python
+def portada(d,vid): return run_composio_tool('YOUTUBE_UPDATE_THUMBNAIL',{'videoId':vid,'thumbnailUrl':B+f'{d}/portada.jpg'})
+```
+
+- Primero las subidas; las portadas con el cupo que sobre. Si falla por cupo, apuntarlo aquí y ponerla al día siguiente.
+- Sin comprobar todavía (el 27-dic a las 05:00Z el cupo estaba agotado): si la API acepta portada en un Short. Probar con uno, y mirar después que `snippet.thumbnails` haya cambiado. Si la rechaza por otra causa que no sea cupo, no insistir: decirle al dueño que se pone desde YouTube Studio y pasarle las imágenes.
+- Si un vídeo nuevo no tiene portada: añadir su escena a `herramientas/portadas.json` y `node herramientas/portada.mjs <episodio>`.
+- **Pendientes de portada** (ya subidos): y23-sismo-dragones `_3773ces5Pw`, y16-dengue-balde `Z3su2yAoHNw`, y21-dodge `eu9m7zRoFLg`, y18-corte-luz `8B9IvdcW6H8`, y17-dengue-fiebre `PWOqu0NLLDw`, y26-aceite-mar `zzUGS278Uuw`.
