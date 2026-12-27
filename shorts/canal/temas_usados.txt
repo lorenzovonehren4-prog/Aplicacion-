@@ -313,3 +313,13 @@ y27 Flip Flap y la forma de los rizos
 y28 Abraham Wald y los aviones que no volvieron
 y29 carretas husitas (Jan Žižka)
 y30 contrabando con sacos de sal (o huecos de los raíles)
+w51 ratas de Hanoi (colas por dinero, 1902)
+w52 Julio César y los piratas
+w53 los diez días borrados de 1582 (calendario gregoriano)
+w54 Poon Lim, 133 días en una balsa
+w55 Nellie Bly, vuelta al mundo en 72 días
+w56 Miguel Grau y la carta a la viuda de Prat
+w57 puente de Tacoma Narrows y el perro Tubby
+w58 gato espía de la CIA (Acoustic Kitty)
+w59 fuga en globo de Alemania Oriental (1979)
+w60 Frederic Tudor, el rey del hielo
