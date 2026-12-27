@@ -45,3 +45,11 @@ Después de los y, alternando con y sin portada en movimiento: v43 v12 v11 v14 v
 ## Pregunta en la descripción
 
 Si el episodio está en `canal/preguntas.json`, su vídeo no hace pregunta al final: ponla en la descripción, justo después del gancho (parámetro `nota` de `subir`).
+
+## Ajustes del canal (el dueño mandó el 27-dic-2026 un reel de lindenchasteen, «5 YouTube settings»)
+
+El 28-dic, después de subidas y portadas y sólo si sobra cupo: leer `GET /channels?part=brandingSettings,status&mine=true` y, si falta algo, `PUT /channels` devolviendo TODO el `brandingSettings` leído (lo que no se manda se borra) con:
+- `country`: PE (el país real del dueño; no poner Estados Unidos, como sale en el reel).
+- `keywords`: historia, curiosidades históricas, historia universal, historia del Perú, shorts de historia (efecto pequeño).
+- `status.selfDeclaredMadeForKids`: false (en cada vídeo ya se pone al subirlo).
+Volver a leer para confirmarlo. No se pueden cambiar por la API: doblaje automático, mejoras de calidad y clips; los cambia el dueño en YouTube Studio.
