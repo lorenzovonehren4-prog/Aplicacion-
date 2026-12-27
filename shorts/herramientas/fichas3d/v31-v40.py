@@ -22,9 +22,9 @@ EP('v33-tesla','1901','LA TORRE DE TESLA','Quiso enviar energía sin cables ⚡'
 ("Este inventor construyó una torre para enviar señales, y hasta energía, sin ningún cable.",'campo:tormenta','amplio,baja','bobina 0 -9 1; nube 0 -14','noble 0 1 0 alivio brazos','','shake'),
 ("Un banquero le puso el dinero, y Nikola Tesla empezó a levantarla cerca de Nueva York.",'campo:dia','subir,amplio','bobina 0 -10 1.1; casa -7 -6','obrero -1.6 1 20 normal señala; ingeniero 1.6 1 -20 duda','NIKOLA TESLA'),
 ("Pero el banquero se cansó, y ya no quiso darle más.",'interior:sala','cara,orbita','mesa 0 -1.8; oro 0 -1.8 .5 @1.5','noble -1.4 0 30 alarma; noble 1.4 0 -30 duda','SIN DINERO'),
-("Así que la torre nunca funcionó como él soñaba, y en mil novecientos diecisiete la demolieron.",'campo:tormenta','baja,lejos','bobina 0 -10 1; polvo 0 -7 .9; humo -3 -10','noble 0 2 180 alarma','DEMOLIDA','shake'),
-("Tesla murió solo y casi sin dinero, en la habitación de un hotel.",'interior:noche','cerca,cara','cama 1.4 -1.6; paloma -2 0 .7 @-1','noble -1.2 0 20 duda','SOLO'),
-("Y hoy tu teléfono funciona sin cables. ¿Tú crees que se adelantó demasiado?",'campo:tarde','heroe,amplio','bobina -3 -13 1; interrogacion 2.6 -1','noble -1.5 0 20 alivio saluda','¿SE ADELANTÓ?'),
+("Así que la torre nunca funcionó como él soñaba. ¿Y cómo terminó? En mil novecientos diecisiete la demolieron.",'campo:tormenta','baja,lejos','bobina 0 -10 1; polvo 0 -7 .9; humo -3 -10','noble 0 2 180 alarma','DEMOLIDA','shake'),
+("Tesla murió solo y casi sin dinero, en la habitación de un hotel. Pero mira tu mano.",'interior:noche','cerca,cara','cama 1.4 -1.6; paloma -2 0 .7 @-1','noble -1.2 0 20 duda','SOLO'),
+("Hoy tu teléfono funciona sin cables. ¿Tú crees que se adelantó demasiado?",'campo:tarde','heroe,amplio','bobina -3 -13 1; interrogacion 2.6 -1','noble -1.5 0 20 alivio saluda','¿SE ADELANTÓ?'),
 ])
 EP('v34-primer-globo','1783','EL PRIMER VUELO','Los primeros pasajeros fueron tres animales 🎈',['Britannica: Montgolfier brothers','Smithsonian National Air and Space Museum'],[
 ("Los primeros pasajeros de un globo fueron una oveja, un pato y un gallo.",'campo:dia','amplio,cara','montgolfier 0 -5 1.1 @1 >0,2,0; pollo -2 1 .9; pato 2.4 0 .7 @-1.6; oveja 3 -1 .7','','¿UN GALLO?'),
@@ -58,9 +58,9 @@ EP('v37-sastre','1912','EL SASTRE VOLADOR','Saltó de la torre Eiffel con un par
 ("Este sastre se hizo un traje paracaídas, y decidió probarlo él mismo.",'ciudad:dia','amplio,cara','torre_eiffel .4 -36 1.5; paracaidas -2 -1.6 .55','noble 0 0 0 alivio brazos','UN SASTRE'),
 ("Quería salvar a los pilotos, porque en esa época volar era peligrosísimo.",'campo:dia','grua,lado','biplano -2 -9 .75 @5.4 >5,1,0; torre_eiffel -5 -34 1.3','mujer -1.6 1 20 alarma señala; hombre 1.6 1 -20 sorpresa','1912'),
 ("Franz Reichelt soñaba con un traje que se abriera solo en el aire.",'interior:sala','cara,cerca','mesa 0 -1.8; libro 0 -1.8 .7 @1.9; silla -3 -1','noble -1.3 0 30 duda piensa','LA IDEA'),
-("El problema es que las pruebas con muñecos habían fallado.",'interior:noche','lado,cerca','mesa -3 -3; muneco 1.9 -.6 1; muneco -1.9 -1.6 .9','noble 0 0 20 alarma','FALLARON'),
-("Aun así, pidió permiso para lanzar un muñeco desde la torre Eiffel.",'ciudad:tormenta','baja,subir','torre_eiffel 0 -36 1.8','policia 1.8 1 180 duda; noble -1.4 1 180 alivio señala','LA TORRE'),
-("Pero a última hora dijo que iba a saltar él, aunque todos le advirtieron que no lo hiciera.",'ciudad:tarde','cara,orbita','torre_eiffel -.6 -36 1.7','noble 0 0 0 alivio saluda; policia -2.2 -.6 30 alarma; periodista 2.2 -.6 -30 alarma brazos','SALTARÉ YO'),
+("El problema es que las pruebas con muñecos habían fallado. Y aun así, él tenía un plan.",'interior:noche','lado,cerca','mesa -3 -3; muneco 1.9 -.6 1; muneco -1.9 -1.6 .9','noble 0 0 20 alarma','FALLARON'),
+("Pidió permiso para lanzar un muñeco desde la torre Eiffel.",'ciudad:tormenta','baja,subir','torre_eiffel 0 -36 1.8','policia 1.8 1 180 duda; noble -1.4 1 180 alivio señala','LA TORRE'),
+("Pero a última hora dijo la verdad: iba a saltar él. Y todos le advirtieron que no lo hiciera.",'ciudad:tarde','cara,orbita','torre_eiffel -.6 -36 1.7','noble 0 0 0 alivio saluda; policia -2.2 -.6 30 alarma; periodista 2.2 -.6 -30 alarma brazos','SALTARÉ YO'),
 ("El traje no se abrió, y murió en el acto.",'campo:tormenta','aire,aire','torre_eiffel .8 -22 1.3; rafagas 0 0','noble 0 0 0 miedo cae','NO SE ABRIÓ','shake'),
 ("Hasta las ideas más valientes necesitan pruebas. ¿Y tú, lo habrías detenido?",'ciudad:noche','heroe,amplio','torre_eiffel .8 -36 1.6; interrogacion -2.1 -1 .8; luna -3 -30','','¿LO PARABAS?'),
 ])
@@ -68,10 +68,10 @@ EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por 
 ("Dos países enormes estuvieron a punto de ir a la guerra por culpa de este cerdo.",'campo:dia','amplio,cara','cerdo 0 0 1.3; bandera -3 -2; bandera_azul 3 -2','','¿UN CERDO?'),
 ("Y todo porque el cerdo se comió unas papas.",'campo:tarde','cara,cerca','papas .2 1.2 .7; casa -6 -6; cerdo 1.7 0 1','campesino -1.3 0 35 alarma señala','SUS PAPAS'),
 ("Eran de un granjero estadounidense, en una isla que también querían los británicos.",'playa:dia','grua,lado','bandera -3 -3; bandera_azul 3 -3; barco 0 -16','campesino -1.6 1 20 duda; noble 1.6 1 -20 duda','1859'),
-("Se enojó tanto, que le disparó.",'campo:tormenta','lado,cerca','cerdo 2.4 -1 1','campesino -1 0 60 alarma','¡PUM!','shake'),
-("Pero resulta que el cerdo era de un empleado de una compañía británica.",'interior:sala','cara,orbita','mesa 0 -1.8','noble 1.2 0 -30 alarma señala; campesino -1.2 0 30 duda','ERA BRITÁNICO'),
-("Y entonces los dos países mandaron soldados, y barcos de guerra.",'mar:tormenta','dron,amplio','barco -6 -5; barco 0 -9; barco 6 -5; barco -3 -14; barco 3 -15','','¿GUERRA?'),
-("Por suerte, los jefes ordenaron no disparar. Y la única víctima fue el cerdo.",'playa:tarde','amplio,cara','bandera_blanca 0 -3 1.2','soldado -1.6 0 25 alivio saluda; soldado_azul 1.6 0 -25 alivio saluda','UNA VÍCTIMA'),
+("Se enojó tanto, que le disparó. Y ahí empezó el problema de verdad.",'campo:tormenta','lado,cerca','cerdo 2.4 -1 1','campesino -1 0 60 alarma','¡PUM!','shake'),
+("Porque el cerdo era de un empleado de una compañía británica.",'interior:sala','cara,orbita','mesa 0 -1.8','noble 1.2 0 -30 alarma señala; campesino -1.2 0 30 duda','ERA BRITÁNICO'),
+("Y los dos países mandaron soldados, y barcos de guerra. ¿Cuántos murieron?",'mar:tormenta','dron,amplio','barco -6 -5; barco 0 -9; barco 6 -5; barco -3 -14; barco 3 -15','','¿GUERRA?'),
+("Uno solo: el cerdo. Porque los jefes ordenaron no disparar.",'playa:tarde','amplio,cara','bandera_blanca 0 -3 1.2','soldado -1.6 0 25 alivio saluda; soldado_azul 1.6 0 -25 alivio saluda','UNA VÍCTIMA'),
 ("Años después, un árbitro le dio la isla a Estados Unidos. ¿A ti te parece justo?",'campo:dia','heroe,amplio','bandera -2.8 -2; interrogacion 2.6 -1; arbol -6 -8','','¿QUÉ TE PARECE?'),
 ])
 EP('v39-anestesia','1846','EL DÍA QUE SE APAGÓ EL DOLOR','La primera cirugía sin gritos en público 😴',['Massachusetts General Hospital: Ether Dome','Britannica: anesthesia'],[
@@ -89,8 +89,8 @@ EP('v40-telefono','1876','EL TELÉFONO','Dos inventores llegaron el mismo día �
 ("Y se estaban jugando una patente que valía una fortuna.",'ciudad:dia','grua,lado','casa -5 -5; casa 5 -5','noble -1 1 90 alarma corre; sabio 1.4 1.4 90 alarma corre','1876'),
 ("Eran Alexander Graham Bell y Elisha Gray, y trabajaban en ideas muy parecidas.",'interior:noche','cara,cerca','mesa -2.6 -1.6; mesa 2.6 -1.6; telefono -2.6 -1.6 .5 @1.5; telefono 2.6 -1.6 .5 @1.5','noble -1.2 0 15 duda; sabio 1.2 0 -15 duda','BELL Y GRAY'),
 ("Al final, la patente se la dieron a Bell, y ahí empezó una batalla de abogados.",'interior:sala','lado,cara','mesa 0 -1.8; carta 0 -1.8 .7 @1.9; bandera 3.6 -4','noble -1.3 0 20 alivio brazos; sabio 1.6 0 -30 alarma','LA PATENTE','shake'),
-("Poco después, Bell logró que su voz se escuchara en otra habitación.",'interior:noche','cerca,cara','mesa 1.8 -.6; telefono 1.8 -.6 .7 @1.5','noble -1 0 30 alivio señala','FUNCIONA'),
-("Y lo que dijo fue: señor Watson, venga aquí, quiero verlo.",'interior:sala','cara,baja','mesa -2.4 -1; telefono -2.4 -1 .7 @1.5','obrero .6 0 0 sorpresa','¡WATSON!'),
-("Pero ojo: años antes, un italiano, Antonio Meucci, ya había hecho un aparato parecido.",'interior:noche','amplio,cerca','mesa 0 -1.8; telefono 0 -1.8 .7 @1.5','sabio -1.4 0 35 duda piensa','MEUCCI'),
+("Poco después, Bell logró que su voz se escuchara en otra habitación. ¿Y qué fue lo primero que dijo?",'interior:noche','cerca,cara','mesa 1.8 -.6; telefono 1.8 -.6 .7 @1.5','noble -1 0 30 alivio señala','FUNCIONA'),
+("Señor Watson, venga aquí, quiero verlo.",'interior:sala','cara,baja','mesa -2.4 -1; telefono -2.4 -1 .7 @1.5','obrero .6 0 0 sorpresa','¡WATSON!'),
+("Pero falta alguien en esta historia: años antes, un italiano, Antonio Meucci, ya había hecho un aparato parecido.",'interior:noche','amplio,cerca','mesa 0 -1.8; telefono 0 -1.8 .7 @1.5','sabio -1.4 0 35 duda piensa','MEUCCI'),
 ("Entonces, ¿para ti quién es el verdadero inventor?",'calle_nueva:tarde','heroe,amplio','telefono -2.6 -1 .8; telefono 2.6 -1 .8; interrogacion 0 -3','','¿QUIÉN?'),
 ])

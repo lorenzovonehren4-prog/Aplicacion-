@@ -2,9 +2,9 @@ EP('v21-47-ronin','1703','LOS 47 RONIN','Esperaron casi dos años para vengar a 
 ("Estos cuarenta y siete guerreros esperaron casi dos años para vengar a su señor.",'nieve:noche','amplio,cara','luna 6 -22; pagoda 0 -14','samurai -1.4 0 20 duda; samurai 1.4 0 -20 duda; samurai 0 -1.6 0 normal','47'),
 ("Su señor había atacado a un alto funcionario dentro del palacio, y eso se pagaba con la vida.",'interior:sala','lado,cerca','corona 0 -40','samurai -1.3 0 70 alarma señala; mercader 1.4 0 -70 sorpresa','JAPÓN, 1701'),
 ("Lo obligaron a quitársela, y sus samuráis se quedaron sin amo.",'interior:noche','cara,orbita','mesa 0 -1.8; fuego 3.6 -4 .5','samurai -1.2 0 20 alarma; samurai 1.2 0 -20 alarma','SIN AMO'),
-("Su líder, Oishi, hizo como que lo olvidaba todo, y fingió que llevaba una vida desordenada.",'ciudad:noche','lado,cara','barril -2.6 0; barril 2.8 -1','hombre 0 0 0 alivio brazos; mujer -2.4 -1 30 sorpresa','FINGIÓ'),
-("Pero una noche de invierno, atacaron todos juntos la mansión de su enemigo.",'nieve:noche','grua,baja','casa -5 -8; casa 5 -8; pagoda 0 -13','samurai -1.6 1 180 alarma corre; samurai 0 .4 180 alarma corre; samurai 1.6 1 180 alarma corre; samurai 0 -2 180 alarma corre','EL ATAQUE','shake'),
-("Y cuando cumplieron su venganza, se entregaron.",'nieve:dia','cerca,amplio','bandera_blanca 2.8 -1','samurai -1.4 0 15 alivio; samurai 0 -.6 0 alivio; samurai 1.4 0 -15 alivio','VENGANZA'),
+("Su líder, Oishi, hizo como que lo olvidaba todo, y hasta fingió una vida desordenada. ¿Por qué?",'ciudad:noche','lado,cara','barril -2.6 0; barril 2.8 -1','hombre 0 0 0 alivio brazos; mujer -2.4 -1 30 sorpresa','FINGIÓ'),
+("Para que bajaran la guardia. Y una noche de invierno, atacaron juntos la mansión de su enemigo.",'nieve:noche','grua,baja','casa -5 -8; casa 5 -8; pagoda 0 -13','samurai -1.6 1 180 alarma corre; samurai 0 .4 180 alarma corre; samurai 1.6 1 180 alarma corre; samurai 0 -2 180 alarma corre','EL ATAQUE','shake'),
+("Cumplieron su venganza. ¿Y sabes qué hicieron después? Se entregaron.",'nieve:dia','cerca,amplio','bandera_blanca 2.8 -1','samurai -1.4 0 15 alivio; samurai 0 -.6 0 alivio; samurai 1.4 0 -15 alivio','VENGANZA'),
 ("Les ordenaron morir como samuráis, y casi todos lo hicieron el mismo día.",'campo:tarde','dron,lejos','lapida -3 -2; lapida -1 -2; lapida 1 -2; lapida 3 -2; lapida -3 -5; lapida -1 -5; lapida 1 -5; lapida 3 -5','','LEALTAD'),
 ("En Japón todavía los recuerdan cada año. ¿Para ti fue lealtad, o fue locura?",'nieve:dia','heroe,amplio','interrogacion 2.6 -1; pagoda 0 -14','samurai -1.5 0 15 normal saluda','¿TÚ QUÉ?'),
 ])
@@ -74,10 +74,10 @@ EP('v28-maraton','490 a.C.','LA PRIMERA MARATÓN','Corrió para dar una noticia 
 ])
 EP('v29-lago-nyos','1986','EL LAGO QUE EXPLOTÓ','Un lago mató en silencio mientras dormían 🌫️',['Smithsonian: Lake Nyos disaster','USGS: Lake Nyos'],[
 ("Este lago mató en silencio a más de mil personas, en una sola noche.",'mar:noche','amplio,baja','humo -4 -5 1.4; humo 0 -8 2; humo 4 -5 1.4; luna 6 -24','','EL LAGO'),
-("Y lo raro es que el lago se veía completamente en calma.",'selva:tarde','grua,lado','casa -5 -8; casa 6 -9','campesino -1.2 0 20 alivio; mujer 1.2 0 -20 alivio; nino 0 1.4 0 alivio saluda','1986'),
-("Pero en el fondo se había acumulado dióxido de carbono, durante muchos años.",'fondo:dia','cerca,amplio','bacteria 0 -3 .7','','BAJO EL AGUA'),
-("Una noche algo lo movió, quizá un derrumbe, y todo ese gas salió de golpe.",'mar:noche','baja,subir','humo 0 -8 2.6; nube 0 -14 1; humo -3 -9 1.6; humo 3 -9 1.6','','¡EL GAS!','shake'),
-("Y como pesa más que el aire, bajó por los valles sin que nadie lo viera.",'campo:noche','dron,lado','humo -4 -2 1; humo 0 -5 1.3; humo 4 -2 1; casa -4 -9; casa 4 -10','','INVISIBLE'),
+("Y lo raro es que el lago se veía en calma. El peligro estaba donde nadie podía verlo.",'selva:tarde','grua,lado','casa -5 -8; casa 6 -9','campesino -1.2 0 20 alivio; mujer 1.2 0 -20 alivio; nino 0 1.4 0 alivio saluda','1986'),
+("En el fondo se había acumulado dióxido de carbono, durante muchos años.",'fondo:dia','cerca,amplio','bacteria 0 -3 .7','','BAJO EL AGUA'),
+("Una noche algo lo movió, quizá un derrumbe, y todo ese gas salió de golpe. Pero faltaba lo peor.",'mar:noche','baja,subir','humo 0 -8 2.6; nube 0 -14 1; humo -3 -9 1.6; humo 3 -9 1.6','','¡EL GAS!','shake'),
+("Como pesa más que el aire, bajó por los valles sin que nadie lo viera.",'campo:noche','dron,lado','humo -4 -2 1; humo 0 -5 1.3; humo 4 -2 1; casa -4 -9; casa 4 -10','','INVISIBLE'),
 ("Murieron más de mil setecientas personas, y miles de animales.",'campo:tormenta','lejos,orbita','tumba -3 -3; tumba 0 -4; tumba 3 -3; tumba -2 -7; tumba 2 -7; casa -6 -12; casa 6 -12','','+1.700'),
 ("Por eso hoy hay unos tubos que van sacando el gas, poquito a poco.",'mar:dia','cara,cerca','chorro 0 -6 1; sol 8 -28','cientifico -1.3 1 20 alivio señala; ingeniero 1.3 1 -20 alivio','LA SOLUCIÓN'),
 ("La naturaleza guarda cada sorpresa. ¿Habías oído hablar de este lago?",'selva:dia','heroe,amplio','interrogacion 0 -3 1.6','cientifica -1.8 0 20 normal saluda','¿LO SABÍAS?'),

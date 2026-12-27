@@ -107,3 +107,7 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 - **Con portada:** v11 v13 v15 v17 v19 v22 v24 v26 v28 v31 v34 v36 v43 v46. **Sin portada:** v12 v14 v16 v18 v20 v23 v25 v27 v30 v32 v35 v39 v44 v47. Se publican alternados (orden en SUBIR.md). y19 e y20 también la llevan, porque abrían con gente de espaldas o sin nadie; no cuentan para la comparación.
 - Se mide: `engagedViews / views` a los 4 días, mediana de cada grupo. Gana si saca 5 puntos o más; si gana, la llevan todos los w. Con menos de 5 vídeos por grupo no se decide.
 - **Meta:** pasar de 55 % a 65 % que se quedan.
+
+### Cambios del 27-dic-2026 (ideas del dueño)
+- **Subida y golpe** en el primer corte y en la revelación: en todos los vídeos por publicar, con y sin portada, para no estropear el experimento del arranque. Se compara con lo publicado antes (y21, y18, y17, y26 no lo llevan).
+- **Bucles abiertos:** reescritos los guiones sin voz (12 v y 40 w). **Luz de cine** (`EP.aire`): en todos los que faltan por grabar. Como van juntos, sólo se podrá decir si el paquete mejora la curva a partir del segundo 8, no cuál de los dos lo hizo.

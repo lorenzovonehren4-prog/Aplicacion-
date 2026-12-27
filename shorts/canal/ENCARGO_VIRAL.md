@@ -27,3 +27,9 @@ canal/INVESTIGACION.md (la fórmula de los virales, y tu historia) · canal/RECE
 
 ## Informe final (máx. 14 líneas)
 id y título · viral mirado (enlace y visitas) y qué mejora el nuestro · duración provisional · rutas de las hojas finales · fuentes · datos sin confirmar · lo que tú mismo ves flojo.
+
+## Añadido del 27-dic-2026 (tres ideas que trajo el dueño)
+- **Estructura con bucles abiertos** (reel de robin_linkerpro): gancho → qué está en juego → parte 1 → **bucle** → parte 2 → **bucle** → parte 3 → pregunta final. Un bucle es una pregunta o una promesa corta al final de una frase («¿Y qué encontraron?», «Pero había una trampa») que se contesta en la siguiente o un poco después. Dos por vídeo, al 35 % y al 65 % más o menos. Siempre se contesta: nunca prometer algo que no llega ni «no vas a creer». Entre uno y otro, un dato completo: tres preguntas seguidas cansan.
+- **Subida, silencio y golpe** (reel de itsruiz.jr): lo pone solo `motor/sonido.py`, uno en el primer corte y otro en la revelación, con un rebote de cámara. Elige la frase de la revelación en `herramientas/giros.json` (contando desde 0) y dale antes una pausa de .5 a .75.
+- **Luz de cine** (reel de curiosfer): `EP.aire` (lo pone gen3d) añade bruma, borde de luz, resplandor y polvo. La luz «tarde» es la que más luce: úsala en el momento más importante.
+- **Contador en vivo** (mismo reel): `CONTADOR={'yNN':{'de':[frase,valor],'a':[frase,valor],'texto':'Agua a','u':'m'}}` pinta un número que cambia mientras corre la acción. Sólo con cifras reales, y sólo si la cuenta es la tensión de la historia.

@@ -47,6 +47,18 @@ def whoosh(dd=.5):
 def riser(dd=1.2):
     n = int(dd * SR); k = np.linspace(0, 1, n)
     return (np.sin(2 * np.pi * np.cumsum(110 * 2 ** (k * 2)) / SR) * .3 + bp(rng.standard_normal(n), 700, 5000) * .35) * k ** 2.4 * .55
+def sube(dd=1.5):  # tensión que crece y se corta en seco: acaba justo en el golpe
+    n = int(dd * SR); k = np.linspace(0, 1, n); x = np.zeros(n)
+    for f in (98, 98.7, 146.8, 196.5): x += signal.sawtooth(2 * np.pi * np.cumsum(f * 2 ** (k ** 1.6 * 1.6)) / SR + rng.uniform(0, 6))
+    x = lp(x, 2600) / 4 * .5; r = rng.standard_normal(n); m = 8
+    for j in range(m):  # el soplo se va abriendo hacia lo agudo
+        a, b = j * n // m, (j + 1) * n // m; fc = 500 * 2 ** (j * .45); x[a:b] += bp(r, fc * .7, fc * 1.5)[a:b] * .9
+    return x * (k ** 2.6) * (1 + .25 * np.sin(2 * np.pi * np.cumsum(5 + 11 * k) / SR)) * np.minimum(1, (1 - k) * dd / .012) * .6
+def golpazo(dd=1.8):  # golpe de cine: chasquido, grave que cae y cola de aire
+    n = int(dd * SR); k = np.arange(n) / SR
+    x = np.sin(2 * np.pi * np.cumsum(38 + 95 * np.exp(-k * 14)) / SR) * np.exp(-k / .38) * 1.1
+    x += hp(rng.standard_normal(n), 1800) * np.exp(-k / .012) * .7 + bp(rng.standard_normal(n), 160, 900) * np.exp(-k / .11) * 1.1 + bp(rng.standard_normal(n), 300, 3500) * np.exp(-k / .55) * .10
+    return np.tanh(x * 1.5) * .8 * np.minimum(1, (dd - k) / .3)
 def clash():
     n = int(.9 * SR); k = np.arange(n) / SR; x = np.zeros(n)
     for f in [2100, 3170, 4420, 5830, 7100]: x += np.sin(2 * np.pi * f * (1 + rng.uniform(-.02, .02)) * k) * np.exp(-k / rng.uniform(.08, .25))
@@ -198,8 +210,21 @@ for a, b, kind, o in P.get('plan', []):
     else: put(amb, noise_bed(dd + .3, kind), t0, gn)
 for cue in P.get('cues', []):
     at, name, gn = tm(cue[0]), cue[1], (cue[2] if len(cue) > 2 else 1); o = cue[3] if len(cue) > 3 else {}
-    put(fx, SFX[name](o), at, gn)
+    if not (cue[0] == 'T:s0' and name == 'riser' and P.get('golpes', True)): put(fx, SFX[name](o), at, gn)
 import os
+# Subida y golpe (truco de «risers + impacts»): uno en el primer corte de imagen y otro en LA revelación, donde la voz hace su pausa larga
+# (herramientas/giros.json: nº de frase, contando desde 0, para elegirla a mano; en pista.json, «golpes»: false para quitarlos). Los tiempos van a timeline.json para el rebote de cámara.
+GOLPES = []; hueco = np.ones(N)
+if P.get('golpes', True) and len(g) > 3:
+    TT = json.load(open(f'{d}/tomas.json')) if os.path.exists(f'{d}/tomas.json') else []; s = g[0]
+    if os.path.exists(f'{d}/abre.js') or (TT and TT[0]['t'] < 1.9 and not TT[0]['o']):
+        L = [s['start'] + x for x in s.get('pal') or [] if .85 < s['start'] + x < 1.75]; c0 = min(L, key=lambda x: abs(x - 1.2)) if L else 1.15
+        put(fx, sube(c0), 0, .75); put(fx, golpazo(1.4), c0 - .01, .8)
+    n_ = len(g); gj = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../herramientas/giros.json'); gi = json.load(open(gj)).get(os.path.basename(os.path.normpath(d)).split('-')[0]) if os.path.exists(gj) else 0
+    gi = gi or max(range(max(2, round(n_ * .4)), n_ - 1), key=lambda i: (round(g[i - 1].get('gap', .15), 2), -abs(i / n_ - .72)))
+    c1 = CORTES[gi - 1]; put(fx, sube(1.7), c1 - 1.74, .95); put(fx, golpazo(), c1 - .01, 1.1); GOLPES = [round(c1, 3)]
+    a_, b_ = int((c1 - .16) * SR), int(c1 * SR); hueco[a_:b_] = .12; hueco = signal.fftconvolve(hueco, np.hanning(int(.05 * SR)) / np.hanning(int(.05 * SR)).sum(), 'same'); hueco[:SR // 10] = 1; hueco[-SR // 10:] = 1
+    print('giro en la frase', gi, f'({c1:.1f} s):', g[gi]['t'][:60])
 # sonidos reales (CC0, motor/muestras): suenan en la palabra que los nombra. Como mucho dos por frase y cada uno dos veces por vídeo, nunca pegados.
 MU = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'muestras'); usados, ult = {}, -9; HECHOS = []
 def tpal(s, c):  # segundo en que se dice la palabra que empieza en la letra c: medido (voz_sola.py) o, si no, calculado por letras
@@ -246,7 +271,7 @@ DK, BED = P.get('duck', .62), P.get('bed', .95)
 # La voz manda: el fondo baja mientras se habla y no vuelve a subir entre palabras (evita el efecto entrecortado)
 from scipy.ndimage import maximum_filter1d
 e = lp(np.abs(voice), 5); e = e / (e.max() + 1e-9); hold = maximum_filter1d(e, int(.9 * SR)); duck = 1 - DK * np.clip(lp(hold, 1.5) * 4, 0, 1)
-cama = (music * BED + amb * P.get('amb', .3) * BED) * duck
+cama = (music * BED + amb * P.get('amb', .3) * BED) * duck * hueco
 habla = hold > .08
 if habla.any():  # garantía: durante la narración el fondo queda al menos 16 dB por debajo de la voz
     rv = np.sqrt((voice[habla] ** 2).mean()); rb = np.sqrt((cama[habla] ** 2).mean()) + 1e-9; cama *= min(1, rv * 10 ** (-P.get('margen', 16) / 20) / rb)
@@ -256,6 +281,6 @@ out = np.stack([mix + wide, mix - wide], 1); f = int(.4 * SR); out[-f:] *= np.li
 pk = np.abs(out).max(); out = out / pk * .95 if pk > .95 else out
 # envolvente de la voz a 30 fps (0–9) para que las bocas se muevan al ritmo de lo que se dice
 ev = lp(np.abs(voice), 14)[::SR // 30]; ev = np.clip(ev / (np.percentile(ev[ev > 1e-4], 95) + 1e-9) * 9, 0, 9).round().astype(int) if (ev > 1e-4).any() else ev.astype(int)
-_tl = json.load(open(f'{d}/timeline.json')); _tl['env'] = ev.tolist(); json.dump(_tl, open(f'{d}/timeline.json', 'w'), ensure_ascii=False)
+_tl = json.load(open(f'{d}/timeline.json')); _tl['env'] = ev.tolist(); _tl['golpes'] = GOLPES; json.dump(_tl, open(f'{d}/timeline.json', 'w'), ensure_ascii=False)
 db = lambda x: round(float(20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)), 1)
 sf.write(f'{d}/audio.wav', out, SR); print(d, 'total', TOTAL, '| voz', db(voice[habla]), 'fondo con voz', db(cama[habla]), 'fondo en pausas', db(cama[~habla]) if (~habla).any() else '-', 'efectos', db(fx[np.abs(fx) > 1e-4] * .6) if (np.abs(fx) > 1e-4).any() else '-')
