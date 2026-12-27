@@ -4,7 +4,7 @@ EP('v31-klondike','1896','LA FIEBRE DEL ORO','Miles corrieron por oro y pocos se
 ("La noticia corrió por todos lados, y miles de personas lo dejaron todo.",'ciudad:dia','lado,amplio','carta 0 0 1 @3.4','hombre -1.6 1 90 alivio corre; obrero 0 0 90 normal corre; mujer 1.6 1.4 90 sorpresa corre','LO DEJARON TODO'),
 ("Pero para llegar había que cruzar montañas heladas, cargando cientos de kilos de provisiones.",'nieve:tormenta','dron,lado','barril -2 0 .8; cofre 1 -1 .9; barril 3 -2 .7','minero -1.4 1 90 duda camina; obrero .6 .6 90 alarma camina; minero 2.4 1.2 90 duda camina','UNA TONELADA'),
 ("Y cuando muchos por fin llegaron, los mejores terrenos ya tenían dueño.",'montana:tarde','cara,cerca','bandera -2.8 -1; bandera 3 -2','minero 0 0 0 alarma','TARDE'),
-("¿Sabes quiénes ganaron más? Muchas veces, los que vendían comida y herramientas.",'interior:sala','amplio,cara','oro -3 -1 .8; barril 3.2 -2; mesa 0 -1.6','mercader 0 -.6 0 alivio brazos; minero -2.4 .8 50 duda','EL NEGOCIO'),
+("¿Sabes quiénes ganaron más? Muchas veces, los que vendían comida y herramientas.",'interior:sala','amplio,cara','oro -3 -1 .8; barril 3.2 -2; mesa 0 -1.6','hombre 0 -.6 0 alivio brazos; minero -2.4 .8 50 duda','EL NEGOCIO'),
 ("La mayoría regresó a su casa con las manos vacías.",'nieve:noche','cerca,lejos','carpa -3 -3; fuego 0 -1 .6; luna 5 -22','minero 1.2 .4 -20 duda','VACÍOS'),
 ("¿Y tú, habrías ido por el oro, o habrías puesto una tienda?",'campo:tarde','heroe,amplio','oro -2.6 -1 .9; carpa 3 -3; interrogacion 0 -3','','¿ORO O TIENDA?'),
 ])

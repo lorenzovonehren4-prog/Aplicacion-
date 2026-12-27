@@ -4,7 +4,7 @@ EP('v11-atila','452','ATILA EL HUNO','El día que Atila se dio la vuelta ante Ro
 ("Y como Roma estaba débil, muchos pensaban que iba a caer.",'ciudad:tarde','cara,cerca','templo 0 -11 1.4','romano -1.3 0 25 alarma; monje 1.3 0 -25 duda','¿CAERÁ?'),
 ("Pero entonces salió a su encuentro una delegación, y la encabezaba el papa León primero.",'campo:dia','amplio,lado','bandera_blanca 2.8 -1','papa -.6 0 60 normal; sabio -2.4 -1 60; romano -3 1.4 60','EL PAPA LEÓN'),
 ("Hablaron, y después de esa charla, Atila decidió retirarse.",'campo:dia','cara,orbita','caballo 3 -3 1.1; bandera_blanca -2.8 -1','vikingo 1.2 0 -70 duda piensa; papa -1.2 0 70 normal','SE RETIRÓ'),
-("¿Por qué? Quizá por el hambre, por las enfermedades en su ejército, o por miedo a otros enemigos.",'campo:tormenta','dron,cerca','tienda -3 -2; tienda 3 -3; fuego 0 -1 .7; bacteria 0 -6 .7','soldado -1.5 1 30 duda tumbado; vikingo 1.4 0 -30 duda','¿POR QUÉ?'),
+("¿Por qué? Quizá por el hambre, por las enfermedades en su ejército, o por miedo a otros enemigos.",'campo:tormenta','dron,cerca','carpa -3 -2; carpa 3 -3; fuego 0 -1 .7; bacteria 0 -6 .7','vikingo -1.5 1 30 duda tumbado; vikingo 1.4 0 -30 duda','¿POR QUÉ?'),
 ("Y apenas un año después, murió. Así que nadie lo sabe seguro. ¿Tú qué crees que le dijo el papa?",'campo:noche','heroe,lejos','tumba 0 -2 1.6; luna -6 -22; interrogacion 2.6 -1','','¿QUÉ LE DIJO?'),
 ])
 EP('v12-marco-polo','1271','MARCO POLO','Volvió tan rico en historias que nadie le creyó 🐪',['Britannica: Marco Polo','El libro de las maravillas'],[
@@ -17,12 +17,12 @@ EP('v12-marco-polo','1271','MARCO POLO','Volvió tan rico en historias que nadie
 ("Ese libro inspiró a otros exploradores, como Colón. ¿Y tú, le habrías creído?",'mar:tarde','heroe,amplio','barco 0 -8 1.2; interrogacion 2.6 -1','','¿LE CREES?'),
 ])
 EP('v13-moctezuma','1519','LA CIUDAD DEL LAGO','La ciudad que asombró a los españoles 🌋',['Britannica: Tenochtitlan','World History Encyclopedia: Tenochtitlan'],[
-("Hace quinientos años, esta ciudad enorme estaba construida encima de un lago.",'mar:dia','dron,amplio','piramide_mexica 0 -10 1.2; templo -10 -14; templo 10 -14; volcan 14 -28','','SOBRE UN LAGO'),
+("Hace quinientos años, esta ciudad enorme estaba construida encima de un lago.",'mar:dia','dron,amplio','piramide_mexica 0 -10 1.2; piramide_mexica -11 -18 .7; piramide_mexica 11 -18 .7; volcan 14 -28','','SOBRE UN LAGO'),
 ("Era Tenochtitlan, la capital de los mexicas, justo donde hoy está Ciudad de México.",'selva:dia','grua,cara','piramide_mexica 0 -12 1.4; bandera_verde -4 -3','indigena 0 0 0 normal saluda; indigena -2.4 -1 30; indigena 2.4 -1 -30','TENOCHTITLAN'),
-("Tenía calzadas, canales y mercados, y se calcula que vivían ahí cientos de miles de personas.",'mar:dia','lado,dron','canoa 0 -1.5 1.1; canoa -5 -5 .9 >4,0,0; canoa 4 -8 .9 >-3,0,0; piramide_mexica 0 -20 1.4; templo -9 -18','','CANALES'),
+("Tenía calzadas, canales y mercados, y se calcula que vivían ahí cientos de miles de personas.",'mar:dia','lado,dron','canoa 0 -1.5 1.1; canoa -5 -5 .9 >4,0,0; canoa 4 -8 .9 >-3,0,0; piramide_mexica 0 -20 1.4; piramide_mexica -10 -19 .7','','CANALES'),
 ("¿Y de qué comían? Cultivaban en unas islas artificiales, que se llaman chinampas.",'campo:dia','cerca,cara','chinampa 0 -2.6 .95; arbol 6 -7','campesino -1.6 .4 20 alivio; indigena 1.6 .4 -20 normal señala','CHINAMPAS'),
 ("Entonces, en mil quinientos diecinueve, llegó Hernán Cortés, y Moctezuma salió a recibirlo.",'ciudad:tarde','amplio,cara','piramide_mexica 0 -16 1.2; caballo 4 -3','indigena -1.3 0 60 duda; capitan 1.3 0 -60 normal saluda','1519'),
-("Los españoles escribieron que la ciudad les parecía un sueño.",'selva:tarde','orbita,lejos','piramide_mexica 0 -10 1.5; templo -9 -12','capitan 0 1 180 sorpresa; soldado -2 1.6 180 sorpresa','UN SUEÑO'),
+("Los españoles escribieron que la ciudad les parecía un sueño.",'selva:tarde','orbita,lejos','piramide_mexica 0 -10 1.5; piramide_mexica -11 -15 .7','capitan 0 1 180 sorpresa; soldado -2 1.6 180 sorpresa','UN SUEÑO'),
 ("Pero dos años después, la guerra, las alianzas indígenas y la viruela acabaron con el imperio.",'ciudad:tormenta','baja,dron','fuego -4 -8 2; fuego 4 -9 2; humo 0 -12; piramide_mexica 0 -18; virus 0 -4 .6','indigena -1.4 1 0 alarma; soldado 1.6 0 -20 alarma','1521','shake'),
 ("Y sus restos siguen ahí, debajo de las calles. Todavía hoy encuentran templos. ¿Te imaginas uno bajo tu casa?",'calle_nueva:tarde','heroe,amplio','piramide_mexica 0 -7 .5; coche -5 -3; interrogacion 2.8 -1','arqueologo -1.6 0 20 sorpresa','BAJO LA CIUDAD'),
 ])

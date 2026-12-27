@@ -49,7 +49,7 @@ EP('v26-plinio','79','EL HOMBRE QUE FUE HACIA EL VOLCÁN','Fue hacia la erupció
 ("Al principio sólo quería estudiarla, pero entonces le llegó una petición de ayuda.",'interior:sala','cerca,lado','mesa 0 -1.8; carta .2 -1.8 .7 @1.9','romano -1.4 0 30 alarma; marinero 1.6 0 -30 alarma señala','¡AYUDA!'),
 ("Así que ordenó zarpar con los barcos, para rescatar a la gente.",'mar:tormenta','grua,baja','vesubio 1 -28 1.4; barco -5 -10 1; barco 5 -14; barco 0 -4 1.3 >0,0,-3','romano 1.6 1.4 180 alarma señala','AL RESCATE'),
 ("Le caían encima ceniza y piedras, y aun así siguió adelante.",'mar:noche','lado,cara','vesubio 1 -22 1.5; nube -4 -8; barco -3 -5','romano 0 1 0 alarma; marinero -2 0 20 alarma','SIN VOLVER','shake'),
-("Murió en la playa, probablemente por los gases, y porque ya estaba mal de salud.",'playa:tormenta','cerca,lejos','vesubio -1 -24 1.4; humo 4 -9','romano 0 0 0 duda tumbado','EN LA PLAYA'),
+("Murió en la playa, probablemente por los gases, y porque ya estaba mal de salud.",'playa:tormenta','lejos,amplio','vesubio -1 -24 1.4','romano 0 0 0 duda tumbado','EN LA PLAYA'),
 ("Lo sabemos porque su sobrino lo escribió todo. ¿Y tú, habrías ido hacia el volcán?",'campo:tarde','heroe,amplio','vesubio -1 -20 1.2; interrogacion 2.6 -1','','¿IRÍAS?'),
 ])
 EP('v27-marconi','1901','EL MENSAJE QUE CRUZÓ EL MAR','Tres puntos que cambiaron el mundo 📻',['Britannica: Guglielmo Marconi','Parks Canada: Signal Hill'],[

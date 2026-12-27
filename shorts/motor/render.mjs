@@ -59,6 +59,6 @@ const pags = [page]; for (let i = 1; i < Math.min(+process.env.PAR || 1, cola.le
 await Promise.all(pags.map(obrero)); await Promise.all(pags.map(p => p.context().browser().close()));
 const lista = path.join(TD, 'lista.txt'); fs.writeFileSync(lista, Array.from({ length: K }, (_, k) => `file '${tramo(k)}'`).join('\n'));
 await cierra(spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, '-i', path.join(dir, 'audio.wav'), '-c:v', 'copy',
-  '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: 'inherit' }));
+  '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.8:level=0', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: 'inherit' }));
 fs.rmSync(TD, { recursive: true, force: true });
 console.log('listo', out);
