@@ -1,6 +1,6 @@
 // Renderiza un short: node motor/render.mjs <carpeta> [salida.mp4] | node motor/render.mjs <carpeta> --fotos 1,5,9
 import { createRequire } from 'node:module';
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -68,7 +68,9 @@ async function obrero(pg) {
 const pags = [page]; for (let i = 1; i < Math.min(+process.env.PAR || 1, cola.length); i++) pags.push(await abrir(await chromium.launch()));
 await Promise.all(pags.map(obrero)); await Promise.all(pags.map(p => p.context().browser().close()));
 const lista = path.join(TD, 'lista.txt'); fs.writeFileSync(lista, Array.from({ length: K }, (_, k) => `file '${tramo(k)}'`).join('\n'));
+// ganancia fija (el loudnorm dinámico subía el silencio de antes del giro y el golpe salía disparado) y AAC a 320k (a 192k se pasaba de 0 dB)
+const med = spawnSync('ffmpeg', ['-hide_banner', '-i', path.join(dir, 'audio.wav'), '-af', 'ebur128', '-f', 'null', '-'], { encoding: 'utf8' }).stderr.match(/I:\s*(-?[\d.]+) LUFS/g).pop().match(/-?[\d.]+/)[0];
 await cierra(spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, '-i', path.join(dir, 'audio.wav'), '-c:v', 'copy',
-  '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=192000,alimiter=limit=0.77:level=0:attack=2:release=60', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], { stdio: 'inherit' }));
+  '-af', `volume=${(-14.3 - med).toFixed(2)}dB,aresample=192000,alimiter=limit=0.75:level=0:attack=1:release=60`, '-ar', '48000', '-c:a', 'aac', '-b:a', '320k', '-movflags', '+faststart', out], { stdio: 'inherit' }));
 fs.rmSync(TD, { recursive: true, force: true });
 console.log('listo', out);
