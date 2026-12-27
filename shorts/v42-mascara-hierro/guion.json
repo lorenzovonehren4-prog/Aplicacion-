@@ -2,41 +2,177 @@
  {
   "id": "s0",
   "t": "En Francia hubo un preso al que nadie, nadie, podía verle la cara.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.17,
+  "pal": [
+   0,
+   0.14,
+   0.62,
+   0.94,
+   1.04,
+   1.44,
+   1.56,
+   1.68,
+   2.36,
+   3.02,
+   3.28,
+   3.72,
+   3.84
+  ]
  },
  {
   "id": "s1",
   "t": "Pasó más de treinta años encerrado, y lo iban cambiando de prisión.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.6,
+  "pal": [
+   0,
+   0.29,
+   0.43,
+   0.61,
+   0.97,
+   1.31,
+   1.81,
+   2.19,
+   2.33,
+   2.51,
+   3.03,
+   3.13
+  ]
  },
  {
   "id": "s2",
   "t": "Hasta que en mil seiscientos noventa y ocho lo llevaron a la Bastilla.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.31,
+  "pal": [
+   0,
+   0.24,
+   0.42,
+   0.58,
+   0.709,
+   1.096,
+   1.354,
+   1.419,
+   1.58,
+   2.2,
+   2.64,
+   2.72,
+   2.8
+  ]
  },
  {
   "id": "s3",
   "t": "Y casi todos se equivocan en algo: parece que la máscara no era de hierro, sino de terciopelo negro.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.36,
+  "pal": [
+   0,
+   0.12,
+   0.4,
+   0.72,
+   0.9,
+   1.26,
+   1.4,
+   1.96,
+   2.24,
+   2.42,
+   2.54,
+   2.9,
+   3.18,
+   3.38,
+   3.5,
+   3.98,
+   4.2,
+   4.4,
+   4.94
+  ]
  },
  {
   "id": "s4",
   "t": "¿Y quién quería guardar tanto el secreto? El mismo rey, Luis catorce.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.33,
+  "pal": [
+   0.01,
+   0.17,
+   0.35,
+   0.65,
+   1.05,
+   1.39,
+   1.61,
+   2.47,
+   2.61,
+   2.93,
+   3.53,
+   3.73
+  ]
  },
  {
   "id": "s5",
   "t": "Se ha dicho que era un hermano del rey, pero de eso no hay pruebas. ¿Entonces quién era?",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.17,
+  "pal": [
+   0,
+   0.15,
+   0.23,
+   0.39,
+   0.57,
+   0.69,
+   0.79,
+   1.09,
+   1.21,
+   1.61,
+   1.81,
+   1.95,
+   2.17,
+   2.39,
+   2.51,
+   3.19,
+   3.81,
+   3.89
+  ]
  },
  {
   "id": "s6",
   "t": "Muchos historiadores creen que era un criado, llamado Eustache Dauger.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.59,
+  "pal": [
+   0,
+   0.31,
+   0.81,
+   1.19,
+   1.31,
+   1.47,
+   1.57,
+   2.15,
+   2.47,
+   3.404
+  ]
  },
  {
   "id": "s7",
   "t": "Pero seguro, seguro, no lo sabe nadie. Ni siquiera hoy le hemos visto la cara.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 4.84,
+  "pal": [
+   0,
+   0.18,
+   0.6,
+   1.38,
+   1.5,
+   1.62,
+   1.86,
+   2.64,
+   2.88,
+   3.3,
+   3.56,
+   3.86,
+   4.08,
+   4.38,
+   4.54
+  ]
  }
 ]

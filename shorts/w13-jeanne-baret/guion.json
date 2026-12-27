@@ -2,41 +2,183 @@
  {
   "id": "s0",
   "t": "La primera mujer que dio la vuelta al mundo tuvo que disfrazarse de hombre.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 3.98,
+  "pal": [
+   0,
+   0.18,
+   0.62,
+   1.02,
+   1.2,
+   1.34,
+   1.46,
+   1.72,
+   1.88,
+   2.14,
+   2.7,
+   2.9,
+   3.46,
+   3.64
+  ]
  },
  {
   "id": "s1",
   "t": "Porque en esa época, las mujeres tenían prohibido subirse a un barco de la Marina.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.28,
+  "pal": [
+   0.0,
+   0.46,
+   0.6,
+   0.76,
+   1.02,
+   1.54,
+   1.76,
+   2.16,
+   2.8,
+   3.26,
+   3.34,
+   3.42,
+   3.68,
+   3.78,
+   3.88
+  ]
  },
  {
   "id": "s2",
   "t": "Así que Jeanne Baret se vendó el pecho, se puso ropa de marinero, y dijo que se llamaba Jean.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 6.08,
+  "pal": [
+   0,
+   0.38,
+   0.56,
+   0.937,
+   1.26,
+   1.7,
+   2.02,
+   2.12,
+   2.78,
+   2.92,
+   3.18,
+   3.5,
+   3.62,
+   4.08,
+   4.48,
+   4.74,
+   4.9,
+   5.02,
+   5.4
+  ]
  },
  {
   "id": "s3",
   "t": "Trabajaba con el botánico de la expedición, y cargaba las plantas, los libros y las armas.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.96,
+  "pal": [
+   0,
+   0.39,
+   0.57,
+   0.69,
+   1.09,
+   1.21,
+   1.29,
+   1.79,
+   2.29,
+   2.59,
+   2.83,
+   3.59,
+   3.67,
+   4.11,
+   4.35,
+   4.51
+  ]
  },
  {
   "id": "s4",
   "t": "Pero en el barco ya se empezaba a sospechar. ¿Y quién la descubrió?",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.54,
+  "pal": [
+   0,
+   0.14,
+   0.26,
+   0.36,
+   0.66,
+   1.04,
+   1.16,
+   1.54,
+   1.64,
+   2.66,
+   2.8,
+   2.94,
+   3.06
+  ]
  },
  {
   "id": "s5",
   "t": "Según el capitán, los habitantes de Tahití, apenas la vieron.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.9,
+  "pal": [
+   0,
+   0.33,
+   0.43,
+   1.19,
+   1.27,
+   1.83,
+   2.01,
+   2.47,
+   3.25,
+   3.55
+  ]
  },
  {
   "id": "s6",
   "t": "No la castigaron. Es más, años después la Marina le dio una pensión, y la llamó mujer extraordinaria.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 7.2,
+  "pal": [
+   0,
+   0.22,
+   0.32,
+   1.32,
+   1.5,
+   2.18,
+   2.36,
+   2.72,
+   3.28,
+   3.62,
+   3.76,
+   3.96,
+   4.3,
+   4.78,
+   5.24,
+   5.36,
+   5.72,
+   6.22
+  ]
  },
  {
   "id": "s7",
   "t": "Y completó la vuelta al mundo sin hacer ruido. ¿Tú conocías su nombre?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 4.0,
+  "pal": [
+   0,
+   0.1,
+   0.58,
+   0.68,
+   0.9,
+   1.08,
+   1.34,
+   1.74,
+   1.92,
+   3.02,
+   3.16,
+   3.54,
+   3.68
+  ]
  }
 ]

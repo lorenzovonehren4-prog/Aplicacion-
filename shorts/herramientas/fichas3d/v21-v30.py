@@ -73,9 +73,9 @@ EP('v28-maraton','490 a.C.','LA PRIMERA MARATÓN','Corrió para dar una noticia 
 ("Aun así, hoy millones de personas corren esos cuarenta y dos kilómetros. ¿Y tú, podrías?",'calle_nueva:dia','heroe,amplio','interrogacion 2.6 -1; bandera_azul -3.4 -3','hombre -1.5 0 20 alivio camina; mujer -3 -2 20 normal camina','¿PODRÍAS?'),
 ])
 EP('v29-lago-nyos','1986','EL LAGO QUE EXPLOTÓ','Un lago mató en silencio mientras dormían 🌫️',['Smithsonian: Lake Nyos disaster','USGS: Lake Nyos'],[
-("Este lago mató en silencio a más de mil personas, en una sola noche.",'mar:noche','amplio,baja','humo -4 -5 1.4; humo 0 -8 2; humo 4 -5 1.4; luna 6 -24','','EL LAGO'),
+("Este lago mató en silencio a más de mil personas, en una sola noche.",'mar:noche','amplio,baja','humo -4 -5 1.4; humo 0 -8 2; humo 4 -5 1.4; luna 6 -24','campesino -.2 .8 150 miedo','EL LAGO'),
 ("Y lo raro es que el lago se veía en calma. El peligro estaba donde nadie podía verlo.",'selva:tarde','grua,lado','casa -5 -8; casa 6 -9','campesino -1.2 0 20 alivio; mujer 1.2 0 -20 alivio; nino 0 1.4 0 alivio saluda','1986'),
-("En el fondo se había acumulado dióxido de carbono, durante muchos años.",'fondo:dia','cerca,amplio','bacteria 0 -3 .7','','BAJO EL AGUA'),
+("En el fondo se había acumulado dióxido de carbono, durante muchos años.",'fondo:dia','cerca,amplio','humo 0 -4 1.5; humo -3 -6 1.1; humo 3 -6 1.1','','BAJO EL AGUA'),
 ("Una noche algo lo movió, quizá un derrumbe, y todo ese gas salió de golpe. Pero faltaba lo peor.",'mar:noche','baja,subir','humo 0 -8 2.6; nube 0 -14 1; humo -3 -9 1.6; humo 3 -9 1.6','','¡EL GAS!','shake'),
 ("Como pesa más que el aire, bajó por los valles sin que nadie lo viera.",'campo:noche','dron,lado','humo -4 -2 1; humo 0 -5 1.3; humo 4 -2 1; casa -4 -9; casa 4 -10','','INVISIBLE'),
 ("Murieron más de mil setecientas personas, y miles de animales. Y podía volver a pasar.",'campo:tormenta','lejos,orbita','tumba -3 -3; tumba 0 -4; tumba 3 -3; tumba -2 -7; tumba 2 -7; casa -6 -12; casa 6 -12','','+1.700'),

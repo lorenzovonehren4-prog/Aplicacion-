@@ -2,41 +2,173 @@
  {
   "id": "s0",
   "t": "Hubo un fuego que ardía encima del agua, y hoy nadie sabe cómo se hacía.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.02,
+  "pal": [
+   0,
+   0.26,
+   0.42,
+   0.68,
+   1.0,
+   1.26,
+   1.7,
+   1.92,
+   2.54,
+   2.62,
+   2.76,
+   3.0,
+   3.28,
+   3.5,
+   3.66
+  ]
  },
  {
   "id": "s1",
   "t": "Y apareció justo a tiempo, porque una flota enorme amenazaba Constantinopla.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.38,
+  "pal": [
+   0,
+   0.12,
+   0.56,
+   0.92,
+   1.1,
+   1.64,
+   1.86,
+   2.08,
+   2.36,
+   2.8,
+   3.5
+  ]
  },
  {
   "id": "s2",
   "t": "Según las crónicas, un refugiado llamado Calínico trajo la receta secreta. Y mira lo que hacía.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 5.48,
+  "pal": [
+   0.02,
+   0.34,
+   0.5,
+   1.22,
+   1.32,
+   1.84,
+   2.06,
+   2.7,
+   3.2,
+   3.3,
+   3.68,
+   4.14,
+   4.56,
+   4.8,
+   4.96,
+   5.06
+  ]
  },
  {
   "id": "s3",
   "t": "Los bizantinos lanzaban el fuego con unos tubos, y el mar se llenaba de llamas.",
-  "gap": 0.2
+  "gap": 0.34,
+  "dur": 4.33,
+  "pal": [
+   0.04,
+   0.18,
+   0.74,
+   1.34,
+   1.48,
+   1.7,
+   1.98,
+   2.16,
+   2.56,
+   2.86,
+   3.0,
+   3.14,
+   3.36,
+   3.72,
+   3.88
+  ]
  },
  {
   "id": "s4",
   "t": "Así que la flota enemiga ardió, y la ciudad se salvó.",
-  "gap": 0.2
+  "gap": 0.31,
+  "dur": 2.97,
+  "pal": [
+   0,
+   0.21,
+   0.35,
+   0.45,
+   0.69,
+   1.09,
+   1.61,
+   1.95,
+   2.07,
+   2.35,
+   2.57
+  ]
  },
  {
   "id": "s5",
   "t": "Siglos después, los búlgaros capturaron los tubos y hasta el líquido, pero les faltaba algo: no sabían usarlo.",
-  "gap": 0.2
+  "gap": 0.31,
+  "dur": 5.8,
+  "pal": [
+   0.05,
+   0.35,
+   1.01,
+   1.11,
+   1.51,
+   1.93,
+   2.09,
+   2.49,
+   2.65,
+   2.87,
+   3.01,
+   3.53,
+   3.69,
+   3.83,
+   4.15,
+   4.65,
+   4.89,
+   5.27
+  ]
  },
  {
   "id": "s6",
   "t": "Y guardaron tan bien el secreto, que al final también lo perdieron ellos.",
-  "gap": 0.2
+  "gap": 0.28,
+  "dur": 3.43,
+  "pal": [
+   0,
+   0.12,
+   0.52,
+   0.68,
+   0.88,
+   1.1,
+   1.58,
+   1.72,
+   1.82,
+   2.06,
+   2.48,
+   2.64,
+   3.02
+  ]
  },
  {
   "id": "s7",
   "t": "¿Y tú, qué secreto te llevarías a la tumba?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 2.16,
+  "pal": [
+   0,
+   0.09,
+   0.25,
+   0.75,
+   1.17,
+   1.25,
+   1.65,
+   1.71,
+   1.79
+  ]
  }
 ]

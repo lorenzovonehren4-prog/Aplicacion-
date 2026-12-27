@@ -2,41 +2,176 @@
  {
   "id": "s0",
   "t": "El primer kamikaze no fue un piloto. Fue una tormenta.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.0,
+  "pal": [
+   0,
+   0.14,
+   0.42,
+   0.96,
+   1.4,
+   1.66,
+   1.8,
+   2.66,
+   2.94,
+   3.14
+  ]
  },
  {
   "id": "s1",
   "t": "Los mongoles ya habían atacado Japón una vez, y tuvieron que retirarse.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.77,
+  "pal": [
+   0.06,
+   0.34,
+   0.66,
+   0.92,
+   1.16,
+   1.54,
+   1.88,
+   2.06,
+   2.32,
+   2.64,
+   2.9,
+   3.06
+  ]
  },
  {
   "id": "s2",
   "t": "Pero los japoneses sabían que iban a volver, así que levantaron una muralla de kilómetros junto al mar.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 5.24,
+  "pal": [
+   0,
+   0.2,
+   0.36,
+   0.92,
+   1.4,
+   1.58,
+   1.8,
+   1.9,
+   2.5,
+   2.66,
+   2.78,
+   3.18,
+   3.4,
+   3.72,
+   3.86,
+   4.58,
+   4.8,
+   4.98
+  ]
  },
  {
   "id": "s3",
   "t": "Y volvieron. Siete años después, apareció una flota gigantesca, con miles de barcos.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.4,
+  "pal": [
+   0.02,
+   0.14,
+   1.24,
+   1.5,
+   1.82,
+   2.14,
+   2.84,
+   2.98,
+   3.22,
+   4.12,
+   4.44,
+   4.76,
+   4.98
+  ]
  },
  {
   "id": "s4",
   "t": "Los samuráis aguantaron durante semanas, y de noche hasta asaltaban los barcos. Hasta que el cielo cambió.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 6.42,
+  "pal": [
+   0.03,
+   0.17,
+   0.53,
+   1.07,
+   1.35,
+   1.79,
+   2.29,
+   2.39,
+   2.59,
+   3.01,
+   3.59,
+   3.71,
+   4.57,
+   5.05,
+   5.27,
+   5.47,
+   5.71
+  ]
  },
  {
   "id": "s5",
   "t": "Llegó un tifón, y destrozó la flota.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.7,
+  "pal": [
+   0,
+   0.34,
+   0.5,
+   0.96,
+   1.44,
+   2.12,
+   2.28
+  ]
  },
  {
   "id": "s6",
   "t": "A ese viento lo llamaron kamikaze, que significa viento divino. Y hoy todavía encuentran esos barcos en el fondo del mar.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 7.48,
+  "pal": [
+   0,
+   0.14,
+   0.34,
+   0.62,
+   0.92,
+   1.26,
+   2.4,
+   2.44,
+   2.86,
+   3.48,
+   4.66,
+   4.78,
+   4.96,
+   5.46,
+   5.96,
+   6.16,
+   6.52,
+   6.66,
+   6.76,
+   7.04,
+   7.22
+  ]
  },
  {
   "id": "s7",
   "t": "¿Y tú qué crees que salvó a Japón: el viento, o la muralla?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 3.19,
+  "pal": [
+   0,
+   0.1,
+   0.18,
+   0.3,
+   0.54,
+   0.6,
+   0.86,
+   0.92,
+   1.72,
+   1.84,
+   2.16,
+   2.62,
+   2.74
+  ]
  }
 ]

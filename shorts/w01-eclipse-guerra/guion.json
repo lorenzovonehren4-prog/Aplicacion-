@@ -2,41 +2,175 @@
  {
   "id": "s0",
   "t": "Una guerra terminó porque el Sol se apagó en plena batalla.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 3.5,
+  "pal": [
+   0,
+   0.22,
+   0.52,
+   1.06,
+   1.36,
+   1.58,
+   1.74,
+   1.94,
+   2.3,
+   2.46,
+   2.92
+  ]
  },
  {
   "id": "s1",
   "t": "Llevaban cinco años peleando, y ninguno de los dos podía ganar. Hasta que el cielo decidió por ellos.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 5.9,
+  "pal": [
+   0.06,
+   0.56,
+   0.94,
+   1.22,
+   1.62,
+   1.92,
+   2.38,
+   2.48,
+   2.62,
+   2.78,
+   3.2,
+   3.84,
+   4.14,
+   4.28,
+   4.46,
+   4.66,
+   5.3,
+   5.5
+  ]
  },
  {
   "id": "s2",
   "t": "Eran los medos y los lidios, y en el sexto año volvieron a chocar.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.82,
+  "pal": [
+   0.06,
+   0.39,
+   0.53,
+   0.91,
+   1.03,
+   1.17,
+   1.87,
+   1.93,
+   2.05,
+   2.19,
+   2.51,
+   2.71,
+   3.29,
+   3.47
+  ]
  },
  {
   "id": "s3",
   "t": "Y entonces, en pleno día, todo se puso oscuro.",
-  "gap": 0.2
+  "gap": 0.24,
+  "dur": 2.86,
+  "pal": [
+   0.01,
+   0.13,
+   0.81,
+   0.97,
+   1.29,
+   1.85,
+   1.97,
+   2.21,
+   2.43
+  ]
  },
  {
   "id": "s4",
   "t": "Los soldados se quedaron mirando al cielo, y según Heródoto, los dos ejércitos quisieron la paz cuanto antes.",
-  "gap": 0.2
+  "gap": 0.39,
+  "dur": 5.72,
+  "pal": [
+   0.06,
+   0.31,
+   0.63,
+   0.79,
+   1.03,
+   1.39,
+   1.51,
+   1.73,
+   2.27,
+   2.39,
+   3.03,
+   3.17,
+   3.37,
+   3.91,
+   4.43,
+   4.59,
+   4.79,
+   5.03
+  ]
  },
  {
   "id": "s5",
   "t": "¿Y cómo la sellaron? Casando a los hijos de los dos reyes.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.22,
+  "pal": [
+   0.0,
+   0.12,
+   0.36,
+   0.54,
+   0.82,
+   1.68,
+   1.76,
+   1.92,
+   2.1,
+   2.28,
+   2.44,
+   2.66
+  ]
  },
  {
   "id": "s6",
   "t": "Dicen que un sabio, Tales de Mileto, ya había predicho el eclipse, pero muchos historiadores lo dudan.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.22,
+  "pal": [
+   0,
+   0.3,
+   0.42,
+   0.56,
+   1.06,
+   1.24,
+   1.44,
+   2.08,
+   2.22,
+   2.44,
+   2.86,
+   2.96,
+   3.66,
+   3.82,
+   4.14,
+   4.68,
+   4.9
+  ]
  },
  {
   "id": "s7",
   "t": "¿Y tú, qué harías si el día se apagara de golpe?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 2.72,
+  "pal": [
+   0,
+   0.12,
+   0.28,
+   0.78,
+   1.16,
+   1.28,
+   1.36,
+   1.56,
+   1.74,
+   2.2,
+   2.32
+  ]
  }
 ]

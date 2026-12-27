@@ -79,7 +79,7 @@ EP('v48-wojtek-3d','1943','EL OSO QUE FUE SOLDADO','Cargaba munición y tenía n
 ])
 EP('v49-megaola','1958','LA OLA MÁS ALTA','Más alta que un rascacielos 🌊',['USGS: 1958 Lituya Bay tsunami','Smithsonian: Lituya Bay'],[
 ("Una vez, el agua llegó más alto que un rascacielos.",'mar:tormenta','amplio,baja','lancha 0 -2 .9 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),
-("Y justo ahí, en esa bahía, había tres barcos pequeños. ¿Qué pasó con ellos?",'montana:dia','grua,lado','lancha -3 -6 .8 >4,0,0; arbol -7 -5; arbol 7 -6','','ALASKA 1958'),
+("Y justo ahí, en esa bahía, había tres barcos pequeños. ¿Qué pasó con ellos?",'mar:dia','amplio,lado','lancha -2.6 -3 .7; lancha 2.4 -6 .7; lancha -.4 -10 .7; monte -8 -24; monte 9 -26','','ALASKA 1958'),
 ("De pronto tembló la tierra, y millones de toneladas de roca se cayeron al agua.",'montana:tormenta','cerca,amplio','roca -2 -8 3 @8 >0,-8,0; roca 2 -9 4 @11 >0,-11,0; roca 0 -7 2.4 @13 >0,-13,0; polvo 0 -10 1','','EL DERRUMBE','shake'),
 ("El golpe fue tan fuerte, que lanzó el agua contra la ladera de enfrente. ¿Hasta dónde llegó?",'mar:tormenta','subir,baja','ola 0 -9 1.2; lancha 0 0 .7','','LA OLA'),
 ("Arrancó árboles que estaban a más de quinientos metros de altura.",'selva:tormenta','dron,lejos','roca -4 -3; roca 4 -4; ola 0 -13 1.2','','SIN ÁRBOLES'),
@@ -89,7 +89,7 @@ EP('v49-megaola','1958','LA OLA MÁS ALTA','Más alta que un rascacielos 🌊',[
 ])
 EP('v50-internet','1969','EL NACIMIENTO DE INTERNET','El primer mensaje se cortó a la mitad 💻',['UCLA: the first Internet message','Internet Society: brief history'],[
 ("El primer mensaje de internet fueron sólo dos letras, porque todo se cayó.",'bunker:sala','amplio,cara','computadora 0 -2.2 1','cientifico -1 0 15 sorpresa; cientifica 1.2 0 -15 alarma','L... O...','shake'),
-("Querían escribir una palabra entera, y la máquina no aguantó. ¿Qué palabra era?",'calle_nueva:dia','grua,lado','coche -5 -2; palma -7 -4; palma 7 -5','cientifico -1 1.4 90 alivio camina; cientifica 1.2 1.8 -90 alivio camina','1969'),
+("Querían escribir una palabra entera, y la máquina no aguantó. ¿Qué palabra era?",'interior:sala','cara,amplio','mesa .9 -1.4; computadora .9 -1.4 .8 @1.5','cientifico -1.3 .2 50 duda; cientifica 2.6 .2 -50 sorpresa','¿QUÉ PALABRA?'),
 ("Estaban conectando dos computadoras, a cientos de kilómetros una de la otra.",'espacio:espacio','orbita,amplio','tierra 0 -4 1.4 @-.8','','CONECTAR'),
 ("Un estudiante empezó a escribirla: login.",'interior:noche','cara,cerca','mesa 1.2 -.8; computadora 1.2 -.8 .6 @1.5; silla -.6 .4','cientifico -.8 .2 50 duda escribe','LOGIN'),
 ("Llegó la ele, luego llegó la o, y ahí el sistema se colgó.",'bunker:sala','cerca,baja','explosion 3 -4 .5; boton -3 -1','cientifico 0 0 0 alarma','¡SE CAYÓ!','shake'),

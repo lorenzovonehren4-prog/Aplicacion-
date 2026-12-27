@@ -64,7 +64,7 @@ EP('v37-sastre','1912','EL SASTRE VOLADOR','Saltó de la torre Eiffel con un par
 ("El traje no se abrió, y murió en el acto.",'campo:tormenta','aire,aire','torre_eiffel .8 -22 1.3; rafagas 0 0','noble 0 0 0 miedo cae','NO SE ABRIÓ','shake'),
 ("Quería salvar a los que caían del cielo. Y a él, nadie pudo salvarlo.",'ciudad:noche','heroe,amplio','torre_eiffel .8 -36 1.6; luna -3 -30','','EL SASTRE'),
 ])
-EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por un cerdo 🐷',['National Park Service: The Pig War','HistoryLink: San Juan Island Pig War'],[
+EP('v38-guerra-cerdo','1859','LA GUERRA DEL CERDO','Dos países casi pelean por un cerdo 🐷',['National Park Service: The Pig War','HistoryLink: San Juan Island Pig War'],[
 ("Dos países enormes estuvieron a punto de ir a la guerra por culpa de este cerdo.",'campo:dia','amplio,cara','cerdo 0 0 1.3; bandera -3 -2; bandera_azul 3 -2','','¿UN CERDO?'),
 ("Y todo porque el cerdo se comió unas papas.",'campo:tarde','cara,cerca','papas .2 1.2 .7; casa -6 -6; cerdo 1.7 0 1','campesino -1.3 0 35 alarma señala','SUS PAPAS'),
 ("Eran de un granjero estadounidense, en una isla que también querían los británicos.",'playa:dia','grua,lado','bandera -3 -3; bandera_azul 3 -3; barco 0 -16','campesino -1.6 1 20 duda; noble 1.6 1 -20 duda','1859'),

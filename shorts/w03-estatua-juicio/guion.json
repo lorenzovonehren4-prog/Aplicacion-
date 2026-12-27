@@ -2,41 +2,181 @@
  {
   "id": "s0",
   "t": "En la antigua Grecia, una estatua mató a un hombre, y la llevaron a juicio.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.33,
+  "pal": [
+   0,
+   0.12,
+   0.24,
+   0.62,
+   1.36,
+   1.52,
+   2.0,
+   2.44,
+   2.56,
+   2.68,
+   2.9,
+   3.3,
+   3.42,
+   3.8,
+   3.9
+  ]
  },
  {
   "id": "s1",
   "t": "Toda la isla adoraba esa estatua, porque era de un campeón olímpico. Toda, menos un hombre.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 5.4,
+  "pal": [
+   0,
+   0.38,
+   0.54,
+   0.86,
+   1.38,
+   1.6,
+   2.28,
+   2.5,
+   2.72,
+   2.84,
+   2.98,
+   3.28,
+   4.22,
+   4.56,
+   4.88,
+   5.06
+  ]
  },
  {
   "id": "s2",
   "t": "Cuando el campeón murió, ese enemigo iba cada noche a azotar su estatua. Y una noche, lo pagó.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 5.97,
+  "pal": [
+   0,
+   0.22,
+   0.36,
+   0.72,
+   1.44,
+   1.72,
+   2.2,
+   2.46,
+   2.86,
+   3.2,
+   3.44,
+   3.88,
+   4.0,
+   4.9,
+   4.98,
+   5.18,
+   5.42,
+   5.62
+  ]
  },
  {
   "id": "s3",
   "t": "La estatua se le cayó encima.",
-  "gap": 0.2
+  "gap": 0.47,
+  "dur": 1.85,
+  "pal": [
+   0.05,
+   0.19,
+   0.69,
+   0.89,
+   1.01,
+   1.31
+  ]
  },
  {
   "id": "s4",
   "t": "Sus hijos la denunciaron por asesinato, y la declararon culpable. ¿El castigo? Tirarla al mar. Pero ahí no acaba.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 6.88,
+  "pal": [
+   0.05,
+   0.19,
+   0.43,
+   0.61,
+   1.03,
+   1.17,
+   1.67,
+   2.11,
+   2.21,
+   2.69,
+   3.77,
+   3.89,
+   4.65,
+   5.13,
+   5.27,
+   6.01,
+   6.23,
+   6.41,
+   6.777
+  ]
  },
  {
   "id": "s5",
   "t": "Después la tierra dejó de dar cosechas, y el oráculo les dijo que tenían que traerla de vuelta.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.02,
+  "pal": [
+   0,
+   0.33,
+   0.57,
+   0.83,
+   1.21,
+   1.31,
+   1.45,
+   1.91,
+   2.49,
+   2.59,
+   2.93,
+   3.13,
+   3.39,
+   3.53,
+   3.89,
+   4.11,
+   4.51,
+   4.63
+  ]
  },
  {
   "id": "s6",
   "t": "Cuenta Pausanias que unos pescadores la sacaron con sus redes, y que acabaron adorándola como a un dios.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.15,
+  "pal": [
+   0,
+   0.23,
+   0.81,
+   0.95,
+   1.13,
+   1.67,
+   1.87,
+   2.21,
+   2.37,
+   2.49,
+   2.71,
+   3.37,
+   3.47,
+   3.89,
+   4.41,
+   4.61,
+   4.61,
+   4.79
+  ]
  },
  {
   "id": "s7",
   "t": "¿Y tú, la habrías declarado culpable?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 2.1,
+  "pal": [
+   0.04,
+   0.12,
+   0.26,
+   0.84,
+   1.14,
+   1.58
+  ]
  }
 ]

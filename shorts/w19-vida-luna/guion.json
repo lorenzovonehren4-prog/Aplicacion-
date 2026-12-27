@@ -2,41 +2,175 @@
  {
   "id": "s0",
   "t": "Un periódico contó que en la Luna vivían hombres con alas de murciélago, y la gente se lo creyó.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 6.19,
+  "pal": [
+   0,
+   0.16,
+   0.7,
+   1.1,
+   1.5,
+   1.64,
+   1.76,
+   1.98,
+   2.46,
+   2.96,
+   3.3,
+   3.6,
+   3.72,
+   4.62,
+   4.82,
+   4.92,
+   5.18,
+   5.68,
+   5.8
+  ]
  },
  {
   "id": "s1",
   "t": "En las calles de Nueva York no se hablaba de otra cosa.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 2.71,
+  "pal": [
+   0,
+   0.13,
+   0.27,
+   0.55,
+   0.65,
+   0.81,
+   1.09,
+   1.45,
+   1.61,
+   1.95,
+   2.09,
+   2.25
+  ]
  },
  {
   "id": "s2",
   "t": "Decían que lo había visto un astrónomo famoso, con un telescopio gigantesco.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.94,
+  "pal": [
+   0,
+   0.34,
+   0.48,
+   0.58,
+   0.68,
+   1.0,
+   1.16,
+   1.54,
+   2.24,
+   2.42,
+   2.56,
+   3.16
+  ]
  },
  {
   "id": "s3",
   "t": "Y cada día contaban algo mejor: bisontes, unicornios, y castores que caminaban en dos patas.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 6.5,
+  "pal": [
+   0,
+   0.13,
+   0.39,
+   0.67,
+   1.25,
+   1.53,
+   2.53,
+   3.47,
+   4.17,
+   4.57,
+   4.99,
+   5.19,
+   5.67,
+   5.85,
+   5.97
+  ]
  },
  {
   "id": "s4",
   "t": "Así que todo el mundo quería comprar el siguiente. Pero había un problema.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.98,
+  "pal": [
+   0,
+   0.18,
+   0.34,
+   0.58,
+   0.76,
+   0.9,
+   1.2,
+   1.48,
+   1.68,
+   2.68,
+   2.96,
+   3.2,
+   3.38
+  ]
  },
  {
   "id": "s5",
   "t": "El astrónomo existía, se llamaba John Herschel, pero él no sabía nada. ¿Entonces quién lo escribió?",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 6.35,
+  "pal": [
+   0,
+   0.13,
+   0.55,
+   1.39,
+   1.57,
+   1.95,
+   2.23,
+   3.29,
+   3.45,
+   3.63,
+   3.77,
+   4.03,
+   4.85,
+   5.55,
+   5.75,
+   5.85
+  ]
  },
  {
   "id": "s6",
   "t": "Se lo había inventado todo un periodista, sentado en su escritorio.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.54,
+  "pal": [
+   0,
+   0.13,
+   0.23,
+   0.39,
+   0.93,
+   1.19,
+   1.37,
+   2.23,
+   2.77,
+   2.85,
+   2.95
+  ]
  },
  {
   "id": "s7",
   "t": "Y el periódico ganó miles de lectores. ¿Tú te lo habrías creído?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 3.87,
+  "pal": [
+   0.01,
+   0.13,
+   0.23,
+   0.75,
+   1.07,
+   1.43,
+   1.63,
+   2.79,
+   2.95,
+   3.03,
+   3.13,
+   3.37
+  ]
  }
 ]

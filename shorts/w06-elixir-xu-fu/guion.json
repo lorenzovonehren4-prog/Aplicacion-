@@ -2,41 +2,182 @@
  {
   "id": "s0",
   "t": "Este emperador mandó miles de jóvenes al mar, para no morirse nunca.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.04,
+  "pal": [
+   0,
+   0.2,
+   0.68,
+   1.16,
+   1.54,
+   1.78,
+   2.02,
+   2.3,
+   2.46,
+   2.86,
+   3.08,
+   3.52
+  ]
  },
  {
   "id": "s1",
   "t": "Tenía todo el oro de China, pero le aterraba la muerte.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.06,
+  "pal": [
+   0,
+   0.29,
+   0.63,
+   0.89,
+   1.03,
+   1.17,
+   1.69,
+   1.85,
+   2.01,
+   2.53,
+   2.63
+  ]
  },
  {
   "id": "s2",
   "t": "Entonces un mago, Xu Fu, le dijo que había unas islas donde vivían inmortales.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.27,
+  "pal": [
+   0,
+   0.29,
+   0.51,
+   0.77,
+   1.19,
+   1.61,
+   1.67,
+   1.85,
+   2.01,
+   2.19,
+   2.37,
+   2.77,
+   3.01,
+   3.53
+  ]
  },
  {
   "id": "s3",
   "t": "Y el emperador le creyó. Le dio barcos y, según las crónicas, tres mil chicos y chicas.",
-  "gap": 0.2
+  "gap": 0.37,
+  "dur": 5.2,
+  "pal": [
+   0,
+   0.13,
+   0.23,
+   0.65,
+   0.97,
+   1.79,
+   1.93,
+   2.07,
+   2.43,
+   2.79,
+   2.99,
+   3.17,
+   3.53,
+   3.97,
+   4.27,
+   4.63,
+   4.79
+  ]
  },
  {
   "id": "s4",
   "t": "Pero Xu Fu volvió con las manos vacías. ¿Su excusa? Que un pez gigante no los dejaba pasar.",
-  "gap": 0.2
+  "gap": 0.43,
+  "dur": 5.29,
+  "pal": [
+   0,
+   0.16,
+   0.34,
+   0.52,
+   1.1,
+   1.22,
+   1.36,
+   1.54,
+   2.38,
+   2.56,
+   3.3,
+   3.34,
+   3.48,
+   3.76,
+   4.16,
+   4.46,
+   4.6,
+   4.88
+  ]
  },
  {
   "id": "s5",
   "t": "Así que el emperador le dio arqueros. Xu Fu zarpó otra vez, y nunca regresó. ¿Adónde se fue?",
-  "gap": 0.2
+  "gap": 0.42,
+  "dur": 5.92,
+  "pal": [
+   0,
+   0.16,
+   0.28,
+   0.38,
+   0.76,
+   1.0,
+   1.14,
+   1.54,
+   1.875,
+   2.21,
+   2.88,
+   3.02,
+   3.24,
+   3.68,
+   4.06,
+   4.62,
+   5.46,
+   5.64
+  ]
  },
  {
   "id": "s6",
   "t": "Una leyenda dice que se quedó a vivir tranquilo en Japón.",
-  "gap": 0.2
+  "gap": 0.46,
+  "dur": 2.69,
+  "pal": [
+   0.0,
+   0.24,
+   0.58,
+   0.76,
+   0.92,
+   1.04,
+   1.32,
+   1.38,
+   1.54,
+   2.22,
+   2.32
+  ]
  },
  {
   "id": "s7",
   "t": "El emperador murió buscando no morirse. Y el otro, si la leyenda es cierta, vivió feliz.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 5.23,
+  "pal": [
+   0.01,
+   0.15,
+   0.59,
+   1.05,
+   1.43,
+   1.79,
+   2.67,
+   2.71,
+   2.79,
+   3.19,
+   3.35,
+   3.45,
+   3.73,
+   3.85,
+   4.41,
+   4.73
+  ]
  }
 ]

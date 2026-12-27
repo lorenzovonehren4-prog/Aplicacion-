@@ -2,41 +2,176 @@
  {
   "id": "s0",
   "t": "En Inglaterra hicieron medallas para celebrar una victoria que nunca pasó.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.14,
+  "pal": [
+   0,
+   0.1,
+   0.66,
+   1.28,
+   1.62,
+   1.88,
+   2.34,
+   2.44,
+   2.9,
+   3.28,
+   3.56
+  ]
  },
  {
   "id": "s1",
   "t": "En las medallas, el español Blas de Lezo se arrodillaba delante del almirante inglés.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.74,
+  "pal": [
+   0,
+   0.13,
+   0.25,
+   0.99,
+   1.17,
+   1.43,
+   1.79,
+   1.93,
+   2.25,
+   2.63,
+   3.15,
+   3.59,
+   3.767,
+   4.21
+  ]
  },
  {
   "id": "s2",
   "t": "Pero la realidad fue muy distinta, y pasó en Cartagena de Indias.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.08,
+  "pal": [
+   0,
+   0.16,
+   0.28,
+   0.6,
+   1.14,
+   1.44,
+   1.88,
+   2.44,
+   2.72,
+   2.9,
+   3.42,
+   3.58
+  ]
  },
  {
   "id": "s3",
   "t": "Los ingleses llegaron con una de las flotas más grandes de su época.",
-  "gap": 0.2
+  "gap": 0.47,
+  "dur": 3.26,
+  "pal": [
+   0,
+   0.18,
+   0.58,
+   0.86,
+   1.04,
+   1.24,
+   1.32,
+   1.44,
+   1.84,
+   2.14,
+   2.52,
+   2.72,
+   2.86
+  ]
  },
  {
   "id": "s4",
   "t": "Y Lezo sólo tenía seis navíos. Además, había perdido una pierna en otra batalla. ¿Cómo iba a ganar?",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 6.55,
+  "pal": [
+   0,
+   0.11,
+   0.49,
+   0.91,
+   1.23,
+   1.55,
+   2.47,
+   3.19,
+   3.45,
+   3.87,
+   4.09,
+   4.51,
+   4.63,
+   4.81,
+   5.71,
+   5.93,
+   6.11,
+   6.27
+  ]
  },
  {
   "id": "s5",
   "t": "Los defensores aguantaron, y el asalto final fracasó.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.01,
+  "pal": [
+   0,
+   0.2,
+   0.68,
+   1.18,
+   1.66,
+   1.82,
+   2.16,
+   2.46
+  ]
  },
  {
   "id": "s6",
   "t": "Las enfermedades hicieron el resto. Murieron miles de atacantes, y la flota se tuvo que ir.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.75,
+  "pal": [
+   0,
+   0.16,
+   0.86,
+   1.48,
+   1.64,
+   2.46,
+   2.86,
+   3.24,
+   3.46,
+   3.9,
+   4.36,
+   4.5,
+   4.8,
+   4.98,
+   5.26,
+   5.46
+  ]
  },
  {
   "id": "s7",
   "t": "El problema es que las medallas ya estaban hechas. Y en ellas, el que sale de rodillas es Lezo.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 5.632,
+  "pal": [
+   0,
+   0.14,
+   0.46,
+   0.94,
+   1.04,
+   1.18,
+   1.5,
+   1.76,
+   2.1,
+   2.36,
+   2.88,
+   3.04,
+   3.26,
+   3.66,
+   3.8,
+   4.06,
+   4.2,
+   4.62,
+   5.14
+  ]
  }
 ]

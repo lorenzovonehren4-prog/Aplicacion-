@@ -53,7 +53,7 @@ EP('w05-pirro-teja','272 a.C.','EL REY Y LA TEJA','Venció a Roma y lo derribó 
 EP('w06-elixir-xu-fu','219 a.C.','EL MAR DEL ELIXIR','3000 jóvenes al mar por un rey que temía morir ⛵',['Wikipedia: Xu Fu','History.com: Qin Shi Huang y Xu Fu','South China Morning Post: Xu Fu'],[
 ("Este emperador mandó miles de jóvenes al mar, para no morirse nunca.",'playa:tarde','amplio,cara','barco 0 -12 1.4; barco -8 -20','nino -1.4 0 15 duda; nina 1.4 0 -15 duda','PARA NO MORIR'),
 ("Tenía todo el oro de China, pero le aterraba la muerte.",'interior:noche','cara,cerca','oro -3 -2 .8; cofre 3 -2 .9','rey 0 0 0 alarma','QIN SHI HUANG'),
-("Entonces un mago, Xu Fu, le dijo que había unas islas donde vivían inmortales.",'interior:sala','lado,cara','mapa 0 -4 .9 @3.6','monje -1.4 .2 35 normal señala; rey 1.4 .2 -35 sorpresa','LOS INMORTALES'),
+("Entonces un mago, Xu Fu, le dijo que había unas islas donde vivían inmortales.",'mar:tarde','amplio,lado','monte -7 -22; monte 6 -26; monte 0 -34; humo -4 -14 1.4; humo 4 -16 1.6','monje -1.4 .2 35 normal señala; rey 1.4 .2 -35 sorpresa','LOS INMORTALES'),
 ("Y el emperador le creyó. Le dio barcos y, según las crónicas, tres mil chicos y chicas.",'mar:dia','dron,lado','barco -5 -8 1; barco 1 -6 1.1; barco 6 -11 1; barco -2 -16','','3000'),
 ("Pero Xu Fu volvió con las manos vacías. ¿Su excusa? Que un pez gigante no los dejaba pasar.",'mar:tormenta','cara,amplio','cachalote -1 -4 1.1 >1,0,0; barco 4 -12 .9','','¿UN PEZ?'),
 ("Así que el emperador le dio arqueros. Xu Fu zarpó otra vez, y nunca regresó. ¿Adónde se fue?",'mar:tarde','lado,lejos','barco 0 -6 1.2 >4,0,-18; sol -4 -34','','NUNCA VOLVIÓ'),
