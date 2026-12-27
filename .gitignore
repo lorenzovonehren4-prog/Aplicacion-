@@ -9,3 +9,4 @@ Thumbs.db
 .idea/
 node_modules
 **/tests/capturas/
+__pycache__/

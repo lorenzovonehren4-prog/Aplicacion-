@@ -81,8 +81,18 @@ def licores(D, cols):   # una celda por garrafón: líquido a contraluz, cuello 
             cel[y] = f
         im[r*ch:(r+1)*ch, k*cw:(k+1)*cw] = cel
     Image.fromarray((np.clip(im, 0, 1)*255).astype(np.uint8)).save(D+'/licores.png')
+def varias(W, D, w):   # veta neutra para teñir, muro con mota suave y la luz de los marcos
+    gris((w-w.mean())/(w.std()+1e-6)*.07+.84).resize((512, 512), Image.LANCZOS).save(D+'/veta.png'); m = np.array(Image.open(W+'/texturas/painted_plaster_wall_diff.jpg').convert('L').resize((512, 512))).astype(float); gris((m-m.mean())/(m.std()+1e-6)*.025+.93).save(D+'/muro.png')
+    y, x = np.mgrid[:128, :128]/127; d = np.minimum(np.minimum(x, 1-x), np.minimum(y, 1-y)); gris(.42+.62*np.exp(-d/.09)).save(D+'/marcoLuz.png')
+def frascos(W, D):   # recorta 42 frascos de la foto enderezada
+    f = W+'/fotos/frascos.png'; o = Image.new('RGB', (7*84, 6*96), (150, 90, 90))
+    if os.path.exists(f):
+        im = Image.open(f).convert('RGB')
+        for r, y in enumerate((112, 180, 247, 314, 380, 441)):
+            for c, x in enumerate((388, 452, 505, 560, 614, 672, 723)): x_, y_ = x*1.818, y*1.818; o.paste(im.crop([int(v) for v in (x_-36, y_-42, x_+36, y_+42)]).resize((84, 96), Image.LANCZOS), (c*84, r*96))
+    o.save(D+'/frasco.png')
 def todo(W):
-    D = W+'/propias'; os.makedirs(D, exist_ok=True); w = madera(W); capitone(D, 'capitone', True); capitone(D, 'botones', False)
+    D = W+'/propias'; os.makedirs(D, exist_ok=True); w = madera(W); varias(W, D, w); frascos(W, D); capitone(D, 'capitone', True); capitone(D, 'botones', False)
     andino(D, 'andinoR', ['#d8267e', '#f06aa8', '#7a1f5c', '#f2b23a', '#ffffff', '#b01860'], 3); andino(D, 'andinoA', ['#2c6fbe', '#58b7d8', '#7a3f9e', '#e8e4da', '#d85a9a', '#1f3f7a'], 5); andino(D, 'andinoM', ['#c8353a', '#e9b53c', '#2d8a78', '#3b3f8f', '#efe6d2', '#d9548f'], 8)
     duelas(D, w); puertas(D, w); calado(D, w); roseton(D); flecos(D); f = W+'/fotos/garrafones.json'; licores(D, json.load(open(f)) if os.path.exists(f) else [[200, 90, 60]]*168)
 if __name__ == '__main__':

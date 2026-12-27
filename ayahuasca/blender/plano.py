@@ -4,8 +4,8 @@ D=lambda en,t='puerta',w=1.2,h=3.1,z=0,**k: dict(en=en,w=w,h=h,z=z,tipo=t,**k)
 def cu(id,nombre,corto,caja,z,ir,texto,mira=0,**k): return dict(id=id,nombre=nombre,corto=corto,caja=caja,z=z,ir=ir,mira=mira,texto=texto,**k)
 cuartos=[
  cu('jardin','Jardín y escaleras','Jardín',[-14.2,-16,14.2,-2.75],[-2.4,4.6],[0,-12.6,0],'Dos escaleras curvas suben desde el jardín hasta la galería de la casona.',.06,aire=1),
- cu('galeria','Galería de entrada','Galería',[-4.75,-2.75,4.75,0],[0,4.3],[0,-2.1,0],'Al terminar de subir hay dos asientos y una paredcita. A la izquierda está el cuarto trepador; a la derecha, la entrada al salón de las vitrinas.',0),
- cu('trepador','Cuarto trepador','Trepador',[-10.75,-2.75,-4.75,3.2],[0,4.3],[-6.9,1.9,150],'El sofá morado trepa por la pared. Alrededor, el cuarto pasa del fucsia al terracota.',0),
+ cu('galeria','Galería de entrada','Galería',[-4.75,-2.75,4.75,0],[0,4.3],[3.9,-2.2,58],'Al terminar de subir hay dos asientos y una paredcita. A la izquierda está el cuarto trepador; a la derecha, la entrada al salón de las vitrinas.',0),
+ cu('trepador','Cuarto trepador','Trepador',[-10.75,-2.75,-4.75,3.2],[0,4.3],[-7.45,1.95,150],'El sofá morado trepa por la pared. Alrededor, el cuarto pasa del fucsia al terracota.',0),
  cu('palos','Salón de los palos','Palos',[-10.75,3.2,-4.75,11.47],[0,4.3],[-7.75,9.8,180],'Mitad verde y mitad azul. Una división de palos ondulados deja ver el cuarto trepador.',0),
  cu('vitrinas','Salón de las vitrinas','Vitrinas',[-4.75,0,4.75,5.2],[0,4.3],[-3.2,2.6,-90],'A un lado, veinticuatro vitrinas con pompones, semillas, sifones, tejidos y santos. Al otro, una pared entera de periódicos.',0),
  cu('barra','Barra central','Barra',[-4.75,5.2,4.75,14.6],[0,7.6],[3.7,6,38],'El corazón de la casa: una barra cuadrada bajo flecos de todos los colores, en un salón de doble altura con ventanas redondas.',.1),
@@ -14,17 +14,17 @@ cuartos=[
  cu('botellas','Salón de las botellas','Botellas',[-14.2,14.8,-4.75,19.9],[0,4.3],[-6.3,17.3,90],'Ciento sesenta y ocho garrafones a contraluz, del morado al azul. Enfrente, frascos con telas de colores.',.02),
  cu('balcon','Balcón','Balcón',[-14.2,19.9,6,22.2],[0,4.3],[-1,20.4,0],'El balcón de madera calada mira hacia el patio de abajo.',-.12,partes=[[-14.2,19.9,6,22.2],[4.75,16.85,6,19.9]],aire=1),
  cu('cocina','Cocina','Cocina',[-14.2,11.47,-4.75,14.8],[0,4.3],None,'',0,vacio=1),
- cu('tienda','Tienda','Tienda',[-14.2,9,-10.75,11.47],[0,4.3],None,'',0,vacio=1),
- cu('deposito','Depósito de la tienda','Depósito',[-14.2,6.9,-10.75,9],[0,4.3],None,'',0,vacio=1),
- cu('bar','Entrada al bar','Bar',[4.75,5.2,12.6,14.6],[0,4.3],None,'',0,vacio=1),
- cu('asientos','Asientos del bar','Asientos',[4.75,-2.75,12.6,5.2],[0,4.3],None,'',0,vacio=1),
+ cu('tienda','Tienda','Tienda',[-14.2,9,-10.75,11.47],[0,4.3],[-12.4,10.2,90],'Vacía por ahora: faltan las fotos.',0,vacio=1),
+ cu('deposito','Depósito de la tienda','Depósito',[-14.2,6.9,-10.75,9],[0,4.3],[-12.5,8.1,180],'Vacío por ahora: faltan las fotos.',0,vacio=1),
+ cu('bar','Entrada al bar','Bar',[4.75,5.2,12.6,14.6],[0,4.3],[6,9.9,-90],'Vacía por ahora: faltan las fotos.',0,vacio=1),
+ cu('asientos','Asientos del bar','Asientos',[4.75,-2.75,12.6,5.2],[0,4.3],[8.7,4.2,180],'Vacíos por ahora: faltan las fotos.',0,vacio=1),
  cu('patio','Patio de abajo','Patio',[-14.2,22.2,12.6,31],[-2.4,4.6],None,'',0,aire=1)]
 m=lambda q,de,a,alto,*v,**k: dict(de=de,a=a,z=0,alto=alto,vanos=list(v),**k)
 muros=[
  m('',[-10.75,-2.75],[-4.75,-2.75],4.3,D(3,'balcon',1.5)), m('',[-10.75,-2.75],[-10.75,11.47],4.3,D(2.7,'ventana',1.5,2.55,.6),D(12.95,'paso',1.4)),
  m('',[-4.75,-2.75],[-4.75,5.2],4.3,D(1.35)), m('',[-4.75,5.2],[-4.75,14.6],7.6,D(4.7),D(7.55,'cerrada'),D(1.9,'oculo',.96,.96,5.4),D(4.7,'oculo',.96,.96,5.4),D(7.5,'oculo',.96,.96,5.4)),
  m('',[-10.75,3.2],[-4.75,3.2],4.3,D(3,'paso',1.25,3.4,0,forma='palos',ancho=5.3,alfeizar=.95)),
- m('',[-4.75,0],[4.75,0],4.3,D(1.35),D(4.75,'balcon',1.6),D(8.15)),
+ m('',[-4.75,0],[4.75,0],4.3,D(1.35),D(4.75,'ventana',1.7,2.25,.85,abierta=1),D(8.15)),
  m('',[-4.75,5.2],[4.75,5.2],7.6,D(1.35),D(4.75,'vidriera',1.5),D(8.15),D(1.9,'oculo',.96,.96,5.4),D(4.75,'oculo',.96,.96,5.4),D(7.6,'oculo',.96,.96,5.4)),
  m('',[4.75,0],[4.75,5.2],4.3), m('',[4.75,5.2],[4.75,14.6],7.6,D(1.85,'cerrada'),D(4.7,'paso',1.6),D(7.55,'cerrada'),D(1.9,'oculo',.96,.96,5.4),D(4.7,'oculo',.96,.96,5.4),D(7.5,'oculo',.96,.96,5.4)),
  m('',[-4.75,14.6],[4.75,14.6],7.6,D(1.7,'paso',1.6,3.2),D(4.75,'paso',1.6,3.2),D(7.8,'paso',1.6,3.2),D(1.9,'oculo',.96,.96,5.4),D(4.75,'oculo',.96,.96,5.4),D(7.6,'oculo',.96,.96,5.4)),
@@ -81,7 +81,7 @@ pon('esquinero','mascaras',12.35,21.95,0,r=.9)
 pon('tina','galeria',-.75,-.62,0,tela='#8c1f2c',marco='nogal',r=.32); pon('tina','galeria',.75,-.62,0,tela='#8c1f2c',marco='nogal',r=.32,asiento='Asiento de la galería',ve=180)
 for x,y in ((-12.2,21.1),(-9.4,21.1),(-2.6,21.2),(2.4,21.2),(4.6,20.9)):
   pon('redonda','balcon',x,y,0,r=.35); pon('tijera','balcon',x-.62,y,90,r=.22); pon('tijera','balcon',x+.62,y,-90,r=.22,**({'asiento':'Mesa del balcón','ve':20} if x==-2.6 else {}))
-plantas=[['galeria',-4.3,-.65,0],['galeria',4.3,-.65,0],['pasillo',-4.2,19.1,0],['pasillo',4.2,15.2,0],['balcon',5.4,17.4,0],['balcon',5.5,21.8,0],['balcon',-6.4,21.7,0],['balcon',-13.7,20.4,0]]+[['patio',x,y,-2.4] for x,y in ((-12,29.6),(-6,30),(1,29.8),(7,30),(11.5,28))]+[['jardin',x,y,-2.4] for x,y in ((-4.2,-3.6),(4.2,-3.6),(-8,-3.7),(9,-4),(-12,-6))]
+plantas=[['galeria',-4.3,-.65,0],['galeria',4.3,-.65,0],['pasillo',-4.2,15.3,0],['pasillo',4.2,15.2,0],['balcon',5.4,17.4,0],['balcon',5.5,21.8,0],['balcon',-6.4,21.7,0],['balcon',-13.7,20.4,0]]+[['patio',x,y,-2.4] for x,y in ((-12,29.6),(-6,30),(1,29.8),(7,30),(11.5,28))]+[['jardin',x,y,-2.4] for x,y in ((-4.2,-3.6),(4.2,-3.6),(-8,-3.7),(9,-4),(-12,-6))]
 # orden visto en el video: pared del balcón (con la ventana en medio), pared del fondo (la segunda no está colgada) y pared del lado de las botellas
 mascaras=[['m0',7.45,21.97,0],['m1',10.85,21.97,0],['m2',12.37,17.4,-90],['falta',12.37,15.75,-90],['m4',6.23,17.5,90],['m3',6.23,18.8,90]]
 S=[0,-6,2.2,3.7]
@@ -105,5 +105,10 @@ rec=lambda q,ve,*p: dict(q=q,ve=ve,p=list(p))
 recorrido=[rec('jardin',0,[0,-12.6],[0,-10.4]),rec('galeria',0,[1.5,-9.2],[2.9,-7.3],[2.95,-5.6],[2.3,-4],[1.2,-3],[0,-1.7]),rec('vitrinas',-90,[2.6,-1.4],[3.4,-.8],[3.4,.9],[3.6,2.6],[0,2.6],[-.6,2.6]),rec('vitrinas',90,[1.4,2.6]),
  rec('barra',20,[3.6,2.6],[3.4,4.4],[3.4,6]),rec('mascaras',-110,[3.6,8],[3.6,13],[3.05,14.6],[3.4,15.8],[5.4,15.8],[7.4,15.8],[9.2,16.6]),rec('balcon',0,[7.4,15.8],[5.4,15.8],[3.4,15.8],[1.4,19],[0,20.6]),rec('botellas',90,[-3.2,20.3],[-3.2,18.9],[-6,18.9],[-6.4,17.4],[-8,17.4]),
  rec('palos',150,[-6.4,17.4],[-6,18.9],[-3.2,18.9],[-3.05,16],[-3.05,14],[-3.6,12],[-3.6,9.9],[-4.75,9.9],[-7.75,9.9]),rec('trepador',110,[-7.75,4],[-7.75,2.4],[-7.6,1])]
-json.dump(dict(grosor=.45,escalera=S,cuartos=cuartos,muros=[{k:v for k,v in x.items()} for x in muros],suelos=suelos,vallas=vallas,muebles=mb,plantas=[dict(q=q,en=[x,y,z],r=.28) for q,x,y,z in plantas],mascaras=mascaras,aranas=[[-1.3,2.6],[1.3,2.6]],recorrido=recorrido),open('plano.json','w'),ensure_ascii=False,indent=0,separators=(',',':'))
+# lo que tapa el paso: [x0,y0,x1,y1,radio] (paredes de exhibición, barra y sofás)
+bloques=[[4.3,.4,4.3,4.8,.26],[-4.3,.4,-4.3,4.8,.26],[-13.8,15.2,-13.8,19.45,.22],[-5.1,15.1,-5.1,18.05,.16]]+[[x0,y0,x1,y1,.3] for x0,y0,x1,y1 in ((-1.65,8.25,1.65,8.25),(-1.65,11.55,1.65,11.55),(-1.65,8.25,-1.65,11.55),(1.65,8.25,1.65,11.55))]+[[10.3,21.7,12.3,21.7,.3],[12.1,20.1,12.1,21.7,.3]]
+for b in mb:
+  if b['t'] in ('sofa','cuero','trepador'):
+    g=math.radians(b['giro']); w=(b.get('w') or 4.4)/2-.25; x,y=b['en']; f=lambda px,py: [round(x+math.cos(g)*px-math.sin(g)*py,2),round(y+math.sin(g)*px+math.cos(g)*py,2)]; bloques.append(f(-w,-.45)+f(w,-.45)+[.3])
+json.dump(dict(grosor=.45,bloques=bloques,escalera=S,cuartos=cuartos,muros=[{k:v for k,v in x.items()} for x in muros],suelos=suelos,vallas=vallas,muebles=mb,plantas=[dict(q=q,en=[x,y,z],r=.28) for q,x,y,z in plantas],mascaras=mascaras,aranas=[[-1.3,2.6],[1.3,2.6]],recorrido=recorrido),open('plano.json','w'),ensure_ascii=False,indent=0,separators=(',',':'))
 print(len(mb),'muebles',len(muros),'muros')
