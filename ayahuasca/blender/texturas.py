@@ -1,14 +1,20 @@
 # Materiales dibujados a partir de lo que se ve en las fotos: capitoné, tejido andino, baranda calada, puertas, duelas, flecos y licores.
 import os, json, colorsys, numpy as np
 from PIL import Image, ImageDraw, ImageFilter
+from scipy import ndimage as nd
 def normal(h, f):
     gx = (np.roll(h, -1, 1)-np.roll(h, 1, 1))*f; gy = (np.roll(h, -1, 0)-np.roll(h, 1, 0))*f; n = np.dstack([-gx, gy, np.ones_like(h)]); n /= np.linalg.norm(n, axis=2, keepdims=True); return Image.fromarray(np.round((n*.5+.5)*255).astype(np.uint8))
 def gris(a): return Image.fromarray(np.round(np.clip(a, 0, 1)*255).astype(np.uint8)).convert('RGB')
-def capitone(D, nom, diag):
-    n = 256; y, x = np.mgrid[:n, :n]/n
-    a, b = (x+y, x-y) if diag else (x*3, y*3); a, b = a % 1, b % 1
-    h = np.sqrt(np.clip(np.sin(np.pi*a)*np.sin(np.pi*b), 0, 1)); d = np.hypot(np.minimum(a, 1-a), np.minimum(b, 1-b)); h = h*np.clip(d/.22, .15, 1)**.6
-    k = 9 if diag else 7; normal(h, k).save(f'{D}/{nom}_n.png'); c = .42+.58*h**.55; c[d < (.045 if diag else .06)] = .95; gris(c).save(f'{D}/{nom}.png')
+def bulto(a, b, hondo=1, linea=1):   # forma del acolchado: (a, b) enteros = botón; las líneas a o b enteras son los pliegues. 0 hondo … 1 lomo
+    fa, fb = np.abs(a-np.round(a)), np.abs(b-np.round(b)); d = np.hypot(fa, fb); e = np.minimum(fa, fb); lomo = (np.sin(np.pi*a)**2*np.sin(np.pi*b)**2)**.3
+    return np.clip(.5+.5*lomo-linea*.2*np.exp(-e/.045)*(.4+.6*np.exp(-d/.2))-hondo*.36*np.exp(-(d/.12)**1.3), 0, 1)
+def capitone(D, nom, diag):   # rombos con pliegue y botón (respaldos) o cuadros con botones (puffs)
+    n = 512; y, x = np.mgrid[:n, :n]/n; a, b = (x+y, x-y) if diag else (x*4, y*4); h = bulto(a, b, 1, 1 if diag else .3)
+    da, db = a-np.round(a), b-np.round(b); d = np.hypot(da, db); t = np.arctan2(db, da); r = np.random.default_rng(2); h = h+.07*np.sin(t*7+np.round(a)*2+np.sin(t*3)*1.3)*np.exp(-d/.13)*(1-np.exp(-(d/.05)**2)); h = nd.gaussian_filter(h, 1.6, mode='wrap')
+    bo = d < (.042 if diag else .055); h[bo] = h[bo]*.3+.42; normal(h, 24 if diag else 13).save(f'{D}/{nom}_n.png'); c = .3+.7*np.clip(h*1.05, 0, 1)**1.5; c[bo] = .82; c *= 1+.02*r.standard_normal((n, n)); gris(nd.gaussian_filter(c, .6, mode='wrap')).save(f'{D}/{nom}.png')
+def azulejo(D):   # mayólica blanca de cocina, 6 x 6
+    n = 768; k = 6; y, x = np.mgrid[:n, :n]/n*k; r = np.random.default_rng(9); e = np.minimum(np.minimum(x % 1, 1-x % 1), np.minimum(y % 1, 1-y % 1)); t = r.uniform(.93, 1, (k, k))[y.astype(int), x.astype(int)]
+    gris(np.where(e < .018, .62, t*(1-.12*np.exp(-(e-.018)/.02)))).save(D+'/azulejo.png'); normal(np.clip(e/.05, 0, 1)**.6, 5).save(D+'/azulejo_n.png')
 def andino(D, nom, cols, sem):
     r = np.random.default_rng(sem); im = Image.new('RGB', (256, 256)); d = ImageDraw.Draw(im); y = 0
     while y < 256:
@@ -26,9 +32,9 @@ def duelas(D, w):
     for i in range(k):
         cort = [0]+sorted(r.integers(100, 924, 1).tolist())+[n]
         for a, b in zip(cort, cort[1:]):
-            s = np.roll(w, (r.integers(n), r.integers(n)), (0, 1))[:p, :b-a]; s = (s-s.mean())/(s.std()+1e-6)*.09+.62+r.uniform(-.09, .09); o[i*p:(i+1)*p, a:b] = s; o[i*p:(i+1)*p, a:a+2] *= .45
-        o[i*p:i*p+2] *= .4
-    gris(o).save(D+'/duelas.png'); h = np.ones((n, n)); h[np.arange(n) % p < 3] = 0; normal(np.array(Image.fromarray((h*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2)))/255., 1.2).save(D+'/duelas_n.png')
+            s = np.roll(w, (r.integers(n), r.integers(n)), (0, 1))[:p, :b-a]; s = (s-s.mean())/(s.std()+1e-6)*.09+.62+r.uniform(-.09, .09); o[i*p:(i+1)*p, a:b] = s; o[i*p:(i+1)*p, a:a+2] *= .6
+        o[i*p:i*p+2] *= .5
+    gris(o).save(D+'/duelas.png'); h = np.ones((n, n)); h[np.arange(n) % p < 3] = 0; normal(nd.gaussian_filter(h, 2.2, mode='wrap')+nd.gaussian_filter(np.random.default_rng(5).standard_normal((n, n)), (14, 60), mode='wrap')*1.2, .45).save(D+'/duelas_n.png')
 def tinte(w, c, k=.5): g = (w-w.mean())/(w.std()+1e-6)*.12*k+1; return np.clip(g[..., None]*np.array(c)/255, 0, 1)
 def puertas(D, w):
     v = np.rot90(w); C = (150, 78, 42)
@@ -94,6 +100,6 @@ def frascos(W, D):   # recorta 42 frascos de la foto enderezada
 def todo(W):
     D = W+'/propias'; os.makedirs(D, exist_ok=True); w = madera(W); varias(W, D, w); frascos(W, D); capitone(D, 'capitone', True); capitone(D, 'botones', False)
     andino(D, 'andinoR', ['#d8267e', '#f06aa8', '#7a1f5c', '#f2b23a', '#ffffff', '#b01860'], 3); andino(D, 'andinoA', ['#2c6fbe', '#58b7d8', '#7a3f9e', '#e8e4da', '#d85a9a', '#1f3f7a'], 5); andino(D, 'andinoM', ['#c8353a', '#e9b53c', '#2d8a78', '#3b3f8f', '#efe6d2', '#d9548f'], 8)
-    duelas(D, w); puertas(D, w); calado(D, w); roseton(D); flecos(D); f = W+'/fotos/garrafones.json'; licores(D, json.load(open(f)) if os.path.exists(f) else [[200, 90, 60]]*168)
+    azulejo(D); duelas(D, w); puertas(D, w); calado(D, w); roseton(D); flecos(D); f = W+'/fotos/garrafones.json'; licores(D, json.load(open(f)) if os.path.exists(f) else [[200, 90, 60]]*168)
 if __name__ == '__main__':
     import sys; todo(sys.argv[1])

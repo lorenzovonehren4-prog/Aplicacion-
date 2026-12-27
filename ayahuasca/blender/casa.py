@@ -2,8 +2,9 @@
 # Uso: python blender/casa.py <carpeta de trabajo> <salida> [--fotos 24 --cuarto barra,palos --ancho 640] [--reves] | [--muestras N] [--mapa N]
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from base import *
-import muebles as mu, bmesh, zlib, colorsys
+import muebles as mu, cocina, bmesh, zlib, colorsys
 from mathutils.geometry import tessellate_polygon
+from scipy import ndimage as nd
 MAD, HI, BL = 'madera:#a0572f', 'laca:#17181a', 'pintura:#efe9dc'
 # ---------- arquitectura (luz en mapa) ----------
 ARQ = []
@@ -33,7 +34,7 @@ for m in P['muros']:
 OSC, ROJ = '#7a4c39', '#a95c40'
 for c in C:
     if c['id'] in ('jardin', 'patio'): continue
-    for b in c.get('partes', [c['caja']]): hoz(b, 0, 1, 'pintura:#b3aca1' if c.get('vacio') else 'duelas:'+(ROJ if c['id'] == 'mascaras' else '#8a5236' if c.get('aire') or c['id'] == 'galeria' else OSC)); hoz(b, c['z'][1], -1, 'pintura:#f3eee3' if c['id'] != 'balcon' else 'madera:#8a5a3a')
+    for b in c.get('partes', [c['caja']]): hoz(b, 0, 1, 'pintura:#b3aca1' if c.get('vacio') else 'terracota' if c['id'] == 'cocina' else 'duelas:'+(ROJ if c['id'] == 'mascaras' else '#8a5236' if c.get('aire') or c['id'] == 'galeria' else OSC)); hoz(b, c['z'][1], -1, 'pintura:#f3eee3' if c['id'] != 'balcon' else 'madera:#8a5a3a')
 FAC = 'pared:#dba04a'
 hoz((-14.2, -16, 14.2, -2.7), -2.4, 1, 'pasto'); hoz((-14.2, 22.2, 15.5, 28), -2.4, 1, 'terracota'); hoz((12.8, 14, 15.5, 22.2), -2.4, 1, 'terracota')
 F0 = -2.975; cuad([(-10.975, F0, -2.45), (12.825, F0, -2.45), (12.825, F0, 0), (-10.975, F0, 0)], (0, -1, 0), 'pared:#b9782e'); cuad([(-14.2, 22.2, -2.45), (12.825, 22.2, -2.45), (12.825, 22.2, 0), (-14.2, 22.2, 0)], (0, 1, 0), FAC); cuad([(12.825, 14, -2.45), (12.825, 22.4, -2.45), (12.825, 22.4, 0), (12.825, 14, 0)], (1, 0, 0), FAC)
@@ -47,11 +48,12 @@ cuad([(-14.42, 28.4, -1), (15.7, 28.4, -1), (15.7, 28.4, 3.4), (-14.42, 28.4, 3.
 
 # ---------- color de cada pared, como en las fotos ----------
 def pared(q, x, y, z, nx, ny):
-    if q == 'trepador': return '#8f4622' if nx < -.5 or (ny < -.5 and x > -7.75) or (ny > .5 and x > -6.6) else '#a8265a'
+    if q == 'trepador': return '#8f4622' if nx < -.5 or (ny < -.5 and x > -7.75) or (ny > .5 and x > -6.6) else '#bb3c6c'
     if q == 'palos': return '#1b5140' if nx < -.5 or x > -7.75 else '#2b3658'
     if q == 'vitrinas': return '#232226' if abs(nx) > .5 else '#c08a4c'
+    if q == 'cocina' and z < 2.1: return 'azulejo:#f2efe6'
     if q == 'galeria' and abs(nx) > .5: return '#7d1f33'
-    return dict(botellas='#3c393d', mascaras='#29282a', barra='#ece2d0', pasillo='#ece2d0').get(q, '#d9d3c8' if CU[q].get('vacio') else '#dba04a')
+    return dict(botellas='#3c393d', mascaras='#29282a', barra='#ece2d0', pasillo='#ece2d0', cocina='#ece4d2').get(q, '#d9d3c8' if CU[q].get('vacio') else '#dba04a')
 
 # ---------- puertas, ventanas y molduras ----------
 def corridas(m, k, z=1):   # tramos de cada muro que dan a un mismo cuarto
@@ -62,7 +64,7 @@ def corridas(m, k, z=1):   # tramos de cada muro que dan a un mismo cuarto
         else: r.append([s, s, q])
     return [x for x in r if x[2] and x[1]-x[0] > .1]
 ZOC, CORN = [(.03, 0), (.03, .2), (.018, .235), (0, .24)], [(0, -.16), (.03, -.15), (.05, -.07), (.1, -.03), (.12, 0)]
-PRIO = ['botellas', 'vitrinas', 'trepador', 'mascaras', 'palos', 'barra']
+PRIO = ['botellas', 'vitrinas', 'trepador', 'mascaras', 'palos', 'barra', 'cocina']
 for m in P['muros']:
     a, u, n, L = base(m); o = lambda s, d, z: tuple(a+u*s+n*d+Vector((0, 0, z))); lado = {}
     for k in (1, -1):
@@ -92,6 +94,7 @@ for m in P['muros']:
             for i in (-1, 1): caja(q, mc, o(s+i*(W2+.055), f, z), o(s+i*(W2+.135), f+k*.035, z1+.135)); caja(q, mc, o(s+i*W2, f, z), o(s+i*(W2+.055), f+k*.06, z1+.055)); caja(q, mc, o(s+i*(W2+.135), f, z), o(s+i*(W2+.17), f+k*.055, z1+.17))
             caja(q, mc, o(s-W2-.055, f, z1+.055), o(s+W2+.055, f+k*.035, z1+.135)); caja(q, mc, o(s-W2, f, z1), o(s+W2, f+k*.06, z1+.055)); caja(q, mc, o(s-W2-.135, f, z1+.135), o(s+W2+.135, f+k*.055, z1+.17))
             if z > .1: caja(q, mc, o(s-W2-.2, f, z-.07), o(s+W2+.2, f+k*.09, z)); caja(q, mc, o(s-W2-.15, f, z-.2), o(s+W2+.15, f+k*.03, z-.07))
+        if z < .1 and w < 3 and t != 'balcon': caja(min((x for x in q2.values() if x), key=lambda x: PRIO.index(x) if x in PRIO else 9), 'madera:#5e3320', o(s-w/2, -T/2-.02, 0), o(s+w/2, T/2+.02, .014), .4)
         qs = [q for q in q2.values() if q]; q = min(qs, key=lambda x: PRIO.index(x) if x in PRIO else 9); k = 1 if q2[1] == q else -1; zt = z+h-.7
         if v.get('forma') == 'palos':
             cs = ['#8d8f92', '#b08a2c', '#5c1f30', '#23423a', '#a9a59b', '#3a3a3e', '#7d6a2e']; A2, al_ = v['ancho']/2, v['alfeizar']
@@ -109,6 +112,9 @@ for m in P['muros']:
         if t == 'cerrada':
             N = 4 if w > 1 else 2
             for i in range(N): x0 = s-w/2+w*i/N; tabla(q, 'puerta', P2(x0+.004, 0), P2(x0+w/N-.004, 0), z, zt-.05)
+            continue
+        if v.get('vidrio'):   # dos hojas con vidrio, abiertas
+            for i in (-1, 1): x = s+i*(w/2-.025); tabla(q, 'hojaVidrio', P2(x, k*(T/2-.06)), P2(x+i*.05, k*(T/2+w/2-.12)), z, zt-.05, .04)
             continue
         if t == 'puerta':   # cuatro hojas plegadas contra el marco
             for i in (-1, 1): x = s+i*(w/2-.03); tabla(q, 'puerta', P2(x, k*(T/2-.1)), P2(x+i*.05, k*(T/2+.24)), z, zt-.05); tabla(q, 'puerta', P2(x+i*.11, k*(T/2+.24)), P2(x+i*.1, k*(T/2-.06+.04)), z, zt-.05)
@@ -153,19 +159,27 @@ caja('jardin', BL, (-4.6, F0-.04, -.22), (4.6, F0+.24, -.012)); FCOR = [(0, -.3)
 for z in (4.4, 5.2): moldura('jardin', BL, (-11, F0), (12.85, F0), (0, -1), FCOR, z)
 for x0, x1 in ((-10.975, -4.6), (4.6, 12.825)): moldura('jardin', BL, (x0, F0), (x1, F0), (0, -1), [(0, -.14), (.07, -.1), (.07, .04), (0, .06)], 0)
 for x in (-10.8, -4.78, 4.78, 12.65): caja('jardin', BL, (x-.2, F0-.1, -2.4), (x+.2, F0+.02, 4.15)); caja('jardin', BL, (x-.26, F0-.15, 3.95), (x+.26, F0+.02, 4.15)); caja('jardin', BL, (x-.26, F0-.15, 0), (x+.26, F0+.02, .22))
-xb = 8.7; caja('jardin', MAD, (xb-.95, F0-.05, 0), (xb+.95, F0+.01, 3.28)); [tabla('jardin', 'puerta', (xb-.75+i*.375, F0-.08), (xb-.38+i*.375, F0-.08), .1, 3.1) for i in range(4)]
-plano('jardin', 'calado', [(xb-.75, F0-.2, .08), (xb+.75, F0-.2, .08), (xb+.75, F0-.2, .86), (xb-.75, F0-.2, .86)], ((0, 0), (3.75, 0), (3.75, 1), (0, 1)), 4, 2); caja('jardin', 'madera:#6d3a22', (xb-.78, F0-.24, .86), (xb+.78, F0-.1, .92)); caja('jardin', BL, (xb-.95, F0-.32, -.1), (xb+.95, F0, 0))
+xb = 8.7; caja('jardin', BL, (xb-.95, F0-.32, -.1), (xb+.95, F0, 0))
 torno('jardin', 'marmol:#efe8da', (0, -6, -2.4), [(1.25, 0), (1.25, .1), (1.12, .16), (1.12, .5), (1.24, .55), (1.24, .62), (1.05, .62), (1.0, .55), (0, .55)], 28)
 
 # ---------- paredes de exhibición ----------
 Y0, Y1 = .4, 4.8
-caja('vitrinas', HI, (4.02, Y0-.04, 0), (4.52, Y1+.04, .26)); caja('vitrinas', HI, (4.44, Y0-.04, .26), (4.52, Y1+.04, 3.72))
+caja('vitrinas', HI, (4.02, Y0-.04, 0), (4.52, Y1+.04, .26)); caja('vitrinas', HI, (4.47, Y0-.04, .26), (4.52, Y1+.04, 3.72))
+FV = np.array(Image.open(ft+'vitrinas.png').convert('RGB'), float)/255; BV = []   # profundidad sacada de la foto: lo que tiene detalle va adelante, el fondo liso atrás
 for r in range(6):
     for c in range(4):
-        ya, yb, z = Y1-c*1.1-.03, Y1-(c+1)*1.1+.03, 3.7-(r+1)*.57+.04; U = ((c/4, 1-(r+1)/6), ((c+1)/4, 1-(r+1)/6), ((c+1)/4, 1-r/6), (c/4, 1-r/6)); f = .14
-        plano('vitrinas', 'vitrinas', [(4.05+f, ya, z), (4.05+f, yb, z), (4.05+f, yb, z+.49), (4.05+f, ya, z+.49)], U); plano('vitrinas', 'luz:#d9e2ee', [(4.05, ya, z+.489), (4.05, yb, z+.489), (4.19, yb, z+.489), (4.19, ya, z+.489)]); plano('vitrinas', 'vidrio', [(4.045, ya, z), (4.045, yb, z), (4.045, yb, z+.49), (4.045, ya, z+.49)])
-        for y in (ya, yb): s = 1 if y == ya else -1; caja('vitrinas', HI, (4.03, y, z-.03), (4.2, y+s*.022, z+.52))
-        for zz in (z-.03, z+.49): caja('vitrinas', HI, (4.03, yb-.02, zz), (4.2, ya+.02, zz+.028))
+        g = FV[r*192:(r+1)*192, c*448:(c+1)*448]; l = g.mean(2); det = nd.gaussian_filter(np.abs(l-nd.gaussian_filter(l, 5))+.5*(g.max(2)-g.min(2)), 9); m_ = np.clip((det-.035)/.07, 0, 1); m_ = np.maximum.accumulate(m_, 0)*.6+m_*.4; BV.append(nd.gaussian_filter(m_, 11)*(.72+.28*np.clip(nd.gaussian_filter(l, 4)*1.6, 0, 1)))
+for r in range(6):
+    for c in range(4):   # cada vitrina es una caja de vidrio con cantos negros; unas salen más que otras
+        ya, yb, z, h = Y1-c*1.1-.022, Y1-(c+1)*1.1+.022, 3.7-(r+1)*.57+.02, .525; sal = [.0, .055, .02, .075, .035][(r*3+c*2+r*c) % 5]; x0, x1 = 4.12-sal, 4.47; e = .011; w_ = ya-yb; pf = BV[r*4+c]
+        def fo(u, v):
+            m_ = pf[min(191, int((1-v)*191)), min(447, int(u*447))]; d = .33*(1-m_)+m_*(.045+.17*v); d = min(d, .008+3.2*min(u, 1-u)*w_, .02+1.5*v*h, .03+2.2*(1-v)*h); return (x0+d, ya-w_*u, z+h*v)
+        k = (30, 16); plano_ = [fo(i/k[0], j/k[1]) for i in range(k[0]+1) for j in range(k[1]+1)]; U = [((c+.004+.992*i/k[0])/4, 1-(r+1-.006-.988*j/k[1])/6) for i in range(k[0]+1) for j in range(k[1]+1)]; pieza('vitrinas', 'vitrinas', plano_, [[i*(k[1]+1)+j, (i+1)*(k[1]+1)+j, (i+1)*(k[1]+1)+j+1, i*(k[1]+1)+j+1] for i in range(k[0]) for j in range(k[1])], U, True, True)
+        plano('vitrinas', 'luz:#f2f6ff', [(x0+.03, ya-.02, z+h-.012), (x0+.03, yb+.02, z+h-.012), (x0+.055, yb+.02, z+h-.012), (x0+.055, ya-.02, z+h-.012)][::-1]); plano('vitrinas', 'vidrio', [(x0-.002, ya, z), (x0-.002, yb, z), (x0-.002, yb, z+h), (x0-.002, ya, z+h)])
+        for y in (ya, yb): caja('vitrinas', HI, (x0-e, y-e, z-e), (x0+e, y+e, z+h+e)); [caja('vitrinas', HI, (x0, y-e, zz-e), (x1, y+e, zz+e)) for zz in (z, z+h)]
+        for zz in (z, z+h): caja('vitrinas', HI, (x0-e, yb, zz-e), (x0+e, ya, zz+e)); caja('vitrinas', HI, (x0, yb, zz-.004), (x1, ya, zz+.004))
+        for y, s_ in ((ya, 1), (yb, -1)): caja('vitrinas', 'laca:#23272b', (x0+.012, y-.004, z), (x1, y+.004, z+h))
+for y in (Y0+.1, Y1-.1): caja('vitrinas', HI, (4.24, y-.13, 3.82), (4.5, y+.13, 4.2)); plano('vitrinas', 'tela:#0c0c0d', [(4.236, y+.11, 3.84), (4.236, y-.11, 3.84), (4.236, y-.11, 4.18), (4.236, y+.11, 4.18)])
 caja('vitrinas', HI, (-4.52, Y0-.05, 0), (-4.3, Y1+.05, .3)); caja('vitrinas', HI, (-4.52, Y0-.05, 0), (-4.45, Y1+.05, 3.72))
 for r in range(5):
     for c in range(13):
@@ -211,8 +225,8 @@ for q, x, y, g, ma, c, w, h in (('trepador', -4.98, 1.25, -90, 'oro', '#ffc766',
 # máscaras
 for i, (n, x, y, g) in enumerate(P['mascaras']):
     with lugar(x, y, 0, g):
-        if n != 'falta': mu.mascara('mascaras', int(n[1])); mu.corchetes('mascaras', dict(m0='#d42a22', m1='#4a1656', m2='#e03524', m3='#2f9a3a', m4='#2350b8')[n])
-    a = rad(g); d = (math.sin(a), -math.cos(a)); foco((x+d[0]*1.15, y+d[1]*1.15, 4), (x, y, 1.7), 230 if n != 'falta' else 110, '#fff0dc', 42, .03, .8); torno('mascaras', HI, (x+d[0]*1.15, y+d[1]*1.15, 4.02), [(0, .02), (.045, .02), (.05, 0), (.055, .14), (.02, .16), (.012, .28)], 9)
+        mu.mascara('mascaras', int(n[1])); mu.corchetes('mascaras', dict(m0='#d42a22', m1='#6a2a8c', m2='#e8641f', m3='#2f9a3a', m4='#2350b8', m5='#e2b41f')[n])
+    a = rad(g); d = (math.sin(a), -math.cos(a)); foco((x+d[0]*1.15, y+d[1]*1.15, 4), (x, y, 1.85), 210, '#fff0dc', 46, .03, .8); torno('mascaras', HI, (x+d[0]*1.15, y+d[1]*1.15, 4.02), [(0, .02), (.045, .02), (.05, 0), (.055, .14), (.02, .16), (.012, .28)], 9)
 
 # ---------- barra ----------
 B, Y = 1.9, 9.9; q = 'barra'
@@ -242,6 +256,7 @@ for x in (-1.5, 1.5):
 # ---------- muebles, plantas, jardín ----------
 for m in P['muebles']:
     with lugar(*m['en'], 0, m['giro']): getattr(mu, m['t'])(m['q'], m)
+cocina.todo()
 for x, y in P['aranas']: mu.arana('vitrinas', x, y, 4.3)
 for p in P['plantas']: x, y, z = p['en']; mu.planta(p['q'], x, y, z, 1.45 if p['q'] != 'jardin' else 1.2)
 GR = ['#2f5d2a', '#3f6b2a', '#4f7f33', '#28502a']
@@ -289,6 +304,9 @@ luz((5.4, 15.7, 3.6), 22, CAL); luz((14.2, 19, 1.8), 70, CAL); luz((9.3, 18.9, 3
 for x in (-3.2, 0, 3.2): luz((x, -1.5, 3.55), 40, '#ffc98f')
 for x in (-12.8, -9.5, -6.4, -3, 0, 3.6): luz((x, 21.1, 3.5), 32, '#ffc98f')
 for x, y in ((8.7, 9.9), (8.7, 1.2), (-12.5, 10.2), (-12.5, 7.9)): area((x, y, 4.1), (x, y, 0), 95 if x > 0 else 34, '#fff4e4', 2, 2)
+for x in (-11.2, -8.2): luz((x, 13.1, 2.9), 48, '#ffe3bd', .12)
+for x in (-11, -9.72): area((x, 14.1, 2.0), (x, 14.1, 0), 16, '#fff0d8', .6, .3)
+area((-9.6, 13.1, 4), (-9.6, 13.1, 0), 40, '#fff1de', 4, 1)
 luz((0, -9.2, 2.4), 190, CAL); luz((-3, -7.5, 1.9), 60, CAL); luz((3, -7.5, 1.9), 60, CAL); luz((-9, -8.5, .4), 90, CAL); luz((9.2, -9.4, .4), 90, CAL); luz((-3.6, -10.4, -1.6), 22, CAL); luz((3.6, -10.4, -1.6), 22, CAL); luz((-10, -21.5, 3), 340, '#ffc080'); luz((8, -21.5, 3), 340, '#ffc080')
 for x in (-10.8, -8.9, -5.6, 5.6, 7.4, 10.4, 12.4): foco((x, -3.6, -2.25), (x, -2.9, 2.5), 90, '#ffc27a', 80)
 for x in (-12, -7, -2, 3, 8, 13): foco((x, 26.8, -2.3), (x, 28, .4), 110, '#ffcf8a', 110)
@@ -322,7 +340,7 @@ for c in C:
         s = [x for x in pa if sel(x[0])]
         if s:
             o = objeto(c['id']+'-'+tag, s, lista is PROPS); lista.append(o)
-            if tag != 'p': o.visible_shadow = False
+            if tag != 'p' and not (tag == 'e' and c['id'] == 'mascaras'): o.visible_shadow = False   # las máscaras sí hacen sombra en su pared
 bm = bmesh.new(); mats = []; cache = {}; ti = bm.loops.layers.float_color.new('tinte'); capa = bm.faces.layers.int.new('q'); uvl = bm.loops.layers.uv.new('uv')
 def mi(n):
     if n not in mats: mats.append(n)
@@ -333,7 +351,7 @@ for a, b, c, n, m in ARQ:
     for p in (a, b, c): h = (tuple(round(x, 4) for x in p), k, m); cache[h] = cache.get(h) or bm.verts.new(p); vs.append(cache[h])
     try: bm.faces.new(vs).material_index = mi(m or 'x')
     except ValueError: pass
-for i, ks in ((0, (-14.2, -10.75, -7.75, -6.6, -4.75, 4.75, 6, 12.6)), (1, (-2.75, 0, 3.2, 5.2, 6.9, 9, 11.47, 14.6, 14.8, 16.85, 19.9, 22.2)), (2, (0, 4.3))):
+for i, ks in ((0, (-14.2, -10.75, -7.75, -6.6, -4.75, 4.75, 6, 12.6)), (1, (-2.75, 0, 3.2, 5.2, 6.9, 9, 11.47, 14.6, 14.8, 16.7, 19.9, 22.2)), (2, (0, 2.1, 4.3))):
     for k in ks: co_, no = [0, 0, 0], [0, 0, 0]; co_[i], no[i] = k, 1; bmesh.ops.bisect_plane(bm, geom=bm.verts[:]+bm.edges[:]+bm.faces[:], plane_co=co_, plane_no=no, dist=1e-4)
 bmesh.ops.triangulate(bm, faces=bm.faces[:]); bm.normal_update(); quitar, final = [], []
 for f in bm.faces:
@@ -341,7 +359,7 @@ for f in bm.faces:
     if q is None and m != 'x': q = 'jardin' if p.y < -2.6 else 'patio' if p.y > 13.9 and (p.x > 12.7 or p.y > 22) else None
     if q in ('jardin', 'patio') and m == 'x' and ce.z > 4.3: q = None
     if q is None or (m == 'x' and ce.z < 0): quitar.append(f); continue
-    if m == 'x': m = 'pared:'+pared(q, p.x, p.y, p.z, n.x, n.y)
+    if m == 'x': m = pared(q, p.x, p.y, p.z, n.x, n.y); m = m if ':' in m else 'pared:'+m
     f.material_index = mi(m); f[capa] = IDX[q]
 bmesh.ops.delete(bm, geom=quitar, context='FACES'); bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context='VERTS'); base_ = []
 for f in bm.faces:

@@ -82,11 +82,11 @@ for (q, m, l), L in sorted(grupos.items()):
 co_ = zlib.compressobj(9, zlib.DEFLATED, -15); z = co_.compress(bytes(blob))+co_.flush(); open(OUT+'/casa.bin', 'wb').write(z)
 mat, LIM = {}, dict(vitrinas=1792, periodicos=1500, licores=1400, frasco=1024, flecos=1024, duelas=1024, hojaPuerta=1200, muro=512)
 for m in sorted({g['m'] for g in mall}):
-    d = M[m]; r = {'r': round(d.get('r', .85), 2), **{s: d[s] for s in ('k', 'c', 'vidrio', 'doble', 'a', 'v', 'e2', 'b') if s in d}}
+    d = M[m]; r = {'r': round(d.get('r', .85), 2), **{s: d[s] for s in ('k', 'c', 'vidrio', 'doble', 'a', 'v', 'e2', 'b', 'foto') if s in d}}
     if 'e' in d: r['e'] = d.get('ev', d['e'])
     for s in ('t', 'n'):
         if not d.get(s): continue
-        r[s] = nom = os.path.splitext(os.path.basename(d[s]))[0]; im = Image.open(d[s]); im = im.convert('RGBA' if d.get('a') and s == 't' else 'RGB'); lim = 640 if m.startswith('mascara') else LIM.get(nom, 512); g = max(im.size)
+        r[s] = nom = os.path.splitext(os.path.basename(d[s]))[0]; im = Image.open(d[s]); im = im.convert('RGBA' if d.get('a') and s == 't' else 'RGB'); lim = 900 if m.startswith('mascara') else LIM.get(nom, 512); g = max(im.size)
         if g > lim: im = im.resize([round(x*lim/g) for x in im.size], Image.LANCZOS)
         if im.mode == 'RGBA': a = np.array(im); fo = a[..., 3] < 24; a[fo, :3] = a[a[..., 3] > 200][:, :3].mean(0); im = Image.fromarray(a)
         im.save(f'{OUT}/t-{nom}.webp', quality=80 if s == 't' else 72, method=6, **(dict(exact=True) if im.mode == 'RGBA' else {}))

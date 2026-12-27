@@ -40,8 +40,10 @@ Q = dict(m0=[(193, 365), (1320, 375), (1383, 1838), (80, 1828)], m1=[(243, 325),
 for n, q in Q.items():
     im = rect(n, q, 800, 1000); a = np.array(im).astype(float); mx, mn = a.max(2), a.min(2); s = (mx-mn); m = (s > 46) | (mx > 128); yy, xx = np.mgrid[:1000, :800]; dentro = (xx > 78) & (xx < 722) & (yy > (5 if n == 'm2' else 78)) & (yy < 922); m &= dentro
     if n == 'm2': m &= ~((yy < 60) & ((xx < 300) | (xx > 480)))
-    m = nd.binary_opening(m, iterations=1); m = nd.binary_closing(m, iterations=9); m = nd.binary_fill_holes(m); L, k = nd.label(m); t = nd.sum(m, L, range(1, k+1)); m = np.isin(L, 1+np.where(t > 420)[0]); m = nd.binary_erosion(m, iterations=1)
-    al = nd.gaussian_filter(m.astype(float), 1.1); d = nd.distance_transform_edt(m); d = np.sqrt(np.clip(d/95, 0, 1)); d = nd.gaussian_filter(d, 9)*.8+nd.gaussian_filter(mx/255*m, 5)*.2
+    m = nd.binary_opening(m, iterations=1); m = nd.binary_closing(m, iterations=9); m = nd.binary_fill_holes(m); L, k = nd.label(m); t = nd.sum(m, L, range(1, k+1)); m = np.isin(L, 1+np.where(t > 420)[0]); m[752:] &= n != 'm2'; m = nd.binary_erosion(m, iterations=1)
+    al = nd.gaussian_filter(m.astype(float), 1.1); d = nd.distance_transform_edt(m); d = np.sqrt(np.clip(d/95, 0, 1)); d = nd.gaussian_filter(d, 7)*.75+nd.gaussian_filter(mx/255*m, 4)*.25
     bb = [int(v) for v in (np.where(m.any(0))[0][[0, -1]].tolist()+np.where(m.any(1))[0][[0, -1]].tolist())]
     rgb = np.array(nitida(ImageEnhance.Color(im).enhance(1.1))); idx = nd.distance_transform_edt(~m, return_distances=False, return_indices=True); rgb = rgb[idx[0], idx[1]]
-    Image.fromarray(np.dstack([rgb, np.round(al*255).astype(np.uint8)])).save(O+n+'.png'); np.save(O+n+'.npy', (d*m)[::10, ::10].astype(np.float32)); json.dump(bb, open(O+n+'.json', 'w')); print(n, bb, round(float(m.mean()), 3))
+    Image.fromarray(np.dstack([rgb, np.round(al*255).astype(np.uint8)])).save(O+n+'.png'); np.save(O+n+'.npy', (d*m)[::8, ::8].astype(np.float32)); json.dump(bb, open(O+n+'.json', 'w')); print(n, bb, round(float(m.mean()), 3))
+# la sexta no tiene foto: se usa una copia de la morada, volteada y con otros colores, hasta tener la real
+im = Image.open(O+'m1.png'); h, sa, v = ImageOps.mirror(im.convert('RGB')).convert('HSV').split(); h = h.point(lambda x: (x+110) % 256); Image.merge('RGBA', (*Image.merge('HSV', (h, sa, v)).convert('RGB').split(), ImageOps.mirror(im.split()[3]))).save(O+'m5.png'); np.save(O+'m5.npy', np.load(O+'m1.npy')[:, ::-1])
