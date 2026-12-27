@@ -117,3 +117,9 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 - **Con pregunta final**, como siempre: v21 v33 v38 v41 v45 v49 y los w impares de w01 a w29 y de w51 a w59. Los de dos partes (w31–w50) no cuentan.
 - La pregunta que se quitó está en `canal/preguntas.json`: va en la **descripción** al subirlo, para no perderla.
 - Medir a los 4 días: porcentaje medio visto y curva del último 15 %. Gana la vuelta si el porcentaje medio sube 5 puntos o más. Mirar también comentarios, porque quitar la pregunta puede bajarlos.
+
+### Atmósfera pintada (27-dic-2026, idea del dueño: reel de velaunivisuals)
+- `motor/atmosfera.js`: humo, explosiones y polvo con textura (antes eran bolas), brasas en el fuego, cielo con nubes pintadas, aurora en el hielo, nevada con viento, niebla baja y estela en las chimeneas de barco. Comparación en `canal/muestra-atmosfera.png`.
+- Se activa si `escena.html` carga ese archivo; `gen3d.py` ya lo pone. Lo llevan w18 y w20–w60. Los ya grabados siguen igual: regenerarlos no hace falta. Grabar tarda un 5 % más.
+- Va con todos los w que faltan, así que se compara con w01–w19 (misma luz de cine, sin atmósfera) a los 4 días: porcentaje que se queda y porcentaje medio visto.
+- Siguiente paso posible: objetos con más detalle (rocas, hielo y montañas todavía son formas lisas).
