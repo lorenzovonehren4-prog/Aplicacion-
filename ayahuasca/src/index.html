@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Ayahuasca: la casona en 3D</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Página de presentación en borrador del Ayahuasca Restobar, en Barranco, con un recorrido 3D por una maqueta provisional de la casona: caminar con el celular, sentarse en las mesas, ver el plano y seguir una visita guiada. Tour virtual de restaurante.">
+<style>/*CSS*/</style></head>
+<body>
+<div id="escena"><canvas id="lienzo" aria-label="Vista en tres dimensiones de la casona"></canvas><div id="velo"></div></div>
+
+<header id="portada">
+  <p class="aviso">Borrador: la distribución, los colores y los muebles son provisionales</p>
+  <div class="lema">
+    <h1>Ayahuasca</h1>
+    <p>Entra a la casona de Barranco desde tu celular, camina por sus salones y siéntate a ver la vista de cada mesa.</p>
+    <div class="fila"><button id="entrar" class="b1" disabled><span>Abriendo la casona…</span></button><button id="guiado0" class="b2" disabled>Visita guiada</button></div>
+    <div id="barra" role="progressbar" aria-label="Carga del recorrido"><i></i></div>
+  </div>
+</header>
+
+<main>
+  <section class="banda vino" id="ambientes">
+    <div class="ancho"><h2>Ocho ambientes para entrar</h2><p class="intro">Toca uno y apareces ahí.</p><div id="tarjetas"></div></div>
+  </section>
+  <section class="banda teja">
+    <div class="ancho dos">
+      <div><h2>Qué cambió con la remodelación</h2><p>Aquí la arquitecta mostrará cada ambiente antes y después, con una nota corta sobre lo que decidió y por qué. Las mismas notas saldrán dentro del recorrido.</p>
+        <div id="elige" class="fila" role="group" aria-label="Ambiente"></div></div>
+      <figure id="cambio"><div class="antes"><span>Antes</span><p>Falta la foto</p></div><div class="ahora"><span>Maqueta de hoy</span><img alt=""></div><figcaption></figcaption></figure>
+    </div>
+  </section>
+  <section class="banda azul">
+    <div class="ancho dos">
+      <div><h2>La casona Berninzon</h2><p>Es una casona republicana de fines del siglo XIX en Barranco. El restobar abrió en 2008 y repartió sus barras y salones por toda la casa.</p><p class="chico">Datos tomados de guías publicadas. Falta que la familia los confirme.</p></div>
+      <div class="visita"><h3>Visítanos</h3><p class="dir">Av. San Martín 130, Barranco, Lima</p>
+        <div class="fila"><a class="b1" href="https://www.google.com/maps/search/?api=1&query=Ayahuasca+Restobar+Av.+San+Mart%C3%ADn+130+Barranco" target="_blank" rel="noopener">Cómo llegar</a><a class="b2" href="https://www.ayahuascarestobar.com" target="_blank" rel="noopener">Página oficial</a></div>
+        <p class="chico">Horarios y reservas: en la página oficial.</p></div>
+    </div>
+  </section>
+  <footer class="banda vino"><div class="ancho chico">Maqueta hecha en Blender. Muebles y materiales de Poly Haven (CC0). Losetas, vitral y tapices dibujados para esta maqueta: no son las piezas reales del local.</div></footer>
+</main>
+
+<div id="tour" hidden>
+  <div class="arriba"><button id="salir" class="r" aria-label="Salir del recorrido"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button id="donde" aria-expanded="false"><b></b><small>Toca para leer</small></button>
+    <button id="abrePlano" class="r" aria-label="Plano y asientos"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 12h7M11 5v4M11 12v7M15 12h5"/></svg></button></div>
+  <div id="nota" hidden></div>
+  <div id="palanca" aria-hidden="true"><i></i></div>
+  <div id="pista"></div>
+  <div class="abajo"><button id="sentar" class="b1" hidden></button><button id="parar" class="b1" hidden></button></div>
+  <div id="hoja" hidden role="dialog" aria-label="Plano y asientos"><div class="cab"><h3>¿A dónde vamos?</h3><button id="cierra" class="r" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div id="planos"></div><button id="guiado1" class="b2">Visita guiada</button><h3>Prueba un asiento</h3><div id="asientos"></div></div>
+  <div id="fundido"></div>
+</div>
+<!--DATOS-->
+</body></html>

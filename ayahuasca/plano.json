@@ -1,0 +1,132 @@
+{
+ "nota": "Plano PROVISIONAL en metros. x: izquierda(-)/derecha(+) mirando desde la calle; y: de la calle hacia el fondo; z: altura. Se corrige con los planos y fotos reales y se vuelve a armar con blender/casa.py.",
+ "grosor": 0.36,
+ "cuartos": [
+  {"id":"jardin","nombre":"Jardín de entrada","caja":[-9,-10,9,0],"z":[-0.75,9],"aire":true,"ir":[0,-8.6,0],"mira":0.1,"texto":"La llegada desde la avenida San Martín: jardín, escalinata y la fachada completa."},
+  {"id":"hall","nombre":"Hall y escalera","caja":[-3,0,3,10],"z":[0,9.2],"pared":"crema","ir":[0,0.9,0],"mira":0.12,"texto":"El corazón de la casona: doble altura, escalera de mármol, vitral y farola en el techo."},
+  {"id":"rojo","nombre":"Salón rojo","caja":[-9,0,-3,10],"z":[0,4.4],"pared":"rojo","ir":[-4.1,1.2,40],"mira":-0.02,"texto":"Sofás y butacas para quedarse conversando, con ventanas hacia el jardín."},
+  {"id":"azul","nombre":"Comedor azul","caja":[3,0,9,10],"z":[0,4.4],"pared":"azul","ir":[4.1,1.2,-38],"mira":-0.04,"texto":"Mesas para comer con calma, al lado de los ventanales de la fachada."},
+  {"id":"bar","nombre":"Bar principal","caja":[-9,10,9,17],"z":[0,4.4],"pared":"verde","ir":[1.2,11.2,55],"mira":-0.02,"texto":"La barra larga con los macerados a la vista y tres arcos que abren al patio."},
+  {"id":"patio","nombre":"Patio trasero","caja":[-9,17,9,28],"z":[0,9],"aire":true,"ir":[3.6,26.3,163],"mira":0.06,"texto":"Mesas al aire libre bajo las luces, entre buganvilias."},
+  {"id":"alto","nombre":"Salón alto","caja":[-9,0,-3,10],"z":[4.76,8.66],"pared":"ocre","ir":[-3.9,1.4,48],"mira":-0.04,"texto":"El salón del segundo piso, más tranquilo, con vista a la calle."},
+  {"id":"galeria","nombre":"Galería","parte":"hall","caja":[-3,0,3,4.36],"z":[4.76,9.2],"ir":[0,1.3,0],"mira":-0.12,"texto":"El balcón interior: desde aquí se ve toda la escalera y el vitral de frente."}
+ ],
+ "muros": [
+  {"de":[-9,0],"a":[9,0],"z":-0.75,"alto":10.6,"vanos":[
+    {"en":9,"w":2.2,"h":3.3,"z":0,"arco":1,"tipo":"puerta"},
+    {"en":1.6,"w":1.25,"h":2.9,"z":0.6,"arco":1,"tipo":"ventana"},{"en":4.4,"w":1.25,"h":2.9,"z":0.6,"arco":1,"tipo":"ventana"},
+    {"en":13.6,"w":1.25,"h":2.9,"z":0.6,"arco":1,"tipo":"ventana"},{"en":16.4,"w":1.25,"h":2.9,"z":0.6,"arco":1,"tipo":"ventana"},
+    {"en":1.6,"w":1.25,"h":2.6,"z":5.3,"arco":1,"tipo":"ventana"},{"en":4.4,"w":1.25,"h":2.6,"z":5.3,"arco":1,"tipo":"ventana"},
+    {"en":13.6,"w":1.25,"h":2.6,"z":5.3,"arco":1,"tipo":"ventana","ciega":1},{"en":16.4,"w":1.25,"h":2.6,"z":5.3,"arco":1,"tipo":"ventana","ciega":1},
+    {"en":9,"w":2.4,"h":2.9,"z":5.3,"arco":1,"tipo":"ventana"}]},
+  {"de":[-9,0],"a":[-9,10],"z":0,"alto":9.2},{"de":[9,0],"a":[9,10],"z":0,"alto":9.2},
+  {"de":[-9,10],"a":[-9,17],"z":0,"alto":5.1},{"de":[9,10],"a":[9,17],"z":0,"alto":5.1},
+  {"de":[-3,0],"a":[-3,10],"z":0,"alto":9.2,"vanos":[{"en":2.2,"w":1.5,"h":2.9,"z":0,"arco":1,"tipo":"paso"},{"en":2.2,"w":1.4,"h":2.7,"z":4.76,"arco":1,"tipo":"paso"}]},
+  {"de":[3,0],"a":[3,10],"z":0,"alto":9.2,"vanos":[{"en":2.2,"w":1.5,"h":2.9,"z":0,"arco":1,"tipo":"paso"},{"en":2.2,"w":1.4,"h":2.7,"z":4.76,"arco":1,"tipo":"cerrada"}]},
+  {"de":[-9,10],"a":[9,10],"z":0,"alto":9.85,"vanos":[
+    {"en":3,"w":1.8,"h":2.9,"z":0,"arco":1,"tipo":"paso"},{"en":15,"w":1.8,"h":2.9,"z":0,"arco":1,"tipo":"paso"},
+    {"en":7.05,"w":1.2,"h":2.25,"z":0,"tipo":"paso"},{"en":10.95,"w":1.2,"h":2.25,"z":0,"tipo":"paso"},
+    {"en":9,"w":3,"h":3.3,"z":5.3,"arco":1,"tipo":"vitral"}]},
+  {"de":[-9,17],"a":[9,17],"z":0,"alto":5.1,"vanos":[
+    {"en":3.5,"w":2.4,"h":3.2,"z":0,"arco":1,"tipo":"paso"},{"en":9,"w":2.4,"h":3.2,"z":0,"arco":1,"tipo":"paso"},{"en":14.5,"w":2.4,"h":3.2,"z":0,"arco":1,"tipo":"paso"}]},
+  {"de":[-9,17],"a":[-9,28],"z":0,"alto":3.6},{"de":[9,17],"a":[9,28],"z":0,"alto":3.6},{"de":[-9,28],"a":[9,28],"z":0,"alto":3.6},
+  {"de":[-9,-10],"a":[-9,0],"z":-0.75,"alto":2.4},{"de":[9,-10],"a":[9,0],"z":-0.75,"alto":2.4},
+  {"de":[-9,-10],"a":[-1.4,-10],"z":-0.75,"alto":0.7,"reja":1},{"de":[1.4,-10],"a":[9,-10],"z":-0.75,"alto":0.7,"reja":1}
+ ],
+ "losas": [
+  {"caja":[-9,-10,9,-2],"z":-0.75,"mat":"pasto","cuarto":"jardin"},
+  {"caja":[-1.3,-10,1.3,-3.2],"z":-0.735,"mat":"empedrado","cuarto":"jardin"},
+  {"caja":[-9,-2,9,0],"z":0,"mat":"losetaC","cuarto":"jardin","canto":0.8},
+  {"caja":[-3,0,3,10],"z":0,"mat":"losetaA","cuarto":"hall"},
+  {"caja":[-9,0,-3,10],"z":0,"mat":"parquet","cuarto":"rojo"},
+  {"caja":[3,0,9,10],"z":0,"mat":"losetaB","cuarto":"azul"},
+  {"caja":[-9,10,9,17],"z":0,"mat":"losetaC","cuarto":"bar"},
+  {"caja":[-9,17,9,28],"z":0,"mat":"terracota","cuarto":"patio"},
+  {"caja":[-9,0,-3,10],"z":4.76,"mat":"parquet","cuarto":"alto"},
+  {"caja":[-3,0,3,4.36],"z":4.76,"mat":"parquet","cuarto":"hall","canto":0.36}
+ ],
+ "techos": [
+  {"caja":[-9,0,-3,10],"z":4.4,"mat":"cielo","cuarto":"rojo"},{"caja":[3,0,9,10],"z":4.4,"mat":"cielo","cuarto":"azul"},
+  {"caja":[-9,10,9,17],"z":4.4,"mat":"maderaTecho","cuarto":"bar","vigas":1},
+  {"caja":[-3,0,3,4.36],"z":4.4,"mat":"cielo","cuarto":"hall"},
+  {"caja":[-9,0,-3,10],"z":8.66,"mat":"maderaTecho","cuarto":"alto","vigas":1},
+  {"caja":[-3,0,3,10],"z":9.2,"mat":"cielo","cuarto":"hall","farola":[-1.6,3.4,1.6,8.2]}
+ ],
+ "suelos": [
+  {"caja":[-9,-10,9,-3.2],"z":-0.75},{"caja":[-2.6,-3.4,2.6,-2],"z":-0.75,"z2":0,"eje":"y"},{"caja":[-9,-2,9,0],"z":0},
+  {"caja":[-9,0,9,28],"z":0},
+  {"caja":[-1.25,3.8,1.25,8],"z":0,"z2":2.55,"eje":"y"},{"caja":[-3,8,3,10],"z":2.55},
+  {"caja":[-3,4.36,-1.25,8],"z":4.76,"z2":2.55,"eje":"y"},{"caja":[1.25,4.36,3,8],"z":4.76,"z2":2.55,"eje":"y"},
+  {"caja":[-9,0,3,4.36],"z":4.76},{"caja":[-9,4.36,-3,10],"z":4.76}
+ ],
+ "vallas": [
+  {"de":[-9,-2],"a":[-2.6,-2],"z":-0.75,"z2":-0.75,"alto":1.7},{"de":[2.6,-2],"a":[9,-2],"z":-0.75,"z2":-0.75,"alto":1.7},
+  {"de":[-2.6,-3.4],"a":[-2.6,-2],"z":-0.75,"z2":-0.75,"alto":1.6},{"de":[2.6,-3.4],"a":[2.6,-2],"z":-0.75,"z2":-0.75,"alto":1.6},
+  {"de":[-1.4,-10],"a":[1.4,-10],"z":-0.75,"z2":-0.75,"alto":2},
+  {"de":[-1.25,3.8],"a":[-1.25,8],"z":0,"z2":0,"alto":1,"alto2":3.55},{"de":[1.25,3.8],"a":[1.25,8],"z":0,"z2":0,"alto":1,"alto2":3.55},
+  {"de":[-1.25,8],"a":[1.25,8],"z":0,"z2":0,"alto":2.3},
+  {"de":[-1.25,4.36],"a":[-1.25,8],"z":4.6,"z2":2.45,"alto":1.15},{"de":[1.25,4.36],"a":[1.25,8],"z":4.6,"z2":2.45,"alto":1.15},
+  {"de":[-1.25,4.36],"a":[1.25,4.36],"z":4.6,"z2":4.6,"alto":1.2},
+  {"de":[-6.95,11.5],"a":[-6.95,16.3],"z":0,"z2":0,"alto":1.1},{"de":[-6.35,11.5],"a":[-6.35,16.3],"z":0,"z2":0,"alto":1.1},
+  {"de":[-9,11.5],"a":[-6.35,11.5],"z":0,"z2":0,"alto":1.1},{"de":[-9,16.3],"a":[-6.35,16.3],"z":0,"z2":0,"alto":1.1}
+ ],
+ "mesas": [
+  {"q":"azul","en":[7.1,1.9],"n":4,"giro":20,"asiento":"Mesa junto a la ventana","ve":180},
+  {"q":"azul","en":[7.1,4.9],"n":4,"giro":45},{"q":"azul","en":[4.8,6.4],"n":2,"giro":0},{"q":"azul","en":[7.1,7.9],"n":4,"giro":10,"asiento":"Mesa del fondo","ve":150},
+  {"q":"bar","en":[4.6,12.4],"n":3,"giro":30,"asiento":"Mesa frente a la barra","ve":90},{"q":"bar","en":[7.2,14.9],"n":4,"giro":45},{"q":"bar","en":[2.4,14.6],"n":2,"giro":90},
+  {"q":"patio","en":[-5.4,20.2],"n":4,"giro":30},{"q":"patio","en":[-2.4,23],"n":4,"giro":0},{"q":"patio","en":[4.6,20.6],"n":4,"giro":15,"asiento":"Mesa del patio","ve":125},
+  {"q":"patio","en":[6.2,24.4],"n":4,"giro":45},{"q":"patio","en":[1.6,25.6],"n":3,"giro":60,"asiento":"Mesa al fondo del patio","ve":180},{"q":"patio","en":[-6,25.4],"n":3,"giro":10}
+ ],
+ "muebles": [
+  {"m":"Sofa_01","q":"rojo","en":[-8.1,4.2],"giro":90,"e":1.25,"r":0.55,"asiento":"Sofá del salón rojo"},
+  {"m":"coffee_table_round_01","q":"rojo","en":[-6.5,4.2],"e":0.85,"r":0.6},
+  {"m":"ArmChair_01","q":"rojo","en":[-6.9,5.85],"giro":10,"r":0.45},{"m":"ArmChair_01","q":"rojo","en":[-5.1,4.6],"giro":-80,"r":0.45,"asiento":"Butaca del salón rojo"},
+  {"m":"GreenChair_01","q":"rojo","en":[-6.6,2.5],"giro":172,"r":0.4},
+  {"m":"Sofa_01","q":"rojo","en":[-7.3,9.2],"giro":0,"e":1.2,"r":0.5},{"m":"side_table_01","q":"rojo","en":[-8.4,9.2],"r":0.3},{"m":"brass_vase_03","q":"rojo","en":[-8.4,9.2],"z":0.55,"e":1.5},
+  {"m":"Ottoman_01","q":"rojo","en":[-7.2,7.7],"e":0.8,"r":0.4},
+  {"m":"marble_bust_01","q":"rojo","en":[-3.75,6.6],"z":0.95,"giro":-90,"r":0.3,"pedestal":1},
+  {"m":"ornate_mirror_01","q":"rojo","en":[-8.8,6.9],"z":2.05,"giro":90,"e":2.1},
+  {"m":"chinese_cabinet","q":"azul","en":[8.45,9.45],"giro":0,"e":0.9,"r":0.5},{"m":"WoodenTable_01","q":"azul","en":[3.62,8.4],"giro":90,"e":1,"r":0.6},
+  {"m":"ceramic_vase_01","q":"azul","en":[3.62,8.1],"z":0.55,"e":1.2},{"m":"brass_pot_01","q":"azul","en":[3.62,8.8],"z":0.55},
+  {"m":"bar_chair_round_01","q":"bar","en":[-5.75,12.1],"giro":90,"r":0.24},{"m":"bar_chair_round_01","q":"bar","en":[-5.75,12.95],"giro":70,"r":0.24},
+  {"m":"bar_chair_round_01","q":"bar","en":[-5.75,13.8],"giro":100,"r":0.24,"asiento":"En la barra","ve":78,"ojo":1.32},{"m":"bar_chair_round_01","q":"bar","en":[-5.75,14.65],"giro":85,"r":0.24},
+  {"m":"bar_chair_round_01","q":"bar","en":[-5.75,15.5],"giro":95,"r":0.24},
+  {"m":"painted_wooden_bench","q":"hall","en":[-2.4,3.35],"giro":90,"r":0.3},{"m":"painted_wooden_bench","q":"hall","en":[2.4,3.35],"giro":-90,"r":0.3,"asiento":"Banca del hall","ve":-60},
+  {"m":"Sofa_01","q":"alto","en":[-8.1,4.6],"z":4.76,"giro":90,"e":1.25,"r":0.55,"asiento":"Sofá del salón alto"},{"m":"coffee_table_round_01","q":"alto","en":[-6.5,4.6],"z":4.76,"e":0.85,"r":0.6},
+  {"m":"GreenChair_01","q":"alto","en":[-5.1,4.1],"z":4.76,"giro":-100,"r":0.4},{"m":"GreenChair_01","q":"alto","en":[-5.2,5.4],"z":4.76,"giro":-65,"r":0.4},
+  {"m":"ArmChair_01","q":"alto","en":[-7.9,1.5],"z":4.76,"giro":150,"r":0.45,"asiento":"Butaca con vista a la calle","ve":190},{"m":"side_table_01","q":"alto","en":[-6.9,1.2],"z":4.76,"r":0.3},
+  {"m":"Sofa_01","q":"alto","en":[-6.6,9.2],"z":4.76,"e":1.2,"r":0.5},{"m":"ArmChair_01","q":"alto","en":[-4.4,8.4],"z":4.76,"giro":-50,"r":0.45},
+  {"m":"painted_wooden_bench","q":"hall","en":[-2.35,3.3],"z":4.76,"giro":90,"r":0.3},{"m":"painted_wooden_bench","q":"hall","en":[2.35,0.9],"z":4.76,"giro":-90,"r":0.3,"asiento":"Banca de la galería","ve":-20},
+  {"m":"painted_wooden_bench","q":"jardin","en":[-5.9,-0.75],"giro":0,"r":0.35},{"m":"painted_wooden_bench","q":"jardin","en":[5.9,-0.75],"giro":0,"r":0.35,"asiento":"Banca del pórtico","ve":160}
+ ],
+ "plantas": [
+  {"q":"jardin","en":[-3.4,-0.7,0],"t":"maceta","e":1},{"q":"jardin","en":[3.4,-0.7,0],"t":"maceta","e":1},{"q":"jardin","en":[-6.5,-5.5,-0.75],"t":"arbol","e":1,"flor":1},{"q":"jardin","en":[6.6,-6.3,-0.75],"t":"arbol","e":0.9},
+  {"q":"jardin","en":[-3,-4.4,-0.75],"t":"mata"},{"q":"jardin","en":[3,-4.4,-0.75],"t":"mata"},{"q":"jardin","en":[-2.2,-7.4,-0.75],"t":"mata"},{"q":"jardin","en":[2.2,-7.4,-0.75],"t":"mata"},{"q":"jardin","en":[7.7,-2.9,-0.75],"t":"mata"},{"q":"jardin","en":[-7.7,-2.9,-0.75],"t":"mata"},
+  {"q":"patio","en":[-8,18.3,0],"t":"maceta","e":1.3},{"q":"patio","en":[8,18.3,0],"t":"maceta","e":1.3},{"q":"patio","en":[-7.9,27,0],"t":"arbol","e":1.05,"flor":1},{"q":"patio","en":[7.9,27,0],"t":"arbol","e":0.95,"flor":1},{"q":"patio","en":[0,27.3,0],"t":"maceta","e":1.4},{"q":"patio","en":[-8.7,22.5,2.2],"t":"trepadora","largo":[0,5],"flor":1},{"q":"patio","en":[8.7,22.5,2.2],"t":"trepadora","largo":[0,5],"flor":1},{"q":"patio","en":[0,27.75,2.7],"t":"trepadora","largo":[7,0],"flor":1},{"q":"jardin","en":[-8.8,-6,0.9],"t":"trepadora","largo":[0,5],"flor":1},{"q":"jardin","en":[8.8,-6,0.9],"t":"trepadora","largo":[0,5]},
+  {"q":"patio","en":[-3,27.4,0],"t":"maceta","e":1},{"q":"patio","en":[3.4,27.4,0],"t":"maceta","e":1.1},{"q":"bar","en":[8.3,10.8,0],"t":"maceta","e":1.2},{"q":"bar","en":[8.3,16.3,0],"t":"maceta","e":1.1},
+  {"q":"rojo","en":[-3.7,9.3,0],"t":"maceta","e":1.1},{"q":"azul","en":[3.75,0.8,0],"t":"maceta","e":1},{"q":"alto","en":[-8.4,9.2,4.76],"t":"maceta","e":1.1},{"q":"hall","en":[-2.45,0.75,0],"t":"maceta","e":1},{"q":"hall","en":[2.45,0.75,0],"t":"maceta","e":1}
+ ],
+ "alfombras": [{"q":"rojo","caja":[-8.2,2.6,-4.9,5.9],"z":0,"arte":0},{"q":"alto","caja":[-8.1,2.9,-4.7,6.2],"z":4.76,"arte":1},{"q":"rojo","caja":[-8.6,7.3,-6,8.8],"z":0,"arte":2}],
+ "cuadros": [
+  {"q":"rojo","en":[-4.05,9.82],"z":2.3,"giro":0,"w":1,"h":1.2,"arte":0},{"q":"rojo","en":[-3.18,5],"z":2.3,"giro":-90,"w":1.7,"h":1.2,"arte":1},{"q":"rojo","en":[-3.18,8.2],"z":2.25,"giro":-90,"w":0.9,"h":1.2,"arte":2},
+  {"q":"azul","en":[8.82,3.4],"z":2.3,"giro":-90,"w":1.7,"h":1.2,"arte":3},{"q":"azul","en":[8.82,6.4],"z":2.3,"giro":-90,"w":1.1,"h":1.4,"arte":0},{"q":"azul","en":[3.18,5.6],"z":2.3,"giro":90,"w":1.3,"h":1.3,"arte":2},
+  {"q":"bar","en":[8.82,13.4],"z":2.3,"giro":-90,"w":2.6,"h":1.6,"arte":1},{"q":"bar","en":[3.9,10.18],"z":2.4,"giro":180,"w":1.2,"h":1.4,"arte":3},{"q":"bar","en":[0,10.18],"z":2.5,"giro":180,"w":1.6,"h":1.2,"arte":0},
+  {"q":"alto","en":[-8.82,7],"z":7,"giro":90,"w":1.4,"h":1.1,"arte":3},{"q":"alto","en":[-3.18,6.6],"z":7,"giro":-90,"w":2,"h":1.3,"arte":0},{"q":"alto","en":[-6,9.82],"z":7.1,"giro":0,"w":1.3,"h":1.3,"arte":1},
+  {"q":"hall","en":[-2.82,6.2],"z":6.6,"giro":90,"w":1.1,"h":1.5,"arte":2},{"q":"hall","en":[2.82,6.2],"z":6.6,"giro":-90,"w":1.1,"h":1.5,"arte":3}
+ ],
+ "lamparas": [
+  {"t":"arana","q":"hall","en":[0,5.9,8.9],"techo":10.05,"e":1.9,"w":360},{"t":"arana","q":"rojo","en":[-6.3,4.3,3.5],"techo":4.4,"e":1.35,"w":190},{"t":"arana","q":"alto","en":[-6.3,4.6,7.9],"techo":8.66,"e":1.3,"w":180},
+  {"t":"farol","q":"rojo","en":[-6.8,8.4,3.3],"techo":4.4,"e":1,"w":60},{"t":"farol","q":"hall","en":[0,1.9,3.7],"techo":4.4,"e":1,"w":70},
+  {"t":"farol","q":"azul","en":[7.1,1.9,2.75],"techo":4.4,"e":0.9,"w":70},{"t":"farol","q":"azul","en":[7.1,4.9,2.75],"techo":4.4,"e":0.9,"w":70},{"t":"farol","q":"azul","en":[4.8,6.4,2.75],"techo":4.4,"e":0.9,"w":60},{"t":"farol","q":"azul","en":[7.1,7.9,2.75],"techo":4.4,"e":0.9,"w":70},
+  {"t":"farol","q":"bar","en":[-6.65,12.6,2.6],"techo":4.4,"e":0.8,"w":50},{"t":"farol","q":"bar","en":[-6.65,13.9,2.6],"techo":4.4,"e":0.8,"w":50},{"t":"farol","q":"bar","en":[-6.65,15.2,2.6],"techo":4.4,"e":0.8,"w":50},
+  {"t":"arana","q":"bar","en":[0,13.5,3.5],"techo":4.4,"e":1.3,"w":170},{"t":"farol","q":"bar","en":[4.6,12.4,2.7],"techo":4.4,"e":0.9,"w":65},{"t":"farol","q":"bar","en":[7.2,14.9,2.7],"techo":4.4,"e":0.9,"w":65},{"t":"farol","q":"bar","en":[2.4,14.6,2.7],"techo":4.4,"e":0.9,"w":45},
+  {"t":"farol","q":"jardin","en":[-1.9,-0.5,2.9],"e":0.8,"w":60,"techo":3.6},{"t":"farol","q":"jardin","en":[1.9,-0.5,2.9],"e":0.8,"w":60,"techo":3.6}
+ ],
+ "guirnaldas": [[[-9,17.3,3.6],[9,21,3.6]],[[9,17.3,3.6],[-9,21,3.6]],[[-9,21,3.6],[9,24.6,3.6]],[[9,21,3.6],[-9,24.6,3.6]],[[-9,24.6,3.6],[9,27.8,3.6]],[[9,24.6,3.6],[-9,27.8,3.6]]],
+ "recorrido": [
+  {"q":"jardin","p":[[0,-8.6],[0,-5]],"ve":0},{"q":"hall","p":[[0,-2.6],[0,-0.6],[0,1.4]],"ve":0},{"q":"rojo","p":[[-1.4,2.2],[-4.4,2.2],[-4.2,3.1]],"ve":62},
+  {"q":"azul","p":[[-4.4,2.2],[0,2.2],[4.4,2.2],[5.3,3.3]],"ve":-30},{"q":"bar","p":[[5.95,4.6],[5.95,8.6],[6,10.9],[2.4,11.2],[1.4,12.2]],"ve":78},
+  {"q":"patio","p":[[0.2,14.6],[0,17.6],[0,20.4]],"ve":-24},{"q":"galeria","p":[[0,17],[0,14],[-1.95,11.4],[-1.95,8.6],[-1.9,4],[-0.8,3.1],[0,3.3],[0,8.9],[-2.1,9],[-2.1,7.9],[-2.05,4],[0,2.6]],"ve":0},
+  {"q":"alto","p":[[-1.6,2.2],[-4.2,2.2],[-4.3,3]],"ve":55}
+ ]
+}
