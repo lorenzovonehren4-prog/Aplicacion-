@@ -1,0 +1,42 @@
+[
+ {
+  "id": "s0",
+  "t": "Esta ciudad pagaba por cada cola de rata, y cada vez había más ratas.",
+  "gap": 0.25
+ },
+ {
+  "id": "s1",
+  "t": "El gobierno tenía miedo de la peste, así que mandó gente a cazarlas en las alcantarillas.",
+  "gap": 0.2
+ },
+ {
+  "id": "s2",
+  "t": "En un solo día mataron más de veinte mil, y no alcanzaba.",
+  "gap": 0.2
+ },
+ {
+  "id": "s3",
+  "t": "Entonces ofrecieron una moneda a quien trajera una cola.",
+  "gap": 0.2
+ },
+ {
+  "id": "s4",
+  "t": "Llegaban montones de colas, y todo parecía un éxito.",
+  "gap": 0.2
+ },
+ {
+  "id": "s5",
+  "t": "Hasta que alguien vio ratas vivas, corriendo sin cola.",
+  "gap": 0.2
+ },
+ {
+  "id": "s6",
+  "t": "Las soltaban para que tuvieran más crías. Y en las afueras, encontraron criaderos de ratas.",
+  "gap": 0.2
+ },
+ {
+  "id": "s7",
+  "t": "Cancelaron el premio. ¿Tú también habrías criado ratas?",
+  "gap": 0.12
+ }
+]

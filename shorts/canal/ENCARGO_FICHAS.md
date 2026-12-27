@@ -54,3 +54,10 @@ Con personajes, el motor pone solo una cubierta de barco bajo sus pies; si la fr
 
 ## Segunda frase (obligatorio desde el 26-dic-2026)
 Nada de «Se llamaba…», «Era…», «Fue en mil…» en la frase 2: ahí se va más de la mitad de la gente que perdemos. La frase 2 sube la apuesta (qué peligro hay, qué salió mal, por qué parece imposible). El nombre, el año y el lugar van en `big` (rótulo). El nombre se dice cuando la historia ya engancha, en la 3 o después.
+
+### Objetos y personajes añadidos con w51–w60
+
+- Objetos: `calendario` (octubre de 1582: se tachan solos del 5 al 14; no sirve para otras fechas), `balsa` (ya lleva un náufrago pescando; no poner otra persona), `colgante` (puente que se retuerce, con coche), `hielos` (bloques con aserrín), `maleta`, `globoparches` (globo de retales con cuatro personas), `colas`, `jaula`, `huascar` (monitor peruano).
+- Animales: `gato`, `ratasincola`.
+- Personajes: `viajera` (vestido y sombrero, xix), `grau`. En `antigua`, `pirata` ya no lleva tricornio.
+- En el mar, las palabras «náufrago», «ahogar» o «nadar» quitan la cubierta y meten a los personajes en el agua.
