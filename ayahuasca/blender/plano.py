@@ -12,7 +12,7 @@ cuartos=[
  cu('pasillo','Pasillo del fondo','Pasillo',[-4.75,14.6,4.75,19.9],[0,4.3],[0,15.3,0],'De aquí se va a las máscaras, a las botellas y al balcón.',0),
  cu('mascaras','Cuarto de las máscaras','Máscaras',[4.75,14.6,12.6,22.2],[0,4.3],[7,16.2,-28],'Máscaras de colores sobre paredes negras, cada una con su marco y su luz.',.06,partes=[[4.75,14.6,6,16.85],[6,14.6,12.6,22.2]]),
  cu('botellas','Salón de las botellas','Botellas',[-14.2,14.8,-4.75,19.9],[0,4.3],[-6.3,17.3,90],'Ciento sesenta y ocho garrafones a contraluz, del morado al azul. Enfrente, frascos con telas de colores.',.02),
- cu('balcon','Balcón','Balcón',[-14.2,19.9,6,22.2],[0,4.3],[-1,20.4,0],'El balcón de madera calada mira hacia el patio de abajo.',-.12,partes=[[-14.2,19.9,6,22.2],[4.75,16.85,6,19.9]],aire=1),
+ cu('balcon','Balcón','Balcón',[-14.2,19.9,6,22.2],[0,4.3],[2,20.6,60],'El balcón de madera calada mira hacia el patio de abajo.',-.12,partes=[[-14.2,19.9,6,22.2],[4.75,16.85,6,19.9]],aire=1),
  cu('cocina','Cocina','Cocina',[-14.2,11.47,-4.75,14.8],[0,4.3],None,'',0,vacio=1),
  cu('tienda','Tienda','Tienda',[-14.2,9,-10.75,11.47],[0,4.3],[-12.4,10.2,90],'Vacía por ahora: faltan las fotos.',0,vacio=1),
  cu('deposito','Depósito de la tienda','Depósito',[-14.2,6.9,-10.75,9],[0,4.3],[-12.5,8.1,180],'Vacío por ahora: faltan las fotos.',0,vacio=1),
