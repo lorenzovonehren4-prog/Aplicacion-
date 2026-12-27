@@ -4,8 +4,8 @@ EP('v41-hammurabi','1754 a.C.','LAS PRIMERAS LEYES','Si tu casa se caía, el con
 ("Lo ordenó Hammurabi, el rey de Babilonia, y lo mandó grabar con otras doscientas ochenta leyes en una piedra enorme.",'interior:sala','cara,cerca','estela 0 -1.6 1.2','obrero -1.8 .2 45 normal escribe; rey 1.8 0 -35 normal señala','BABILONIA'),
 ("Muchas seguían la idea de ojo por ojo, y diente por diente. Pero había una trampa.",'ciudad:tarde','lado,cara','casa -5 -5; casa 5 -5','campesino -1.2 0 40 alarma; mercader 1.2 0 -40 alarma señala','OJO POR OJO'),
 ("El castigo cambiaba según quién eras: rico, pobre o esclavo.",'interior:sala','amplio,cerca','oro -3 -1 1; barril 3 -1','noble -2 0 20 alivio; campesino 0 .4 0 duda; obrero 2 0 -20 alarma','NO ERA IGUAL'),
-("También había reglas sobre los salarios, las deudas y la familia.",'ciudad:dia','dron,cara','mesa 0 -1.6; oro -.8 -1.6 .4 @1.5; carta 1 -1.6 .5 @1.8','mercader -1.6 0 30 normal; mujer 1.6 0 -30 normal','SALARIOS'),
-("La piedra la encontraron en mil novecientos uno, y hoy está en París.",'interior:dia','cerca,amplio','estela 0 -1.6 1.3; bandera_azul -3.6 -3','arqueologo -2 .6 40 alivio señala','HOY EN PARÍS'),
+("Y no sólo castigaba: también ponía reglas a los salarios, las deudas y la familia. Luego, la piedra se perdió.",'ciudad:dia','dron,cara','mesa 0 -1.6; oro -.8 -1.6 .4 @1.5; carta 1 -1.6 .5 @1.8','mercader -1.6 0 30 normal; mujer 1.6 0 -30 normal','SALARIOS'),
+("La encontraron en mil novecientos uno, y hoy está en París.",'interior:dia','cerca,amplio','estela 0 -1.6 1.3; bandera_azul -3.6 -3','arqueologo -2 .6 40 alivio señala','HOY EN PARÍS'),
 ("¿Y cuál de nuestras leyes crees que les va a parecer una locura dentro de cuatro mil años?",'desierto:noche','heroe,amplio','templo 0 -14; luna 5 -22; interrogacion 2.6 -1','','¿Y LAS TUYAS?'),
 ])
 EP('v42-mascara-hierro','1698','LA MÁSCARA DE HIERRO','Un preso al que nadie podía ver la cara 🎭',['Britannica: the Man in the Iron Mask','Château de la Bastille: registros'],[
@@ -14,7 +14,7 @@ EP('v42-mascara-hierro','1698','LA MÁSCARA DE HIERRO','Un preso al que nadie po
 ("Hasta que en mil seiscientos noventa y ocho lo llevaron a la Bastilla.",'ciudad:noche','grua,baja','castillo 0 -14 1.5; luna 6 -24','soldado -2 1 90 alarma camina; monje 0 1 90 normal camina; soldado 2 1 90 duda camina','1698'),
 ("Y casi todos se equivocan en algo: parece que la máscara no era de hierro, sino de terciopelo negro.",'interior:sala','cara,baja','mesa 0 -1.8; mascara 0 -1.8 .7 @1.5','noble -1.4 0 30 duda señala; monje 1.4 0 -30 normal','TERCIOPELO'),
 ("¿Y quién quería guardar tanto el secreto? El mismo rey, Luis catorce.",'interior:sala','amplio,cara','corona 0 -1.6 .8 @3.4; oro -3.4 -2 1.2','rey 0 0 0 duda','EL REY'),
-("Se ha dicho que era un hermano del rey, pero de eso no hay pruebas.",'interior:noche','lado,cara','corona -3 -2 .6 @1.5; mesa -3 -2','rey -1.3 0 30 alarma; monje 1.3 0 -30 duda','¿SU HERMANO?','shake'),
+("Se ha dicho que era un hermano del rey, pero de eso no hay pruebas. ¿Entonces quién era?",'interior:noche','lado,cara','corona -3 -2 .6 @1.5; mesa -3 -2','rey -1.3 0 30 alarma; monje 1.3 0 -30 duda','¿SU HERMANO?','shake'),
 ("Muchos historiadores creen que era un criado, llamado Eustache Dauger.",'interior:sala','cerca,cara','mesa 0 -1.6; libro 0 -1.6 .8 @1.9','sabio -1.5 0 40 duda escribe','EUSTACHE DAUGER'),
 ("Pero nadie lo sabe con seguridad. ¿Y tú, quién crees que era?",'interior:tarde','heroe,amplio','mascara 1.6 .4 .8; rejas 0 -3 1; interrogacion 2.6 -1','monje -1.4 0 20 duda','¿TÚ QUÉ?'),
 ])
@@ -39,9 +39,9 @@ EP('v44-franklin','1845','LA EXPEDICIÓN PERDIDA','Dos barcos desaparecieron en 
 ])
 EP('v45-cafe','1600','EL CAFÉ PROHIBIDO','Hubo un tiempo en que beberlo era un escándalo ☕',['Britannica: coffee history','National Coffee Association: history of coffee'],[
 ("Hubo lugares donde tomarte un café te podía meter en problemas.",'ciudad:tarde','amplio,cara','mesa 0 -.8; taza 0 -.8 .75 @1.5','mercader -1.6 .2 30 alivio; policia 1.6 .2 -30 alarma señala','PROHIBIDO','shake'),
-("Según la leyenda, un pastor lo descubrió porque sus cabras no paraban de saltar.",'montana:dia','grua,lado','cabra -1.6 0 .9; cabra 1.8 -1 .8; arbol -5 -5','campesino 0 0 0 sorpresa','LAS CABRAS'),
-("Lo que sí es seguro, es que en Yemen ya lo tomaban hace unos quinientos años.",'desierto:tarde','cerca,dron','tienda -4 -3; palma 5 -5; taza 0 1.4 .7','mercader -1.3 0 30 alivio; monje 1.3 0 -30 alivio','YEMEN'),
-("Pero en La Meca y en Estambul, algunos gobernantes cerraron las cafeterías. ¿Por qué tanto miedo?",'ciudad:noche','lado,cara','muro -5 -5; muro 5 -5','policia -1.4 1 25 alarma señala; mercader 1.4 1 -25 alarma','CERRADAS'),
+("Según la leyenda, un pastor lo descubrió porque sus cabras no paraban de saltar. Pero eso es el cuento.",'montana:dia','grua,lado','cabra -1.6 0 .9; cabra 1.8 -1 .8; arbol -5 -5','campesino 0 0 0 sorpresa','LAS CABRAS'),
+("Lo que sí es seguro, es que en Yemen ya lo tomaban hace unos quinientos años. Y después empezó el lío.",'desierto:tarde','cerca,dron','tienda -4 -3; palma 5 -5; taza 0 1.4 .7','mercader -1.3 0 30 alivio; monje 1.3 0 -30 alivio','YEMEN'),
+("En La Meca y en Estambul, algunos gobernantes cerraron las cafeterías. ¿Por qué tanto miedo?",'ciudad:noche','lado,cara','muro -5 -5; muro 5 -5','policia -1.4 1 25 alarma señala; mercader 1.4 1 -25 alarma','CERRADAS'),
 ("Porque pensaban que la gente se juntaba ahí a conspirar.",'interior:sala','cara,orbita','mesa 0 -1.6; taza -.5 -1.6 .55 @1.5; taza .8 -1.6 .5 @1.5; fuego 3.6 -4 .5','mercader -1.6 0 35 normal; noble 0 -1.8 0 duda; obrero 1.6 0 -35 sorpresa señala','CONSPIRAR'),
 ("En Europa, algunos le pidieron al papa que lo prohibiera. ¿Y qué hizo? Se cuenta que lo probó, y le gustó.",'interior:dia','cara,cerca','mesa 1.6 -.8; taza 1.6 -.8 .75 @1.5','monje -.8 0 20 alivio','LO PROBÓ'),
 ("Y las cafeterías se llenaron de escritores, de comerciantes y de científicos.",'interior:sala','amplio,lado','mesa -2.6 -1.6; mesa 2.6 -1.6','noble -2 0 30 alivio; sabio 0 -1.4 0 sorpresa señala; mujer 2 0 -30 alivio','IDEAS'),
@@ -72,17 +72,17 @@ EP('v48-wojtek-3d','1943','EL OSO QUE FUE SOLDADO','Cargaba munición y tenía n
 ("Unos soldados polacos lo encontraron en Irán, cuando era apenas un cachorro.",'desierto:tarde','cara,cerca','osito 1.2 0 1','soldado -1 0 25 sorpresa','WOJTEK'),
 ("Le dieron leche, lo criaron, y creció junto a ellos. Hasta que apareció un problema.",'interior:noche','lado,cara','osito 1.4 0 1.2; cama -3 -3; fuego 3.6 -3 .4','soldado -1.2 0 30 alivio','EN FAMILIA'),
 ("Para subirlo al barco que iba a Italia, tuvieron que alistarlo oficialmente.",'playa:dia','grua,lado','vapor 0 -9 1.3; oso -1.6 1 .9','capitan .8 .6 -20 duda escribe; soldado 2.6 .4 -30 alivio','ALISTADO'),
-("Así que le dieron nombre, rango y número.",'interior:sala','cerca,cara','mesa 0 -1.8; carta 0 -1.8 .7 @1.9; oso 1.8 .4 .9','capitan -1.4 0 30 normal señala','SOLDADO RASO'),
-("Y en la batalla de Montecassino, ayudó a cargar cajas de munición.",'montana:tormenta','amplio,baja','oso 0 0 1.3; cofre 0 .8 .8 @1; explosion -6 -12; canon 5 -4','soldado -2.6 1 30 sorpresa señala','MONTECASSINO','shake'),
-("Por eso su unidad puso en su emblema a un oso llevando un proyectil.",'interior:sala','cara,orbita','bandera -2.4 -1; bandera 2.4 -1; oso 0 -.6 1.1; bomba 0 1 .6','','EL EMBLEMA'),
-("Al final vivió en un zoológico de Escocia. ¿Tú ya conocías a Wojtek?",'campo:tarde','heroe,amplio','oso 1.8 -1 1.2; arbol -5 -6; interrogacion -2.8 -1','','¿LO CONOCÍAS?'),
+("Así que le dieron nombre, rango y número. Y se los ganó.",'interior:sala','cerca,cara','mesa 0 -1.8; carta 0 -1.8 .7 @1.9; oso 1.8 .4 .9','capitan -1.4 0 30 normal señala','SOLDADO RASO'),
+("En la batalla de Montecassino, ayudó a cargar cajas de munición.",'montana:tormenta','amplio,baja','oso 0 0 1.3; cofre 0 .8 .8 @1; explosion -6 -12; canon 5 -4','soldado -2.6 1 30 sorpresa señala','MONTECASSINO','shake'),
+("Por eso su unidad puso en su emblema a un oso llevando un proyectil. ¿Y qué fue de él?",'interior:sala','cara,orbita','bandera -2.4 -1; bandera 2.4 -1; oso 0 -.6 1.1; bomba 0 1 .6','','EL EMBLEMA'),
+("Vivió hasta el final en un zoológico de Escocia. ¿Tú ya conocías a Wojtek?",'campo:tarde','heroe,amplio','oso 1.8 -1 1.2; arbol -5 -6; interrogacion -2.8 -1','','¿LO CONOCÍAS?'),
 ])
 EP('v49-megaola','1958','LA OLA MÁS ALTA','Más alta que un rascacielos 🌊',['USGS: 1958 Lituya Bay tsunami','Smithsonian: Lituya Bay'],[
 ("Una vez, el agua llegó más alto que un rascacielos.",'mar:tormenta','amplio,baja','lancha 0 -2 .9 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),
 ("Y justo ahí, en esa bahía, había tres barcos pequeños. ¿Qué pasó con ellos?",'montana:dia','grua,lado','lancha -3 -6 .8 >4,0,0; arbol -7 -5; arbol 7 -6','','ALASKA 1958'),
 ("De pronto tembló la tierra, y millones de toneladas de roca se cayeron al agua.",'montana:tormenta','cerca,amplio','roca -2 -8 3 @8 >0,-8,0; roca 2 -9 4 @11 >0,-11,0; roca 0 -7 2.4 @13 >0,-13,0; polvo 0 -10 1','','EL DERRUMBE','shake'),
-("El golpe fue tan fuerte, que lanzó el agua contra la ladera de enfrente.",'mar:tormenta','subir,baja','ola 0 -9 1.2; lancha 0 0 .7','','LA OLA'),
-("Y arrancó árboles que estaban a más de quinientos metros de altura.",'selva:tormenta','dron,lejos','roca -4 -3; roca 4 -4; ola 0 -13 1.2','','SIN ÁRBOLES'),
+("El golpe fue tan fuerte, que lanzó el agua contra la ladera de enfrente. ¿Hasta dónde llegó?",'mar:tormenta','subir,baja','ola 0 -9 1.2; lancha 0 0 .7','','LA OLA'),
+("Arrancó árboles que estaban a más de quinientos metros de altura.",'selva:tormenta','dron,lejos','roca -4 -3; roca 4 -4; ola 0 -13 1.2','','SIN ÁRBOLES'),
 ("En uno de los barcos iban un padre y su hijo, y la ola los levantó. ¿Y sabes qué?",'mar:noche','cara,cerca','lancha 0 -1.6 .9 >0,.8,0; luna -5 -22','marinero -1 2.4 0 alarma brazos; nino 1 2.4 0 alarma brazos','PADRE E HIJO','shake'),
 ("Aunque parezca increíble, sobrevivieron.",'playa:dia','amplio,cara','lancha 2 -6 .9; sol 8 -28','marinero -1 0 15 alivio brazos; nino 1 .4 -15 alivio brazos','¡VIVOS!'),
 ("La naturaleza no avisa. ¿Te imaginas verla venir?",'mar:tarde','heroe,amplio','lancha 2.4 -7 .9; interrogacion -2.6 -1','','¿LA IMAGINAS?'),

@@ -23,7 +23,7 @@
  },
  {
   "id": "s1",
-  "t": "Su señor había atacado a un alto funcionario dentro del palacio, y eso se pagaba con la vida.",
+  "t": "Su señor había atacado a un alto funcionario dentro del palacio, y eso se pagaba con la vida. Pero ahí no terminó.",
   "gap": 0.2
  },
  {
@@ -33,7 +33,7 @@
  },
  {
   "id": "s3",
-  "t": "Su líder, Oishi, hizo como que lo olvidaba todo, y fingió que llevaba una vida desordenada.",
+  "t": "Su líder, Oishi, hizo como que lo olvidaba todo, y hasta fingió una vida desordenada. ¿Por qué?",
   "gap": 0.42,
   "dur": 5.13,
   "pal": [
@@ -57,7 +57,7 @@
  },
  {
   "id": "s4",
-  "t": "Pero una noche de invierno, atacaron todos juntos la mansión de su enemigo.",
+  "t": "Para que bajaran la guardia. Y una noche de invierno, atacaron juntos la mansión de su enemigo.",
   "gap": 0.4,
   "dur": 4.08,
   "pal": [
@@ -78,7 +78,7 @@
  },
  {
   "id": "s5",
-  "t": "Y cuando cumplieron su venganza, se entregaron.",
+  "t": "Cumplieron su venganza. ¿Y sabes qué hicieron después? Se entregaron.",
   "gap": 0.42,
   "dur": 2.42,
   "pal": [

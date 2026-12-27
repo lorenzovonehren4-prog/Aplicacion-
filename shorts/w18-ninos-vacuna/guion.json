@@ -6,12 +6,12 @@
  },
  {
   "id": "s1",
-  "t": "La viruela estaba matando a muchísima gente en América, y no había neveras para llevar la vacuna.",
+  "t": "La viruela estaba matando a muchísima gente en América, y no había neveras. ¿Cómo la llevabas?",
   "gap": 0.2
  },
  {
   "id": "s2",
-  "t": "Entonces al médico Francisco Balmis se le ocurrió una cadena humana.",
+  "t": "Al médico Francisco Balmis se le ocurrió una cadena humana.",
   "gap": 0.2
  },
  {

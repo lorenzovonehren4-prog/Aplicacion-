@@ -16,12 +16,12 @@
  },
  {
   "id": "s3",
-  "t": "El capitán chileno, Arturo Prat, había muerto peleando en el barco peruano.",
+  "t": "El capitán chileno, Arturo Prat, había muerto peleando en el barco peruano. ¿Y qué hizo el peruano?",
   "gap": 0.2
  },
  {
   "id": "s4",
-  "t": "Entonces el peruano, Miguel Grau, hizo algo inesperado: le escribió a la viuda.",
+  "t": "Miguel Grau hizo algo inesperado: le escribió a la viuda.",
   "gap": 0.2
  },
  {

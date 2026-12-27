@@ -62,6 +62,8 @@ run(cfg){
   // calidad alta: resplandor en las luces (copia reducida y desenfocada en modo «screen»)
   let glow=null; if(cfg.calidad){ const c=document.createElement('canvas'); c.width=270; c.height=480; c.className='ov'; c.style.mixBlendMode='screen'; c.style.opacity=(cfg.brillo??.5); $('gl').insertAdjacentElement('afterend',c); glow=c.getContext('2d'); window.__HQ=true; $('gl').style.filter='saturate(1.14) contrast(1.04)'; $('vig').style.opacity=.45; $('grain').style.opacity=.03; if(cfg.tinta){ $('gl').style.filter=cfg.pase?'saturate(1.2) contrast(1.04)':'sepia(.26) saturate(1.32) contrast(1.05)'; $('vig').style.opacity=.8; $('grain').style.opacity=.05; } }
   // fundido corto entre escenas (cfg.fundido segundos): la escena anterior sigue viva y se disuelve sobre la nueva
+  // en el golpe de la revelación (TL.golpes) no hay fundido: corte seco con un destello
+  const seco=x=>(TL.golpes||[]).some(g=>Math.abs(g-x)<.2);
   let pre=null; if(cfg.fundido){ const c=document.createElement('canvas'); c.width=W; c.height=H; c.className='ov'; $('vig').insertAdjacentElement('beforebegin',c); c.style.filter=$('gl').style.filter; c.style.opacity=0; pre=c; }
   const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(cfg.fov||40,W/H,.1,4000);
   const hud=$('hud').getContext('2d');
@@ -73,12 +75,12 @@ run(cfg){
     hud.setTransform(1,0,0,1,0,0); hud.clearRect(0,0,W,H);
     const sh=cfg.temblor?cfg.temblor(t):0;
     const pinta=()=>{ if(cfg.pase){ window.CINE.T.value=t; (cfg._p=cfg._p||window.CINE.pase(THREE,R,W,H))(scene,cam,cfg.pase(t,i)); } else R.render(scene,cam); };
-    if(pre){ const f=(t-s.ini)/cfg.fundido; if(i&&f<1){ const p=segs[i-1]; tomas[i-1](t-p.ini,t,p); if(cfg.pase){ window.CINE.T.value=t; (cfg._p=cfg._p||window.CINE.pase(THREE,R,W,H))(scene,cam,cfg.pase(t,i-1)); } else R.render(scene,cam); pre.getContext('2d').drawImage($('gl'),0,0,W,H); pre.style.opacity=(1-eio(clamp(f,0,1))).toFixed(3); } else pre.style.opacity=0; }
+    if(pre){ const f=(t-s.ini)/cfg.fundido; if(i&&f<1&&!seco(s.ini)){ const p=segs[i-1]; tomas[i-1](t-p.ini,t,p); if(cfg.pase){ window.CINE.T.value=t; (cfg._p=cfg._p||window.CINE.pase(THREE,R,W,H))(scene,cam,cfg.pase(t,i-1)); } else R.render(scene,cam); pre.getContext('2d').drawImage($('gl'),0,0,W,H); pre.style.opacity=(1-eio(clamp(f,0,1))).toFixed(3); } else pre.style.opacity=0; }
     tomas[i](t-s.ini,t,s);
     if(sh){ cam.position.x+=(rnd(Math.floor(t*30))-.5)*sh; cam.position.y+=(rnd(Math.floor(t*30)+7)-.5)*sh; }
     pinta();
     if(glow){ glow.filter='brightness(.8) contrast(2.1) blur(7px)'; glow.drawImage($('gl'),0,0,270,480); }
-    const near=t-s.ini; $('flash').style.opacity=(i>0&&near<.2?(1-near/.2)*(cfg.fundido?0:cfg.tinta?.16:.35):0).toFixed(3);
+    const near=t-s.ini; $('flash').style.opacity=(i>0&&near<.2?(1-near/.2)*(seco(s.ini)?.55:cfg.fundido?0:cfg.tinta?.16:.35):0).toFixed(3);
     $('dark').style.opacity=cfg.tinta?0:(t>TL.total-.6)?k01(t,TL.total-.6,TL.total).toFixed(3):(t<.15?(1-t/.15).toFixed(3):0);
     $('grain').style.transform=`translate(${(Math.floor(t*12)%3)*-4}px,${(Math.floor(t*12)%2)*-4}px) scale(2.02)`; $('grain').style.transformOrigin='0 0';
     const ti=$('title'); let tOn=null; for(const x of (cfg.titles||[])) if(t>=x[0]&&t<x[1]) tOn=x;

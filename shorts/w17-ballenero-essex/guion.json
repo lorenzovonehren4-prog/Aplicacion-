@@ -21,12 +21,12 @@
  },
  {
   "id": "s4",
-  "t": "El capitán quería ir hacia las islas más cercanas.",
+  "t": "El capitán quería ir hacia las islas más cercanas. ¿Por qué no fueron?",
   "gap": 0.2
  },
  {
   "id": "s5",
-  "t": "Pero la tripulación no quiso, porque tenía miedo de que ahí hubiera caníbales.",
+  "t": "Porque la tripulación tenía miedo de que ahí hubiera caníbales.",
   "gap": 0.2
  },
  {

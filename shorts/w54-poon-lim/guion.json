@@ -11,7 +11,7 @@
  },
  {
   "id": "s2",
-  "t": "Un submarino había hundido su barco, y le quedaban galletas y algo de agua.",
+  "t": "Un submarino había hundido su barco, y le quedaban galletas y algo de agua. ¿Y después?",
   "gap": 0.2
  },
  {
@@ -26,12 +26,12 @@
  },
  {
   "id": "s5",
-  "t": "Vio pasar barcos y aviones, pero nadie lo rescató.",
+  "t": "Vio pasar barcos y aviones, pero nadie lo rescató. ¿Cómo salió de ahí?",
   "gap": 0.2
  },
  {
   "id": "s6",
-  "t": "Hasta que unos pescadores lo encontraron cerca de Brasil. Y se bajó caminando.",
+  "t": "Unos pescadores lo encontraron cerca de Brasil. Y se bajó caminando.",
   "gap": 0.2
  },
  {

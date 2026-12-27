@@ -1,6 +1,6 @@
 EP('v21-47-ronin','1703','LOS 47 RONIN','Esperaron casi dos años para vengar a su señor 🗡️',['Britannica: Forty-seven ronin','World History Encyclopedia: 47 Ronin'],[
 ("Estos cuarenta y siete guerreros esperaron casi dos años para vengar a su señor.",'nieve:noche','amplio,cara','luna 6 -22; pagoda 0 -14','samurai -1.4 0 20 duda; samurai 1.4 0 -20 duda; samurai 0 -1.6 0 normal','47'),
-("Su señor había atacado a un alto funcionario dentro del palacio, y eso se pagaba con la vida.",'interior:sala','lado,cerca','corona 0 -40','samurai -1.3 0 70 alarma señala; mercader 1.4 0 -70 sorpresa','JAPÓN, 1701'),
+("Su señor había atacado a un alto funcionario dentro del palacio, y eso se pagaba con la vida. Pero ahí no terminó.",'interior:sala','lado,cerca','corona 0 -40','samurai -1.3 0 70 alarma señala; mercader 1.4 0 -70 sorpresa','JAPÓN, 1701'),
 ("Lo obligaron a quitársela, y sus samuráis se quedaron sin amo.",'interior:noche','cara,orbita','mesa 0 -1.8; fuego 3.6 -4 .5','samurai -1.2 0 20 alarma; samurai 1.2 0 -20 alarma','SIN AMO'),
 ("Su líder, Oishi, hizo como que lo olvidaba todo, y hasta fingió una vida desordenada. ¿Por qué?",'ciudad:noche','lado,cara','barril -2.6 0; barril 2.8 -1','hombre 0 0 0 alivio brazos; mujer -2.4 -1 30 sorpresa','FINGIÓ'),
 ("Para que bajaran la guardia. Y una noche de invierno, atacaron juntos la mansión de su enemigo.",'nieve:noche','grua,baja','casa -5 -8; casa 5 -8; pagoda 0 -13','samurai -1.6 1 180 alarma corre; samurai 0 .4 180 alarma corre; samurai 1.6 1 180 alarma corre; samurai 0 -2 180 alarma corre','EL ATAQUE','shake'),
@@ -78,7 +78,7 @@ EP('v29-lago-nyos','1986','EL LAGO QUE EXPLOTÓ','Un lago mató en silencio mien
 ("En el fondo se había acumulado dióxido de carbono, durante muchos años.",'fondo:dia','cerca,amplio','bacteria 0 -3 .7','','BAJO EL AGUA'),
 ("Una noche algo lo movió, quizá un derrumbe, y todo ese gas salió de golpe. Pero faltaba lo peor.",'mar:noche','baja,subir','humo 0 -8 2.6; nube 0 -14 1; humo -3 -9 1.6; humo 3 -9 1.6','','¡EL GAS!','shake'),
 ("Como pesa más que el aire, bajó por los valles sin que nadie lo viera.",'campo:noche','dron,lado','humo -4 -2 1; humo 0 -5 1.3; humo 4 -2 1; casa -4 -9; casa 4 -10','','INVISIBLE'),
-("Murieron más de mil setecientas personas, y miles de animales.",'campo:tormenta','lejos,orbita','tumba -3 -3; tumba 0 -4; tumba 3 -3; tumba -2 -7; tumba 2 -7; casa -6 -12; casa 6 -12','','+1.700'),
+("Murieron más de mil setecientas personas, y miles de animales. Y podía volver a pasar.",'campo:tormenta','lejos,orbita','tumba -3 -3; tumba 0 -4; tumba 3 -3; tumba -2 -7; tumba 2 -7; casa -6 -12; casa 6 -12','','+1.700'),
 ("Por eso hoy hay unos tubos que van sacando el gas, poquito a poco.",'mar:dia','cara,cerca','chorro 0 -6 1; sol 8 -28','cientifico -1.3 1 20 alivio señala; ingeniero 1.3 1 -20 alivio','LA SOLUCIÓN'),
 ("La naturaleza guarda cada sorpresa. ¿Habías oído hablar de este lago?",'selva:dia','heroe,amplio','interrogacion 0 -3 1.6','cientifica -1.8 0 20 normal saluda','¿LO SABÍAS?'),
 ])
