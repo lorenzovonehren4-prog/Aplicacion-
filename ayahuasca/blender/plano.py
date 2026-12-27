@@ -9,11 +9,11 @@ cuartos=[
  cu('palos','Salón de los palos','Palos',[-10.75,3.2,-4.75,11.47],[0,4.3],[-7.75,9.8,180],'Mitad verde y mitad azul. Una división de palos ondulados deja ver el cuarto trepador.',0),
  cu('vitrinas','Salón de las vitrinas','Vitrinas',[-4.75,0,4.75,5.2],[0,4.3],[-3.2,2.6,-90],'A un lado, veinticuatro vitrinas con pompones, semillas, sifones, tejidos y santos. Al otro, una pared entera de periódicos.',0),
  cu('barra','Barra central','Barra',[-4.75,5.2,4.75,14.6],[0,7.6],[3.7,6,38],'El corazón de la casa: una barra cuadrada bajo flecos de todos los colores, en un salón de doble altura con ventanas redondas.',.1),
- cu('pasillo','Pasillo del fondo','Pasillo',[-4.75,14.6,4.75,19.8],[0,4.3],[0,15.3,0],'De aquí se va a las máscaras, a las botellas y al balcón.',0),
- cu('mascaras','Cuarto de las máscaras','Máscaras',[4.75,14.6,12.6,22.2],[0,4.3],[8.5,20.4,-128],'Máscaras de colores sobre paredes negras, cada una con su marco y su luz.',.06,partes=[[4.75,14.6,7.6,16.85],[7.6,14.6,12.6,22.2]]),
- cu('botellas','Salón de las botellas','Botellas',[-14.2,14.6,-4.75,22.2],[0,4.3],[-6.3,17.2,90],'Ciento sesenta y ocho garrafones a contraluz, del morado al azul. Enfrente, frascos con telas de colores.',.02),
- cu('balcon','Balcón','Balcón',[-4.75,19.8,7.6,22.2],[0,4.3],[-1,20.4,0],'El balcón de madera calada mira hacia el patio de abajo.',-.12,partes=[[-4.75,19.8,7.6,22.2],[4.75,16.85,7.6,19.8]],aire=1),
- cu('cocina','Cocina','Cocina',[-14.2,11.47,-4.75,14.6],[0,4.3],None,'',0,vacio=1),
+ cu('pasillo','Pasillo del fondo','Pasillo',[-4.75,14.6,4.75,19.9],[0,4.3],[0,15.3,0],'De aquí se va a las máscaras, a las botellas y al balcón.',0),
+ cu('mascaras','Cuarto de las máscaras','Máscaras',[4.75,14.6,12.6,22.2],[0,4.3],[7,16.2,-28],'Máscaras de colores sobre paredes negras, cada una con su marco y su luz.',.06,partes=[[4.75,14.6,6,16.85],[6,14.6,12.6,22.2]]),
+ cu('botellas','Salón de las botellas','Botellas',[-14.2,14.8,-4.75,19.9],[0,4.3],[-6.3,17.3,90],'Ciento sesenta y ocho garrafones a contraluz, del morado al azul. Enfrente, frascos con telas de colores.',.02),
+ cu('balcon','Balcón','Balcón',[-14.2,19.9,6,22.2],[0,4.3],[-1,20.4,0],'El balcón de madera calada mira hacia el patio de abajo.',-.12,partes=[[-14.2,19.9,6,22.2],[4.75,16.85,6,19.9]],aire=1),
+ cu('cocina','Cocina','Cocina',[-14.2,11.47,-4.75,14.8],[0,4.3],None,'',0,vacio=1),
  cu('tienda','Tienda','Tienda',[-14.2,9,-10.75,11.47],[0,4.3],None,'',0,vacio=1),
  cu('deposito','Depósito de la tienda','Depósito',[-14.2,6.9,-10.75,9],[0,4.3],None,'',0,vacio=1),
  cu('bar','Entrada al bar','Bar',[4.75,5.2,12.6,14.6],[0,4.3],None,'',0,vacio=1),
@@ -28,11 +28,11 @@ muros=[
  m('',[-4.75,5.2],[4.75,5.2],7.6,D(1.35),D(4.75,'vidriera',1.5),D(8.15),D(1.9,'oculo',.96,.96,5.4),D(4.75,'oculo',.96,.96,5.4),D(7.6,'oculo',.96,.96,5.4)),
  m('',[4.75,0],[4.75,5.2],4.3), m('',[4.75,5.2],[4.75,14.6],7.6,D(1.85,'cerrada'),D(4.7,'paso',1.6),D(7.55,'cerrada'),D(1.9,'oculo',.96,.96,5.4),D(4.7,'oculo',.96,.96,5.4),D(7.5,'oculo',.96,.96,5.4)),
  m('',[-4.75,14.6],[4.75,14.6],7.6,D(1.7,'paso',1.6,3.2),D(4.75,'paso',1.6,3.2),D(7.8,'paso',1.6,3.2),D(1.9,'oculo',.96,.96,5.4),D(4.75,'oculo',.96,.96,5.4),D(7.6,'oculo',.96,.96,5.4)),
- m('',[-14.2,14.6],[-4.75,14.6],4.3,D(1.4,'cerrada'),D(8.05,'cerrada')), m('',[-14.2,14.6],[-14.2,22.2],4.3), m('',[-4.75,14.6],[-4.75,22.2],4.3,D(4.2,'paso',1.4)),
- m('',[-14.2,22.2],[-4.75,22.2],4.3,D(1.4,'balcon'),D(4.72,'ventana',1.5,2.3,.85),D(8.05,'balcon')),
- m('',[-14.2,6.9],[-14.2,14.6],4.3), m('',[-14.2,6.9],[-10.75,6.9],4.3), m('',[-14.2,11.47],[-4.75,11.47],4.3,D(6.45,'vidriera',1.3)), m('',[-14.2,9],[-10.75,9],4.3,D(1.72,'paso',1.1)), m('',[12.6,-2.75],[12.6,14.6],4.3), m('',[4.75,-2.75],[12.6,-2.75],4.3), m('',[4.75,-2.75],[4.75,0],4.3), m('',[4.75,5.2],[12.6,5.2],4.3,D(3.95,'paso',3.2,3.2)),
- m('',[4.75,14.6],[4.75,16.85],4.3,D(1.2,'paso',1.4)), m('',[4.75,16.85],[7.6,16.85],4.3),
- m('',[7.6,16.85],[7.6,22.2],4.3), m('',[7.6,22.2],[12.6,22.2],4.3,D(2.5,'ventana',1.5,2.55,.6)), m('',[12.6,14.6],[12.6,22.2],4.3), m('',[4.75,14.6],[12.6,14.6],4.3)]
+ m('',[-14.2,14.8],[-4.75,14.8],4.3,D(1.4,'cerrada'),D(8.05,'cerrada')), m('',[-14.2,14.8],[-14.2,19.9],4.3), m('',[-4.75,14.8],[-4.75,19.9],4.3,D(4.1,'paso',1.3)),
+ m('',[-14.2,19.9],[-4.75,19.9],4.3,D(1.4),D(4.72,'ventana',1.5,2.3,.85),D(8.05)),
+ m('',[-14.2,6.9],[-14.2,14.8],4.3), m('',[-14.2,6.9],[-10.75,6.9],4.3), m('',[-14.2,11.47],[-4.75,11.47],4.3,D(6.45,'vidriera',1.3)), m('',[-14.2,9],[-10.75,9],4.3,D(1.72,'paso',1.1)), m('',[12.6,-2.75],[12.6,14.6],4.3), m('',[4.75,-2.75],[12.6,-2.75],4.3), m('',[4.75,-2.75],[4.75,0],4.3), m('',[4.75,5.2],[12.6,5.2],4.3,D(3.95,'paso',3.2,3.2)),
+ m('',[4.75,14.6],[4.75,16.85],4.3,D(1.2,'paso',1.4)), m('',[4.75,16.85],[6,16.85],4.3),
+ m('',[6,16.85],[6,22.2],4.3,D(4.6,'cerrada',.9)), m('',[6,22.2],[12.6,22.2],4.3,D(3.1,'ventana',1.4,2.55,.6)), m('',[12.6,14.6],[12.6,22.2],4.3,D(4.65,'ventana',1.2,2.55,.6)), m('',[4.75,14.6],[12.6,14.6],4.3)]
 mb=[]
 def pon(t,q,x,y,g=0,**k): mb.append(dict(t=t,q=q,en=[x,y],giro=g,**k))
 def puffs(q,x0,y0,dx,dy,cs,t='cubo',**k):
@@ -62,28 +62,28 @@ for s,sx in ((1,1.25),(-1,-1.25)):
 for i in range(4):
   for x,y,g in ((-1.35+.9*i,7.5,0),(-1.35+.9*i,12.3,180),(-2.4,8.55+.9*i,-90),(2.4,8.55+.9*i,90)): pon('banco','barra',round(x,2),round(y,2),g,r=.2,**({'asiento':'Banco de la barra','ve':0,'ojo':1.35} if (i==1 and y==7.5) else {}))
 # botellas y frascos
-pon('sofa','botellas',-9.5,21.92,0,w=2.3,tela='#3aa9bd',marco='lima',asiento='Sofá turquesa',ve=150); pon('sofa','botellas',-9.5,14.88,180,w=2.3,tela='#c41e5c',marco='naranja',asiento='Sofá fucsia',ve=30)
-for y in (20.68,16.12):
+pon('sofa','botellas',-9.5,19.62,0,w=2.3,tela='#3aa9bd',marco='lima',asiento='Sofá turquesa',ve=150); pon('sofa','botellas',-9.5,15.08,180,w=2.3,tela='#c41e5c',marco='naranja',asiento='Sofá fucsia',ve=30)
+for y in (18.4,16.3):
   for d in (-.45,.45): pon('mesa','botellas',-9.5+d,y,0,color='miel',r=.3)
-pon('ala','botellas',-7.95,20.68,-90,tela='#1b2a63',marco='turquesa',r=.36,asiento='Butaca azul frente a las botellas',ve=90); pon('tina','botellas',-11.05,20.68,90,tela='#c9b51e',marco='turquesa',r=.3); pon('ala','botellas',-11.05,16.12,90,tela='#c4501c',marco='morado',r=.36); pon('tina','botellas',-7.95,16.12,-90,tela='#5b1f50',marco='rosa',r=.3)
-for y,cs in ((20.0,[('#c9c02a','boton','lima'),('#d9d6e6','andinoM','miel'),('#46b4d2','andinoA','turquesa'),('#1d3a86','boton','turquesa')]),(16.8,[('#6b2360','andinoR','rosa'),('#c72a6b','andinoR','rosa'),('#cf2f74','boton','rosa'),('#cf5a24','andinoM','naranja')])):
+pon('ala','botellas',-7.95,18.4,-90,tela='#1b2a63',marco='turquesa',r=.36,asiento='Butaca azul frente a las botellas',ve=90); pon('tina','botellas',-11.05,18.4,90,tela='#c9b51e',marco='turquesa',r=.3); pon('ala','botellas',-11.05,16.3,90,tela='#c4501c',marco='morado',r=.36); pon('tina','botellas',-7.95,16.3,-90,tela='#5b1f50',marco='rosa',r=.3)
+for y,cs in ((17.72,[('#c9c02a','boton','lima'),('#d9d6e6','andinoM','miel'),('#46b4d2','andinoA','turquesa'),('#1d3a86','boton','turquesa')]),(16.98,[('#6b2360','andinoR','rosa'),('#c72a6b','andinoR','rosa'),('#cf2f74','boton','rosa'),('#cf5a24','andinoM','naranja')])):
   for i,(c,a,p) in enumerate(cs): pon('puff','botellas',round(-10.28+.52*i,2),y,0,tela=c,adorno=a,pata=p,r=.2)
 # máscaras: blanco y negro
-for y,b in ((16.35,'#e0662a'),(18.95,'#3aa9c9')):
-  pon('sofa','mascaras',12.35,y,-90,w=2,tela='#141416',marco='blancoM',vivo=b,**({'asiento':'Sofá bajo las máscaras','ve':90} if y<17 else {}))
+for y,b in ((17.3,'#e0662a'),):
+  pon('sofa','mascaras',12.35,y,-90,w=2,tela='#141416',marco='blancoM',vivo=b,**({'asiento':'Sofá bajo las máscaras','ve':90} if y<18 else {}))
   for d in (-.45,.45): pon('mesa','mascaras',11.2,y+d,90,color='blancoM',lisa=1,r=.3)
-  for i,c in enumerate((['#c8246e','#d9622a','#c8246e'] if y<17 else ['#3aa9c9','#1f4f9a','#c9d02a'])): pon('puff','mascaras',10.52,round(y-.52+.52*i,2),90,tela=c,adorno='cuadro',pata='negroM',r=.2)
-pon('sofa','mascaras',7.86,19.35,90,w=1.9,tela='#141416',marco='blancoM',vivo='#c8246e',asiento='Sofá frente a las máscaras',ve=-90)
-for d in (-.42,.42): pon('mesa','mascaras',9,19.35+d,90,color='blancoM',lisa=1,r=.3)
-for i,c in enumerate(['#c8246e','#d9622a']): pon('puff','mascaras',9.66,round(19.1+.52*i,2),90,tela=c,adorno='cuadro',pata='negroM',r=.2)
+  for i,c in enumerate((['#c8246e','#d9622a','#c8246e'] if y<18 else ['#3aa9c9','#1f4f9a','#c9d02a'])): pon('puff','mascaras',10.52,round(y-.52+.52*i,2),90,tela=c,adorno='cuadro',pata='negroM',r=.2)
+pon('sofa','mascaras',6.26,18.15,90,w=2,tela='#141416',marco='blancoM',vivo='#3aa9c9',asiento='Sofá frente a las máscaras',ve=-90); pon('sofa','mascaras',6.26,20.1,90,w=1.6,tela='#141416',marco='blancoM',vivo='#c8246e')
+for y in (17.75,18.6,20.1): pon('mesa','mascaras',7.4,y,90,color='blancoM',lisa=1,r=.3)
+for i,c in enumerate(['#3aa9c9','#1f4f9a','#c9d02a','#7a3f9e']): pon('puff','mascaras',8.06,round(17.6+.56*i+(.8 if i>2 else 0),2),90,tela=c,adorno='cuadro',pata='negroM',r=.2)
 pon('esquinero','mascaras',12.35,21.95,0,r=.9)
 # galería, balcón
 pon('tina','galeria',-.75,-.62,0,tela='#8c1f2c',marco='nogal',r=.32); pon('tina','galeria',.75,-.62,0,tela='#8c1f2c',marco='nogal',r=.32,asiento='Asiento de la galería',ve=180)
-for x,y in ((-2.6,21.2),(2.4,21.2),(6.2,20.3)):
+for x,y in ((-12.2,21.1),(-9.4,21.1),(-2.6,21.2),(2.4,21.2),(4.6,20.9)):
   pon('redonda','balcon',x,y,0,r=.35); pon('tijera','balcon',x-.62,y,90,r=.22); pon('tijera','balcon',x+.62,y,-90,r=.22,**({'asiento':'Mesa del balcón','ve':20} if x==-2.6 else {}))
-plantas=[['galeria',-4.3,-.65,0],['galeria',4.3,-.65,0],['pasillo',-4.2,19.1,0],['pasillo',4.2,15.2,0],['balcon',5.3,19,0],['balcon',7,21.7,0],['balcon',-4.2,21.7,0]]+[['patio',x,y,-2.4] for x,y in ((-12,29.6),(-6,30),(1,29.8),(7,30),(11.5,28))]+[['jardin',x,y,-2.4] for x,y in ((-4.2,-3.6),(4.2,-3.6),(-8,-3.7),(9,-4),(-12,-6))]
-# dos por pared: al frente, la del balcón (con la ventana en medio) y la del lado de las botellas; falta la foto de la sexta
-mascaras=[['m4',12.37,18.95,-90],['m3',12.37,16.35,-90],['m2',8.55,21.97,0],['m1',11.65,21.97,0],['m0',7.83,20.1,90],['falta',7.83,18,90]]
+plantas=[['galeria',-4.3,-.65,0],['galeria',4.3,-.65,0],['pasillo',-4.2,19.1,0],['pasillo',4.2,15.2,0],['balcon',5.4,17.4,0],['balcon',5.5,21.8,0],['balcon',-6.4,21.7,0],['balcon',-13.7,20.4,0]]+[['patio',x,y,-2.4] for x,y in ((-12,29.6),(-6,30),(1,29.8),(7,30),(11.5,28))]+[['jardin',x,y,-2.4] for x,y in ((-4.2,-3.6),(4.2,-3.6),(-8,-3.7),(9,-4),(-12,-6))]
+# orden visto en el video: pared del balcón (con la ventana en medio), pared del fondo (la segunda no está colgada) y pared del lado de las botellas
+mascaras=[['m0',7.45,21.97,0],['m1',10.85,21.97,0],['m2',12.37,17.4,-90],['falta',12.37,15.75,-90],['m4',6.23,17.5,90],['m3',6.23,18.8,90]]
 S=[0,-6,2.2,3.7]
 seg=[]
 import math
@@ -99,11 +99,11 @@ for i in range(4):
   for k in (i,i+1): a=math.radians(60+15*k); p.append([round(2.2*math.cos(a),3),round(-6+2.2*math.sin(a),3)])
   arr.append(dict(de=p[0],a=p[1],z=0,z2=0,alto=.85))
 val=lambda a,b: dict(de=a,a=b,z=0,z2=0,alto=.85)
-vallas=seg+arr+[val([-4.6,-2.65],[-1.9,-2.65]),val([1.9,-2.65],[4.6,-2.65]),val([-4.5,22.1],[7.4,22.1])]
-suelos=[dict(caja=[-10.75,-2.75,-4.75,11.47],z=0),dict(caja=[-4.75,-2.75,4.75,22.2],z=0),dict(caja=[-14.2,14.6,-4.75,22.2],z=0),dict(caja=[4.75,14.6,12.6,22.2],z=0),dict(caja=[4.75,-2.75,12.6,14.6],z=0),dict(caja=[-14.2,11.47,-4.75,14.6],z=0),dict(caja=[-14.2,6.9,-10.75,11.47],z=0),dict(caja=[-13.4,-15.4,13.4,-3],z=-2.4),dict(arco=[*S,60,120],z=0),dict(arco=[*S,120,240],z=0,z2=-2.4),dict(arco=[*S,-60,60],z=-2.4,z2=0)]
+vallas=seg+arr+[val([-4.6,-2.65],[-1.9,-2.65]),val([1.9,-2.65],[4.6,-2.65]),val([-14.1,22.1],[5.8,22.1]),val([-14.1,19.9],[-14.1,22.1])]
+suelos=[dict(caja=[-10.75,-2.75,-4.75,11.47],z=0),dict(caja=[-4.75,-2.75,4.75,22.2],z=0),dict(caja=[-14.2,14.6,-4.75,22.2],z=0),dict(caja=[4.75,14.6,12.6,22.2],z=0),dict(caja=[4.75,-2.75,12.6,14.6],z=0),dict(caja=[-14.2,11.47,-4.75,14.8],z=0),dict(caja=[-14.2,6.9,-10.75,11.47],z=0),dict(caja=[-13.4,-15.4,13.4,-3],z=-2.4),dict(arco=[*S,60,120],z=0),dict(arco=[*S,120,240],z=0,z2=-2.4),dict(arco=[*S,-60,60],z=-2.4,z2=0)]
 rec=lambda q,ve,*p: dict(q=q,ve=ve,p=list(p))
 recorrido=[rec('jardin',0,[0,-12.6],[0,-10.4]),rec('galeria',0,[1.5,-9.2],[2.9,-7.3],[2.95,-5.6],[2.3,-4],[1.2,-3],[0,-1.7]),rec('vitrinas',-90,[2.6,-1.4],[3.4,-.8],[3.4,.9],[3.6,2.6],[0,2.6],[-.6,2.6]),rec('vitrinas',90,[1.4,2.6]),
- rec('barra',20,[3.6,2.6],[3.4,4.4],[3.4,6]),rec('mascaras',-110,[3.6,8],[3.6,13],[3.05,14.6],[3.4,15.8],[5.6,15.8],[8.2,15.8],[9,17.05]),rec('balcon',0,[8.2,15.8],[5.6,15.8],[3.4,15.8],[1.4,19],[0,20.6]),rec('botellas',90,[-3.2,20.3],[-3.2,18.8],[-6,18.8],[-6.4,17.2],[-8,17.2]),
- rec('palos',150,[-6.4,17.2],[-6,18.8],[-3.2,18.8],[-3.05,16],[-3.05,14],[-3.6,12],[-3.6,9.9],[-4.75,9.9],[-7.75,9.9]),rec('trepador',110,[-7.75,4],[-7.75,2.4],[-7.6,1])]
+ rec('barra',20,[3.6,2.6],[3.4,4.4],[3.4,6]),rec('mascaras',-110,[3.6,8],[3.6,13],[3.05,14.6],[3.4,15.8],[5.4,15.8],[7.4,15.8],[9.2,16.6]),rec('balcon',0,[7.4,15.8],[5.4,15.8],[3.4,15.8],[1.4,19],[0,20.6]),rec('botellas',90,[-3.2,20.3],[-3.2,18.9],[-6,18.9],[-6.4,17.4],[-8,17.4]),
+ rec('palos',150,[-6.4,17.4],[-6,18.9],[-3.2,18.9],[-3.05,16],[-3.05,14],[-3.6,12],[-3.6,9.9],[-4.75,9.9],[-7.75,9.9]),rec('trepador',110,[-7.75,4],[-7.75,2.4],[-7.6,1])]
 json.dump(dict(grosor=.45,escalera=S,cuartos=cuartos,muros=[{k:v for k,v in x.items()} for x in muros],suelos=suelos,vallas=vallas,muebles=mb,plantas=[dict(q=q,en=[x,y,z],r=.28) for q,x,y,z in plantas],mascaras=mascaras,aranas=[[-1.3,2.6],[1.3,2.6]],recorrido=recorrido),open('plano.json','w'),ensure_ascii=False,indent=0,separators=(',',':'))
 print(len(mb),'muebles',len(muros),'muros')

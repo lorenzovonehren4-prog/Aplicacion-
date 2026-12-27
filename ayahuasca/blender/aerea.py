@@ -54,7 +54,7 @@ for nm, m in enumerate(P['muros']):
     pt = lambda s, d, z: (a.x+u.x*s+n.x*d, a.y+u.y*s+n.y*d, z)
     def tramo(s0, s1, z0, z1):
         if s1-s0 < .02: return
-        cortes = sorted({s0, s1}|{s for s in [(k-(a.x if abs(u.x) > .5 else a.y)) for k in ((-10.75, -7.75, -4.75, 4.75, 7.6) if abs(u.x) > .5 else (-2.75, 0, 3.2, 5.2, 6.9, 9, 11.47, 14.6, 16.85, 19.8))] if s0 < s < s1})
+        cortes = sorted({s0, s1}|{s for s in [(k-(a.x if abs(u.x) > .5 else a.y)) for k in ((-10.75, -7.75, -4.75, 4.75, 6) if abs(u.x) > .5 else (-2.75, 0, 3.2, 5.2, 6.9, 9, 11.47, 14.6, 14.8, 16.85, 19.9))] if s0 < s < s1})
         for i, j in zip(cortes, cortes[1:]):
             for k in (1, -1): c = pt((i+j)/2, k*(T/2+.1), 0); mm = mat(pared(c[0], c[1], n.x*k, n.y*k)); caja_o(i, j, k, z0, z1, mm)
         caja_t(s0, s1, z1)
@@ -90,11 +90,11 @@ OSC, ROJ = '#8a5842', '#c06a4a'
 def duelas(c, z, tono):
     x0, y0, x1, y1 = c; o = malla([(x0, y0, z), (x1, y0, z), (x1, y1, z), (x0, y1, z)], [(0, 1, 2, 3)], mat(tono, 0, pr+'duelas.png', .3), [(x0/2, y0/2), (x1/2, y0/2), (x1/2, y1/2), (x0/2, y1/2)])
 for q, tono in (('trepador', OSC), ('palos', OSC), ('vitrinas', OSC), ('barra', OSC), ('pasillo', OSC), ('botellas', OSC), ('galeria', '#8a5236')): duelas(next(c['caja'] for c in P['cuartos'] if c['id'] == q), 0, tono)
-duelas([-4.75, 19.8, 7.6, 22.2], 0, '#8a5236'); duelas([4.75, 16.85, 7.6, 19.8], 0, '#8a5236'); duelas([4.75, 14.6, 7.6, 16.85], .002, ROJ); duelas([7.6, 14.6, 12.6, 22.2], .002, ROJ)
+duelas([-14.2, 19.9, 6, 22.2], 0, '#8a5236'); duelas([4.75, 16.85, 6, 19.9], 0, '#8a5236'); duelas([4.75, 14.6, 6, 16.85], .002, ROJ); duelas([6, 14.6, 12.6, 22.2], .002, ROJ)
 for c in P['cuartos']:
     if c.get('vacio'): piso(c['caja'], 0, mat('#b3aca1', r=.6))
 piso((-60, -60, 60, 60), -2.42, mat('#5d6b45', r=.95)); piso((-14.4, 22.2, 12.8, 27.4), -2.4, mat('#b98563', r=.8)); piso((-1.6, -30, 1.6, -9), -2.4, mat('#c9b79a', r=.8)); cilindro((0, -6), 4.4, -2.42, -2.39, mat('#c9b79a', r=.8), 40)
-for b in ((-10.95, -2.95, -4.75, 11.47), (-4.75, -2.75, 4.75, 14.6), (4.75, -2.95, 12.8, 14.6), (-14.4, 6.7, -4.75, 22.4), (-4.75, 14.4, 7.6, 22.25), (7.6, 14.4, 12.8, 22.4)): caja((b[0], b[1], -2.4), (b[2], b[3], -.03), mat('#dba74a'))
+for b in ((-10.95, -2.95, -4.75, 11.47), (-4.75, -2.75, 4.75, 14.6), (4.75, -2.95, 12.8, 14.6), (-14.4, 6.7, -4.75, 14.8), (-14.4, 14.4, 6, 22.25), (6, 14.4, 12.8, 22.4)): caja((b[0], b[1], -2.4), (b[2], b[3], -.03), mat('#dba74a'))
 for a, b in (((-14.4, 27.3), (12.8, 27.6)), ((-14.5, 22.5), (-14.3, 27.22)), ((12.7, 22.5), (12.9, 27.22))): caja((*a, -2.4), (*b, 0), mat('#e0ac4c')); caja((a[0]-.06, a[1]-.06, 0), (b[0]+.06, b[1]+.06, .12), BL)
 
 # escaleras curvas
@@ -145,13 +145,13 @@ for m in P['muebles']:
 # paredes especiales, con las fotos reales
 panel([(3.62, 4.8, .25), (3.62, .4, .25), (4.5, .4, H+.06), (4.5, 4.8, H+.06)], mat('#c4c4c4', .1, ft+'vitrinas.png')); caja((3.62, .38, .05), (4.52, 4.82, .24), mat('#141416'))
 panel([(-3.62, .4, .25), (-3.62, 4.8, .25), (-4.5, 4.8, H+.06), (-4.5, .4, H+.06)], mat('#d8d8d8', .04, ft+'periodicos.png')); caja((-4.52, .38, .05), (-3.62, 4.82, .24), mat('#141416'))
-caja((-13.95, 16.35, .1), (-13.9, 20.65, H), mat('#fff6ea', 2.2)); cg = json.load(open(ft+'garrafones.json')); FE = mat('#141416')
+caja((-13.95, 15.2, .1), (-13.9, 19.45, H), mat('#fff6ea', 2.2)); cg = json.load(open(ft+'garrafones.json')); FE = mat('#141416')
 for r in range(7):
     z = .2+.33*(6-r)
     if z+.3 > H+.1: continue
-    caja((-13.9, 16.35, z-.03), (-13.6, 20.65, z), FE)
-    for c in range(24): q = '#%02x%02x%02x' % tuple(cg[r*24+c]); y = 16.47+c*.178; cilindro((-13.74, y), .078, z, z+.2, mat(q, .55, r=.15), 10); cilindro((-13.74, y), .026, z+.2, z+.28, mat('#e8efe8', .3), 6)
-panel([(-5.85, 17.95, .2), (-5.85, 15, .2), (-4.98, 15, H+.06), (-4.98, 17.95, H+.06)], mat('#c4c4c4', .06, ft+'frascos.png'), (.33, 1)); caja((-5.85, 15, .05), (-4.98, 17.95, .19), FE)
+    caja((-13.9, 15.2, z-.03), (-13.6, 19.45, z), FE)
+    for c in range(24): q = '#%02x%02x%02x' % tuple(cg[r*24+c]); y = 15.32+c*.174; cilindro((-13.74, y), .078, z, z+.2, mat(q, .55, r=.15), 10); cilindro((-13.74, y), .026, z+.2, z+.28, mat('#e8efe8', .3), 6)
+panel([(-5.85, 18.05, .2), (-5.85, 15.1, .2), (-4.98, 15.1, H+.06), (-4.98, 18.05, H+.06)], mat('#c4c4c4', .06, ft+'frascos.png'), (.33, 1)); caja((-5.85, 15.1, .05), (-4.98, 18.05, .19), FE)
 for n, x, y, g in P['mascaras']:
     f = tr(x, y, g); R = lambda a, d, z: f((a, d, z)); c = dict(m0='#d42a22', m1='#6a1f7a', m2='#e03524', m3='#2f9a3a', m4='#2350b8', falta='#8b857e')[n]; mm = mat(c, .25); zc = 1.62
     for s in (-1, 1):
@@ -184,5 +184,5 @@ s = bpy.data.lights.new('s', 'SUN'); s.energy = 2.6; s.angle = rad(6); s.color =
 ca = bpy.data.cameras.new('c'); ca.lens = 53; co = bpy.data.objects.new('c', ca); col.objects.link(co); esc.camera = co; ob = Vector((-.8, 7.7, 0)); el = rad(73); D = 60; co.location = ob+Vector((0, -math.cos(el)*D, math.sin(el)*D)); co.rotation_euler = (math.pi/2-el, 0, 0)
 esc.render.engine = 'CYCLES'; esc.cycles.samples = int(sys.argv[3]) if len(sys.argv) > 3 else 48; esc.cycles.use_denoising = True; esc.cycles.max_bounces = 5; esc.view_settings.view_transform = 'AgX'; esc.view_settings.look = 'AgX - Medium High Contrast'; esc.view_settings.exposure = .45
 esc.render.resolution_x, esc.render.resolution_y = 1600, 2000; esc.render.resolution_percentage = int(sys.argv[4]) if len(sys.argv) > 4 else 100; bpy.context.view_layer.update(); esc.render.filepath = os.path.abspath(SAL); bpy.ops.render.render(write_still=True)
-PT = dict(galeria=(0, -1.5, 0), escaleras=(0, -9.4, -2.4), trepador=(-7.75, .3, 0), palos=(-7.75, 6.3, 0), vitrinas=(0, 2.6, 0), barra=(0, 9.9, 2.8), pasillo=(0, 17.2, 0), mascaras=(9.9, 18.2, 0), botellas=(-9.5, 18.4, 0), cocina=(-9.5, 13.5, 0), tienda=(-12.55, 10.1, 0), deposito=(-12.55, 7.75, 0), pasotienda=(-7.7, 10, 0), bar=(8.7, 9.9, 0), asientos=(8.7, 1.2, 0), sofa=(-10.75, .2, H), masc=(10.2, 17, 0), falta=(8.25, 18, 1.6), balcon=(-1.5, 21, 0), patio=(-1, 24.8, -2.4), vit=(4.75, 2.6, H), peri=(-4.75, 2.6, H), garr=(-14.2, 18.4, H), fras=(-4.75, 16.4, H))
+PT = dict(galeria=(0, -1.5, 0), escaleras=(0, -9.4, -2.4), trepador=(-7.75, .3, 0), palos=(-7.75, 6.3, 0), vitrinas=(0, 2.6, 0), barra=(0, 9.9, 2.8), pasillo=(0, 17.2, 0), mascaras=(9.9, 18.2, 0), botellas=(-9.5, 17.5, 0), cocina=(-9.5, 13.5, 0), tienda=(-12.55, 10.1, 0), deposito=(-12.55, 7.75, 0), pasotienda=(-7.7, 10, 0), bar=(8.7, 9.9, 0), asientos=(8.7, 1.2, 0), sofa=(-10.75, .2, H), masc=(9.3, 18.6, 0), falta=(11.9, 15.75, 1.6), mesitas=(-10.8, 21.1, .8), balcon=(-1.5, 21, 0), patio=(-1, 24.8, -2.4), vit=(4.75, 2.6, H), peri=(-4.75, 2.6, H), garr=(-14.2, 17.35, H), fras=(-4.75, 16.5, H))
 json.dump({k: [v.x, 1-v.y] for k, p in PT.items() for v in [world_to_camera_view(esc, co, Vector(p))]}, open(SAL+'.json', 'w'))
