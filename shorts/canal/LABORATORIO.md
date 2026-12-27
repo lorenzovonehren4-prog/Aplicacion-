@@ -128,3 +128,10 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 - `herramientas/mide_estilo.py <episodio|vídeo.mp4>`: planos, segundos por plano, plano más largo, primer corte y tramos quietos. Acertó 21 de 21 cambios de escena conocidos. `graba_fila.sh` lo pasa solo al terminar cada vídeo. Sirve también para cualquier referencia que esté en disco.
 - Medidos 92 vídeos sin subir (mediana): v = un plano cada 1,7 s y primer corte en 1,2 s · w = 2,0 s y 1,4 s · y = 3,9 s y 4,9 s. **Los y son los que menos cortan justo en los segundos 3-10, donde se va la gente** (2 cortes, frente a 5 en los v). Son planos largos con acción dentro, a propósito, así que se compara antes de tocarlos: retención en el segundo 8 de y contra v, a los 7 días.
 - **Fallo encontrado y arreglado:** la pantalla «¿Qué harías? A / B» se quedaba quieta 5-8 s (w31-w49 impares). Ahora cada tarjeta entra cuando la voz la nombra, con cuatro tomas y las dos latiendo mientras pide la letra.
+
+### Paisaje pintado (27-dic-2026, el dueño pidió comparar nuestra calidad con la de otros canales)
+- Comparado en su captura (y26 Franklin frente a un short de ferrocarril en 3D y uno de dibujo plano): personaje, rótulo y acción aguantan; perdíamos en el **mundo** (árboles de bolas, césped liso, montañas vacías, cielo sin detalle) y en el **gancho escrito** («BEN FRANKLIN» sólo pone el nombre; el otro pregunta «¿Y si … la tenía?»).
+- `motor/paisaje.js`: árboles con hojas, pinos, montañas de roca con nieve, piedras, matas con flores, laderas, bosque lejano y nubes de algodón. Lo llevan w18 y w20-w60, y todo lo nuevo (`gen3d.py`). Grabar tarda un 3 % más. Personajes tumbados centrados (salían sin cabeza en w46).
+- Las historias con decorado propio (`herramientas/props/*.js`) reciben `PS`: usar `PS.arbol()`, `PS.pino()`, `PS.monte(r,h,color,nieve)`, `PS.roca()`, `PS.arbusto()` y `new MeshLambertMaterial({map:PS.pasto('#7cc04e')})` en vez de esferas y conos.
+- **Regla para el rótulo del primer plano:** pregunta o peligro, no un nombre propio. 
+- Pendiente: ciudad y coche (`auto`) siguen siendo cajas.
