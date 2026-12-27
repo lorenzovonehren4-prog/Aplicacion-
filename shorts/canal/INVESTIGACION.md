@@ -77,7 +77,7 @@ No copiar: los de animales y «su hija lo ignoró» son historias sin fuente, y 
 
 ## Propuestas para el lunes (SIN verificar: comprobar los datos antes de escribir)
 1. El barco que subieron en mulas al Titicaca (vapor Yavarí). La mejor: junta el patrón 1 y el 2.
-2. El puente de hierba que se rehace cada año (Q'eswachaka).
+2. Auto a leña en tiempos de guerra (gasógeno). El puente de hierba y el hielo en el desierto ya están hechos: y07 e y06.
 3. La historia del Perú en un minuto.
 4. Agua bajo el desierto de Nazca (puquios). Ojo: hay un vídeo de las líneas (e15), esto es otra cosa.
 5. Pescado fresco del mar en el Cusco, con corredores (chasquis; «se cuenta»).

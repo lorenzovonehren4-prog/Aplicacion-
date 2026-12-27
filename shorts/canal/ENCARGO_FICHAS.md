@@ -61,3 +61,11 @@ Nada de «Se llamaba…», «Era…», «Fue en mil…» en la frase 2: ahí se 
 - Animales: `gato`, `ratasincola`.
 - Personajes: `viajera` (vestido y sombrero, xix), `grau`. En `antigua`, `pirata` ya no lleva tricornio.
 - En el mar, las palabras «náufrago», «ahogar» o «nadar» quitan la cubierta y meten a los personajes en el agua.
+
+### Portadas (idea del dueño, 27-dic-2026: «depende del tema»)
+
+- `node herramientas/portada.mjs <episodio>` lee la escena de `herramientas/portadas.json` y deja `<episodio>/portada.jpg` (1080×1920, sin texto).
+- Receta: arriba, enorme, lo que da miedo o asombro; abajo, el protagonista de cerca con la cara `grito`; colores que chocan y rayos detrás (`rayos`, colores en `cielo`).
+- Según el tema: peligro (volcán, ola, invasor) → `caramala` o el personaje gigante (`malo`); invento o animal → la cosa gigante con su truco a la vista; historia seria o de respeto (Grau) → sin monstruo ni caricatura, la emoción de la cara y el objeto clave. Nunca `caramala` sobre personas reales ni en tragedias recientes.
+- La portada enseña algo que sale en el vídeo. No copiar el gallo ni los monstruos de otros canales.
+- YouTube admite portada propia en Shorts (9:16, con límite diario).
