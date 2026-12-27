@@ -8,7 +8,7 @@ opc = lambda n, d: type(d)(A[A.index(n)+1]) if n in A else d
 P = json.load(open(AQ+'/../plano.json')); T = P['grosor']; t0 = time.time(); rad = math.radians; os.makedirs(OUT, exist_ok=True)
 def di(*a): print(f'[{time.time()-t0:6.1f}s]', *a, flush=True)
 import texturas
-if '--texturas' in A or not os.path.exists(W+'/propias/azulejo.png'): texturas.todo(W)
+if '--texturas' in A or not os.path.exists(W+'/propias/mechado.png'): texturas.todo(W)
 bpy.ops.wm.read_factory_settings(use_empty=True); esc = bpy.context.scene; col = esc.collection; rng = np.random.default_rng(11)
 
 # ---------- materiales: t textura, n relieve, m metros por repetición, r aspereza, k metal, e emisión, a recorte ----------
@@ -16,10 +16,10 @@ def lin(h): c = [int(h[i:i+2], 16)/255 for i in (1, 3, 5)]; return [x/12.92 if x
 tx, pr, ft = W+'/texturas/', W+'/propias/', W+'/fotos/'
 M = {
  'pared': dict(t=pr+'muro.png', m=2.4, r=.8), 'azulejo': dict(t=pr+'azulejo.png', n=pr+'azulejo_n.png', m=.9, r=.18), 'pintura': dict(r=.62), 'duelas': dict(t=pr+'duelas.png', n=pr+'duelas_n.png', m=2, r=.2), 'madera': dict(t=pr+'veta.png', m=1.1, r=.4), 'marmol': dict(t=tx+'marble_01_diff.jpg', m=1.6, r=.3),
- 'tela': dict(r=.95, v=1), 'capitone': dict(t=pr+'capitone.png', n=pr+'capitone_n.png', m=.34, r=.9, v=1), 'botones': dict(t=pr+'botones.png', n=pr+'botones_n.png', r=.9, v=1), 'boton': dict(r=.25, e2=.25), 'cuero': dict(r=.4), 'cueroC': dict(t=pr+'capitone.png', n=pr+'capitone_n.png', m=.34, r=.4),
+ 'tela': dict(t=pr+'terciopelo.png', m=.8, r=.95, v=1), 'mechado': dict(t=pr+'mechado.png', n=pr+'mechado_n.png', r=.92, v=1), 'capitone': dict(t=pr+'capitone.png', n=pr+'capitone_n.png', m=.34, r=.9, v=1), 'boton': dict(r=.25, e2=.25), 'cuero': dict(r=.4), 'lino': dict(t=pr+'lino.png', m=.3, r=.95), 'cueroC': dict(t=pr+'capitone.png', n=pr+'capitone_n.png', m=.34, r=.4),
  'laca': dict(r=.28), 'oro': dict(c='#b08648', r=.34, k=.4), 'plata': dict(c='#a9a69c', r=.4, k=.15), 'acero': dict(c='#c9ced2', r=.25, k=.9), 'cristal': dict(r=.08, e2=.35),
  'puerta': dict(t=pr+'hojaPuerta.png', r=.38), 'hojaVidrio': dict(t=pr+'hojaVidrio.png', r=.38, a=1, doble=1), 'montante': dict(t=pr+'montante.png', r=.4, a=1, doble=1), 'calado': dict(t=pr+'calado.png', r=.45, a=1, doble=1), 'roseton': dict(t=pr+'roseton.png', r=.6, a=1, doble=1),
- 'andinoR': dict(t=pr+'andinoR.png', r=.95), 'andinoA': dict(t=pr+'andinoA.png', r=.95), 'andinoM': dict(t=pr+'andinoM.png', r=.95),
+ 'andinoR': dict(t=pr+'andinoR.png', r=.95), 'andinoA': dict(t=pr+'andinoA.png', r=.95), 'andinoM': dict(t=pr+'andinoM.png', r=.95), 'andinoN': dict(t=pr+'andinoN.png', r=.95),
  'hoja': dict(r=.7, doble=1), 'pasto': dict(t=tx+'leafy_grass_diff.jpg', m=2.5, r=.95), 'empedrado': dict(t=tx+'cobblestone_floor_08_diff.jpg', n=tx+'cobblestone_floor_08_nor.jpg', m=2, r=.7), 'terracota': dict(t=tx+'patio_tiles_diff.jpg', n=tx+'patio_tiles_nor.jpg', m=2.4, r=.6),
  'periodicos': dict(t=ft+'periodicos.png', r=.9), 'vidrio': dict(c='#9fb4bd', r=.05, vidrio=1),
  'foco': dict(c='#ffe2b0', e=9), 'luz': dict(e=1), 'panel': dict(c='#fff8ee', e=1.5), 'licores': dict(t=pr+'licores.png', e=.95), 'vitrinas': dict(t=ft+'vitrinas.png', e=.75, ev=1, foto=1), 'frasco': dict(t=pr+'frasco.png', e=.85), 'flecos': dict(t=pr+'flecos.png', e=1.9, ev=1.15, doble=1), 'marcoLuz': dict(t=pr+'marcoLuz.png', e=1.25)}

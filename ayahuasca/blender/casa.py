@@ -53,7 +53,7 @@ def pared(q, x, y, z, nx, ny):
     if q == 'vitrinas': return '#232226' if abs(nx) > .5 else '#c08a4c'
     if q == 'cocina' and z < 2.1: return 'azulejo:#f2efe6'
     if q == 'galeria' and abs(nx) > .5: return '#7d1f33'
-    return dict(botellas='#3c393d', mascaras='#29282a', barra='#ece2d0', pasillo='#ece2d0', cocina='#ece4d2').get(q, '#d9d3c8' if CU[q].get('vacio') else '#dba04a')
+    return dict(botellas='#3c393d', mascaras='#29282a', barra='#ece2d0', pasocina='#ece2d0', pasmasc='#ece2d0', cocina='#ece4d2').get(q, '#d9d3c8' if CU[q].get('vacio') else '#dba04a')
 
 # ---------- puertas, ventanas y molduras ----------
 def corridas(m, k, z=1):   # tramos de cada muro que dan a un mismo cuarto
@@ -64,7 +64,7 @@ def corridas(m, k, z=1):   # tramos de cada muro que dan a un mismo cuarto
         else: r.append([s, s, q])
     return [x for x in r if x[2] and x[1]-x[0] > .1]
 ZOC, CORN = [(.03, 0), (.03, .2), (.018, .235), (0, .24)], [(0, -.16), (.03, -.15), (.05, -.07), (.1, -.03), (.12, 0)]
-PRIO = ['botellas', 'vitrinas', 'trepador', 'mascaras', 'palos', 'barra', 'cocina']
+PRIO = ['botellas', 'vitrinas', 'trepador', 'mascaras', 'palos', 'barra', 'pasocina', 'pasmasc', 'cocina']
 for m in P['muros']:
     a, u, n, L = base(m); o = lambda s, d, z: tuple(a+u*s+n*d+Vector((0, 0, z))); lado = {}
     for k in (1, -1):
@@ -108,7 +108,7 @@ for m in P['muros']:
             if not CU[q].get('vacio') and w < 3: plano(q, 'montante', [o(s-w/2, 0, zt), o(s+w/2, 0, zt), o(s+w/2, 0, z+h), o(s-w/2, 0, z+h)]); caja(q, MAD, o(s-w/2, -.05, zt-.05), o(s+w/2, .05, zt+.03))
             continue
         plano(q, 'montante', [o(s-w/2, 0, zt), o(s+w/2, 0, zt), o(s+w/2, 0, z+h), o(s-w/2, 0, z+h)]); caja(q, MAD, o(s-w/2, -.055, zt-.05), o(s+w/2, .055, zt+.03)); P2 = lambda x, d: o(x, d, 0)[:2]
-        es = t in ('cerrada', 'vidriera') or (t == 'ventana' and q == 'trepador'); plano(q, 'luz:#6d7f92' if es else 'vidrio', [o(s-k*-w/2, -k*.012, zt), o(s+k*-w/2, -k*.012, zt), o(s+k*-w/2, -k*.012, z+h), o(s-k*-w/2, -k*.012, z+h)][::-1])
+        es = t in ('cerrada', 'vidriera') or (t == 'ventana' and q in ('trepador', 'cocina')); plano(q, 'luz:#6d7f92' if es else 'vidrio', [o(s-k*-w/2, -k*.012, zt), o(s+k*-w/2, -k*.012, zt), o(s+k*-w/2, -k*.012, z+h), o(s-k*-w/2, -k*.012, z+h)][::-1])
         if t == 'cerrada':
             N = 4 if w > 1 else 2
             for i in range(N): x0 = s-w/2+w*i/N; tabla(q, 'puerta', P2(x0+.004, 0), P2(x0+w/N-.004, 0), z, zt-.05)
@@ -154,7 +154,7 @@ def portico(q, xs, y, s):
     for x in xs: torno(q, 'madera:#9a5432', (x, y, 0), COLU, 14); caja(q, 'madera:#8a4a2c', (x-.15, y-.15, 3.6), (x+.15, y+.15, 3.95))
     caja(q, 'madera:#8a4a2c', (xs[0]-.1, y-.09, 3.72), (xs[-1]+.1, y+.09, 3.95), .8)
     for a, b in zip(xs, xs[1:]): n = max(2, round((b-a)/.5)); [plano(q, 'calado', [(a+(b-a)*i/n, y, 3.35), (a+(b-a)*(i+1)/n, y, 3.35), (a+(b-a)*(i+1)/n, y, 3.72), (a+(b-a)*i/n, y, 3.72)], ((0, 0), (2.4, 0), (2.4, 1), (0, 1))) for i in range(n)]
-portico('galeria', [-4.45, -1.95, 1.95, 4.45], -2.65, -1); portico('balcon', [-14, -11.5, -9, -6.5, -4, -1.5, 1, 3.4, 5.75], 22.08, 1); cuad([(-14.2, 22.2, 3.95), (6, 22.2, 3.95), (6, 22.2, 5), (-14.2, 22.2, 5)], (0, 1, 0), FAC); cuad([(-14.2, 22.19, 3.95), (6, 22.19, 3.95), (6, 22.19, 4.3), (-14.2, 22.19, 4.3)], (0, -1, 0), 'madera:#8a5a3a')
+portico('galeria', [-4.45, -1.95, 1.95, 4.45], -2.65, -1); portico('balcon', [-4.4, -2.2, 0, 2.2, 4.4], 22.08, 1); cuad([(-4.75, 22.2, 3.95), (4.75, 22.2, 3.95), (4.75, 22.2, 5), (-4.75, 22.2, 5)], (0, 1, 0), FAC); cuad([(-4.75, 22.19, 3.95), (4.75, 22.19, 3.95), (4.75, 22.19, 4.3), (-4.75, 22.19, 4.3)], (0, -1, 0), 'madera:#8a5a3a')
 caja('jardin', BL, (-4.6, F0-.04, -.22), (4.6, F0+.24, -.012)); FCOR = [(0, -.3), (.08, -.28), (.1, -.18), (.22, -.12), (.26, -.05), (.3, 0), (0, .04)]
 for z in (4.4, 5.2): moldura('jardin', BL, (-11, F0), (12.85, F0), (0, -1), FCOR, z)
 for x0, x1 in ((-10.975, -4.6), (4.6, 12.825)): moldura('jardin', BL, (x0, F0), (x1, F0), (0, -1), [(0, -.14), (.07, -.1), (.07, .04), (0, .06)], 0)
@@ -189,36 +189,36 @@ for r in range(5):
     caja('vitrinas', HI, (-4.46, Y0, 3.7-(r+1)*.68-.02), (-4.3, Y1, 3.7-(r+1)*.68))
 for i in range(4): y = 1+i*1.05; tubo('vitrinas', HI, [(-4.5, y, 4.1), (-3.95, y, 4.12), (-3.9, y, 4.02)], .012, 5); torno('vitrinas', HI, (-3.9, y, 3.93), [(0, .02), (.04, .02), (.045, 0), (.05, .09), (.02, .11)], 8); foco((-3.88, y, 3.92), (-4.3, y, 1.8), 34, '#ffe6c4', 70)
 # garrafones a contraluz
-G0, G1, X0 = 15.2, 19.45, -13.955; plano('botellas', 'panel', [(X0, G0, .28), (X0, G1, .28), (X0, G1, 3.62), (X0, G0, 3.62)], nu=8, nv=6); pa = (G1-G0-.2)/24; JUG = [(.066, .0), (.074, .02), (.075, .19), (.062, .235), (.03, .262), (.026, .3), (.03, .31), (.03, .325)]
+G0, G1, X0 = 15.12, 19.38, -4.505; plano('botellas', 'panel', [(X0, G0, .28), (X0, G1, .28), (X0, G1, 3.62), (X0, G0, 3.62)], nu=8, nv=6); pa = (G1-G0-.2)/24; JUG = [(.066, .0), (.074, .02), (.075, .19), (.062, .235), (.03, .262), (.026, .3), (.03, .31), (.03, .325)]
 postes = [0, 5, 12, 19, 24]
-for i, k in enumerate(postes): y = G0+k*pa+i*.05-.025*(i > 0)-.0; caja('botellas', HI, (-13.67, y, 0), (-13.63, y+.04, 3.68)); caja('botellas', HI, (X0+.01, y, .3), (X0+.04, y+.04, 3.68)); [caja('botellas', HI, (X0, y+.005, z), (-13.64, y+.035, z+.03)) for z in (.3, 2, 3.64)]
+for i, k in enumerate(postes): y = G0+k*pa+i*.05-.025*(i > 0)-.0; caja('botellas', HI, (X0+.285, y, 0), (X0+.325, y+.04, 3.68)); caja('botellas', HI, (X0+.01, y, .3), (X0+.04, y+.04, 3.68)); [caja('botellas', HI, (X0, y+.005, z), (X0+.315, y+.035, z+.03)) for z in (.3, 2, 3.64)]
 caja('botellas', HI, (X0-.02, G0-.03, .2), (X0+.005, G1+.03, .28)); caja('botellas', HI, (X0-.02, G0-.03, 3.62), (X0+.005, G1+.03, 3.7))
 for r in range(7):
     z = .4+(6-r)*.462
-    for a, b in ((X0+.03, X0+.06), (-13.66, -13.63)): caja('botellas', HI, (a, G0, z-.035), (b, G1, z-.005))
-    plano('botellas', 'luz:#1b1a1d', [(-13.64, G0, z-.004), (-13.64, G1, z-.004), (X0+.05, G1, z-.004), (X0+.05, G0, z-.004)]); tubo('botellas', HI, [(-13.68, G0, z+.3), (-13.68, G1, z+.3)], .004, 4); k = 0
+    for a, b in ((X0+.03, X0+.06), (X0+.295, X0+.325)): caja('botellas', HI, (a, G0, z-.035), (b, G1, z-.005))
+    plano('botellas', 'luz:#1b1a1d', [(X0+.315, G0, z-.004), (X0+.315, G1, z-.004), (X0+.05, G1, z-.004), (X0+.05, G0, z-.004)]); tubo('botellas', HI, [(X0+.275, G0, z+.3), (X0+.275, G1, z+.3)], .004, 4); k = 0
     for c in range(24):
         while c >= postes[k+1]: k += 1
         y = G0+(c+.5)*pa+k*.05+.02; V, F, U = [], [], []
         for rr, h in JUG:
-            for i in range(8): b = rad(-95+190*i/7); V.append((-13.79+math.cos(b)*rr, y+math.sin(b)*rr, z+h)); U.append(((c+.5+math.sin(b)*rr/.075*.47)/24, 1-(r+1-min(.985, h/.325))/7))
+            for i in range(8): b = rad(-95+190*i/7); V.append((X0+.165+math.cos(b)*rr, y+math.sin(b)*rr, z+h)); U.append(((c+.5+math.sin(b)*rr/.075*.47)/24, 1-(r+1-min(.985, h/.325))/7))
         for j in range(len(JUG)-1): F += [[j*8+i, j*8+i+1, (j+1)*8+i+1, (j+1)*8+i] for i in range(7)]
-        pieza('botellas', 'licores', V, F, U, True, True); torno('botellas', HI, (-13.79, y, z+.315), [(.03, 0), (.03, .025), (0, .026)], 8); tubo('botellas', 'cristal:#cfd6d2', [(-13.78, y+.028, z+.305), (-13.78, y+.055, z+.3), (-13.78, y+.055, z+.262), (-13.78, y+.036, z+.25)], .006, 4)
+        pieza('botellas', 'licores', V, F, U, True, True); torno('botellas', HI, (X0+.165, y, z+.315), [(.03, 0), (.03, .025), (0, .026)], 8); tubo('botellas', 'cristal:#cfd6d2', [(X0+.175, y+.028, z+.305), (X0+.175, y+.055, z+.3), (X0+.175, y+.055, z+.262), (X0+.175, y+.036, z+.25)], .006, 4)
 # frascos con telas
-plano('botellas', 'luz:#bfa89e', [(-5.01, 18.05, .3), (-5.01, 15.1, .3), (-5.01, 15.1, 3.75), (-5.01, 18.05, 3.75)], nu=6, nv=6); bah = [(18.02, 5), (16.99, 7), (15.68, 4)]; pj = .176; n = 0
+plano('botellas', 'luz:#bfa89e', [(4.49, 18.72, .3), (4.49, 15.77, .3), (4.49, 15.77, 3.75), (4.49, 18.72, 3.75)], nu=6, nv=6); bah = [(18.69, 5), (17.66, 7), (16.35, 4)]; pj = .176; n = 0
 for i, (y0, k) in enumerate(bah):
-    y1 = [17.04, 15.73, 15.13][i]; yy = lambda c: y0+(y1-y0)*(c+.5)/k
-    for y in (y0+.03, y1): caja('botellas', HI, (-5.13, y-.045, 0), (-4.98, y, 3.85))
-    for z in (.26, 3.75): caja('botellas', HI, (-5.13, y1, z), (-4.98, y0, z+.06))
+    y1 = [17.71, 16.4, 15.8][i]; yy = lambda c: y0+(y1-y0)*(c+.5)/k
+    for y in (y0+.03, y1): caja('botellas', HI, (4.37, y-.045, 0), (4.52, y, 3.85))
+    for z in (.26, 3.75): caja('botellas', HI, (4.37, y1, z), (4.52, y0, z+.06))
     for r in range(11):
-        z = .5+r*.302; caja('botellas', HI, (-5.05, y1, z-.012), (-5.03, y0, z+.012))
+        z = .5+r*.302; caja('botellas', HI, (4.45, y1, z-.012), (4.47, y0, z+.012))
         for c in range(k):
             if r == 10 and (c*7+i*3) % 5 == 0: continue
             y = yy(c); a = int(rng.integers(42)); ar, ac = a//7, a % 7; pr_ = [(.032, -.052), (.062, -.046), (.076, -.02), (.078, .015), (.066, .046), (.034, .056)]; V, F, U = [], [], []
             for rr, d in pr_:
-                for j in range(8): b = rad(-92+184*j/7); V.append((-5.13-math.cos(b)*rr, y-d, z+math.sin(b)*rr)); U.append(((ac+.5+d/.086*.5)/7, 1-(ar+.5-math.sin(b)*rr/.1*.5)/6))
+                for j in range(8): b = rad(-92+184*j/7); V.append((4.37-math.cos(b)*rr, y-d, z+math.sin(b)*rr)); U.append(((ac+.5+d/.086*.5)/7, 1-(ar+.5-math.sin(b)*rr/.1*.5)/6))
             for e in range(len(pr_)-1): F += [[e*8+j, (e+1)*8+j, (e+1)*8+j+1, e*8+j+1] for j in range(7)]
-            pieza('botellas', 'frasco', V, F, U, True, True); tubo('botellas', HI, [(-5.05, y+.07, z), (-5.13, y+.075, z), (-5.13, y+.05, z)], .012, 5); torno('botellas', HI, (-5.13, y+.0, z-.0), [(0, 0)]*2, 3) if 0 else None
+            pieza('botellas', 'frasco', V, F, U, True, True); tubo('botellas', HI, [(4.45, y+.07, z), (4.37, y+.075, z), (4.37, y+.05, z)], .012, 5); torno('botellas', HI, (4.37, y+.0, z-.0), [(0, 0)]*2, 3) if 0 else None
 # marcos con luz sobre los sofás
 for q, x, y, g, ma, c, w, h in (('trepador', -4.98, 1.25, -90, 'oro', '#ffc766', 1.55, 1.5), ('palos', -4.98, 6.25, -90, 'plata', '#b5f0b4', 1.75, 1.45), ('palos', -10.52, 6.25, 90, 'plata', '#e6ecff', 1.75, 1.45)):
     with lugar(x, y, 0, g): mu.marco(q, w, h, 1.62, ma, c)
@@ -271,7 +271,7 @@ def guirnalda(q, a, b, cae, n):
     f = lambda t: (a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t, a[2]+(b[2]-a[2])*t-cae*4*t*(1-t)); tubo(q, HI, [f(i/14) for i in range(15)], .005, 3)
     for i in range(n): x, y, z = f((i+.5)/n); bombilla(q, (x, y, z-.035), .26, .02)
 for a, b in (((-9.2, -9.4, 2.6), (-4.7, -3.2, 4)), ((-9.2, -9.4, 2.9), (9.6, -10.4, 2.9)), ((9.6, -10.4, 2.6), (4.7, -3.2, 4)), ((-9.2, -9.4, 2.2), (-3, -15.6, 1.2)), ((9.6, -10.4, 2.2), (3, -15.6, 1.2))): guirnalda('jardin', a, b, .55 if abs(a[0]-b[0]) < 12 else 1.1, 16 if abs(a[0]-b[0]) < 12 else 30)
-guirnalda('galeria', (-4.4, -2.4, 3.6), (4.4, -2.4, 3.6), .22, 14); guirnalda('balcon', (-13.8, 21.9, 3.6), (5.6, 21.9, 3.6), .2, 26)
+guirnalda('galeria', (-4.4, -2.4, 3.6), (4.4, -2.4, 3.6), .22, 14); guirnalda('balcon', (-4.4, 21.9, 3.6), (4.4, 21.9, 3.6), .2, 15)
 for x in (-12, -8, -4, 0, 4): guirnalda('patio', (x, 22.3, 3.75), (x+1.5, 27.95, 2.9), .5, 14)
 for x, y, e in ((-10.5, 26, .85), (3.6, 26.3, .8)): arbol(x, y, e, 0, 'patio')
 [mu.planta('patio', x, 27.3, -2.4, 1.7) for x in (-8, -5.6, -3.2, -.8, 1.2, 6, 8.4)]
@@ -294,19 +294,20 @@ area((0, 2.6, 4.05), (0, 2.6, 0), 26, CAL, 5, 2.5)
 [area((-10.45, .2+x, float(mu.PERFIL(x))+.05), (-10.56, .2+x, 3), 6.5, '#ff3d86', .52, .05) for x in np.arange(-2.05, 2.3, .52)]; luz((-9, 1.9, 3.7), 26, '#ff9ab0'); luz((-6.6, -1.4, 3.7), 34, '#ffc48a'); luz((-8.2, -1, 3.6), 26, '#ff9ab0'); area((-5.04, 1.25, 1.1), (-4.94, 1.25, 3), 14, '#ffac4a', 2, .05); luz((-6.5, 1.3, 3.7), 34, '#ffb878')
 area((-5.04, 6.25, 1.1), (-4.94, 6.25, 3), 20, '#9cf5a6', 2, .05); area((-10.46, 6.25, 1.1), (-10.56, 6.25, 3), 22, '#cfdcff', 2, .05)
 for x, y in ((-9.2, 5), (-6.3, 5), (-9.2, 7.6), (-6.3, 7.6), (-7.7, 9.9)): luz((x, y, 3.75), 30, '#ffe2c0')
-for x, y in ((-11, 17.4), (-8, 17.4)): foco((x, y, 4), (x, y, 0), 95, '#ffe6cc', 105, .06)
-luz((-9.5, 17.4, 3.6), 20, '#ffe6cc')
+for x, y in ((-1.5, 17.25), (1.5, 17.25)): foco((x, y, 4), (x, y, 0), 95, '#ffe6cc', 105, .06)
+luz((0, 17.25, 3.6), 20, '#ffe6cc')
 for x, y in ((-3, 6.2), (3, 6.2), (-3, 13.4), (3, 13.4)): foco((x, y, 5), (x*.9, y, 0), 90, CAL, 95, .1)
 for s in (-1, 1): area((s*3.2, Y, 4.7), (s*4.7, Y, 7), 60, '#a34dff', 7, .5); area((0, Y+s*3.2, 4.7), (0, Y+s*4.7, 7), 60, '#7a4dff', 7, .5)
 area((0, Y, 3.1), (0, Y, 0), 130, '#ffd9a0', 2.8, 2.8); area((0, Y, 3.35), (0, Y, 7), 40, '#ff9a5a', 3, 3)
-for x in (-2.8, 0, 2.8): luz((x, 17, 3.7), 36, CAL)
-luz((5.4, 15.7, 3.6), 22, CAL); luz((14.2, 19, 1.8), 70, CAL); luz((9.3, 18.9, 3.9), 95, '#ffe2c8', .2); luz((9, 16, 3.8), 60, '#ffe2c8', .2)
+for x in (-12.4, -9.4, -6.2): luz((x, 13.1, 3.7), 30, CAL)
+for x in (6.4, 8.8, 11.2): luz((x, 12.95, 3.7), 28, CAL)
+luz((14.2, 19, 1.8), 70, CAL); luz((8.6, 19.2, 3.9), 105, '#ffe2c8', .2); luz((8.4, 16.2, 3.8), 75, '#ffe2c8', .2)
 for x in (-3.2, 0, 3.2): luz((x, -1.5, 3.55), 40, '#ffc98f')
-for x in (-12.8, -9.5, -6.4, -3, 0, 3.6): luz((x, 21.1, 3.5), 32, '#ffc98f')
-for x, y in ((8.7, 9.9), (8.7, 1.2), (-12.5, 10.2), (-12.5, 7.9)): area((x, y, 4.1), (x, y, 0), 95 if x > 0 else 34, '#fff4e4', 2, 2)
-for x in (-11.2, -8.2): luz((x, 13.1, 2.9), 48, '#ffe3bd', .12)
-for x in (-11, -9.72): area((x, 14.1, 2.0), (x, 14.1, 0), 16, '#fff0d8', .6, .3)
-area((-9.6, 13.1, 4), (-9.6, 13.1, 0), 40, '#fff1de', 4, 1)
+for x in (-3.2, 0, 3.2): luz((x, 21.1, 3.5), 32, '#ffc98f')
+for x, y in ((8.7, 8.2), (8.7, 1.2), (-12.5, 10.2), (-12.5, 7.9)): area((x, y, 4.1), (x, y, 0), 95 if x > 0 else 34, '#fff4e4', 2, 2)
+for x in (-10.75, -8.95): luz((x, 18.55, 2.6), 40, '#ffe3bd', .12)
+for x in (-11, -9.72): area((x, 21.5, 2.0), (x, 21.5, 0), 16, '#fff0d8', .6, .3)
+for x, y in ((-12, 16.6), (-6.6, 16.8), (-6.6, 20.4), (-12, 20.4)): area((x, y, 4.05), (x, y, 0), 30, '#fff1de', 1.2, 1.2)
 luz((0, -9.2, 2.4), 190, CAL); luz((-3, -7.5, 1.9), 60, CAL); luz((3, -7.5, 1.9), 60, CAL); luz((-9, -8.5, .4), 90, CAL); luz((9.2, -9.4, .4), 90, CAL); luz((-3.6, -10.4, -1.6), 22, CAL); luz((3.6, -10.4, -1.6), 22, CAL); luz((-10, -21.5, 3), 340, '#ffc080'); luz((8, -21.5, 3), 340, '#ffc080')
 for x in (-10.8, -8.9, -5.6, 5.6, 7.4, 10.4, 12.4): foco((x, -3.6, -2.25), (x, -2.9, 2.5), 90, '#ffc27a', 80)
 for x in (-12, -7, -2, 3, 8, 13): foco((x, 26.8, -2.3), (x, 28, .4), 110, '#ffcf8a', 110)
@@ -351,7 +352,7 @@ for a, b, c, n, m in ARQ:
     for p in (a, b, c): h = (tuple(round(x, 4) for x in p), k, m); cache[h] = cache.get(h) or bm.verts.new(p); vs.append(cache[h])
     try: bm.faces.new(vs).material_index = mi(m or 'x')
     except ValueError: pass
-for i, ks in ((0, (-14.2, -10.75, -7.75, -6.6, -4.75, 4.75, 6, 12.6)), (1, (-2.75, 0, 3.2, 5.2, 6.9, 9, 11.47, 14.6, 14.8, 16.7, 19.9, 22.2)), (2, (0, 2.1, 4.3))):
+for i, ks in ((0, (-14.2, -10.75, -7.75, -6.6, -4.75, 4.75, 12.6)), (1, (-2.75, 0, 3.2, 5.2, 6.9, 9, 11.3, 11.47, 14.6, 14.8, 19.9, 22.2)), (2, (0, 2.1, 4.3))):
     for k in ks: co_, no = [0, 0, 0], [0, 0, 0]; co_[i], no[i] = k, 1; bmesh.ops.bisect_plane(bm, geom=bm.verts[:]+bm.edges[:]+bm.faces[:], plane_co=co_, plane_no=no, dist=1e-4)
 bmesh.ops.triangulate(bm, faces=bm.faces[:]); bm.normal_update(); quitar, final = [], []
 for f in bm.faces:

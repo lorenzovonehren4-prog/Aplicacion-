@@ -21,17 +21,24 @@ def sofa(q, m):
     respaldo(q, te, -w+.1, w-.1, h); X = np.linspace(-w+.06, w-.06, 25); tubo(q, ma, [(-w+.05, -.12, .62)]+[(x, -.115, h(x)+.012) for x in X]+[(w-.05, -.12, .62)], .038, 7)
     concha(q, ma, (0, -.13, h(0)+.03), .13)
     for s in (-1, 1): concha(q, ma, (s*(w-.12), -.13, h(w-.12)), .07, 5)
-    cojin(q, 'tela:'+te, (-w+.13, -.76, .27), (w-.13, -.12, .47), .06, .35, .025); tubo(q, vivo, [(-w+.15, -.755, .44), (w-.15, -.755, .44)], .009, 4)
+    tapizado(q, (w-.13, .325), .03, .27, .475, 'tela:'+te, 'tela:'+te, .03, .03, 16, .012, vivo, None, .0055, forma=lambda x, y: .003*math.sin(x*11+y*7)*math.sin(y*13), f=lambda p: (p[0], p[1]-.44, p[2]))
     for s in (-1, 1):
         cojin(q, 'tela:'+te, (s*(w-.17), -.72, .2), (s*(w-.03), -.06, .6), .04, .4); tubo(q, 'tela:'+te, [(s*(w-.06), -.75, .62), (s*(w-.06), -.4, .625), (s*(w-.06), -.08, .64)], .085, 10, True)
         espiral(q, ma, (s*(w-.06), -.765, .62), .088, 'y', -s, 1.3, .021, 14); tubo(q, ma, curvo([(s*(w+.02), -.765, .6), (s*(w-.05), -.77, .47), (s*(w-.085), -.77, .37), (s*(w-.05), -.77, .27), (s*(w-.08), -.765, .19)], 3), .026, 6); cabriola(q, ma, s*(w-.09), -.73, .22, s); cabriola(q, ma, s*(w-.09), -.08, .22, s, 1, .026)
     rejilla(q, ma, lambda u, v: (-w+.08+(2*w-.16)*u, -.775, .155+.035*math.cos(u*2*math.pi)+v*(.3-.155-.035*math.cos(u*2*math.pi))), 20, 1); rejilla(q, ma, lambda u, v: (-w+.08+(2*w-.16)*u, -.745, .155+.035*math.cos(u*2*math.pi)+v*(.3-.155-.035*math.cos(u*2*math.pi))), 20, 1, lado=-1); concha(q, ma, (0, -.785, .2), .06, 5)
-def cuero(q, m):
-    w = m['w']/2; c = '#a9663a'; k = 'cuero:'+c; cojin(q, k, (-w+.02, -.84, .1), (w-.02, -.04, .32), .04, .4)
-    for s in (-1, 1): cojin(q, k, (s*(w-.2), -.84, .1), (s*(w-.02), -.05, .6), .04, .4); rejilla(q, 'cueroC:'+c, lambda u, v: (s*(w-.11)+math.cos(math.pi*2*v)*.115, -.86+.8*u, .62+math.sin(math.pi*2*v)*.1), 5, 14, (.8/.3, .72/.3), 1); torno_y(q, k, (s*(w-.11), -.86, .62), .113, .1); tubo(q, 'cuero:#8a451e', [(s*(w-.11)+math.cos(a)*.098, -.868, .62+math.sin(a)*.085) for a in np.linspace(0, 2*math.pi, 15)], .009, 4)
-    tubo(q, k, [(-w+.1, -.11, .74), (w-.1, -.11, .74)], .1, 10, True); cojin(q, k, (-w+.1, -.2, .3), (w-.1, -.02, .74), .04, .5)
-    for s in (-1, 1): a, b = sorted((s*.008, s*(w-.21))); cojin(q, k, (a, -.88, .31), (b, -.24, .47), .055, .3, .02); cojin(q, k, (a+.01, -.33, .46), (b-.01, -.15, .84), .07, .25)
-    with lugar(-w+.42, -.42, .55, 14): cojin(q, 'tela:#b7a585', (-.2, -.07, -.09), (.2, .05, .2), .06, .12)
+def cuero(q, m):   # sofá de cuero: cojines grandes y lisos con costura; sólo los brazos van con botones
+    w = m['w']/2; c = '#9a5f38'; k, cs = 'cuero:'+c, 'cuero:#5f351c'; cojin(q, k, (-w+.02, -.84, .1), (w-.02, -.04, .3), .04, .4)
+    for s in (-1, 1):
+        x0 = s*(w-.215); rejilla(q, 'cueroC:'+c, lambda u, v: (x0+s*(-.012+.03*v-.018*math.sin(math.pi*v)), -.83+.72*u, .3+.34*v), 12, 6, (.72/.27, .34/.27), -s); cojin(q, k, (s*(w-.2), -.84, .1), (s*(w-.02), -.05, .6), .035, .4)
+        rejilla(q, 'cueroC:'+c, lambda u, v: (s*(w-.105)+math.cos(math.pi*2*v)*.112, -.86+.8*u, .635+math.sin(math.pi*2*v)*.095), 8, 14, (.8/.27, .7/.27), 1); torno_y(q, k, (s*(w-.105), -.86, .635), .11, .093)
+        for i in range(17): a_ = 2*math.pi*i/17; bola(q, 'oro:#8a6a3a', (s*(w-.105)+math.cos(a_)*.096, -.864, .635+math.sin(a_)*.08), .0055, 4, 2)
+        for i in range(12): [bola(q, 'oro:#8a6a3a', (s*(w-.11)+e*.076, -.845, .14+i*.034), .0055, 4, 2) for e in (-1, 1)]
+    cojin(q, k, (-w+.1, -.2, .3), (w-.1, -.02, .8), .05, .5); an = (2*w-.43)/4; ar = lambda x, y: .0028*math.sin(x*23+y*9+w)*math.sin(y*17-x*6)
+    for s in (-1, 1):
+        cx_ = s*(an+.003); tapizado(q, (an, .325), .035, .3, .47, k, k, .03, .02, 14, .012, cs, cs, .0045, forma=ar, f=lambda p: (cx_+p[0], -.565+p[1], p[2]))
+        t = .2; co, se = math.cos(t), math.sin(t); tapizado(q, (an, .215), .045, 0, .15, k, k, .035, .02, 14, .012, cs, cs, .0045, forma=ar, f=lambda p: (cx_+p[0], -.17-p[2]*co+p[1]*se, .685+p[1]*co+p[2]*se))   # de pie, algo echado hacia atrás
+    t, g = 1.02, rad(m.get('ladea', 7)); x_ = m.get('cojin', .36)
+    lumbar(q, '#a8946c', .43, .145, .07, lambda p: (lambda x, y, z: (x_+x*math.cos(g)-y*math.sin(g)*.3, -.47-.0+y*math.cos(t)-z*math.sin(t), .612+y*math.sin(t)+z*math.cos(t)+x*math.sin(g)*.12))(*p))
     for x in (-w+.12, w-.12):
         for y in (-.76, -.12): torno(q, 'madera:#5c2f1b', (x, y, 0), [(.022, 0), (.035, .05), (.03, .1)], 7)
 def torno_y(q, m, c, rx, rz, n=14): V = [(c[0], c[1], c[2])]+[(c[0]+math.cos(2*math.pi*i/n)*rx, c[1], c[2]+math.sin(2*math.pi*i/n)*rz) for i in range(n)]; pieza(q, m, V, [[0, 1+i, 1+(i+1) % n] for i in range(n)], None, False, True)
@@ -95,13 +102,13 @@ def ala(q, m):   # butaca alta con orejas
             L = 1 if s > 0 else -1; f = lambda u, v, d: (s*(.31+d), -.1-.27*u*(1-.93*max(v, 0)**2.4)-.02, .6+v*.52)
             rejilla(q, 'capitone:'+te, lambda u, v: f(u, v, 0), 4, 6, (1, 2), L); rejilla(q, 'tela:'+te, lambda u, v: f(u, v, .05), 4, 6, lado=-L); rejilla(q, 'tela:'+te, lambda u, v: f(1, v, .05*u), 1, 6, lado=L); rejilla(q, 'tela:'+te, lambda u, v: f(0, v, .05*u), 1, 6, lado=-L); rejilla(q, 'tela:'+te, lambda u, v: f(u, 0, .05*v), 4, 1, lado=-L); tubo(q, ma, [f(1, v, .025) for v in np.linspace(-.05, 1, 9)]+[(s*.33, -.13, 1.13)], .02, 6)
             cojin(q, 'tela:'+te, (s*.26, -.72, .24), (s*.38, -.08, .56), .035, .3); tubo(q, 'tela:'+te, [(s*.34, -.72, .58), (s*.34, -.1, .62)], .062, 9, True); espiral(q, ma, (s*.34, -.73, .58), .066, 'y', -s, 1.2, .017, 12); tubo(q, ma, curvo([(s*.395, -.735, .57), (s*.345, -.74, .46), (s*.32, -.74, .36), (s*.345, -.735, .24)], 3), .021, 6); cabriola(q, ma, s*.32, -.7, .25, s); cabriola(q, ma, s*.3, -.08, .25, s, 1, .026)
-        cojin(q, 'tela:'+te, (-.27, -.75, .28), (.27, -.13, .48), .06, .25, .03); rejilla(q, ma, lambda u, v: (-.32+.64*u, -.745, .19+.03*math.cos(u*2*math.pi)+v*(.3-.19-.03*math.cos(u*2*math.pi))), 10, 1)
+        tapizado(q, (.27, .31), .05, .28, .485, 'tela:'+te, 'tela:'+te, .035, .03, 12, .012, 'tela:'+te, None, .005, f=lambda p: (p[0], p[1]-.44, p[2])); rejilla(q, ma, lambda u, v: (-.32+.64*u, -.745, .19+.03*math.cos(u*2*math.pi)+v*(.3-.19-.03*math.cos(u*2*math.pi))), 10, 1)
 def tina(q, m):   # butaca baja, redonda por detrás
     te, ma = m['tela'], MAR[m['marco']]; R = .35; an = lambda u: math.pi*(-.12+1.24*u); h = lambda u: .62+.24*math.sin(math.pi*u)**1.4; X = lambda u, r: (math.cos(an(u))*r, .02+math.sin(an(u))*r*.98)
     rejilla(q, 'capitone:'+te, lambda u, v: (*X(u, R-.07+.04*v-.02*math.sin(math.pi*v)), .42+v*(h(u)-.42)), 22, 5, (6, 1.6), -1); rejilla(q, 'tela:'+te, lambda u, v: (*X(u, R+.01), .2+v*(h(u)-.2)), 22, 2); rejilla(q, 'tela:'+te, lambda u, v: (*X(u, R-.03+.04*v), h(u)), 22, 1, lado=-1); [rejilla(q, 'tela:'+te, lambda u, v: (*X(e, R-.07+.08*u), .2+v*(h(e)-.2)), 1, 2, lado=l) for e, l in ((0, 1), (1, -1))]
     tubo(q, ma, [(*X(u, R-.005), h(u)+.015) for u in np.linspace(0, 1, 25)], .03, 7); concha(q, ma, (0, R+.0, h(.5)+.03), .075)
     for s in (-1, 1): x, y = X(0 if s > 0 else 1, R-.01); espiral(q, ma, (x, y-.02, .6), .05, 'y', -s, 1.1, .016, 10); tubo(q, ma, curvo([(x, y-.02, .58), (x-s*.035, y-.04, .42), (x, y-.02, .22)], 4), .024, 6); cabriola(q, ma, s*.29, -.27, .22, s); cabriola(q, ma, s*.2, .26, .22, s, 1, .024)
-    cojin(q, 'tela:'+te, (-.29, -.33, .24), (.29, .28, .47), .09, .25, .03); rejilla(q, ma, lambda u, v: (-.3+.6*u, -.335, .18+.03*math.cos(u*2*math.pi)+v*.09), 10, 1)
+    tapizado(q, (.285, .3), .12, .24, .475, 'tela:'+te, 'tela:'+te, .04, .035, 12, .012, 'tela:'+te, None, .005, f=lambda p: (p[0], p[1]-.03, p[2])); rejilla(q, ma, lambda u, v: (-.3+.6*u, -.335, .18+.03*math.cos(u*2*math.pi)+v*.09), 10, 1)
 def silla(q, m):   # silla de medallón con brazos
     te, ma = m['tela'], MAR[m['marco']]; y = lambda z: .2+(z-.45)*.16; ov = lambda a, k=1: (math.sin(a)*.215*k*(1+.12*math.cos(a)), .73+math.cos(a)*.245*k)
     for l, r in ((1, 'capitone:'), (-1, 'tela:')): rejilla(q, r+te, lambda u, v: (lambda p: (p[0], y(p[1])-.0-(.045*(1-v*v) if l > 0 else -.035), p[1]))(ov(2*math.pi*u, v)), 20, 3, (1, 1), l)
@@ -119,19 +126,69 @@ def mesa(q, m):
         for y in (-.22, .22):
             if m.get('lisa'): caja(q, ma, (x-.032, y-.032, 0), (x+.032, y+.032, h))
             else: torno(q, ma, (x, y, 0), PATA, 8); caja(q, ma, (x-.034, y-.034, .31), (x+.034, y+.034, h))
-def cubo(q, m): cojin(q, 'tela:'+m['tela'], (-.215, -.215, .012), (.215, .215, .44), .035, .4, .012, 'botones:'+m['tela'])
-def puff(q, m):
-    te = 'tela:'+m['tela']; ad = m['adorno']; ma = MAR[m['pata']]
-    cojin(q, te, (-.215, -.215, .16), (.215, .215, .44), .04, .3, .012, 'botones:'+m['tela'] if ad == 'cuadro' and m['tela'] == '#7a3f9e' else None)
-    for x in (-.17, .17):
-        for y in (-.17, .17): caja(q, ma, (x-.035, y-.035, 0), (x+.035, y+.035, .17))
-    caja(q, ma, (-.2, -.2, .13), (.2, .2, .175)); cj = lambda z: [(math.cos(a)*.0, 0, z) for a in ()]
-    if ad.startswith('andino'):
-        for z, d in ((.4565, .2),): plano(q, ad, [(-.2, -.12, z-.005), (.2, -.12, z-.005), (.2, .12, z-.005), (-.2, .12, z-.005)], ((0, 0), (1.2, 0), (1.2, 1), (0, 1)))
-        for s in (-1, 1): plano(q, ad, [(.217, -.12, .2), (.217, .12, .2), (.217, .12, .42), (.217, -.12, .42)] if s < 0 else [(-.217, .12, .2), (-.217, -.12, .2), (-.217, -.12, .42), (-.217, .12, .42)], ((0, 0), (1, 0), (1, .8), (0, .8)))
-    elif ad == 'boton': bola(q, te, (0, 0, .452), .03, 8, 4, (1, 1, .35)); tubo(q, 'tela:'+m['tela'], [(math.cos(a)*.075, math.sin(a)*.075, .449) for a in np.linspace(0, 2*math.pi, 17)], .006, 4)
-    elif ad == 'cuadro':
-        for r, z, c in ((.065, .4545, '#141416'), (.03, .4555, '#e8862e' if m['tela'] != '#d9622a' else '#d42f7a')): plano(q, 'tela:'+c, [(-r, -r, z), (r, -r, z), (r, r, z), (-r, r, z)])
+def cuadro_(n, me, r):   # malla cuadrada de n x n con las esquinas redondeadas; me = medio lado (x, y)
+    g = np.linspace(-1, 1, n+1); g = np.sign(g)*(1-(1-np.abs(g))**1.15); P_ = []
+    for u in g:
+        for v in g:
+            p = np.array([u*me[0], v*me[1]]); c = np.clip(p, [r-me[0], r-me[1]], [me[0]-r, me[1]-r]); d = p-c; L = np.hypot(*d); P_.append(c+d*(np.abs(d).max()/L) if L > 1e-9 else p)
+    k = n+1; borde = [i*k for i in range(n)]+[n*k+j for j in range(n)]+[(n-i)*k+n for i in range(n)]+[n-j for j in range(n)]   # vuelta al borde, contra el reloj
+    return np.array(P_), [[i*k+j, (i+1)*k+j, (i+1)*k+j+1, i*k+j+1] for i in range(n) for j in range(n)], borde
+def tapizado(q, me, r, z0, z1, tapa, lado, corona=.02, canto=.02, n=12, panza=.006, vivo=None, vivo2=None, grueso=.0065, forma=None, f=None, uvt=None, cae=0):
+    """Cojín o puff: tapa abombada, costados con algo de panza y ribete en la costura. forma(x, y) suma relieve; f lleva cada punto a su sitio. Devuelve la altura de la tapa."""
+    f = f or (lambda p: p); P_, F, B = cuadro_(n, me, r); me = np.array(me, float)
+    def alto(x, y): qx, qy = abs(x)-me[0]+r, abs(y)-me[1]+r; e = r-math.hypot(max(qx, 0), max(qy, 0))-min(max(qx, qy), 0); u, v = min(1, abs(x)/me[0]), min(1, abs(y)/me[1]); return z1-canto*(1-math.sqrt(max(0, 1-(1-min(1, max(0, e)/canto))**2)))+corona*((1-u**2.6)*(1-v**2.6))**.8+(forma(x, y) if forma else 0)
+    V = [(x, y, alto(x, y)) for x, y in P_]; U = [(.5+x/me[0]*.5, .5+y/me[1]*.5) for x, y in P_]
+    if cae: k = len(V); m_ = len(B); V += [(*P_[i], z1-canto-cae) for i in B]; U += [U[i] for i in B]; F = F+[[B[i], k+i, k+(i+1) % m_, B[(i+1) % m_]] for i in range(m_)]   # la tapa baja un poco por el costado
+    pieza(q, tapa, [f(p) for p in V], F, uvt(P_) if uvt else U, True, True); zb = z1-canto-cae; R = P_[B]; C_ = R*0; k = len(B); L = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(np.vstack([R, R[:1]]), axis=0).T))])
+    cen = np.clip(R, [r-me[0], r-me[1]], [me[0]-r, me[1]-r]); no = R-cen; no = no/np.maximum(np.hypot(no[:, 0], no[:, 1]), 1e-9)[:, None]; W_, G, H = [], [], 4
+    for h in range(H+1):
+        t = h/H
+        for i in range(k+1): p = R[i % k]+no[i % k]*panza*math.sin(math.pi*t); W_.append((p[0], p[1], zb+(z0-zb)*t)); G.append((t*(zb-z0)/.24, L[i]/.24))
+    pieza(q, lado, [f(p) for p in W_], [[h*(k+1)+i, (h+1)*(k+1)+i, (h+1)*(k+1)+i+1, h*(k+1)+i+1] for h in range(H) for i in range(k)], G if lado.startswith('andino') else None, True, True)
+    for v, z in ((vivo, zb), (vivo2, z0+.004)):
+        if v: tubo(q, v, [f((R[i % k][0]+no[i % k][0]*.002, R[i % k][1]+no[i % k][1]*.002, z+.0015*math.sin(i*1.7))) for i in range(k+1)], grueso, 5)
+    return alto
+def tela_(c): return c if c.startswith('andino') else 'tela:'+c
+def sobre(q, mat, alto, x0, y0, x1, y1, uv, n=6, d=.0022, m=1):   # parche pegado encima de la tapa
+    rejilla(q, mat, lambda u, v: (lambda x, y: (x, y, alto(x, y)+d))(x0+(x1-x0)*u, y0+(y1-y0)*v), n, m, uv, 1)
+    k = LOTE[(q, mat.partition(':')[0])]; e = k[-1]; k[-1] = (e[0], e[1], [(a_+uv[2] if len(uv) > 2 else a_, b_+(uv[3] if len(uv) > 3 else 0)) for a_, b_ in e[2]], e[3], e[4])
+def disco(q, mat, alto, x, y, r, uv, n=12, sube=.003, esc=1):   # botón o medallón de tejido
+    V, F, U = [(x, y, alto(x, y)+sube+.001)], [], [uv]
+    for k, z in ((.6, .85), (1, 0)): V += [(lambda px, py: (px, py, alto(px, py)+.0012+sube*z))(x+math.cos(2*math.pi*i/n)*r*k, y+math.sin(2*math.pi*i/n)*r*k) for i in range(n)]; U += [(uv[0]+math.cos(2*math.pi*i/n)*r*k/.24*esc, uv[1]+math.sin(2*math.pi*i/n)*r*k/.24*esc) for i in range(n)]
+    F = [[0, 1+i, 1+(i+1) % n] for i in range(n)]+[[1+i, 1+n+i, 1+n+(i+1) % n, 1+(i+1) % n] for i in range(n)]; pieza(q, mat, V, F, U, True, True)
+def cubo(q, m):   # puff cuadrado de terciopelo, hasta el piso: con nueve botones, o liso con tachuelas abajo
+    te = 'tela:'+m['tela']; h = .218
+    if m.get('liso'):
+        tapizado(q, (h, h), .028, .012, .445, te, te, .016, .022, 10, .004, te, None, .005)
+        for s in (0, 90, 180, 270):
+            with lugar(0, 0, 0, s): [bola(q, 'oro:#8d8468', (-.2+i*.4/15, -h-.002, .05), .0055, 4, 2) for i in range(16)]   # tachuelas
+        return
+    from texturas import alto_mechado
+    tapizado(q, (h, h), .034, .012, .45, 'mechado:'+m['tela'], te, .016, .032, 18, .007, forma=lambda x, y: -.017*(1-float(alto_mechado(x/h*.5/.27, y/h*.5/.27)))*min(1, max(0, h-max(abs(x), abs(y)))/.04), cae=.012)
+def puff(q, m):   # puff con patas, copiado de las fotos: tapa, costado, ribete y adorno
+    h, ma, ad, tj = .222, MAR[m['pata']], m['adorno'], m.get('tejido', 'andinoR'); tapa, lado, vivo = tela_(m['tapa']), tela_(m['lado']), m['vivo']; sin = vivo == m['lado'] and ad == 'banda'
+    al = tapizado(q, (h, h), .03, .175, .445, tapa, lado, .02, .018, 12, .006, None if sin else 'tela:'+vivo, 'tela:'+m['vivo2'] if 'vivo2' in m else None, uvt=(lambda P_: [(x/.24, y/.3) for x, y in P_]) if tapa.startswith('andino') else None)
+    for x in (-1, 1):
+        for y in (-1, 1): a, b = sorted((x*(h-.004), x*(h-.07))); c, d = sorted((y*(h-.004), y*(h-.07))); caja(q, ma, (a, c, 0), (b, d, .18))
+    caja(q, ma, (-h+.012, -h+.012, .135), (h-.012, h-.012, .178))
+    if ad == 'parche':
+        for r, c in (((.058, m['c1']), (.027, m['c2'])) if 'c2' in m else ((.031, m['c1']),)): sobre(q, 'tela:'+c, al, -r, -r, r, r, (.2, .2), 3, .0025 if r != .027 else .0045, 3)
+    elif ad == 'medallon': disco(q, tj, al, 0, 0, .042, (.4, .3), 18, .004)
+    elif ad == 'puntos':
+        for i in range(4):
+            for j in range(6): disco(q, tj, al, -.115+j*.043+(.0215 if i % 2 else 0)-.005, -.07+i*.047, .0115, ((i*6+j)*.37 % 1, .3+.4*((i*7+j*5) % 11)/11), 8, .004, 2.2)
+    elif ad == 'banda':
+        c, w = m.get('corre', 0), .098; v0, v1 = (.285, .97) if tj == 'andinoA' else (0, .82); A_ = [(x, al(x, 0)) for x in np.linspace(-h, h, 13)]; pts = [(-h-.0085, .19), (-h-.01, .3), (-h-.0065, .415)]+[(x, z+.0025) for x, z in A_[1:-1]]+[(h+.0065, .415), (h+.01, .3), (h+.0085, .19)]
+        l = np.concatenate([[0], np.cumsum([math.dist(a, b) for a, b in zip(pts, pts[1:])])])/.24; n = len(pts); V, U = [], []
+        for (x, z), t in zip(pts, l):
+            for e in (0, 1): V.append((c-w+2*w*e, x, z)); U.append((t, v0+(v1-v0)*e))
+        pieza(q, tj, V, [[2*i, 2*i+1, 2*i+3, 2*i+2] for i in range(n-1)], U, True, True)
+def lumbar(q, c, a, b, g, f):   # cojín suelto de lino, con las puntas marcadas
+    n = 14; U = np.linspace(-1, 1, n+1)
+    for s in (1, -1):
+        def p(u, v): u, v = 2*u-1, 2*v-1; k = max(0, (1-u**4)*(1-v**4))**.45; return f((a*u*(1-.05*(1-v*v)), b*v*(1-.1*(1-u*u)), s*g*k*(1+.05*math.sin(u*9+v*4))))
+        rejilla(q, 'lino:'+c, p, 18, 10, (2*a/.3, 2*b/.3), s)
+    tubo(q, 'lino:'+c, [f((a*u*(1-.05*(1-v*v)), b*v*(1-.1*(1-u*u)), 0)) for u, v in [(x, -1) for x in np.linspace(-1, 1, 13)]+[(1, y) for y in np.linspace(-1, 1, 7)[1:]]+[(x, 1) for x in np.linspace(1, -1, 13)[1:]]+[(-1, y) for y in np.linspace(1, -1, 7)[1:]]], .0045, 4)
 def banco(q, m): torno(q, 'acero', (0, 0, 0), [(0, .02), (.19, .018), (.2, 0)], 16); torno(q, 'acero', (0, 0, .015), [(.045, 0), (.025, .05), (.025, .66), (.09, .7)], 9); tubo(q, 'acero', [(math.cos(a)*.15, math.sin(a)*.15, .3) for a in np.linspace(0, 2*math.pi, 17)], .011, 5); [tubo(q, 'acero', [(0, 0, .3), (math.cos(a)*.15, math.sin(a)*.15, .3)], .008, 4) for a in (0, 2.09, 4.19)]; torno(q, 'cuero:#1a1a1c', (0, 0, .71), [(.15, 0), (.185, .015), (.19, .05), (.17, .075), (.08, .085), (0, .087)], 16)
 def esquinero(q, m, a=1.85, b=1.65):   # sofá gris en L, sin brazos
     te = '#3d3d44'; t = 'tela:'+te; c = lambda l, z=.4: 'capitone:'+te

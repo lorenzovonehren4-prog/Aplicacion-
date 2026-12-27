@@ -1,4 +1,4 @@
-# Cocina escondida, entre el pasillo verde y azul y las botellas. Es imaginada: todavía no hay fotos. Todo se dibuja con la pared en y=0, mirando hacia -y.
+# Cocina escondida, a la derecha del pasillo que sale de la barra. Es imaginada: todavía no hay fotos. Todo se dibuja con la pared en y=0, mirando hacia -y.
 from base import *
 AC, NE, GR = 'acero', 'laca:#17181a', 'laca:#8f959a'
 def olla(q, x, y, z, r=.15, h=.2, c='acero', tapa=True):
@@ -35,7 +35,7 @@ def aji(q, x, y, z, cols, n=30):   # ristra colgada
     tubo(q, 'tela:#b59a6a', [(x, y, z+.05), (x, y, z-n*.017)], .007, 4)
     for i in range(n): a = i*2.4; h = z-i*.017; c = cols[i % len(cols)]; d = (math.cos(a), math.sin(a)*.8); tubo(q, 'laca:'+c, [(x+d[0]*.012, y+d[1]*.012, h), (x+d[0]*.045, y+d[1]*.045, h-.015), (x+d[0]*.06, y+d[1]*.06, h-.06), (x+d[0]*.05, y+d[1]*.05, h-.1)], [.007, .013, .01, .002], 6)
 def todo(q='cocina'):
-    N, S, OE = 14.575, 11.695, -13.975
+    N, S, OE = 21.975, 15.025, -13.975
     with lugar(0, N):   # línea de fuego, con campana
         fogon(q, -10.98); fogon(q, -9.74); meson(q, -9.1, -7.37)
         olla(q, -11.38, -.2, .925, .17, .26); olla(q, -10.98, -.47, .925, .13, .13, tapa=False); olla(q, -10.58, -.2, .925, .15, .2); sarten(q, -11.38, -.47, .925, 25); sarten(q, -10.14, -.47, .925, -12, .16); barro(q, -9.74, -.2, .925, 1.05); olla(q, -9.34, -.2, .925, .16, .3); sarten(q, -9.34, -.47, .925, 20, .13)
@@ -63,11 +63,11 @@ def todo(q='cocina'):
         for i in range(8): torno(q, 'laca:#efece4', (11.95+i % 4*.13, -.12-.12*(i//4), 1.44), [(0, 0), (.03, 0), (.042, .05), (.044, .085), (.038, .085), (.034, .01), (0, .01)], 11)
         for i, (r, h) in enumerate(((.13, .15), (.15, .2), (.12, .12), (.16, .22), (.14, .17))): olla(q, 9.5+i*.42, -.165, 1.84, min(r, .14), h, tapa=i % 2 == 0)
         for i in range(4): barro(q, 11.75+i*.27, -.16, 1.84, [.8, .62, .75, .6][i], ['#a5532f', '#7c3a22'][i % 2])
-        x = 6.05; caja(q, AC, (x-.64, -.68, .1), (x+.64, -.02, 2.05), .35)   # refrigeradora de dos puertas
+        x = 8.1; caja(q, AC, (x-.64, -.68, .1), (x+.64, -.02, 2.05), .35)   # refrigeradora de dos puertas
         for s in (-1, 1): a, b = sorted((x+s*.006, x+s*.635)); cojin(q, AC, (a, -.725, .3), (b, -.68, 2.0), .012, .35); tubo(q, NE, [(x+s*.06, -.725, .95), (x+s*.06, -.765, .97), (x+s*.06, -.765, 1.45), (x+s*.06, -.725, 1.47)], .012, 7)
         caja(q, NE, (x-.6, -.7, .12), (x+.6, -.67, .27)); [torno(q, NE, (x+u*.55, y, 0), [(.03, 0), (.025, .1)], 8) for u in (-1, 1) for y in (-.6, -.1)]; caja(q, 'luz:#9fd3e6', (x+.4, -.7, 2.01), (x+.52, -.686, 2.04))
         cojin(q, 'madera:#c08a4c', (x-.45, -.5, 2.055), (x-.02, -.15, 2.3), .02, .3); barro(q, x+.3, -.32, 2.055, 1.15)
-    with lugar(OE, 13.1, 0, 90):   # andamio gris con ollas y sacos
+    with lugar(OE, 18.15, 0, 90):   # andamio gris con ollas y sacos
         for x in (-1.25, 0, 1.25):
             for y in (-.44, -.03): caja(q, GR, (x-.018, y-.018, 0), (x+.018, y+.018, 2.15), .6)
         for z in (.15, .62, 1.09, 1.56, 2.03): caja(q, GR, (-1.27, -.46, z), (1.27, -.01, z+.025), .4)
@@ -76,4 +76,15 @@ def todo(q='cocina'):
         for i in range(6): barro(q, -1.05+i*.42, -.23, 1.116, [1.15, .9, 1.05, .8, 1.1, .95][i], ['#a5532f', '#7c3a22', '#b8683a'][i % 3])
         for i in range(17): frasco(q, -1.13+i*.14, -.3+.12*(i % 2), 1.586, ['#7a4a2a', '#d9a52c', '#e6dcc2', '#b8451f', '#3d2a20'][i % 5], .2+.05*(i % 3 == 0))
         for i in range(4): cojin(q, 'madera:'+['#b98a55', '#a87a48'][i % 2], (-1.2+i*.62, -.42, 2.056), (-.68+i*.62, -.06, 2.3+.06*(i % 3)), .01, .5)
-    for x in (-11.2, -8.2): tubo(q, NE, [(x, 13.1, 4.1), (x, 13.1, 3.22)], .008, 5); torno(q, 'laca:#1f5b4c', (x, 13.1, 2.98), [(.2, 0), (.19, .05), (.09, .17), (.04, .24), (0, .25)], 18); rejilla(q, 'laca:#f3efe4', lambda u, v: (x+math.cos(u*2*math.pi)*(.02+.176*v), 13.1+math.sin(u*2*math.pi)*(.02+.176*v), 3.2-.21*v), 18, 3); bombilla(q, (x, 13.1, 3.0), .4, .04)
+    with lugar(0, 18.55):   # isla de trabajo en el centro, por los dos lados
+        meson(q, -11.4, -8.3); caja(q, 'madera:#b77a45', (-11.35, -.62, .9), (-10.45, -.08, .935), .4); caja(q, 'laca:#e8e6df', (-10.3, -.55, .9), (-9.75, -.2, .922), .4)
+        [bola(q, 'pintura:'+['#6f9a2c', '#86ad35'][i % 2], (-11.2+.075*(i % 5), -.5+.08*(i//5), .963), .03, 9, 6) for i in range(10)]; [bola(q, 'pintura:#8c3355', (-10.7+.08*(i % 2), -.45+.1*(i//2), .97), .042, 9, 6, (1, 1, .85)) for i in range(5)]
+        for i in range(5): torno(q, 'laca:#f1efe9', (-9.5+i*.24, -.2, .9), [(0, 0), (.05, 0), (.095, .05), (.1, .062), (.09, .055), (.045, .012), (0, .012)], 16)
+        platos(q, -9.4, -.48, .9, 10, .13); platos(q, -9.05, -.48, .9, 6, .13, '#3f7f8a'); platos(q, -8.7, -.48, .9, 12, .12)
+        for i, (r, h) in enumerate(((.2, .28), (.17, .22), (.19, .3), (.15, .18))): olla(q, -11.05+i*.6, -.32, .305, r, h)
+        [cojin(q, 'madera:#b98a55', (-8.85, -.55, .305+.2*i), (-8.45, -.12, .49+.2*i), .01, .5) for i in range(2)]
+    with lugar(0, 18.55, 0, 180):
+        meson(q, 8.3, 11.4); cojin(q, 'madera:#b77a45', (8.55, -.55, .9), (9.05, -.2, .93), .012, .4); caja(q, AC, (8.86, -.5, .931), (8.89, -.27, .934)); caja(q, NE, (8.855, -.6, .93), (8.895, -.49, .95)); cesta(q, 9.4, -.33, .9, .18, ['#e2bf3c', '#d9a92a', '#b8322a'], 18, .042); cesta(q, 9.85, -.33, .9, .17, ['#efe2b0', '#d9c9a2'], 12, .046)
+        for i in range(6): torno(q, AC, (10.3+i % 3*.25, -.2-.25*(i//3), .9), [(0, 0), (.08, 0), (.11, .07), (.115, .075), (.105, .072), (.075, .01), (0, .01)], 16); bola(q, 'pintura:'+['#e7d3a1', '#4c7a2a', '#d97a1f', '#c23a2c', '#efe9d8', '#7a2a4a'][i], (10.3+i % 3*.25, -.2-.25*(i//3), .93), .085, 10, 5, (1, 1, .45))
+        for i in range(4): barro(q, 8.75+i*.62, -.32, .305, [1.15, .95, 1.2, 1][i], ['#a5532f', '#8c4427'][i % 2])
+    for x in (-10.75, -8.95): tubo(q, NE, [(x, 18.55, 4.1), (x, 18.55, 2.92)], .008, 5); torno(q, 'laca:#1f5b4c', (x, 18.55, 2.68), [(.2, 0), (.19, .05), (.09, .17), (.04, .24), (0, .25)], 18); rejilla(q, 'laca:#f3efe4', lambda u, v: (x+math.cos(u*2*math.pi)*(.02+.176*v), 18.55+math.sin(u*2*math.pi)*(.02+.176*v), 2.9-.21*v), 18, 3); bombilla(q, (x, 18.55, 2.7), .4, .04)

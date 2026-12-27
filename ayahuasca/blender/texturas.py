@@ -8,24 +8,32 @@ def gris(a): return Image.fromarray(np.round(np.clip(a, 0, 1)*255).astype(np.uin
 def bulto(a, b, hondo=1, linea=1):   # forma del acolchado: (a, b) enteros = botón; las líneas a o b enteras son los pliegues. 0 hondo … 1 lomo
     fa, fb = np.abs(a-np.round(a)), np.abs(b-np.round(b)); d = np.hypot(fa, fb); e = np.minimum(fa, fb); lomo = (np.sin(np.pi*a)**2*np.sin(np.pi*b)**2)**.3
     return np.clip(.5+.5*lomo-linea*.2*np.exp(-e/.045)*(.4+.6*np.exp(-d/.2))-hondo*.36*np.exp(-(d/.12)**1.3), 0, 1)
-def capitone(D, nom, diag):   # rombos con pliegue y botón (respaldos) o cuadros con botones (puffs)
+def capitone(D, nom, diag=True):   # rombos con pliegue y botón (respaldos)
     n = 512; y, x = np.mgrid[:n, :n]/n; a, b = (x+y, x-y) if diag else (x*4, y*4); h = bulto(a, b, 1, 1 if diag else .3)
     da, db = a-np.round(a), b-np.round(b); d = np.hypot(da, db); t = np.arctan2(db, da); r = np.random.default_rng(2); h = h+.07*np.sin(t*7+np.round(a)*2+np.sin(t*3)*1.3)*np.exp(-d/.13)*(1-np.exp(-(d/.05)**2)); h = nd.gaussian_filter(h, 1.6, mode='wrap')
     bo = d < (.042 if diag else .055); h[bo] = h[bo]*.3+.42; normal(h, 24 if diag else 13).save(f'{D}/{nom}_n.png'); c = .3+.7*np.clip(h*1.05, 0, 1)**1.5; c[bo] = .82; c *= 1+.02*r.standard_normal((n, n)); gris(nd.gaussian_filter(c, .6, mode='wrap')).save(f'{D}/{nom}.png')
 def azulejo(D):   # mayólica blanca de cocina, 6 x 6
     n = 768; k = 6; y, x = np.mgrid[:n, :n]/n*k; r = np.random.default_rng(9); e = np.minimum(np.minimum(x % 1, 1-x % 1), np.minimum(y % 1, 1-y % 1)); t = r.uniform(.93, 1, (k, k))[y.astype(int), x.astype(int)]
     gris(np.where(e < .018, .62, t*(1-.12*np.exp(-(e-.018)/.02)))).save(D+'/azulejo.png'); normal(np.clip(e/.05, 0, 1)**.6, 5).save(D+'/azulejo_n.png')
-def andino(D, nom, cols, sem):
-    r = np.random.default_rng(sem); im = Image.new('RGB', (256, 256)); d = ImageDraw.Draw(im); y = 0
-    while y < 256:
-        c = cols[r.integers(len(cols))]; h = int(r.choice([4, 6, 8, 14, 18])); d.rectangle([0, y, 256, y+h], fill=c)
-        if h >= 14:
-            c2 = cols[r.integers(len(cols))]; m = y+h/2
-            for i in range(17): x = i*16; d.polygon([(x-6, m), (x, y+2), (x+6, m), (x, y+h-2)], outline=c2, fill=c2 if i % 2 else None)
-        elif h == 8:
-            for i in range(0, 256, 8): d.rectangle([i, y+2, i+3, y+5], fill=cols[r.integers(len(cols))])
-        y += h
-    a = np.array(im).astype(float); a *= .82+.18*(np.indices((256, 256)).sum(0) % 2)[..., None]; Image.fromarray(a.astype(np.uint8)).save(f'{D}/{nom}.png')
+def mechado(D):   # tapa de los puffs de terciopelo: nueve botones hundidos y pliegues suaves entre ellos
+    n = 512; y, x = np.mgrid[:n, :n]/(n-1); a, b = (x-.5)/.27, (y-.5)/.27; h = alto_mechado(a, b); r = np.random.default_rng(6); d = np.hypot(a-np.clip(np.round(a), -1, 1), b-np.clip(np.round(b), -1, 1)); t = np.arctan2(b-np.clip(np.round(b), -1, 1), a-np.clip(np.round(a), -1, 1))
+    h = h+.05*np.sin(t*6+np.round(a)*2+np.round(b))*np.exp(-d/.16)*(1-np.exp(-(d/.06)**2)); normal(nd.gaussian_filter(h, 2), 9).save(D+'/mechado_n.png'); c = (.5+.5*np.clip(h, 0, 1)**1.1)*pelo(n, 6); c[d < .05] = .72; gris(nd.gaussian_filter(c, .7)).save(D+'/mechado.png')
+def alto_mechado(a, b):   # 0 en el botón … 1 en el lomo; también da la forma de la malla
+    fa, fb = a-np.clip(np.round(a), -1, 1), b-np.clip(np.round(b), -1, 1); d = np.hypot(fa, fb); bor = np.clip((1.62-np.maximum(np.abs(a), np.abs(b)))/.5, 0, 1); pl = np.exp(-(np.minimum(np.abs(fa), np.abs(fb))/.07)**2)*.2*bor*np.exp(-d/.45)*1.5
+    return np.clip(1-.8*np.exp(-(d/.2)**1.5)-pl, 0, 1)
+def pelo(n, sem):   # el terciopelo se ve más claro o más oscuro según cómo quedó peinado
+    r = np.random.default_rng(sem); g = lambda s: (lambda q: q/(q.std()+1e-9))(nd.gaussian_filter(r.standard_normal((n, n)), s, mode='wrap')); m = np.tanh(g((26, 40))*1.1)*.055+g((9, 5))*.02+g(.8)*.018; return np.clip(.9+m, .6, 1)
+def andino(D, nom, tiras, sem=1):   # tejido andino: tiras finas con grecas de hilo. Cada tira: (tipo, alto, fondo, hilo)
+    r = np.random.default_rng(sem); n = 512; o = np.zeros((n, n, 3)); y = i = 0; H = lambda c: np.array([int(c[k:k+2], 16) for k in (1, 3, 5)], float)
+    x = np.arange(n)
+    while y < n:
+        t, h, a, b = tiras[i % len(tiras)]; i += 1; h = min(h, n-y); v = np.arange(h)[:, None]; A, B = H(a), H(b); X = x[None, :]
+        if t == 'l': m = np.zeros((h, n), bool)
+        elif t == 'p': m = ((X//8) % 2 == 0) & (v >= 2) & (v < h-2)                              # puntadas
+        elif t == 'd': m = (((X+v//3*0) % 16) < 9) & (v >= 1) & (v < h-1) & ((X//16+0*v) % 2 == 0) | ((X % 16 > 5) & (X % 16 < 10) & (np.abs(v-h/2) < 1.5))
+        else: k = np.abs((X % 24)-12)/12*h; m = np.abs(v-k) < 2.6                                    # zigzag
+        o[y:y+h] = np.where(m[..., None], B, A); y += h
+    hilo = .8+.2*(((x[None, :]//2+np.arange(n)[:, None]//2) % 2)); o *= hilo[..., None]*(1+.03*r.standard_normal((n, n)))[..., None]; Image.fromarray(np.clip(o, 0, 255).astype(np.uint8)).save(f'{D}/{nom}.png')
 def madera(W): return np.array(Image.open(W+'/texturas/dark_wood_diff.jpg').convert('L').resize((1024, 1024))).astype(float)/255
 def duelas(D, w):
     r = np.random.default_rng(4); n = 1024; o = np.zeros((n, n)); k = 16; p = n//k
@@ -98,8 +106,13 @@ def frascos(W, D):   # recorta 42 frascos de la foto enderezada
             for c, x in enumerate((388, 452, 505, 560, 614, 672, 723)): x_, y_ = x*1.818, y*1.818; o.paste(im.crop([int(v) for v in (x_-36, y_-42, x_+36, y_+42)]).resize((84, 96), Image.LANCZOS), (c*84, r*96))
     o.save(D+'/frasco.png')
 def todo(W):
-    D = W+'/propias'; os.makedirs(D, exist_ok=True); w = madera(W); varias(W, D, w); frascos(W, D); capitone(D, 'capitone', True); capitone(D, 'botones', False)
-    andino(D, 'andinoR', ['#d8267e', '#f06aa8', '#7a1f5c', '#f2b23a', '#ffffff', '#b01860'], 3); andino(D, 'andinoA', ['#2c6fbe', '#58b7d8', '#7a3f9e', '#e8e4da', '#d85a9a', '#1f3f7a'], 5); andino(D, 'andinoM', ['#c8353a', '#e9b53c', '#2d8a78', '#3b3f8f', '#efe6d2', '#d9548f'], 8)
+    D = W+'/propias'; os.makedirs(D, exist_ok=True); w = madera(W); varias(W, D, w); frascos(W, D); capitone(D, 'capitone'); mechado(D); gris(pelo(512, 3)).save(D+'/terciopelo.png'); i, j = np.mgrid[:512, :512]; gris((.75+.25*pelo(512, 8))*(.86+.09*np.sin(i*2*np.pi/6)*np.sign(np.sin(j*2*np.pi/12))+.05*np.sin(j*2*np.pi/6))).save(D+'/lino.png')
+    A, L, C, Y, M, R, K, T, O = '#2a4a9c', '#9c8cc0', '#ece4d4', '#dcc548', '#7a3a78', '#c8385a', '#22284e', '#3f8f9c', '#d9792c'
+    andino(D, 'andinoM', [('p', 14, A, C), ('l', 5, Y, Y), ('d', 14, L, M), ('l', 4, C, C), ('p', 12, M, C), ('l', 5, A, A), ('p', 14, L, R), ('l', 4, Y, Y), ('d', 14, C, A), ('l', 5, R, R), ('p', 12, L, C), ('l', 6, T, T)])
+    andino(D, 'andinoA', [('l', 60, '#1c2f6c', K), ('p', 12, A, C), ('l', 5, C, C), ('d', 16, O, C), ('l', 5, A, A), ('p', 14, L, C), ('l', 5, R, R), ('d', 16, C, A), ('l', 5, O, O), ('p', 14, M, C), ('l', 5, C, C), ('d', 16, L, K), ('l', 5, A, A), ('p', 12, O, K), ('l', 5, C, C), ('d', 16, A, Y), ('l', 5, R, R), ('p', 14, C, M), ('l', 5, A, A), ('d', 16, O, C), ('l', 5, C, C), ('p', 14, L, A), ('l', 5, O, O), ('d', 16, C, R), ('l', 5, A, A), ('p', 14, M, Y), ('l', 5, C, C), ('p', 12, A, C), ('l', 160, '#1c2f6c', K)])
+    P, F, V, N = '#c9356f', '#e58aa8', '#7c2550', '#3a1a34'
+    andino(D, 'andinoR', [('p', 14, P, Y), ('l', 4, N, N), ('d', 14, F, V), ('l', 4, Y, Y), ('p', 14, V, F), ('l', 4, P, P), ('p', 12, P, C), ('l', 4, N, N), ('d', 14, O, V), ('l', 4, F, F), ('p', 14, F, N), ('l', 5, V, V)])
+    andino(D, 'andinoN', [('p', 14, '#d2541c', Y), ('l', 4, V, V), ('d', 14, '#b8341f', O), ('l', 4, Y, Y), ('p', 14, O, R), ('l', 5, '#a02a1c', N), ('p', 12, R, Y), ('l', 4, O, O), ('d', 14, '#d2541c', V), ('l', 4, F, F)])
     azulejo(D); duelas(D, w); puertas(D, w); calado(D, w); roseton(D); flecos(D); f = W+'/fotos/garrafones.json'; licores(D, json.load(open(f)) if os.path.exists(f) else [[200, 90, 60]]*168)
 if __name__ == '__main__':
     import sys; todo(sys.argv[1])
