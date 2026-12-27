@@ -4,7 +4,7 @@ Página de presentación con un recorrido 3D para el celular. Proyecto aparte: n
 
 **Estado:** el recorrido ya usa la casa real (segundo piso). Los cuartos salen de un dibujo, fotos y explicaciones; las medidas son aproximadas. Tienda, depósito, bar y asientos van vacíos porque faltan fotos. La fachada, el jardín, el patio y la cocina son supuestos. En el cuarto de las máscaras hay seis, cada una sobre su sofá: la del marco amarillo (`m5`) es provisional, una copia recoloreada de la morada, hasta tener su foto.
 
-El segundo piso es una cuadrícula de 3 × 3. Arriba: cocina, botellas (con el balcón afuera) y máscaras. Al medio: pasillo de la cocina con palos y tienda, barra, y pasillo de las máscaras con el bar. Abajo: trepador, vitrinas y asientos. La cocina sólo se abre al pasillo que sale de la barra; a las máscaras se entra por la puerta izquierda del lado derecho de la barra.
+El segundo piso es una cuadrícula de 3 × 3. Arriba: cocina, botellas (con el balcón afuera) y máscaras. Al medio: pasillo de la cocina con palos y tienda, barra y bar. El cuarto de las máscaras es un rectángulo largo que baja hasta el bloque del medio. Abajo: trepador, vitrinas y asientos. La cocina sólo se abre al pasillo que sale de la barra; a las máscaras se entra directo por la puerta izquierda del lado derecho de la barra; la otra lleva al bar.
 
 - `blender/plano.py`: la distribución (cuartos, muros, puertas, muebles, máscaras y ruta), en metros. Aquí se corrige; al correrlo desde esta carpeta escribe `plano.json`.
 - `blender/fotos.py <fotos> <carpeta>/fotos`: saca texturas de las fotos reales. Ni las fotos ni esas texturas se suben: el repositorio es público.

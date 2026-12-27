@@ -53,7 +53,7 @@ def pared(q, x, y, z, nx, ny):
     if q == 'vitrinas': return '#232226' if abs(nx) > .5 else '#c08a4c'
     if q == 'cocina' and z < 2.1: return 'azulejo:#f2efe6'
     if q == 'galeria' and abs(nx) > .5: return '#7d1f33'
-    return dict(botellas='#3c393d', mascaras='#29282a', barra='#ece2d0', pasocina='#ece2d0', pasmasc='#ece2d0', cocina='#ece4d2').get(q, '#d9d3c8' if CU[q].get('vacio') else '#dba04a')
+    return dict(botellas='#3c393d', mascaras='#29282a', barra='#ece2d0', pasocina='#ece2d0', cocina='#ece4d2').get(q, '#d9d3c8' if CU[q].get('vacio') else '#dba04a')
 
 # ---------- puertas, ventanas y molduras ----------
 def corridas(m, k, z=1):   # tramos de cada muro que dan a un mismo cuarto
@@ -64,7 +64,7 @@ def corridas(m, k, z=1):   # tramos de cada muro que dan a un mismo cuarto
         else: r.append([s, s, q])
     return [x for x in r if x[2] and x[1]-x[0] > .1]
 ZOC, CORN = [(.03, 0), (.03, .2), (.018, .235), (0, .24)], [(0, -.16), (.03, -.15), (.05, -.07), (.1, -.03), (.12, 0)]
-PRIO = ['botellas', 'vitrinas', 'trepador', 'mascaras', 'palos', 'barra', 'pasocina', 'pasmasc', 'cocina']
+PRIO = ['botellas', 'vitrinas', 'trepador', 'mascaras', 'palos', 'barra', 'pasocina', 'cocina']
 for m in P['muros']:
     a, u, n, L = base(m); o = lambda s, d, z: tuple(a+u*s+n*d+Vector((0, 0, z))); lado = {}
     for k in (1, -1):
@@ -300,8 +300,7 @@ for x, y in ((-3, 6.2), (3, 6.2), (-3, 13.4), (3, 13.4)): foco((x, y, 5), (x*.9,
 for s in (-1, 1): area((s*3.2, Y, 4.7), (s*4.7, Y, 7), 60, '#a34dff', 7, .5); area((0, Y+s*3.2, 4.7), (0, Y+s*4.7, 7), 60, '#7a4dff', 7, .5)
 area((0, Y, 3.1), (0, Y, 0), 130, '#ffd9a0', 2.8, 2.8); area((0, Y, 3.35), (0, Y, 7), 40, '#ff9a5a', 3, 3)
 for x in (-12.4, -9.4, -6.2): luz((x, 13.1, 3.7), 30, CAL)
-for x in (6.4, 8.8, 11.2): luz((x, 12.95, 3.7), 28, CAL)
-luz((14.2, 19, 1.8), 70, CAL); luz((8.6, 19.2, 3.9), 105, '#ffe2c8', .2); luz((8.4, 16.2, 3.8), 75, '#ffe2c8', .2)
+luz((14.2, 19, 1.8), 70, CAL); [luz((8.6, y, 3.85), 88, '#ffe2c8', .2) for y in (13.4, 16.6, 19.7)]
 for x in (-3.2, 0, 3.2): luz((x, -1.5, 3.55), 40, '#ffc98f')
 for x in (-3.2, 0, 3.2): luz((x, 21.1, 3.5), 32, '#ffc98f')
 for x, y in ((8.7, 8.2), (8.7, 1.2), (-12.5, 10.2), (-12.5, 7.9)): area((x, y, 4.1), (x, y, 0), 95 if x > 0 else 34, '#fff4e4', 2, 2)
