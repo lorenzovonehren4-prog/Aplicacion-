@@ -22,8 +22,8 @@ M = {
  'andinoR': dict(t=pr+'andinoR.png', r=.95), 'andinoA': dict(t=pr+'andinoA.png', r=.95), 'andinoM': dict(t=pr+'andinoM.png', r=.95),
  'hoja': dict(r=.7, doble=1), 'pasto': dict(t=tx+'leafy_grass_diff.jpg', m=2.5, r=.95), 'empedrado': dict(t=tx+'cobblestone_floor_08_diff.jpg', n=tx+'cobblestone_floor_08_nor.jpg', m=2, r=.7), 'terracota': dict(t=tx+'patio_tiles_diff.jpg', n=tx+'patio_tiles_nor.jpg', m=2.4, r=.6),
  'periodicos': dict(t=ft+'periodicos.png', r=.9), 'vidrio': dict(c='#9fb4bd', r=.05, vidrio=1),
- 'foco': dict(c='#ffe2b0', e=9), 'luz': dict(e=1), 'panel': dict(c='#fff8ee', e=1.5), 'licores': dict(t=pr+'licores.png', e=.95), 'vitrinas': dict(t=ft+'vitrinas.png', e=.8, ev=.9), 'frasco': dict(t=pr+'frasco.png', e=.85), 'flecos': dict(t=pr+'flecos.png', e=1.9, ev=1.15, doble=1), 'marcoLuz': dict(t=pr+'marcoLuz.png', e=1.25)}
-for i in range(5): M[f'mascara{i}'] = dict(t=f'{ft}m{i}.png', r=.35, a=1, b=1.35)
+ 'foco': dict(c='#ffe2b0', e=9), 'luz': dict(e=1), 'panel': dict(c='#fff8ee', e=1.5), 'licores': dict(t=pr+'licores.png', e=.95), 'vitrinas': dict(t=ft+'vitrinas.png', e=.8, ev=1), 'frasco': dict(t=pr+'frasco.png', e=.85), 'flecos': dict(t=pr+'flecos.png', e=1.9, ev=1.15, doble=1), 'marcoLuz': dict(t=pr+'marcoLuz.png', e=1.25)}
+for i in range(5): M[f'mascara{i}'] = dict(t=f'{ft}m{i}.png', r=.35, a=1, b=.75)
 MB = {}
 def material(n):
     if n in MB: return MB[n]

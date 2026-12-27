@@ -91,7 +91,7 @@ async function armar(avance) {
       m = new T.MeshBasicMaterial({ color: c.multiplyScalar(d.e), ...comun }); const mece = g.m === 'flecos' && !quieto;
       m.onBeforeCompile = s => { TINTE(s); if (mece) { s.uniforms.viento = viento; s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nuniform float viento;').replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed.xz += ( 1. - position.y ) * .0045 * sin( viento * 1.4 + position.zx * 26. + position.y * 3. );'); } }; m.customProgramCacheKey = () => 'luz' + mece;
     }
-    else if (d.vidrio) m = new T.MeshStandardMaterial({ color: 0x0c1418, roughness: .04, transparent: true, opacity: .2, depthWrite: false, side: lado });
+    else if (d.vidrio) m = new T.MeshStandardMaterial({ color: 0x0c1418, roughness: .04, transparent: true, opacity: .09, depthWrite: false, side: lado });
     else { m = new T.MeshStandardMaterial({ color: c, roughness: d.r, metalness: d.k || 0, ...comun }); m.defines = { ...m.defines, ...(d.v && { TERCIOPELO: 1 }), ...(d.e2 && { BRILLO: d.e2.toFixed(2) }) }; if (g.l === 'm') m.lightMap = lm; hornear(m, g.l, g.q, g.es); }
     if (d.t) m.map = await mapa(d.t, g.eu); if (d.n && m.normalMap !== undefined) { m.normalMap = await mapa(d.n, g.eu); m.normalScale.set(.8, .8); }
     const o = new T.Mesh(G, m); o.position.set(...g.lo); o.scale.set(...g.es); o.updateMatrix(); o.matrixAutoUpdate = false; if (d.vidrio) o.renderOrder = 2; E.add(o);

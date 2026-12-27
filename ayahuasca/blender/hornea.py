@@ -33,8 +33,13 @@ bpy.ops.object.select_all(action='DESELECT'); b.target = 'VERTEX_COLORS'
 GEM = []   # cada pieza se hornea en una copia invisible con las orillas metidas hacia adentro: así no salen bordes negros donde una pieza toca a otra
 for o in PROPS:
     me_ = o.data.copy(); h = o.copy(); h.data = me_; col.objects.link(h); GEM.append(h); n_ = len(me_.vertices); co = np.empty(n_*3, np.float32); me_.vertices.foreach_get('co', co); co = co.reshape(-1, 3); no = np.empty(n_*3, np.float32); me_.vertices.foreach_get('normal', no); no = no.reshape(-1, 3); ac, cn = np.zeros((n_, 3)), np.zeros(n_)
-    for p in me_.polygons: v = list(p.vertices); np.add.at(ac, v, np.array(p.center)); np.add.at(cn, v, 1)
-    d = ac/np.maximum(cn, 1)[:, None]-co; d -= no*(d*no).sum(1)[:, None]; me_.vertices.foreach_set('co', (co+np.clip(d*.5, -.05, .05)+no*.002).astype(np.float32).ravel()); me_.update()
+    ori = np.zeros(n_, bool); lados = {}
+    for p in me_.polygons:
+        v = list(p.vertices); np.add.at(ac, v, np.array(p.center)); np.add.at(cn, v, 1)
+        for a_, b_ in zip(v, v[1:]+v[:1]): k_ = (min(a_, b_), max(a_, b_)); lados[k_] = lados.get(k_, 0)+1
+    for k_, c_ in lados.items():
+        if c_ == 1: ori[list(k_)] = True   # sólo se mueven las orillas sueltas
+    d = ac/np.maximum(cn, 1)[:, None]-co; d -= no*(d*no).sum(1)[:, None]; d[~ori] = 0; me_.vertices.foreach_set('co', (co+np.clip(d*.5, -.05, .05)+no*.002).astype(np.float32).ravel()); me_.update()
     for r_ in ('diffuse', 'glossy', 'transmission', 'volume_scatter', 'shadow'): setattr(h, 'visible_'+r_, False)
     h.select_set(True)
 bpy.context.view_layer.update(); bpy.context.view_layer.objects.active = GEM[0]; bpy.ops.object.bake(type='DIFFUSE')
@@ -43,7 +48,8 @@ di('muebles horneados')
 img = bpy.data.images.new('lm', MAPA, MAPA, float_buffer=True, alpha=True); img.generated_color = (0, 0, 0, 0)
 for m in me.materials: i = m.node_tree.nodes.new('ShaderNodeTexImage'); i.image = img; u = m.node_tree.nodes.new('ShaderNodeUVMap'); u.uv_map = 'lm'; m.node_tree.links.new(u.outputs[0], i.inputs[0]); m.node_tree.nodes.active = i
 bpy.ops.object.select_all(action='DESELECT'); arq.select_set(True); bpy.context.view_layer.objects.active = arq; b.target = 'IMAGE_TEXTURES'; b.margin = 5; b.margin_type = 'EXTEND'; cy.samples = opc('--muestrasMapa', MUESTRAS)
-bpy.ops.object.bake(type='DIFFUSE'); di('mapa de luz horneado'); np.save(OUT+'/lm.npy', np.array(img.pixels[:], np.float32).reshape(MAPA, MAPA, 4))
+if '--reusa' in A: di('se reusa el mapa de luz')   # sirve si no cambiaron ni los muros ni las luces
+else: bpy.ops.object.bake(type='DIFFUSE'); di('mapa de luz horneado'); np.save(OUT+'/lm.npy', np.array(img.pixels[:], np.float32).reshape(MAPA, MAPA, 4))
 
 # ---------- exportar ----------
 grupos = {}; srgb = lambda x: np.where(x <= .0031308, x*12.92, 1.055*np.maximum(x, 1e-9)**(1/2.4)-.055)
