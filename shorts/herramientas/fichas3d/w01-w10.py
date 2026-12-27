@@ -18,7 +18,7 @@ EP('w02-jerjes-mar','480 a.C.','EL REY CONTRA EL MAR','Castigó al mar con 300 l
 ("Entonces Jerjes, el rey de Persia, ordenó azotar el agua y tirarle unos grilletes. Así lo cuenta Heródoto.",'playa:tarde','lado,cara','barco 0 -18','obrero -1.6 .4 180 duda señala; obrero 1.6 .4 180 duda señala; rey 0 -.8 0 alarma','¡CASTIGO!'),
 ("El mar, claro, ni se enteró. Pero alguien sí lo pagó: a los encargados del puente les cortaron la cabeza.",'interior:tormenta','cara,cerca','corona 0 -3 .8 @3.8','rey 0 -.8 0 alarma señala; obrero -1.6 .8 150 alarma; obrero 1.6 .8 210 alarma','LOS CULPABLES'),
 ("Después lo intentó otra vez, uniendo cientos de barcos, y su ejército cruzó durante siete días.",'mar:dia','dron,amplio','barco -9 -7 .9; barco -4.5 -7 .9; barco 0 -7 .9; barco 4.5 -7 .9; barco 9 -7 .9; sol 8 -34','','CRUZARON'),
-("¿Y tú, alguna vez le has gritado a algo que no te puede oír?",'playa:tarde','heroe,amplio','interrogacion 2.6 -1; barco 0 -20','','¿Y TÚ?'),
+("Y cuando quiso volver, se cuenta que una tormenta ya le había roto los puentes. Otra vez el mar.",'playa:tarde','heroe,amplio','barco 0 -20','','OTRA VEZ'),
 ])
 EP('w03-estatua-juicio','TEÁGENES','LA ESTATUA ASESINA','Juzgaron a una estatua por asesinato 🗿',['Pausanias, Descripción de Grecia 6.11 (Perseus)','Perseus Project: Theagenes of Thasos','The Spectator: Ancient and modern (2002)'],[
 ("En la antigua Grecia, una estatua mató a un hombre, y la llevaron a juicio.",'interior:sala','amplio,cara','campeon 0 -3.4 1','noble -2 .4 150 alarma señala; hombre 2 .4 210 alarma','¿CULPABLE?'),
@@ -38,7 +38,7 @@ EP('w04-bueyes-fuego','279 a.C.','LOS BUEYES DE FUEGO','Mil bueyes en llamas sal
 ("De noche, les prendió fuego a unos juncos que llevaban atados a la cola.",'campo:noche','cerca,baja','bueyguerra .4 -3 1.2; muro 0 -11 1.3','campesino -2.2 1 60 alarma','FUEGO'),
 ("Los enemigos se despertaron, y vieron unos monstruos en llamas que corrían hacia ellos, así que huyeron.",'campo:noche','lado,amplio','bueyguerra -3 -3 1.15 >4,0,0; bueyguerra -6 -6 1.1 >5,0,0; bueyguerra 0 -8 1.1 >4,0,0; carpa 5 -5','samurai 1.8 .8 60 alarma corre','¡HUYAN!','shake'),
 ("Según el historiador Sima Qian, después de esa noche, el reino recuperó más de setenta ciudades.",'ciudad:dia','subir,cara','pagoda 0 -28 1.6; bandera -3 -4; bandera 3 -4','samurai 0 0 0 alivio brazos','70 CIUDADES'),
-("¿A ti te parece un plan genial, o muy cruel?",'campo:tarde','heroe,amplio','bueyguerra -2.4 -3.4 .95; interrogacion 2.4 -1','','¿GENIAL O CRUEL?'),
+("Setenta ciudades. Y todo empezó en una, con mil bueyes y mucho fuego.",'campo:tarde','heroe,amplio','bueyguerra -2.4 -3.4 .95','','MIL BUEYES'),
 ])
 EP('w05-pirro-teja','272 a.C.','EL REY Y LA TEJA','Venció a Roma y lo derribó una teja 🏠',['Plutarco, Vida de Pirro 32-34 (Perseus / LacusCurtius)','World History Encyclopedia: Pyrrhus','Wikipedia: Battle of Argos'],[
 ("Este rey le había ganado a Roma, y lo derribó una teja.",'ciudad:tarde','amplio,cara','teja 0 0 .8 @5.4 >0,-1.6,0; casa -5 -5','rey 0 0 0 alarma','¿UNA TEJA?','shake'),
@@ -58,7 +58,7 @@ EP('w06-elixir-xu-fu','219 a.C.','EL MAR DEL ELIXIR','3000 jóvenes al mar por u
 ("Pero Xu Fu volvió con las manos vacías. ¿Su excusa? Que un pez gigante no los dejaba pasar.",'mar:tormenta','cara,amplio','cachalote -1 -4 1.1 >1,0,0; barco 4 -12 .9','','¿UN PEZ?'),
 ("Así que el emperador le dio arqueros. Xu Fu zarpó otra vez, y nunca regresó. ¿Adónde se fue?",'mar:tarde','lado,lejos','barco 0 -6 1.2 >4,0,-18; sol -4 -34','','NUNCA VOLVIÓ'),
 ("Una leyenda dice que se quedó a vivir tranquilo en Japón.",'playa:dia','cara,orbita','pagoda 0 -12 1.1; casa -5 -8','monje 0 0 0 alivio saluda','¿EN JAPÓN?'),
-("¿Y tú qué crees: fracasó, o fue la mejor huida de la historia?",'playa:noche','heroe,amplio','barco -2 -14; interrogacion 2.6 -1; luna 4 -28','','¿HUIDA?'),
+("El emperador murió buscando no morirse. Y el otro, si la leyenda es cierta, vivió feliz.",'playa:noche','heroe,amplio','barco -2 -14; luna 4 -28','','SE FUE'),
 ])
 EP('w07-fuego-griego','AÑO 670','EL FUEGO GRIEGO','El arma que ardía en el agua y se perdió 🔥',['World History Encyclopedia: Greek Fire','Wikipedia: Greek fire','HistoryNet: The Lost Secret of Greek Fire'],[
 ("Hubo un fuego que ardía encima del agua, y hoy nadie sabe cómo se hacía.",'mar:noche','amplio,cerca','fuego -2.6 -3 1.4; fuego 1 -5 1.8; fuego 3.6 -3 1.2; barco 0 -13 1.2','','ARDE EL MAR'),
@@ -78,7 +78,7 @@ EP('w08-weinsberg','1140','MARIDOS A CUESTAS','Salieron del castillo con el mari
 ("Todos pensaban que iban a sacar joyas y ropa. ¿Y qué sacaron?",'campo:tarde','cerca,orbita','cofre -1.6 -1.4; oro 1.7 -1.2 .8; castillo 0 -16 1.4','','¿JOYAS?'),
 ("Se abrieron las puertas, y cada una llevaba a su marido encima.",'campo:dia','subir,baja','castillo 0 -13 1.5; acuestas -2.6 -2 .9; acuestas 0 .2 .9; acuestas 2.6 -2 .9','','¡SORPRESA!','shake'),
 ("Se cuenta que el rey cumplió su palabra. Quizá sea una leyenda, pero ese castillo alemán todavía se llama Fidelidad de las Esposas.",'campo:tarde','cara,lejos','castillo 0 -15 1.5','rey 0 0 0 alivio brazos','¿LEYENDA?'),
-("¿Y tú, a quién habrías cargado?",'campo:tarde','heroe,amplio','acuestas -2.2 -2.4 .9; interrogacion 2.6 -1; castillo 0 -18 1.3','','¿A QUIÉN?'),
+("Perdieron el castillo. Pero lo más valioso salió por la puerta, cargado en la espalda.",'campo:tarde','heroe,amplio','acuestas -2.2 -2.4 .9; castillo 0 -18 1.3','','LO MÁS VALIOSO'),
 ])
 EP('w09-viento-divino','1281','EL VIENTO DIVINO','El verdadero origen de la palabra kamikaze 🌀',['World History Encyclopedia: The Mongol Invasions of Japan','Archaeology Magazine: Khubilai Khan Fleet','The Conversation: The original kamikaze'],[
 ("El primer kamikaze no fue un piloto. Fue una tormenta.",'mar:tormenta','amplio,baja','ola 0 -12 1; barco -3 -5 1; barco 4 -7 1; nube 0 -15','','UNA TORMENTA','shake'),
@@ -98,5 +98,6 @@ EP('w10-rey-cristal','CARLOS VI','EL REY DE CRISTAL','El rey que creía que pod�
 ("Murieron cuatro bailarines, y el rey se salvó porque su tía lo tapó con la falda.",'interior:noche','cara,orbita','humo -3.4 -4 .6','rey -.7 0 15 alarma; mujer .8 .2 -30 alarma','SU TÍA'),
 ("Con el tiempo empezó a creer que era de cristal, y le daba terror que lo tocaran.",'interior:tormenta','cerca,cara','silla 2.4 -1.4; cama -2.8 -2.6','rey 0 0 0 alarma','NO ME TOQUEN'),
 ("Se cuenta que hasta se puso varillas de hierro en la ropa, para no romperse.",'interior:sala','lado,cara','mesa -2.8 -2.4','rey -.8 0 20 duda; noble 1.4 .2 -40 sorpresa señala','HIERRO'),
-("Y aun así, reinó cuarenta y dos años. ¿Quién crees que mandaba de verdad?",'ciudad:noche','heroe,amplio','castillo 0 -30 1.6; corona -1.6 -1 .8 @2.4; interrogacion 2.6 -1','','¿QUIÉN MANDABA?'),
+("Reinó cuarenta y dos años. Y se cuenta que no dejaba que nadie lo tocara, por si se rompía.",'ciudad:noche','heroe,amplio','castillo 0 -30 1.6; corona -1.6 -1 .8 @2.4','','NO TOCAR'),
 ])
+VUELTA='w02 w04 w06 w08 w10'

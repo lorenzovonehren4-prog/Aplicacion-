@@ -18,7 +18,7 @@ EP('w22-u1206','1945','EL INODORO FATAL','Un submarino de guerra perdido por un 
 ("Según la versión más conocida, alguien se equivocó, y el mar entró a chorro.",'bunker:noche','cerca,baja','ola 0 -5 .7; inodoro 0 -1.6 .8','marinero -1.5 .5 -20 alarma brazos; capitan 1.5 .5 20 alarma','¡AGUA!','shake'),
 ("El agua llegó a las baterías, y se empezó a formar un gas tóxico. Sólo quedaba una salida.",'bunker:noche','cara,orbita','humo -2.8 -2 .8; humo 2.8 -2 .8','marinero 0 .4 0 alarma','GAS TÓXICO'),
 ("Subir. Ahí los atacó un avión, y la tripulación hundió el submarino.",'mar:tormenta','lejos,baja','submarino 0 -5 1.2 >0,-4,0; explosion 5 -9 .8','','HUNDIDO','shake'),
-("¿Para ti, de quién fue la culpa: de quien lo usó, o de quien lo diseñó?",'fondo:noche','heroe,amplio','submarino 0 -7 1.1; interrogacion -2.4 -1 .8','','¿QUIÉN FALLÓ?'),
+("Lo inventaron para que el submarino no tuviera que subir. Y por su culpa, tuvo que subir.",'fondo:noche','heroe,amplio','submarino 0 -7 1.1','','TUVO QUE SUBIR'),
 ])
 EP('w23-peigneur','1980','EL LAGO QUE SE VACIÓ','Perforaron un lago… y se fue por el agujero 🌀',['64 Parishes: Lake Peigneur Drilling Accident','Atlas Obscura: Lake Peigneur','Wikipedia: Lake Peigneur'],[
 ("Un lago entero desapareció por un agujero del tamaño de un plato.",'mar:dia','amplio,cara','remolino 0 -5 1.25','','UN AGUJERO'),
@@ -38,7 +38,7 @@ EP('w24-skylab','1979','MULTA A LA NASA','Multaron a la NASA por tirar basura de
 ("Cayeron pedazos por todas partes, pero no hubo ningún herido. Y ahí empezó lo divertido.",'desierto:dia','dron,cerca','barril -2.6 -2 .8; barril 3 -3 .7; vaca 0 -2.4 1','campesino 0 .8 0 sorpresa brazos','CERO HERIDOS'),
 ("Un chico de diecisiete años agarró un pedazo, viajó a Estados Unidos, y un periódico le dio diez mil dólares.",'calle_nueva:dia','cara,lado','oro 2.8 -1 .8','hombre -1.1 .2 25 alivio brazos; periodista 1.1 .2 -25 sorpresa','10 000 $'),
 ("Y el municipio le mandó la multa a la NASA: cuatrocientos dólares. La pagaron treinta años después los oyentes de una radio.",'interior:sala','cerca,cara','mesa 0 -1.8; radio .9 -1.8 .7 @1.45; multa -2.6 -2.6 .8 @.6','hombre -1.5 .2 25 alivio; mujer 1.5 .2 -25 alivio saluda','400 $'),
-("¿A ti te parece que la NASA tenía que pagarla?",'espacio:espacio','heroe,amplio','tierra 0 -5 1.2 @-.4; interrogacion 2.4 -1 .9','','¿QUIÉN PAGA?'),
+("Así que ya sabes: si tiras basura, aunque sea desde el espacio, te llega la multa.",'espacio:espacio','heroe,amplio','tierra 0 -5 1.2 @-.4','','LA MULTA'),
 ])
 EP('w25-radio','1928','CHICAS QUE BRILLABAN','Brillaban en la oscuridad y nadie les dijo por qué ☢️',['Library of Congress: Radium Girls, living dead women','NIST: New Jersey\'s Radium Girls','ORAU: Radium Girls'],[
 ("Estas mujeres volvían del trabajo brillando en la oscuridad.",'calle_nueva:noche','amplio,cara','lampara -3.4 -3; luna 3 -26; brillo -1.3 0 1; brillo 1.3 0 1','mujer -1.3 .2 20 alivio saluda; mujer 1.3 .2 -20 alivio','BRILLABAN'),
@@ -58,7 +58,7 @@ EP('w26-sugihara','1940','EL CÓNSUL','Desobedeció a su país y salvó miles de
 ("¿Y qué hizo? Los escribió igual, a mano, durante semanas, casi sin descansar.",'interior:noche','lado,cerca','mesa 0 -1.6; lampara 2.8 -1.8; visado .4 -1.6 .6 @1.45','noble -.8 .2 25 normal escribe','DESOBEDECIÓ'),
 ("Se cuenta que siguió firmando hasta que su tren se puso en marcha.",'campo:tarde','amplio,lado','tren 0 -5 1.2 >5,0,0; visado 1.6 -1 .4 @2.6','hombre -1.6 .6 150 alarma señala; mujer 0 .8 180 alarma brazos','HASTA EL TREN'),
 ("Se llamaba Chiune Sugihara. Casi treinta años después, un refugiado lo encontró, y todavía guardaba su visado.",'interior:sala','cara,orbita','visado 0 -.6 .7 @2.6','sabio -1.2 0 30 sorpresa; hombre 1.2 0 -30 alivio saluda','2000 VISADOS'),
-("¿Tú habrías desobedecido?",'ciudad:noche','heroe,amplio','interrogacion 0 -3','noble -1.8 0 20 alivio','¿Y TÚ?'),
+("Tres veces le dijeron que no. Y miles de personas vivieron, porque él escribió que sí.",'ciudad:noche','heroe,amplio','','noble -1.8 0 20 alivio','ESCRIBIÓ QUE SÍ'),
 ])
 EP('w27-krikaliov','1991','ATRAPADO EN ÓRBITA','Su país desapareció mientras él estaba en el espacio 🚀',['Discover Magazine: The Last Soviet Citizen','HistoryNet: Cosmonaut Sergei Krikalev','Wikipedia: Sergei Krikalev'],[
 ("Este astronauta despegó de un país, y cuando volvió, ese país ya no existía.",'espacio:espacio','amplio,cara','tierra 0 -6 1.6 @-1','astronauta 0 0 0 alarma','SIN PAÍS'),
@@ -78,7 +78,7 @@ EP('w28-gimli','1983','AVIÓN SIN GASOLINA','Un avión sin combustible por confu
 ("Pero tuvieron mucha suerte, porque el comandante sabía volar planeadores. Y les hacía falta una pista.",'campo:tarde','cara,orbita','avion 0 -10 .8 @7','capitan 0 .2 0 alivio saluda','PLANEADORES'),
 ("Apuntó a una base militar vieja. Pero ahora era un circuito de carreras, y estaba llena de familias.",'campo:dia','dron,cerca','coche -2 -5 .8; coche 3 -6 .8; bandera_blanca 0 -4','hombre -1.6 .6 20 sorpresa; nino 0 .9 0 alarma señala; mujer 1.6 .6 -20 alarma','¡HAY GENTE!'),
 ("Aterrizó sin motores, arrastrando la nariz del avión, y no murió nadie.",'campo:tarde','baja,amplio','avion -4 -6 1.3 @1.3 >5,0,0; polvo -4 -7 .5','','¡TODOS VIVOS!','shake'),
-("¿Tú volverías a subirte a ese avión?",'campo:dia','heroe,amplio','avion 0 -9 1.1 @4.5; interrogacion 2.5 -1 .9','capitan -1.9 0 20 alivio saluda','¿SUBIRÍAS?'),
+("Y ese avión, el que se quedó sin combustible, siguió volando unos veinticinco años más.",'campo:dia','heroe,amplio','avion 0 -9 1.1 @4.5','capitan -1.9 0 20 alivio saluda','25 AÑOS MÁS'),
 ])
 EP('w29-caramelos','1948','LLUVIA DE CHOCOLATE','El piloto que bombardeó Berlín con chocolate 🍫',['PBS American Experience: Gail Halvorsen','Smithsonian Magazine: The Berlin Candy Bomber','U.S. Air Force: Candy Bomber'],[
 ("Este piloto bombardeó Berlín… con chocolate.",'ciudad:dia','amplio,cara','paracaidas -2.6 -3 .7 @5 >0,-3,0; paracaidas 2.6 -4 .7 @6 >0,-3,0; dulces -2 -.6 .8','capitan 0 0 0 alivio saluda','¿CHOCOLATE?'),
@@ -98,6 +98,7 @@ EP('w30-la-cosa','1945','EL REGALO ESPÍA','Unos niños le regalaron un micrófo
 ("Y no tenía cables ni pilas. ¿Entonces cómo funcionaba?",'laboratorio:sala','cara,orbita','mesa 0 -1.7; sello 0 -1.7 .5 @2.2','cientifico -1.4 .2 25 sorpresa; cientifica 1.4 .2 -25 duda piensa','SIN PILAS'),
 ("Sólo se encendía cuando los espías le mandaban ondas de radio desde afuera.",'calle_nueva:noche','lado,baja','coche -3 -4 .9; radio 0 -1 .8','periodista -1.3 .2 25 normal; hombre 1.3 .2 -25 normal señala','ONDAS DE RADIO'),
 ("Funcionó siete años. Pasaron varios embajadores, y nadie se dio cuenta.",'interior:sala','baja,cara','sello 0 -1.6 1.2 @3.4','soldado -1.5 .2 25 alarma señala; noble 1.5 .2 -25 alarma','7 AÑOS'),
-("Cuando lo encontraron, lo llamaron La Cosa. ¿Tú habrías desconfiado de unos niños?",'interior:noche','heroe,amplio','sello -2.4 -2 .9 @3; interrogacion 2.4 -1.6 .9','','¿SOSPECHABAS?'),
+("Cuando lo encontraron, lo llamaron La Cosa. Llevaba siete años en la pared, escuchándolo todo.",'interior:noche','heroe,amplio','sello -2.4 -2 .9 @3','','LA COSA'),
 ])
 CONTADOR={'w27': {'de': [1, 1], 'a': [6, 311], 'texto': 'Día', 'u': ''}, 'w21': {'de': [3, 0], 'a': [6, 54], 'texto': 'Han pasado', 'u': 'años'}}
+VUELTA='w22 w24 w26 w28 w30'

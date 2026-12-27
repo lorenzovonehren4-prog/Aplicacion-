@@ -18,7 +18,7 @@ EP('w52-cesar-piratas','75 a. C.','EL REHÉN MANDÓN','Los piratas pidieron poco
 ("Y les prometió, medio en broma, que un día los iba a ejecutar. Acuérdate de esa promesa.",'mar:tarde','baja,cara','bandera -3 -4','cesar 0 .5 0 burla señala; pirata -2 -.6 30 risa; pirata 2 -.6 -30 risa','LA PROMESA'),
 ("Ellos se rieron. Después de treinta y ocho días, llegó el rescate, y lo soltaron.",'playa:dia','grua,cara','cofre 0 -1.6 1; oro 1.8 -1.8 .7','pirata -1.6 .3 30 risa brazos; pirata 1.7 .3 -30 risa','38 DÍAS'),
 ("Entonces él volvió con barcos, los atrapó, y cumplió su palabra. Era Julio César.",'mar:tormenta','heroe,cerca','barco -3 -10 1; barco 4 -14 1','cesar 0 .4 0 normal señala; romano -2 -.6 25 enojo; romano 2 -.6 -25 enojo','JULIO CÉSAR','shake'),
-("Así lo cuenta Plutarco. ¿Tú te habrías reído de él?",'mar:tarde','heroe,amplio','interrogacion 0 -3','pirata -1.8 0 20 miedo','¿TE REIRÍAS?'),
+("Así lo cuenta Plutarco. Pidieron veinte por él, y les salió carísimo.",'mar:tarde','heroe,amplio','','pirata -1.8 0 20 miedo','CARÍSIMO'),
 ])
 EP('w53-diez-dias','1582','LOS DÍAS BORRADOS','Se acostaron el 4 y despertaron el 15 📅',['Wikipedia: Gregorian calendar','Atlas Obscura: When the Pope Made 10 Days Disappear','Catholic Answers: Teresa of Avila and the 10 lost days'],[
 ("Millones de personas se acostaron un cuatro de octubre, y se despertaron el día quince.",'interior:noche','amplio,cara','calendario 0 -2.6 1.05; cama 3 -1.6 .8','hombre -1.7 .5 25 sorpresa brazos','4 → 15'),
@@ -38,7 +38,7 @@ EP('w54-poon-lim','1942','SOLO EN EL MAR','133 días solo en una balsa 🌊',['G
 ("Bebía agua de lluvia, y pescaba. Hasta se comió un tiburón.",'mar:dia','dron,cerca','pez -2.4 -1.6 1.2 >2,0,0; balsa .6 -4 1.1','','¡TIBURÓN!'),
 ("Vio pasar barcos y aviones, pero nadie lo rescató. ¿Cómo salió de ahí?",'mar:dia','grua,lejos','vapor -3 -17 1 >5,0,0; balsa 0 -3 1; bimotor 3 -16 .7 @7 >-6,0,0','','NADIE PARÓ'),
 ("Unos pescadores lo encontraron cerca de Brasil. Y se bajó caminando.",'playa:dia','lado,cara','bote 2.6 -5 .9; palma -4 -6','marinero 0 .4 0 alivio brazos; campesino -2 -.4 30 sorpresa','BRASIL'),
-("¿Cuántos días aguantarías tú?",'playa:tarde','heroe,amplio','interrogacion 1.8 -3; palma -4 -6','marinero -1.8 0 20 alivio','¿CUÁNTOS DÍAS?'),
+("Ciento treinta y tres días en medio del mar. Y ni siquiera nadaba bien.",'playa:tarde','heroe,amplio','palma -4 -6','marinero -1.8 0 20 alivio','133 DÍAS'),
 ])
 EP('w55-nellie-bly','1889','72 DÍAS','La vuelta al mundo con una sola maleta 🌍',['Smithsonian: Nellie Bly\'s record-breaking trip','PBS American Experience: Around the World in 72 Days','Heinz History Center: Nellie Bly'],[
 ("Esta periodista dio la vuelta al mundo sola, con una sola maleta.",'ciudad:dia','amplio,cara','maleta 1.7 .2 .8','viajera 0 .4 0 risa brazos','UNA MALETA'),
@@ -58,7 +58,7 @@ EP('w56-grau','1879','LA CARTA DE GRAU','Hundió un barco y salvó a sus enemigo
 ("Miguel Grau hizo algo inesperado: le escribió a la viuda.",'interior:noche','cara,cerca','mesa 0 -1.8; carta 0 -1.8 .9 @2.2; lampara 3.2 -2.6','grau -1.6 .4 30 triste escribe','UNA CARTA'),
 ("Le mandó la espada de su esposo, y le dijo que había sido muy valiente.",'interior:sala','grua,cara','mesa 0 -1.8; carta -.6 -1.8 .8 @2.2; cofre 1.1 -1.8 .5 @1.5','mujer 0 .7 0 triste','LA ESPADA'),
 ("Ella le dio las gracias. Y a él, hasta hoy, lo llaman el Caballero de los Mares.",'mar:tarde','heroe,cara','huascar 0 -12 1; sol 5 -30','grau 0 .4 0 normal saluda','EL CABALLERO'),
-("¿Tú le habrías escrito a la familia de tu enemigo?",'mar:tarde','heroe,amplio','interrogacion 1.6 -3; huascar -2 -14 .8','grau -1.8 0 20 duda','¿ESCRIBIRÍAS?'),
+("Meses después, Grau también murió en combate. En el mismo mar.",'mar:tarde','heroe,amplio','huascar -2 -14 .8','grau -1.8 0 20 duda','EL MISMO MAR'),
 ])
 EP('w57-tacoma','1940','EL PUENTE DE GOMA','El puente que se retorcía con el viento 🌉',['Washington State DOT: Tacoma Narrows Bridge history','ASCE: Professor Farquharson\'s Dog','HistoryLink: Tacoma Narrows Bridge collapse'],[
 ("Este puente se retorcía con el viento, como si fuera de goma.",'mar:dia','amplio,baja','colgante 0 -9 1.1 @1.8','','SE RETUERCE','shake'),
@@ -78,7 +78,7 @@ EP('w58-gato-espia','AÑOS 60','EL GATO ESPÍA','La CIA gastó millones en un ga
 ("Pero había un problema, que conoce cualquiera que tenga gato: no hacía caso.",'interior:sala','cara,lado','gato 1.4 .4 1.2 >1.2,0,0; silla -3 -2','cientifico -1.2 .4 30 enojo señala','NO HACE CASO'),
 ("¿Y cómo terminó? Se cuenta que, en la primera prueba, el gato cruzó la calle, y lo atropelló un taxi.",'ciudad:tarde','lejos,cerca','coche 2.8 -4 1; gato -1.2 -.4 1 >1.5,0,0','hombre -2.2 -1.6 30 miedo','LA LEYENDA'),
 ("Pero un técnico dijo que no: el gato vivió, y lo cancelaron porque no se podía entrenar.",'interior:noche','cara,cerca','gato 1.4 .3 1.2; mesa 0 -2.6','sabio -1.2 .4 25 alivio brazos','CANCELADO'),
-("¿Tu gato serviría de espía?",'interior:tarde','heroe,amplio','gato 1.6 .2 1.3; interrogacion 0 -3','nina -1.8 0 20 risa','¿Y EL TUYO?'),
+("Millones de dólares, y el gato hizo lo que hacen todos los gatos: lo que le dio la gana.",'interior:tarde','heroe,amplio','gato 1.6 .2 1.3','nina -1.8 0 20 risa','UN GATO'),
 ])
 EP('w59-globo-fuga','1979','LA FUGA EN GLOBO','Cosieron un globo en casa para escapar 🎈',['Wikipedia: East Germany balloon escape','Bundesarchiv: Spektakuläre Fluchtversuche','TIME: The Great Balloon Escape','Damn Interesting: Up in the Air'],[
 ("Este globo lo cosieron dos familias en su casa, para escapar de su país.",'campo:noche','amplio,cara','globoparches 0 -6 1.1','','HECHO EN CASA'),
@@ -98,6 +98,7 @@ EP('w60-rey-hielo','1806','EL REY DEL HIELO','Quería vender hielo en el Caribe 
 ("Y a los bares se lo regalaba, hasta que la gente se acostumbró a las bebidas frías.",'interior:noche','cerca,cara','mesa 0 -1.8; hielos -.7 -1.8 .4 @1.55; taza 1 -1.7 .9 @1.55','hombre 1.7 .4 -30 risa señala; mercader -1.7 .4 30 alivio','GRATIS'),
 ("Entonces hizo lo imposible: mandó un barco de hielo hasta la India.",'mapamundi:dia','amplio,dron','','','BOSTON → CALCUTA','MAPA=-71,42.3,Boston>-25,-5>18,-37>75,-5>88.4,22.5,Calcuta'),
 ("Cuatro meses cruzando el calor, y al llegar, todavía quedaban unas cien toneladas.",'playa:dia','orbita,cara','barco -3.4 -12 .9; hielos 0 -2 1.2','mercader 2 .5 -30 sorpresa brazos; hombre -2 .5 30 risa brazos','100 TONELADAS'),
-("Frederic Tudor murió rico. ¿De qué idea tuya se han reído?",'playa:tarde','heroe,amplio','hielos 1.6 -2 .8; interrogacion -1.4 -3.4','hombre -1.8 0 20 burla','¿Y LA TUYA?'),
+("Frederic Tudor murió rico. Y seguro que más de uno de los que se rieron, acabó pidiendo la bebida con hielo.",'playa:tarde','heroe,amplio','hielos 1.6 -2 .8','hombre -1.8 0 20 burla','CON HIELO'),
 ])
 CONTADOR={'w54': {'de': [1, 1], 'a': [6, 133], 'texto': 'Día', 'u': ''}}
+VUELTA='w52 w54 w56 w58 w60'

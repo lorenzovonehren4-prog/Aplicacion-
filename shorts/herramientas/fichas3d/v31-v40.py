@@ -62,7 +62,7 @@ EP('v37-sastre','1912','EL SASTRE VOLADOR','Saltó de la torre Eiffel con un par
 ("Pidió permiso para lanzar un muñeco desde la torre Eiffel.",'ciudad:tormenta','baja,subir','torre_eiffel 0 -36 1.8','policia 1.8 1 180 duda; noble -1.4 1 180 alivio señala','LA TORRE'),
 ("Pero a última hora dijo la verdad: iba a saltar él. Y todos le advirtieron que no lo hiciera.",'ciudad:tarde','cara,orbita','torre_eiffel -.6 -36 1.7','noble 0 0 0 alivio saluda; policia -2.2 -.6 30 alarma; periodista 2.2 -.6 -30 alarma brazos','SALTARÉ YO'),
 ("El traje no se abrió, y murió en el acto.",'campo:tormenta','aire,aire','torre_eiffel .8 -22 1.3; rafagas 0 0','noble 0 0 0 miedo cae','NO SE ABRIÓ','shake'),
-("Hasta las ideas más valientes necesitan pruebas. ¿Y tú, lo habrías detenido?",'ciudad:noche','heroe,amplio','torre_eiffel .8 -36 1.6; interrogacion -2.1 -1 .8; luna -3 -30','','¿LO PARABAS?'),
+("Quería salvar a los que caían del cielo. Y a él, nadie pudo salvarlo.",'ciudad:noche','heroe,amplio','torre_eiffel .8 -36 1.6; luna -3 -30','','EL SASTRE'),
 ])
 EP('v38-guerra-cerdo','1860','LA GUERRA DEL CERDO','Dos países casi pelean por un cerdo 🐷',['National Park Service: The Pig War','HistoryLink: San Juan Island Pig War'],[
 ("Dos países enormes estuvieron a punto de ir a la guerra por culpa de este cerdo.",'campo:dia','amplio,cara','cerdo 0 0 1.3; bandera -3 -2; bandera_azul 3 -2','','¿UN CERDO?'),
@@ -92,5 +92,6 @@ EP('v40-telefono','1876','EL TELÉFONO','Dos inventores llegaron el mismo día �
 ("Poco después, Bell logró que su voz se escuchara en otra habitación. ¿Y qué fue lo primero que dijo?",'interior:noche','cerca,cara','mesa 1.8 -.6; telefono 1.8 -.6 .7 @1.5','noble -1 0 30 alivio señala','FUNCIONA'),
 ("Señor Watson, venga aquí, quiero verlo.",'interior:sala','cara,baja','mesa -2.4 -1; telefono -2.4 -1 .7 @1.5','obrero .6 0 0 sorpresa','¡WATSON!'),
 ("Pero falta alguien en esta historia: años antes, un italiano, Antonio Meucci, ya había hecho un aparato parecido.",'interior:noche','amplio,cerca','mesa 0 -1.8; telefono 0 -1.8 .7 @1.5','sabio -1.4 0 35 duda piensa','MEUCCI'),
-("Entonces, ¿para ti quién es el verdadero inventor?",'calle_nueva:tarde','heroe,amplio','telefono -2.6 -1 .8; telefono 2.6 -1 .8; interrogacion 0 -3','','¿QUIÉN?'),
+("Al principio eran dos. Con él ya son tres. Y sólo uno se quedó con la patente.",'calle_nueva:tarde','heroe,amplio','telefono -2.6 -1 .8; telefono 2.6 -1 .8','','ERAN TRES'),
 ])
+VUELTA='v37 v40'

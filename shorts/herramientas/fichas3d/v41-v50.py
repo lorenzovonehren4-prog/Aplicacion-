@@ -16,7 +16,7 @@ EP('v42-mascara-hierro','1698','LA MÁSCARA DE HIERRO','Un preso al que nadie po
 ("¿Y quién quería guardar tanto el secreto? El mismo rey, Luis catorce.",'interior:sala','amplio,cara','corona 0 -1.6 .8 @3.4; oro -3.4 -2 1.2','rey 0 0 0 duda','EL REY'),
 ("Se ha dicho que era un hermano del rey, pero de eso no hay pruebas. ¿Entonces quién era?",'interior:noche','lado,cara','corona -3 -2 .6 @1.5; mesa -3 -2','rey -1.3 0 30 alarma; monje 1.3 0 -30 duda','¿SU HERMANO?','shake'),
 ("Muchos historiadores creen que era un criado, llamado Eustache Dauger.",'interior:sala','cerca,cara','mesa 0 -1.6; libro 0 -1.6 .8 @1.9','sabio -1.5 0 40 duda escribe','EUSTACHE DAUGER'),
-("Pero nadie lo sabe con seguridad. ¿Y tú, quién crees que era?",'interior:tarde','heroe,amplio','mascara 1.6 .4 .8; rejas 0 -3 1; interrogacion 2.6 -1','monje -1.4 0 20 duda','¿TÚ QUÉ?'),
+("Pero seguro, seguro, no lo sabe nadie. Ni siquiera hoy le hemos visto la cara.",'interior:tarde','heroe,amplio','mascara 1.6 .4 .8; rejas 0 -3 1','monje -1.4 0 20 duda','SIN CARA'),
 ])
 EP('v43-chicago','1871','EL GRAN INCENDIO DE CHICAGO','Culparon a una vaca que no tuvo la culpa 🐄',['Britannica: Chicago fire of 1871','Chicago History Museum'],[
 ("Durante más de cien años le echaron la culpa a esta vaca de quemar una ciudad entera.",'ciudad:noche','amplio,cara','vaca 0 -2 1; fuego -5 -7 2; fuego 5 -8 2','mujer -2 1 25 alarma','¿UNA VACA?','shake'),
@@ -75,7 +75,7 @@ EP('v48-wojtek-3d','1943','EL OSO QUE FUE SOLDADO','Cargaba munición y tenía n
 ("Así que le dieron nombre, rango y número. Y se los ganó.",'interior:sala','cerca,cara','mesa 0 -1.8; carta 0 -1.8 .7 @1.9; oso 1.8 .4 .9','capitan -1.4 0 30 normal señala','SOLDADO RASO'),
 ("En la batalla de Montecassino, ayudó a cargar cajas de munición.",'montana:tormenta','amplio,baja','oso 0 0 1.3; cofre 0 .8 .8 @1; explosion -6 -12; canon 5 -4','soldado -2.6 1 30 sorpresa señala','MONTECASSINO','shake'),
 ("Por eso su unidad puso en su emblema a un oso llevando un proyectil. ¿Y qué fue de él?",'interior:sala','cara,orbita','bandera -2.4 -1; bandera 2.4 -1; oso 0 -.6 1.1; bomba 0 1 .6','','EL EMBLEMA'),
-("Vivió hasta el final en un zoológico de Escocia. ¿Tú ya conocías a Wojtek?",'campo:tarde','heroe,amplio','oso 1.8 -1 1.2; arbol -5 -6; interrogacion -2.8 -1','','¿LO CONOCÍAS?'),
+("Vivió hasta el final en un zoológico de Escocia. Y cuentan que se alegraba cuando oía hablar polaco.",'campo:tarde','heroe,amplio','oso 1.8 -1 1.2; arbol -5 -6','','EL SOLDADO OSO'),
 ])
 EP('v49-megaola','1958','LA OLA MÁS ALTA','Más alta que un rascacielos 🌊',['USGS: 1958 Lituya Bay tsunami','Smithsonian: Lituya Bay'],[
 ("Una vez, el agua llegó más alto que un rascacielos.",'mar:tormenta','amplio,baja','lancha 0 -2 .9 >0,1.2,0; monte 0 -20','marinero 0 3 180 alarma','¡524 METROS!','shake'),
@@ -95,5 +95,6 @@ EP('v50-internet','1969','EL NACIMIENTO DE INTERNET','El primer mensaje se cort�
 ("Llegó la ele, luego llegó la o, y ahí el sistema se colgó.",'bunker:sala','cerca,baja','explosion 3 -4 .5; boton -3 -1','cientifico 0 0 0 alarma','¡SE CAYÓ!','shake'),
 ("Así que lo primero que se mandó en la historia fue: lo.",'interior:sala','cara,orbita','mesa 2.2 -1; computadora 2.2 -1 .6 @1.5','cientifico -.8 0 15 alivio brazos','LO'),
 ("Más o menos una hora después, ya lo habían arreglado.",'bunker:dia','lado,amplio','computadora -2.8 -2 .8; computadora 2.8 -2 .8','cientifico -1.3 0 20 alivio saluda; cientifica 1.3 0 -20 alivio brazos','ARREGLADO'),
-("Y de esas dos letras salió todo lo que ves hoy. ¿Te acuerdas de cuál fue tu primer mensaje?",'calle_nueva:tarde','heroe,amplio','tierra -3 -3 .5 @1; interrogacion 2.6 -1','hombre -1.6 .6 20 alivio saluda','¿Y EL TUYO?'),
+("Así que cuando algo se cae en internet, está haciendo lo mismo que el primer día.",'calle_nueva:tarde','heroe,amplio','tierra -3 -3 .5 @1','hombre -1.6 .6 20 alivio saluda','SE CAYÓ'),
 ])
+VUELTA='v42 v48 v50'

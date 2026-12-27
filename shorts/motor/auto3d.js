@@ -328,7 +328,7 @@ TRES.run({ fundido:CIN?.24:0, pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz,
       if(G!=='tumbado'){ let a=susto?-.1*Math.sin(Math.PI*k01(k,tr-.1,tr+.1))+.13*Math.sin(Math.PI*k01(k,tr+.1,tr+.42)):0; if(G==='brazos') a+=-.07*Math.pow(1-Math.abs(Math.sin(ph*6)),3)*k01(k,.3,.5); if(a){ m.p.scale.y*=1+a; m.p.scale.x*=1-a*.6; m.p.scale.z*=1-a*.6; } }
       m.p.cara(susto&&i&&k<tr?'normal':m.cara,ph); });
     if(S===POR){ cronos.visible=false; const q=k01(k,0,C0), w=eout(q), [a,,b]=E.portada.cam; S.objs.forEach(o=>{ if(o.n.startsWith('cosa')) o.w.scale.setScalar(o.s*(.95+.17*w)); }); cam.fov=46; cam.position.set(a[0]+Math.sin(k*41)*.07*(1-q),a[1]+Math.sin(k*33)*.05*(1-q),a[2]*(1.03-.13*w)); cam.lookAt(...b); cam.rotateZ(.03*(1-w)); cam.updateProjectionMatrix(); return; } if(POR&&!i){ cam.fov=46; cam.updateProjectionMatrix(); }
-    const cierre=!ING&&i===escenas.length-1, abre=!ING&&i===0; cronos.visible=(abre&&k>1.5)||cierre; cronos.voz=voz(t);
+    const cierre=!ING&&!E.vuelta&&i===escenas.length-1, abre=!ING&&i===0; cronos.visible=(abre&&k>1.5)||cierre; cronos.voz=voz(t);
     cam.fov=46+9*Math.pow(1-k01(k,0,.32),2)-(i<escenas.length-1?5*Math.pow(k01(k,dur-.16,dur),2):0); cam.updateProjectionMatrix();
     if(abre){ const q=eout(k01(k,1.5,1.95)); cronos.position.set(lerp(6.5,1.72,q),0,5.2); cronos.rotation.y=-.32; cronos.pose(k<3?'saluda':'señala',t); cronos.position.y=Math.sin(q*Math.PI)*.5; }
     if(cierre){ cronos.position.set(.2,0,5.6); cronos.rotation.y=0; cronos.pose('pregunta',t); } if(S.g.userData.nada&&(abre||cierre)) cronos.position.y-=1.35;

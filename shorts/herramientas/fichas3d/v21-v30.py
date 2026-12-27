@@ -80,7 +80,7 @@ EP('v29-lago-nyos','1986','EL LAGO QUE EXPLOTÓ','Un lago mató en silencio mien
 ("Como pesa más que el aire, bajó por los valles sin que nadie lo viera.",'campo:noche','dron,lado','humo -4 -2 1; humo 0 -5 1.3; humo 4 -2 1; casa -4 -9; casa 4 -10','','INVISIBLE'),
 ("Murieron más de mil setecientas personas, y miles de animales. Y podía volver a pasar.",'campo:tormenta','lejos,orbita','tumba -3 -3; tumba 0 -4; tumba 3 -3; tumba -2 -7; tumba 2 -7; casa -6 -12; casa 6 -12','','+1.700'),
 ("Por eso hoy hay unos tubos que van sacando el gas, poquito a poco.",'mar:dia','cara,cerca','chorro 0 -6 1; sol 8 -28','cientifico -1.3 1 20 alivio señala; ingeniero 1.3 1 -20 alivio','LA SOLUCIÓN'),
-("La naturaleza guarda cada sorpresa. ¿Habías oído hablar de este lago?",'selva:dia','heroe,amplio','interrogacion 0 -3 1.6','cientifica -1.8 0 20 normal saluda','¿LO SABÍAS?'),
+("El lago sigue ahí. Y se ve igual de tranquilo que aquella noche.",'selva:dia','heroe,amplio','','cientifica -1.8 0 20 normal saluda','SIGUE AHÍ'),
 ])
 EP('v30-anastasia','1918','LA PRINCESA PERDIDA','Muchas dijeron ser ella durante décadas 👑',['Britannica: Anastasia','Smithsonian Magazine: The fate of the Romanovs'],[
 ("Durante décadas, varias mujeres juraron que eran una princesa desaparecida.",'interior:sala','amplio,cara','corona 0 -1 1 @3.4','reina -1.6 0 25 duda; mujer 1.6 0 -25 duda','¿QUIÉN ES?'),
@@ -92,3 +92,4 @@ EP('v30-anastasia','1918','LA PRINCESA PERDIDA','Muchas dijeron ser ella durante
 ("Hasta que años después, el ADN demostró que no era ella, y se identificaron los restos de la familia.",'bunker:sala','amplio,cerca','adn 0 -1.8 1','cientifico -1.4 0 30 normal señala; cientifica 1.4 0 -30 alivio','EL ADN'),
 ("Así que el misterio quedó resuelto. ¿Y tú, le habrías creído?",'nieve:dia','heroe,amplio','castillo 0 -16; interrogacion 2.6 -1','nina -1.5 0 15 normal saluda','¿LO CREÍAS?'),
 ])
+VUELTA='v29'

@@ -18,7 +18,7 @@ EP('w12-blas-de-lezo','1741','LA MEDALLA MENTIROSA','Inglaterra celebró una vic
 ("Y Lezo sólo tenía seis navíos. Además, había perdido una pierna en otra batalla. ¿Cómo iba a ganar?",'playa:tarde','cara,orbita','barco 0 -16 .9; canon -3 -1.6 .8','capitan 0 0 0 normal señala','SEIS NAVÍOS'),
 ("Los defensores aguantaron, y el asalto final fracasó.",'playa:noche','baja,lado','muro 0 -6 1.4; explosion -5 -10 .7; canon 3 -2 .9; bandera 0 -5 1.4','soldado -1.6 .4 160 alarma señala; capitan 1 1 180 alarma señala','RESISTEN','shake'),
 ("Las enfermedades hicieron el resto. Murieron miles de atacantes, y la flota se tuvo que ir.",'mar:tarde','lejos,dron','barco -3 -8 1 >-5,0,-5; barco 4 -13 1 >-5,0,-5','','RETIRADA'),
-("El problema es que las medallas ya estaban hechas. ¿Tú las habrías escondido?",'interior:sala','heroe,amplio','moneda -2.6 -1 .8 @2; moneda 2.6 -1 .8 @2; interrogacion 0 -3','','¿ESCONDERLAS?'),
+("El problema es que las medallas ya estaban hechas. Y en ellas, el que sale de rodillas es Lezo.",'interior:sala','heroe,amplio','moneda -2.6 -1 .8 @2; moneda 2.6 -1 .8 @2','','¡UY!'),
 ])
 EP('w13-jeanne-baret','1766','LA MARINERA SECRETA','Dio la vuelta al mundo disfrazada de hombre 🌍',['Royal Museums Greenwich: Jeanne Baret','Australian National Maritime Museum: Jeanne Baret','Encyclopedia.com: Baret, Jeanne'],[
 ("La primera mujer que dio la vuelta al mundo tuvo que disfrazarse de hombre.",'mar:dia','amplio,cara','tierra 0 -9 1 @2','','DISFRAZADA'),
@@ -38,7 +38,7 @@ EP('w14-el-turco','1770','EL ROBOT QUE HACÍA TRAMPA','El robot ajedrecista que 
 ("Así recorrió Europa y América, ganándole a casi todo el mundo. ¿Cómo lo hacía?",'ciudad:dia','grua,lado','coche 0 -4 1.1 >3,0,0','hombre -2 1 90 sorpresa corre; nino 1 1 90 alivio corre','DE GIRA'),
 ("Con trampa: adentro se escondía una persona.",'interior:noche','cara,baja','cofre 0 .8 1.1','hombre 0 -1 0 alarma','¡TRAMPA!','shake'),
 ("Tenía un asiento que se deslizaba, y se iba moviendo mientras abrían cada puerta.",'interior:noche','cerca,lado','silla 0 -1 1.2 >1.6,0,0; mesa -3 -3 .8','','EL TRUCO'),
-("Y el engaño duró más de ochenta años. ¿Tú habrías sospechado?",'interior:sala','heroe,amplio','mesa -2.6 -2 .8; interrogacion 2.6 -1','','¿SOSPECHARÍAS?'),
+("Así que a Napoleón no le ganó un robot. Le ganó un hombre metido en un mueble.",'interior:sala','heroe,amplio','mesa -2.6 -2 .8','','EL ROBOT'),
 ])
 EP('w15-guerra-pasteles','1838','LA GUERRA DE LOS PASTELES','Francia atacó México por unos pasteles 🥐',['History.com: The Pastry War','UNAM, Lecturas históricas mexicanas: reclamación francesa','INEHRM: Guerra de Pasteles','History Today: End of the Pastry War'],[
 ("Hubo una guerra entre Francia y México, y le pusieron el nombre de unos pasteles.",'ciudad:dia','amplio,cara','mesa 0 .5; pasteles 0 .5 .9 @1.5','hombre 0 -1 0 alarma brazos','¿PASTELES?'),
@@ -58,7 +58,7 @@ EP('w16-longitud','1761','EL RELOJ QUE SALVÓ BARCOS','Un carpintero venció a l
 ("John Harrison pensó que la respuesta era un reloj, y le dedicó casi toda su vida.",'interior:noche','cerca,lado','mesa 0 -1.8; relojito .8 -1.7 .45 @1.42; lampara 3.2 -2.4 .9','obrero -1.4 0 40 duda escribe','UN RELOJ'),
 ("Lo probaron en un viaje hasta Jamaica. ¿Cuánto se atrasó en más de dos meses? Unos cinco segundos.",'mapamundi:dia','orbita,cara','','','5 SEGUNDOS','MAPA=-1.1,50.8,Inglaterra>-76.8,17.95,Jamaica*United Kingdom,Jamaica'),
 ("Aun así dudaron de él, y no le daban el premio completo, hasta que se metió el rey.",'interior:sala','cara,orbita','carta 0 -2 .8 @4','rey 1.4 0 -30 normal señala; obrero -1.4 0 30 alivio','EL REY'),
-("Cuando por fin cobró, ya era un anciano. ¿A ti te parece justo?",'mar:tarde','heroe,amplio','barco -3 -12; interrogacion 2.6 -1','','¿ES JUSTO?'),
+("Cuando por fin cobró, ya era un anciano. Todos miraban las estrellas, y la respuesta cabía en una mano.",'mar:tarde','heroe,amplio','barco -3 -12','','EN UNA MANO'),
 ])
 EP('w17-ballenero-essex','1820','LA BALLENA CONTRA EL BARCO','La ballena real que inspiró Moby Dick 🐋',['National Geographic: the whaleship Essex','Smithsonian Magazine: The True-Life Horror That Inspired Moby-Dick','Britannica: Essex whaling ship'],[
 ("Una ballena hundió este barco a golpes, y lo peor vino después.",'mar:tormenta','amplio,cara','barco 0 -11 1.3; cachalote 0 -3 .9','','A GOLPES','shake'),
@@ -78,7 +78,7 @@ EP('w18-ninos-vacuna','1803','LA VACUNA VIAJÓ EN NIÑOS','22 niños llevaron la
 ("Los niños eran huérfanos, y los cuidaba Isabel Zendal, que se subió al barco con su propio hijo.",'mar:dia','dron,lado','barco 0 -6 1.4 >4,0,0','','ISABEL ZENDAL'),
 ("Y si la cadena se rompía una sola vez, todo estaba perdido.",'mar:tormenta','baja,lejos','barco 0 -7 1.3; ola 0 -14 1; nube 5 -14','','SIN FALLOS','shake'),
 ("Pero funcionó. La vacuna llegó a América, y después hasta Filipinas.",'playa:tarde','cara,grua','barco 0 -15 1.1; bandera 3 -3','mujer -1.6 0 20 alivio brazos; nino 0 .4 0 alivio brazos; cientifico 1.6 0 -20 alivio brazos','¡FUNCIONÓ!'),
-("Esos niños ayudaron a salvar muchísimas vidas. ¿Tú habías oído hablar de ellos?",'playa:tarde','heroe,amplio','interrogacion 2.6 -1; barco -3 -12 1','','¿POR QUÉ?'),
+("Veintidós niños cruzaron el océano. Y la vacuna iba en sus brazos.",'playa:tarde','heroe,amplio','barco -3 -12 1','','EN SUS BRAZOS'),
 ])
 EP('w19-vida-luna','1835','LA MENTIRA DE LA LUNA','El periódico que vio hombres murciélago en la Luna 🦇',['Library of Congress: The Great Moon Hoax','Smithsonian Libraries: Great Moon Hoax 1835','JSTOR Daily: How The Sun Conned the World','Mental Floss: Beavers and Bat People'],[
 ("Un periódico contó que en la Luna vivían hombres con alas de murciélago, y la gente se lo creyó.",'luna:espacio','amplio,cara','tierra 4 -16 .8 @5; murcielago 0 -1.4 1.05','','¿EN LA LUNA?'),
@@ -98,5 +98,6 @@ EP('w20-tycho-brahe','1566','EL ASTRÓNOMO SIN NARIZ','El genio de la nariz de m
 ("En sus cenas había un bufón debajo de la mesa.",'interior:sala','cerca,cara','mesa 0 -1.4; silla 3 -2 .9','noble -2 .2 40 alivio; hombre 0 0 0 alivio saluda','EL BUFÓN'),
 ("Y dicen que tenía un alce de mascota, que una noche tomó demasiada cerveza, y se cayó por las escaleras.",'interior:noche','lado,cara','alce .4 -1.2 .95; barril -2.8 -1.4 .9; cubo 3 0 .6','','EL ALCE'),
 ("Él murió días después de un banquete. Según Kepler, se aguantó las ganas de ir al baño por educación.",'interior:sala','cara,cerca','mesa 2.8 -2.4 .8; tycho 0 -1.6 .95','','POR EDUCACIÓN'),
-("Y con sus datos, Kepler descubrió cómo se mueven los planetas. ¿Qué te sorprende más?",'espacio:espacio','heroe,amplio','tierra -2.8 -7 .9; tycho -.4 -2.8 .8; interrogacion 2.6 -1','','¿CUÁL ELIGES?'),
+("Con sus datos, Kepler descubrió cómo se mueven los planetas. Y todo, gracias a un hombre sin nariz.",'espacio:espacio','heroe,amplio','tierra -2.8 -7 .9; tycho -.4 -2.8 .8','','SIN NARIZ'),
 ])
+VUELTA='w12 w14 w16 w18 w20'
