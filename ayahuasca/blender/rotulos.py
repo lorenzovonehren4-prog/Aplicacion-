@@ -11,7 +11,7 @@ def cuarto(n, ref, t, dx=0, dy=0, vacio=0):
     x, y = P[ref][0]*W+dx*k, P[ref][1]*H+dy*k; b = pill(x, y+26*k, t, F(38), CR, OS); q = 33*k; cy = b[1]-22*k; ds.ellipse([x-q, cy-q+5*k, x+q, cy+q+5*k], fill=(0, 0, 0, 150)); d.ellipse([x-q, cy-q, x+q, cy+q], fill=MO, outline=CR, width=int(4*k)); d.text((x, cy), str(n), font=F(42), fill=CR, anchor='mm')
 def muro(ref, t):   # etiqueta parada sobre el muro que nombra
     f = F(28); w = int(d.textlength(t, font=f)+32*k); h = int(44*k); q = Image.new('RGBA', (w, h), (0, 0, 0, 0)); e = ImageDraw.Draw(q); e.rounded_rectangle([0, 0, w-1, h-1], h/2, fill=OS); e.text((w/2, h/2), t, font=f, fill=CR, anchor='mm'); q = q.rotate(90, expand=True); capa.alpha_composite(q, (int(P[ref][0]*W-h/2), int(P[ref][1]*H-w/2)))
-def chico(ref, t): pill(P[ref][0]*W, P[ref][1]*H, t, F(29), (112, 104, 98, 255), CR, 16, 8)
+def chico(ref, t, vacio=0): pill(P[ref][0]*W, P[ref][1]*H, t, F(29), (112, 104, 98, 255) if vacio else OS, CR, 16, 8)
 def duda(ref):
     x, y = P[ref][0]*W, P[ref][1]*H; q = 24*k; d.ellipse([x-q, y-q, x+q, y+q], fill=(112, 104, 98, 255), outline=CR, width=int(3*k)); d.text((x, y), '?', font=F(32), fill=CR, anchor='mm')
 def nota(x, y, t, a):   # etiqueta chica con una línea hasta lo que nombra
