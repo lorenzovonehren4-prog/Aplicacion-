@@ -1,62 +1,89 @@
-# Dibuja los motivos propios: losetas hidráulicas, vitrales, tapices y etiquetas. Todo es provisional.
-import numpy as np
+# Materiales dibujados a partir de lo que se ve en las fotos: capitoné, tejido andino, baranda calada, puertas, duelas, flecos y licores.
+import os, json, colorsys, numpy as np
 from PIL import Image, ImageDraw, ImageFilter
-rng = np.random.default_rng(7)
-hx = lambda s: np.array([int(s[i:i+2], 16) for i in (1, 3, 5)], float)
-def pinta(m, a, c): return m*(1-a[..., None]) + hx(c)*a[..., None]
-def borde(d, w=.02): return np.clip(.5 - d/w, 0, 1)            # d<0 = adentro
-def loseta(n, estilo):
-    v, u = np.mgrid[-1:1:n*1j, -1:1:n*1j]; r = np.hypot(u, v); t = np.arctan2(v, u); a, b = abs(u), abs(v)
-    k = np.minimum(a, b); K = np.maximum(a, b); rc = np.hypot(a-1, b-1)
-    if estilo == 'A':
-        m = np.ones((n, n, 3))*hx('#e9dcc0'); m = pinta(m, borde(r-.93), '#7c2a2a'); m = pinta(m, borde(r-.86), '#e9dcc0')
-        m = pinta(m, borde(r-.80*(.55+.45*abs(np.cos(4*t)))), '#2f5d5a'); m = pinta(m, borde(r-.62*(.45+.55*abs(np.cos(4*t)))), '#e9dcc0')
-        m = pinta(m, borde(r-.40*(.7+.3*np.cos(8*t))), '#c8893a'); m = pinta(m, borde(r-.14), '#7c2a2a'); m = pinta(m, borde(rc-.34), '#2f5d5a'); m = pinta(m, borde(rc-.2), '#c8893a')
-    elif estilo == 'B':
-        m = np.ones((n, n, 3))*hx('#20414c'); m = pinta(m, borde(a+b-1.0), '#dfe3d6'); m = pinta(m, borde(a+b-.88), '#20414c')
-        m = pinta(m, borde(r-.6*(.5+.5*abs(np.cos(2*t)))), '#d9b36a'); m = pinta(m, borde(r-.42*(.5+.5*abs(np.cos(2*t)))), '#dfe3d6'); m = pinta(m, borde(r-.12), '#8f3b2e')
-        m = pinta(m, borde(rc-.55), '#dfe3d6'); m = pinta(m, borde(rc-.45), '#8f3b2e'); m = pinta(m, borde(rc-.25), '#d9b36a')
-    else:
-        m = np.ones((n, n, 3))*hx('#d9c8a4'); m = pinta(m, borde(np.where((u*v) > 0, 0-.1, .1)), '#3a3230')
-        m = pinta(m, borde(r-.62), '#d9c8a4'); m = pinta(m, borde(r-.54), '#96492f'); m = pinta(m, borde(np.minimum(a, b)*2.2+K-.5), '#d9c8a4'); m = pinta(m, borde(rc-.3), '#96492f')
-    return m
-def piso(estilo, n=256):
-    t = loseta(n, estilo); s = np.vstack([np.hstack([t*(1+rng.uniform(-.09, .06)) for _ in range(4)]) for _ in range(4)])
-    g = np.arange(n*4) % n; j = (np.minimum(g, n-g) < 2); s[j, :] *= .55; s[:, j] *= .55
-    mancha = Image.fromarray(rng.integers(0, 255, (24, 24), dtype=np.uint8)).resize((n*4, n*4), 3)
-    return s*(.88+.17*np.asarray(mancha)[..., None]/255)
-def guarda(m, p): Image.fromarray(np.clip(m, 0, 255).astype(np.uint8)).save(p)
-def pared(p):
-    a = sum(np.asarray(Image.fromarray(rng.integers(0, 255, (k, k), dtype=np.uint8)).resize((512, 512), 3), float)*w for k, w in ((6, .5), (18, .3), (70, .2)))/255
-    guarda(np.repeat((222+30*a)[..., None], 3, 2), p)
-def vitral(p, w=768, h=860):
-    im = Image.new('RGB', (w, h), '#15100c'); d = ImageDraw.Draw(im); cx, cy = w/2, h*.52
-    pal = ['#d8502e', '#e9a233', '#2f8f86', '#1f5a86', '#7d2f6b', '#f0d28a', '#4d8c3f']
-    for k in range(9, 0, -1):
-        R0, R1, n = (k-1)*66, k*66, 8 if k < 3 else 16 if k < 6 else 24
-        for i in range(n):
-            a0, a1 = (i+(k % 2)/2)/n*2*np.pi+.012, (i+1+(k % 2)/2)/n*2*np.pi-.012; tt = np.linspace(a0, a1, 10); mid = 9 if k % 2 else 0
-            pts = [(cx+np.cos(q)*(R1-6+(mid*np.sin((q-a0)/(a1-a0)*np.pi))), cy+np.sin(q)*(R1-6+(mid*np.sin((q-a0)/(a1-a0)*np.pi)))) for q in tt]+[(cx+np.cos(q)*(R0+4), cy+np.sin(q)*(R0+4)) for q in tt[::-1]]
-            c = hx(pal[(k*2+(i % 2)*3) % 7])*rng.uniform(.82, 1.12); d.polygon(pts, fill=tuple(int(min(255, x)) for x in c))
-    d.ellipse([cx-50, cy-50, cx+50, cy+50], fill='#f6dc96')
-    g = np.asarray(im.filter(ImageFilter.GaussianBlur(1)), float)*(.86+.2*np.asarray(Image.fromarray(rng.integers(0, 255, (90, 90), dtype=np.uint8)).resize((w, h), 3))[..., None]/255)
-    guarda(g, p)
-def tapiz(p, i, w=640, h=480):
-    P = [['#5c1720', '#e2a13a', '#d8d0bd', '#1f4f55', '#c2502e'], ['#1d2f3a', '#d9793a', '#e8d7ac', '#8d2d35', '#3f8078'], ['#2c2320', '#c33b2f', '#eac06a', '#e8dfca', '#3b6d59'], ['#e4d3ac', '#a5322c', '#23535c', '#d98a2b', '#2d2523']][i]
-    c = 16; nx, ny = w//c, h//c; G = np.zeros((ny, nx), int); q = 5+i
-    for y in range(ny):
-        f = y % (4*q+2)
-        for x in range(nx):
-            if f < 2: G[y, x] = 1 if (x//2) % 2 == f else 3
-            else:
-                e = abs((x % (2*q)) - q + .5); g = abs((f-2) - 2*q + .5)/2; s = int(e)+int(g)
-                G[y, x] = [2, 4, 1, 0, 3, 0, 0, 4, 0, 0, 0, 0][min(11, s if i % 2 else abs(s-2)+(s > q)*2)]
-    m = np.array([hx(s) for s in P])[np.repeat(np.repeat(G, c, 0), c, 1)]
-    hilo = (.86+.14*np.sin(np.arange(w)*np.pi/2))[None, :, None]*(.9+.1*np.sin(np.arange(h)*np.pi/1.5))[:, None, None]
-    guarda(m*hilo*rng.uniform(.93, 1.05, (h, w, 1)), p)
-def todo(d):
-    for e in 'ABC': guarda(piso(e), f'{d}/loseta{e}.png')
-    pared(f'{d}/pared.png'); vitral(f'{d}/vitral.png')
-    for i in range(4): tapiz(f'{d}/arte{i}.png', i)
+def normal(h, f):
+    gx = (np.roll(h, -1, 1)-np.roll(h, 1, 1))*f; gy = (np.roll(h, -1, 0)-np.roll(h, 1, 0))*f; n = np.dstack([-gx, gy, np.ones_like(h)]); n /= np.linalg.norm(n, axis=2, keepdims=True); return Image.fromarray(np.round((n*.5+.5)*255).astype(np.uint8))
+def gris(a): return Image.fromarray(np.round(np.clip(a, 0, 1)*255).astype(np.uint8)).convert('RGB')
+def capitone(D, nom, diag):
+    n = 256; y, x = np.mgrid[:n, :n]/n
+    a, b = (x+y, x-y) if diag else (x*3, y*3); a, b = a % 1, b % 1
+    h = np.sqrt(np.clip(np.sin(np.pi*a)*np.sin(np.pi*b), 0, 1)); d = np.hypot(np.minimum(a, 1-a), np.minimum(b, 1-b)); h = h*np.clip(d/.22, .15, 1)**.6
+    k = 9 if diag else 7; normal(h, k).save(f'{D}/{nom}_n.png'); c = .42+.58*h**.55; c[d < (.045 if diag else .06)] = .95; gris(c).save(f'{D}/{nom}.png')
+def andino(D, nom, cols, sem):
+    r = np.random.default_rng(sem); im = Image.new('RGB', (256, 256)); d = ImageDraw.Draw(im); y = 0
+    while y < 256:
+        c = cols[r.integers(len(cols))]; h = int(r.choice([4, 6, 8, 14, 18])); d.rectangle([0, y, 256, y+h], fill=c)
+        if h >= 14:
+            c2 = cols[r.integers(len(cols))]; m = y+h/2
+            for i in range(17): x = i*16; d.polygon([(x-6, m), (x, y+2), (x+6, m), (x, y+h-2)], outline=c2, fill=c2 if i % 2 else None)
+        elif h == 8:
+            for i in range(0, 256, 8): d.rectangle([i, y+2, i+3, y+5], fill=cols[r.integers(len(cols))])
+        y += h
+    a = np.array(im).astype(float); a *= .82+.18*(np.indices((256, 256)).sum(0) % 2)[..., None]; Image.fromarray(a.astype(np.uint8)).save(f'{D}/{nom}.png')
+def madera(W): return np.array(Image.open(W+'/texturas/dark_wood_diff.jpg').convert('L').resize((1024, 1024))).astype(float)/255
+def duelas(D, w):
+    r = np.random.default_rng(4); n = 1024; o = np.zeros((n, n)); k = 16; p = n//k
+    for i in range(k):
+        cort = [0]+sorted(r.integers(100, 924, 1).tolist())+[n]
+        for a, b in zip(cort, cort[1:]):
+            s = np.roll(w, (r.integers(n), r.integers(n)), (0, 1))[:p, :b-a]; s = (s-s.mean())/(s.std()+1e-6)*.09+.62+r.uniform(-.09, .09); o[i*p:(i+1)*p, a:b] = s; o[i*p:(i+1)*p, a:a+2] *= .45
+        o[i*p:i*p+2] *= .4
+    gris(o).save(D+'/duelas.png'); h = np.ones((n, n)); h[np.arange(n) % p < 3] = 0; normal(np.array(Image.fromarray((h*255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2)))/255., 1.2).save(D+'/duelas_n.png')
+def tinte(w, c, k=.5): g = (w-w.mean())/(w.std()+1e-6)*.12*k+1; return np.clip(g[..., None]*np.array(c)/255, 0, 1)
+def puertas(D, w):
+    v = np.rot90(w); C = (150, 78, 42)
+    def base(W_, H_): return Image.fromarray((tinte(np.tile(v, (H_//1024+1, 1))[:H_, :W_], C)*255).astype(np.uint8))
+    def marco(im, b, dentro=True):   # panel en relieve con filete oscuro, como en las fotos
+        d = ImageDraw.Draw(im); x0, y0, x1, y1 = b
+        for i, c in enumerate(((58, 26, 14), (40, 17, 10), (40, 17, 10), (96, 46, 24), (190, 108, 62), (60, 28, 15))): d.rectangle([x0+i*2, y0+i*2, x1-i*2, y1-i*2], outline=c, width=2)
+    im = base(144, 1200)
+    for y0, y1 in ((20, 170), (190, 640), (660, 760), (780, 1180)): marco(im, (22, y0, 122, y1))
+    im.save(D+'/hojaPuerta.png')
+    def huecos(im, bs, r, nom):
+        a = Image.new('L', im.size, 255); d = ImageDraw.Draw(a); e = ImageDraw.Draw(im)
+        for b in bs: e.rounded_rectangle([b[0]-5, b[1]-5, b[2]+5, b[3]+5], r+5, outline=(70, 33, 18), width=4); d.rounded_rectangle(b, r, fill=0)
+        im.putalpha(a); im.save(D+'/'+nom+'.png')
+    im = base(148, 940); marco(im, (24, 660, 124, 900)); huecos(im, [(24, 26, 124, 320), (24, 350, 124, 640)], 26, 'hojaVidrio')
+    im = base(500, 290); a = Image.new('L', im.size, 255); d = ImageDraw.Draw(a); e = ImageDraw.Draw(im); y = lambda x: 26+((x-250)/250)**2*62
+    for i in range(4):
+        x0, x1 = 20+i*117, 20+i*117+108; p = [(x0+8, 262), (x0, 250), (x0, y(x0)+14), (x0+12, y(x0+12)+2)]+[(x, y(x)) for x in range(x0+16, x1-14, 6)]+[(x1-12, y(x1-12)+2), (x1, y(x1)+14), (x1, 250), (x1-8, 262)]; e.line(p+[p[0]], fill=(70, 33, 18), width=9); d.polygon(p, fill=0)
+    im.putalpha(a); im.save(D+'/montante.png')
+def calado(D, w):   # baranda de madera calada: tréboles, gotas y arcos
+    k = 256; im = Image.fromarray((tinte(w[:k*2, :k], (92, 48, 30))*255).astype(np.uint8)); a = Image.new('L', (k, k*2), 255); d = ImageDraw.Draw(a); c = k//2
+    def treb(x, y, r):
+        for dx, dy in ((0, -r), (-r, r*.5), (r, r*.5)): d.ellipse([x+dx-r*.9, y+dy-r*.9, x+dx+r*.9, y+dy+r*.9], fill=0)
+    def gota(x, y, r, s): d.ellipse([x-r, y-r, x+r, y+r], fill=0); d.polygon([(x-r*.8, y-s*r*.4), (x+r*.8, y-s*r*.4), (x, y-s*r*2.6)], fill=0)
+    for x in (0, k): treb(x, 60, 17); gota(x, 330, 27, 1); treb(x, 452, 17)
+    gota(c, 118, 30, 1); d.polygon([(c-34, 262), (c, 216), (c+34, 262), (c+34, 316), (c, 362), (c-34, 316)], fill=0); treb(c, 430, 15)
+    for s in (-1, 1): d.arc([c+s*64-40, 90, c+s*64+40, 210], 200 if s > 0 else 270, 270 if s > 0 else 340, fill=0, width=13); d.ellipse([c+s*70-13, 196, c+s*70+13, 236], fill=0); d.ellipse([c+s*66-11, 392, c+s*66+11, 420], fill=0)
+    im.putalpha(a); im.save(D+'/calado.png')
+def roseton(D):
+    n = 256; im = Image.new('RGB', (n, n), (54, 27, 17)); a = Image.new('L', (n, n), 255); d = ImageDraw.Draw(a); c = n/2; d.ellipse([10, 10, n-10, n-10], fill=0)
+    for i in range(10):
+        g = i*np.pi/5; d.line([(c, c), (c+np.cos(g)*122, c+np.sin(g)*122)], fill=255, width=6); g += np.pi/10; x, y = c+np.cos(g)*84, c+np.sin(g)*84; d.arc([x-31, y-31, x+31, y+31], np.degrees(g)-95, np.degrees(g)+95, fill=255, width=6)
+    d.ellipse([c-15, c-15, c+15, c+15], fill=255); im.putalpha(a); im.save(D+'/roseton.png')
+def flecos(D):   # tono según la vuelta alrededor de la barra; más claro arriba, junto a la luz
+    w, h = 512, 64; o = np.zeros((h, w, 3)); ton = [(0, .72), (.1, .6), (.24, .5), (.38, .33), (.5, .16), (.64, .09), (.78, .01), (.9, -.08), (1, -.2)]
+    for x in range(w):
+        t = np.interp(x/w, [a for a, _ in ton], [b for _, b in ton]) % 1
+        for y in range(h): v = y/h; c = np.array(colorsys.hsv_to_rgb(t, .9-.5*np.exp(-v*9), 1)); o[y, x] = c*(1.0*np.exp(-v*1.5)+.16)
+    Image.fromarray((np.clip(o, 0, 1)*255).astype(np.uint8)).save(D+'/flecos.png')
+def licores(D, cols):   # una celda por garrafón: líquido a contraluz, cuello de vidrio
+    cw, ch = 40, 72; im = np.zeros((7*ch, 24*cw, 3)); x = (np.arange(cw)+.5)/cw*2-1; bor = np.clip(1-np.abs(x)**6, 0, 1)
+    for i, c in enumerate(cols):
+        c = np.array(c)/255; r, k = divmod(i, 24); cel = np.zeros((ch, cw, 3))
+        for y in range(ch):
+            z = 1-y/ch
+            if z > .74: f = np.outer(.55+.4*bor, np.array([1, 1, .97])); f[np.abs(x) > .82] *= .5
+            else: k1 = .62+.5*bor*(1-.25*np.abs(x)); f = np.outer(k1*(.72+.4*z), c**1.15); f += np.outer(np.exp(-((x+.55)/.09)**2)*.25, [1, 1, 1])
+            if .72 < z < .75: f *= .7
+            if z < .05: f *= .45
+            cel[y] = f
+        im[r*ch:(r+1)*ch, k*cw:(k+1)*cw] = cel
+    Image.fromarray((np.clip(im, 0, 1)*255).astype(np.uint8)).save(D+'/licores.png')
+def todo(W):
+    D = W+'/propias'; os.makedirs(D, exist_ok=True); w = madera(W); capitone(D, 'capitone', True); capitone(D, 'botones', False)
+    andino(D, 'andinoR', ['#d8267e', '#f06aa8', '#7a1f5c', '#f2b23a', '#ffffff', '#b01860'], 3); andino(D, 'andinoA', ['#2c6fbe', '#58b7d8', '#7a3f9e', '#e8e4da', '#d85a9a', '#1f3f7a'], 5); andino(D, 'andinoM', ['#c8353a', '#e9b53c', '#2d8a78', '#3b3f8f', '#efe6d2', '#d9548f'], 8)
+    duelas(D, w); puertas(D, w); calado(D, w); roseton(D); flecos(D); f = W+'/fotos/garrafones.json'; licores(D, json.load(open(f)) if os.path.exists(f) else [[200, 90, 60]]*168)
 if __name__ == '__main__':
     import sys; todo(sys.argv[1])

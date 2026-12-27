@@ -1,0 +1,3 @@
+[["m","vit","Cosas de vidrio"],["m","peri","Periódicos"],["m","sofa","Sofá trepador"],["m","garr","Garrafones"],["m","fras","Frascos"],["q","falta"],["p","pasotienda","Pasillo a la tienda"],
+["c",1,"escaleras","Escaleras",0,45],["c",2,"galeria","Galería",0,28],["c",3,"vitrinas","Vitrinas",0,10],["c",4,"barra","Barra",0,18],["c",5,"masc","Máscaras",0,0],["c",6,"balcon","Balcón",70,10],["c",7,"botellas","Botellas",0,10],["c",8,"trepador","Trepador",0,10],["c",9,"palos","Palos",0,0],
+["c",10,"cocina","Cocina",0,0,1],["c",11,"tienda","Tienda",0,0,1],["c",12,"bar","Entrada al bar",0,0,1],["c",13,"asientos","Asientos",0,0,1]]
