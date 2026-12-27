@@ -2,14 +2,14 @@
 
 Página de presentación con un recorrido 3D para el celular. Proyecto aparte: no forma parte del portal de juegos.
 
-**Estado:** el recorrido ya usa la casa real (segundo piso). Los cuartos salen de un dibujo, fotos y explicaciones; las medidas son aproximadas. Cocina, tienda, depósito, bar y asientos van vacíos porque faltan fotos. La fachada, el jardín y el patio son supuestos. En el cuarto de las máscaras hay cinco: la sexta tiene sólo su luz.
+**Estado:** el recorrido ya usa la casa real (segundo piso). Los cuartos salen de un dibujo, fotos y explicaciones; las medidas son aproximadas. Tienda, depósito, bar y asientos van vacíos porque faltan fotos. La fachada, el jardín, el patio y la cocina son supuestos. En el cuarto de las máscaras hay seis, cada una sobre su sofá: la del marco amarillo (`m5`) es provisional, una copia recoloreada de la morada, hasta tener su foto.
 
 - `blender/plano.py`: la distribución (cuartos, muros, puertas, muebles, máscaras y ruta), en metros. Aquí se corrige; al correrlo desde esta carpeta escribe `plano.json`.
 - `blender/fotos.py <fotos> <carpeta>/fotos`: saca texturas de las fotos reales. Ni las fotos ni esas texturas se suben: el repositorio es público.
 - `blender/texturas.py <carpeta>`: dibuja capitoné, tejidos, puertas, barandas y licores.
 - `blender/aerea.py <carpeta> <salida.png> [muestras] [tamaño %]` y `blender/rotulos.py`: vista aérea sin techo, con números y nombres (`rotulos.json`).
 - `blender/bajar.py <carpeta>`: baja cinco materiales CC0 de Poly Haven.
-- `blender/base.py` (materiales, formas y luces), `blender/muebles.py` (cada mueble, mirando las fotos).
+- `blender/base.py` (materiales, formas y luces), `blender/muebles.py` (cada mueble, mirando las fotos), `blender/cocina.py` (la cocina, inventada).
 - `blender/casa.py <carpeta> <salida>`: levanta la casa y, con `blender/hornea.py`, hornea la luz y la exporta. Con `--fotos 24 --cuarto barra,palos` sólo saca fotos de los ambientes; con `--vistas "x,y,z,giro,mira,campo;…"`, desde donde uno quiera; `--reves 1` pinta de rojo las caras al revés. El horneado bueno: `--muestras 224 --muestrasMapa 144`. Necesita `bpy` 5.2, scipy y Pillow con Python 3.13.
 - `blender/tarjetas.py <fotos> <salida>`: pasa esas fotos a `.webp` para la página.
 - `blender/luz.py <salida>`: limpia el mapa de luz.
@@ -18,4 +18,4 @@ Página de presentación con un recorrido 3D para el celular. Proyecto aparte: n
 
 En la web sólo se dibuja lo que se alcanza a ver desde donde uno está (`ve` en `casa.json`), y la resolución baja sola si el celular va lento.
 
-**Falta:** fotos de los cuartos vacíos, de la fachada y del patio; una medida real para ajustar el tamaño; las notas de la arquitecta (`remodelacion` en `plano.py`); el primer piso, la terraza y la decoración de afuera.
+**Falta:** la foto de la sexta máscara, fotos de la cocina, de los cuartos vacíos, de la fachada y del patio; una medida real para ajustar el tamaño; las notas de la arquitecta (`remodelacion` en `plano.py`); el primer piso, la terraza y la decoración de afuera.
