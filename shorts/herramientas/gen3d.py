@@ -54,7 +54,7 @@ STOP=set('el la los las un una unos unas de del que en y a se su sus por con al 
 def generar(path):
     NS['EP']=EP; exec(open(path).read(),NS); ALEGRES.extend(NS.get('ALEGRE','').split())
     for d,titulo,sub,yt,fuentes,esc in LISTA:
-        if d.split('-')[0] in NS.get('VUELTA','').split(): esc=list(esc); u,z=esc[-1],esc[0]; esc[-1]=(u[0],z[1],'orbita,amplio',z[3],z[4],u[5])   # el final repite la imagen del principio
+        if d.split('-')[0] in NS.get('VUELTA','').split(): esc=list(esc); u,z=esc[-1],esc[0]; esc[-1]=(u[0],z[1],z[2],z[3],z[4],u[5])   # el final repite la imagen del principio
         D=os.path.join(SH,d); os.makedirs(D,exist_ok=True)
         guion=[{'id':f's{i}','t':x[0],'gap':.25 if i in(0,len(esc)-1) else .2} for i,x in enumerate(esc)]
         guion[-1]['gap']=.12

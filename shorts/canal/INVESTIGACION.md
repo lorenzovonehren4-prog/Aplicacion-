@@ -104,3 +104,13 @@ No copiar: los de animales y «su hija lo ignoró» son historias sin fuente, y 
 **4. Chasquis: pescado fresco del mar al Cusco en dos días**
 - Lo cuenta el cronista Murúa: «muy fresco, en menos de dos días», a más de setenta leguas. Relevos cada 2,5 km más o menos, sin parar. Hay un camino inca costero en Caravelí ligado a ese transporte. Decir «según un cronista».
 - No usar «240 km al día»: no se encontró respaldo.
+
+# Shorts de historia de este mes: éxitos contra normales (27-dic-2026)
+
+Búsqueda con el filtro «Shorts, este mes» (`sp=EgQIBBAJ`) y 9 canales pequeños comparados consigo mismos. Los vio Gemini; los segundos son estimaciones suyas (el mismo vídeo dio 46 s una vez y 13 s otra). **Muestra pequeña: es una pista, no una prueba.**
+
+- **El techo de ~1.300 vistas es de casi todos.** Medianas de canal: HistoryCutOpen 1.300, Probablementesabías 1.200, GabXclipS 1.550, HistoToonsOficial 1.400, whatifportal 1.200, palotoons 1.300, j.delalala 1.950. Los éxitos hacen entre 8 y 37 veces eso.
+- **La explicación llega tarde:** en los 12 éxitos, hacia el 75 % del vídeo; en los 13 normales, hacia el 45 %. En nuestros guiones, hacia el 57 %.
+- **Final:** sólo 1 de 12 éxitos acaba con pregunta; 5 de 13 normales sí. Muchos éxitos cierran recordando el principio («Y todo empezó así», «Cinco minutitos más»).
+- **Temas gastados este mes** (seis o más canales con la misma historia, casi todos en 1.300-5.000): los 80 soldados de Liechtenstein, el país falso de Poyais, la guerra de los emúes, la tregua de Navidad.
+- **Buen filón:** cómo se hacía algo imposible, visto por dentro («Los romanos están de pie en el fondo de un río», 48.000 en un canal de 1.300) y objetos de diario con origen raro (las papas de bolsa, 19.000 en un canal de 1.200).

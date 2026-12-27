@@ -33,10 +33,15 @@ def portada(d,vid): return run_composio_tool('YOUTUBE_UPDATE_THUMBNAIL',{'videoI
 ```
 
 - Primero las subidas; las portadas con el cupo que sobre. Si falla por cupo, apuntarlo aquí y ponerla al día siguiente.
-- Sin comprobar todavía (el 27-dic a las 05:00Z el cupo estaba agotado): si la API acepta portada en un Short. Probar con uno, y mirar después que `snippet.thumbnails` haya cambiado. Si la rechaza por otra causa que no sea cupo, no insistir: decirle al dueño que se pone desde YouTube Studio y pasarle las imágenes.
+- **Comprobado el 27-dic-2026: error 403, «el canal no está verificado».** El dueño tiene que verificarlo con su teléfono en youtube.com/verify. Hasta entonces no volver a intentarlo cada día: probar con una sola cuando él diga que ya está. Después, poner todas las pendientes y mirar que `snippet.thumbnails` haya cambiado (no se sabe aún si los Shorts la aceptan).
+- **Límite de subidas del canal** (distinto del cupo compartido): el 27-dic-2026 entraron 4 y la quinta dio «You have reached your daily video upload limit… wait 24 hours». Contar con 4 al día.
 - Si un vídeo nuevo no tiene portada: añadir su escena a `herramientas/portadas.json` y `node herramientas/portada.mjs <episodio>`.
-- **Pendientes de portada** (ya subidos): y23-sismo-dragones `_3773ces5Pw`, y16-dengue-balde `Z3su2yAoHNw`, y21-dodge `eu9m7zRoFLg`, y18-corte-luz `8B9IvdcW6H8`, y17-dengue-fiebre `PWOqu0NLLDw`, y26-aceite-mar `zzUGS278Uuw`.
+- **Pendientes de portada** (ya subidos): y23-sismo-dragones `_3773ces5Pw`, y16-dengue-balde `Z3su2yAoHNw`, y21-dodge `eu9m7zRoFLg`, y18-corte-luz `8B9IvdcW6H8`, y17-dengue-fiebre `PWOqu0NLLDw`, y26-aceite-mar `zzUGS278Uuw`, y20-huaico `HICgymIXvPo`, y27-rizo `Nkah0FBQu5Q`, y30-sal `Wv-sb6poIRY`, y19-luz-equilibrio `0iW6lVTLVWM`.
 
 ## Orden de los v (experimento del arranque, ver LABORATORIO.md)
 
 Después de los y, alternando con y sin portada en movimiento: v43 v12 v11 v14 v13 v16 v15 v18 v17 v20 v19 v23 v22 v25 v24 v27 v26 v30 v28 v32 v31 v35 v34 v39 v36 v44 v46 v47. No cambiar el orden ni ponerles más cambios a unos que a otros.
+
+## Pregunta en la descripción
+
+Si el episodio está en `canal/preguntas.json`, su vídeo no hace pregunta al final: ponla en la descripción, justo después del gancho (parámetro `nota` de `subir`).

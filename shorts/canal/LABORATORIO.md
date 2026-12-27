@@ -111,3 +111,9 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 ### Cambios del 27-dic-2026 (ideas del dueño)
 - **Subida y golpe** en el primer corte y en la revelación: en todos los vídeos por publicar, con y sin portada, para no estropear el experimento del arranque. Se compara con lo publicado antes (y21, y18, y17, y26 no lo llevan).
 - **Bucles abiertos:** reescritos los guiones sin voz (12 v y 40 w). **Luz de cine** (`EP.aire`): en todos los que faltan por grabar. Como van juntos, sólo se podrá decir si el paquete mejora la curva a partir del segundo 8, no cuál de los dos lo hizo.
+
+### Experimento n.º 3: final que vuelve al principio (preparado el 27-dic-2026)
+- **Con vuelta** (`VUELTA` en la ficha: la última frase recuerda la primera y la imagen repite la escena 0, sin Cronos): v29 v37 v40 v42 v48 v50 w02 w04 w06 w08 w10 w12 w14 w16 w18 w20 w22 w24 w26 w28 w30 w52 w54 w56 w58 w60.
+- **Con pregunta final**, como siempre: v21 v33 v38 v41 v45 v49 y los w impares de w01 a w29 y de w51 a w59. Los de dos partes (w31–w50) no cuentan.
+- La pregunta que se quitó está en `canal/preguntas.json`: va en la **descripción** al subirlo, para no perderla.
+- Medir a los 4 días: porcentaje medio visto y curva del último 15 %. Gana la vuelta si el porcentaje medio sube 5 puntos o más. Mirar también comentarios, porque quitar la pregunta puede bajarlos.
