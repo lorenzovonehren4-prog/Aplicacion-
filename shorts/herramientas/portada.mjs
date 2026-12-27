@@ -11,6 +11,11 @@ if (P.original) fs.copyFileSync(path.join(R, ep, 'ep.js'), path.join(d, 'ep.js')
 const pr = fs.existsSync(path.join(R, 'herramientas/props', ep + '.js')) ? `<script src="../herramientas/props/${ep}.js"></script>` : '';
 const js = ['three.min', 'tres', 'mundo', 'mascota', 'cine', 'plano', 'objetos', 'cuartos', 'lugares', 'cortes', 'animales', 'historia', 'tinta'].map(x => `<script src="../motor/${x}.js"></script>`).join('');
 fs.writeFileSync(path.join(d, 'escena.html'), `<!doctype html><meta charset="utf-8"><style>.tx,#tag{display:none!important}body{overflow:hidden}canvas{filter:saturate(${P.sat || 1}) contrast(${P.sat ? 1.06 : 1});transform:scale(${(P.zoom || [1])[0]});transform-origin:${(P.zoom || [1, 50, 50])[1]}% ${(P.zoom || [1, 50, 50])[2]}%}</style><body>${js}<script src="ep.js"></script>${pr}<script src="../motor/auto3d.js"></script>${P.original ? '' : '<script src="../motor/portada.js"></script>'}`);
+if (sal === '--abre') { // la portada pasa a ser el primer segundo del vídeo
+  fs.rmSync(d, { recursive: true }); if (P.original) throw new Error('portada sacada del propio vídeo: no hace falta');
+  fs.writeFileSync(path.join(R, ep, 'abre.js'), `EP.portada=${JSON.stringify({ ...P, t: .4 })};EP.abre=${JSON.stringify(e)};`);
+  const f = path.join(R, ep, 'escena.html'), h = fs.readFileSync(f, 'utf8'), a = '<script src="../motor/auto3d.js"></script>';
+  if (!h.includes('abre.js')) fs.writeFileSync(f, h.replace(a, '<script src="abre.js"></script><script src="../motor/portada.js"></script>' + a)); console.log('abre', ep); process.exit(0); }
 const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
 await p.addInitScript(t => { window.__TL__ = t; }, TL);
 p.on('pageerror', x => { console.error('ERROR', x.message); process.exit(1); });

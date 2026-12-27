@@ -2,6 +2,7 @@
 Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas usado y aprendido algo mejor».
 
 ## Reglas
+- En cada estudio, mirar primero `engagedViews / views` (cuántos se quedan) y después la curva, que sólo cuenta a los que se quedaron.
 1. **Una prueba por semana**, en 4 de las 8 historias; las otras 4 siguen igual. Si se cambian varias cosas a la vez no se sabe cuál funcionó.
 2. Se escribe **antes** qué se espera que mejore y con qué dato se mide (retención media, % que sigue a los 8 s, vistas a los 7 días).
 3. Se compara a la misma edad (7 días publicados). Con menos de 5 vídeos o 300 vistas por grupo se apunta «sin datos todavía» y se sigue juntando; no se inventa un ganador.
@@ -91,3 +92,18 @@ Lo que se vio en v24, v25 y v19: los primeros 4-5 segundos eran una sola toma de
 - **Luz:** de tarde, sol bajo y grande; de noche, luna, su reflejo en el mar y un charco de luz cálida (`HORA`).
 - **Material:** ya se nota en madera, piedra y tela; los personajes no se cambian porque ese diseño lo eligió el dueño.
 - Se mide junto con el estudio n.º 2: público en los segundos 3 y 8, a los 7 días de publicarse. Van juntos, así que no se sabrá cuál de los cambios ayudó más.
+
+## 27-dic-2026: estudio n.º 3 — la mitad pasa de largo ANTES de que cuente la curva
+Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views` = de cada 100 personas a las que les salió, cuántas se quedaron a mirar.
+- **Techo:** 38 de 56 vídeos se paran entre 950 y 1.310 vistas, casi todas el primer día: el feed los prueba con unas 1.000 personas y no los empuja. El 96 % de las vistas viene del feed de Shorts.
+- **Se quedan:** de 24 % a 61 %; la mediana es 48 %. Los diez primeros en 3D de tinta (v01-v10) están todos entre 53 % y 61 %; los antiguos, casi todos entre 36 % y 50 %. No es prueba limpia: también cambiaron el día y los temas.
+- **Corrige el estudio n.º 2:** allí se dijo «el gancho aguanta», pero la curva de retención sólo cuenta a los que se quedaron. El primer problema es el primer instante.
+- Acabar el vídeo no basta: h25 (116 % visto) e i02 (105 %) también se quedaron en unas 1.000, con 48 % y 44 % quedándose.
+- **Lo que se vio en los primeros cuadros:** todos los antiguos (y v01-v10) empezaban con un fundido desde negro. Los nuevos ya abren con color.
+- Público: 60 % tiene de 25 a 44 años; México 31 %, EE. UU. 14 %, Argentina 8 %, Perú 8 %.
+
+### Experimento del arranque (portada en movimiento)
+- `node herramientas/portada.mjs <ep> --abre` y `bash herramientas/inicio_fila.sh <ep>…`: el primer segundo es la portada viva (lo gigante, la cara gritando, la cámara encima) y corta a la escena en la palabra. Se rehacen sólo 3 segundos y se empalman.
+- **Con portada:** v11 v13 v15 v17 v19 v22 v24 v26 v28 v31 v34 v36 v43 v46. **Sin portada:** v12 v14 v16 v18 v20 v23 v25 v27 v30 v32 v35 v39 v44 v47. Se publican alternados (orden en SUBIR.md). y19 e y20 también la llevan, porque abrían con gente de espaldas o sin nadie; no cuentan para la comparación.
+- Se mide: `engagedViews / views` a los 4 días, mediana de cada grupo. Gana si saca 5 puntos o más; si gana, la llevan todos los w. Con menos de 5 vídeos por grupo no se decide.
+- **Meta:** pasar de 55 % a 65 % que se quedan.

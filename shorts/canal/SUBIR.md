@@ -36,3 +36,7 @@ def portada(d,vid): return run_composio_tool('YOUTUBE_UPDATE_THUMBNAIL',{'videoI
 - Sin comprobar todavía (el 27-dic a las 05:00Z el cupo estaba agotado): si la API acepta portada en un Short. Probar con uno, y mirar después que `snippet.thumbnails` haya cambiado. Si la rechaza por otra causa que no sea cupo, no insistir: decirle al dueño que se pone desde YouTube Studio y pasarle las imágenes.
 - Si un vídeo nuevo no tiene portada: añadir su escena a `herramientas/portadas.json` y `node herramientas/portada.mjs <episodio>`.
 - **Pendientes de portada** (ya subidos): y23-sismo-dragones `_3773ces5Pw`, y16-dengue-balde `Z3su2yAoHNw`, y21-dodge `eu9m7zRoFLg`, y18-corte-luz `8B9IvdcW6H8`, y17-dengue-fiebre `PWOqu0NLLDw`, y26-aceite-mar `zzUGS278Uuw`.
+
+## Orden de los v (experimento del arranque, ver LABORATORIO.md)
+
+Después de los y, alternando con y sin portada en movimiento: v43 v12 v11 v14 v13 v16 v15 v18 v17 v20 v19 v23 v22 v25 v24 v27 v26 v30 v28 v32 v31 v35 v34 v39 v36 v44 v46 v47. No cambiar el orden ni ponerles más cambios a unos que a otros.

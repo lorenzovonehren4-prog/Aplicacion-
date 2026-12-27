@@ -2497,8 +2497,52 @@
   ]
  },
  "y20-huaico": {
-  "original": 6.6,
-  "sat": 1.25
+  "era": "xx",
+  "set": "quebrada",
+  "luz": "dia",
+  "cielo": [
+   "#5a1a4a",
+   "#ff7a3a",
+   "#ffe08a"
+  ],
+  "cam": [
+   [
+    0,
+    1.4,
+    9
+   ],
+   [
+    0,
+    1.4,
+    9
+   ],
+   [
+    0,
+    3.7,
+    0
+   ]
+  ],
+  "cosas": [],
+  "obj": [
+   [
+    "huaico",
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "gente": [
+   [
+    "_joven@.95",
+    0.0,
+    2.8,
+    0,
+    "grito",
+    "brazos"
+   ]
+  ],
+  "t": 1.2
  },
  "y21-dodge": {
   "original": 1.1,

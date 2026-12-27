@@ -84,3 +84,23 @@ No copiar: los de animales y «su hija lo ignoró» son historias sin fuente, y 
 6. La papa que congelaban para que durara años (chuño).
 7. 168 contra miles: Cajamarca, 1532 (con respeto y cifras comprobadas).
 8. Cómo se dormía en la Edad Media.
+
+## Datos ya buscados para el lunes (27-dic-2026; salen del resumen del buscador: abrir al menos dos fuentes antes de grabar)
+
+**1. Chuño: papas de hace 500 años, todavía enteras** (la más actual: estudio de Valdez y Bettcher, 2026, Journal of Field Archaeology)
+- Dos papas liofilizadas halladas en una vasija hundida en el suelo de un almacén inca, en Tambo Viejo (costa sur). Es sólo la segunda vez que aparece chuño en un sitio inca.
+- Heladas de noche, sol de día, y se pisan para sacarles el agua; sin agua no viven los microbios. Hay que estar a gran altura (unos 3.600 m), así que bajaron de la sierra, probablemente en llamas. Es anterior a los incas.
+- Arranque: «Esta papa tiene quinientos años. Y sigue entera.» Imagen: la papa gigante con luz de tesoro. Truco a enseñar: el agua sale y el microbio se queda sin nada.
+- Fuentes: livescience.com (500-year-old freeze-dried potato…), atlasobscura.com/foods/chunos-potatoes-feet.
+
+**2. Vapor Yavarí: un barco subió los Andes a lomo de mula**
+- Hecho en Inglaterra, en más de 2.000 piezas (Peru North: 2.766, 210 toneladas); tren hasta Tacna y mulas hasta Puno; seis años; se botó en el Titicaca el 25-dic-1870. Sin carbón allí arriba, su motor quemaba excremento de ganado. Hoy es museo.
+- No decir una cifra exacta sin contrastarla («más de dos mil piezas»). Fuentes: andina.pe (buque Yavarí), abc.com.py (Yavarí), Fodor's, perunorth.com.
+
+**3. Puquios de Nazca: agujeros en espiral que mueven agua con el viento**
+- Rosa Lasaponara (2016, satélite): propone que el viento entra por la espiral y empuja el agua. Es una hipótesis: «se cree». Decenas siguen dando agua (43 en el año 2000, según Wikipedia; 36 según Atlas Obscura) → decir «decenas».
+- Fuentes: space.com/32604, phys.org (2016-04), rpp.pe (puquios de Nazca).
+
+**4. Chasquis: pescado fresco del mar al Cusco en dos días**
+- Lo cuenta el cronista Murúa: «muy fresco, en menos de dos días», a más de setenta leguas. Relevos cada 2,5 km más o menos, sin parar. Hay un camino inca costero en Caravelí ligado a ese transporte. Decir «según un cronista».
+- No usar «240 km al día»: no se encontró respaldo.
