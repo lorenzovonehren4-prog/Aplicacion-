@@ -2,41 +2,185 @@
  {
   "id": "s0",
   "t": "Este lago mató en silencio a más de mil personas, en una sola noche.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.25,
+  "pal": [
+   0,
+   0.2,
+   0.52,
+   1.06,
+   1.18,
+   1.66,
+   1.92,
+   2.04,
+   2.2,
+   2.44,
+   2.94,
+   3.32,
+   3.52,
+   3.8
+  ]
  },
  {
   "id": "s1",
   "t": "Y lo raro es que el lago se veía en calma. El peligro estaba donde nadie podía verlo.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.81,
+  "pal": [
+   0.06,
+   0.25,
+   0.31,
+   0.59,
+   0.79,
+   0.91,
+   1.05,
+   1.19,
+   1.35,
+   1.57,
+   1.71,
+   2.47,
+   2.61,
+   3.03,
+   3.33,
+   3.61,
+   4.01,
+   4.33
+  ]
  },
  {
   "id": "s2",
   "t": "En el fondo se había acumulado dióxido de carbono, durante muchos años.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.99,
+  "pal": [
+   0.06,
+   0.27,
+   0.37,
+   0.59,
+   0.87,
+   1.03,
+   1.49,
+   2.03,
+   2.17,
+   2.49,
+   2.95,
+   3.47
+  ]
  },
  {
   "id": "s3",
   "t": "Una noche algo lo movió, quizá un derrumbe, y todo ese gas salió de golpe. Pero faltaba lo peor.",
-  "gap": 0.2
+  "gap": 0.34,
+  "dur": 6.16,
+  "pal": [
+   0.06,
+   0.31,
+   0.55,
+   0.97,
+   1.13,
+   1.71,
+   1.97,
+   2.09,
+   2.87,
+   2.97,
+   3.23,
+   3.49,
+   3.73,
+   4.23,
+   4.35,
+   5.09,
+   5.29,
+   5.67,
+   5.79
+  ]
  },
  {
   "id": "s4",
   "t": "Como pesa más que el aire, bajó por los valles sin que nadie lo viera.",
-  "gap": 0.2
+  "gap": 0.37,
+  "dur": 3.81,
+  "pal": [
+   0.06,
+   0.31,
+   0.65,
+   0.87,
+   0.99,
+   1.11,
+   1.65,
+   1.91,
+   2.09,
+   2.23,
+   2.49,
+   2.79,
+   2.95,
+   3.29,
+   3.47
+  ]
  },
  {
   "id": "s5",
   "t": "Murieron más de mil setecientas personas, y miles de animales. Y podía volver a pasar.",
-  "gap": 0.2
+  "gap": 0.38,
+  "dur": 5.05,
+  "pal": [
+   0.06,
+   0.41,
+   0.61,
+   0.75,
+   0.99,
+   1.31,
+   2.05,
+   2.41,
+   2.75,
+   2.95,
+   3.79,
+   3.89,
+   4.23,
+   4.57,
+   4.69
+  ]
  },
  {
   "id": "s6",
   "t": "Por eso hoy hay unos tubos que van sacando el gas, poquito a poco.",
-  "gap": 0.2
+  "gap": 0.4,
+  "dur": 3.24,
+  "pal": [
+   0.06,
+   0.28,
+   0.46,
+   0.62,
+   0.84,
+   1.0,
+   1.36,
+   1.46,
+   1.58,
+   1.98,
+   2.08,
+   2.44,
+   2.7,
+   2.96
+  ]
  },
  {
   "id": "s7",
   "t": "El lago sigue ahí. Y se ve igual de tranquilo que aquella noche.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 3.54,
+  "pal": [
+   0.06,
+   0.34,
+   0.54,
+   0.9,
+   1.54,
+   1.58,
+   1.7,
+   1.8,
+   2.12,
+   2.32,
+   2.78,
+   2.9,
+   3.16
+  ]
  }
 ]
