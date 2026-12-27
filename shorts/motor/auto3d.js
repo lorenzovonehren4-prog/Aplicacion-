@@ -269,7 +269,7 @@ TRES.run({ fundido:CIN?.24:0, pase:CIN&&((t,i)=>{ const e=E.escenas[i], L=e.luz,
   let AN=null; const caballo3d=P.caballo; if(PL&&window.ANIMALES){ const {_mira,...R}=ANIMALES({THREE,rnd,ERA}); AN=_mira; Object.assign(P,R); }
   if(PL&&window.CUARTOS) CU=CUARTOS.crear({THREE,M,O,put,cil,esf,bx,basic,halo,lienzo,rnd,P,ERA});
   if(PL&&window.LUGARES) LU=LUGARES({THREE,M,O,put,cil,esf,bx,basic,lienzo,rnd,P,ERA,arbol,pino});
-  let VIAS={}; if(window.PROPS){ const X=window.PROPS({THREE,M,O,bx,put,cil,esf,cap,basic,halo,lienzo,cartel,suelo,TAB,PAPEL,P,rnd,clamp,lerp,k01,eio,eout,ini,segs}); Object.assign(P,X.obj||{}); Object.assign(SETS,X.sets||{}); Object.assign(PRE,X.gente||{}); Object.assign(CAMS,X.cams||{}); VIAS=X.vias||{}; }
+  let VIAS={}; if(window.PROPS){ const X=window.PROPS({THREE,M,O,bx,put,cil,esf,cap,basic,halo,lienzo,cartel,suelo,TAB,PAPEL,P,PRE,rnd,clamp,lerp,k01,eio,eout,ini,segs}); Object.assign(P,X.obj||{}); Object.assign(SETS,X.sets||{}); Object.assign(PRE,X.gente||{}); Object.assign(CAMS,X.cams||{}); VIAS=X.vias||{}; }
   const CO=PL&&window.CORTES&&!ING?CORTES.crear({THREE,CAMS,CAB:PLANO.CAB}):null;
   // la luz cuenta la hora: de tarde un sol bajo y enorme; de noche la luna, su camino en el agua y un charco de luz cálida que tiembla
   const HORA=(g,e,st)=>{ if(['espacio','luna','cueva','fondo',...CERRADO].includes(e.set)) return; const hay=n=>e.obj.some(o=>o[0]===n);
