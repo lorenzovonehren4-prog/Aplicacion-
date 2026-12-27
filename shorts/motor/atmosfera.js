@@ -31,7 +31,7 @@ window.ATM=({THREE,P,halo,rnd})=>{
  const hx=c=>{ const q=new THREE.Color(c); return q.getStyle().match(/[\d.]+/g).slice(0,3).map(v=>v/255); }, mz=(a,b,k)=>a.map((v,i)=>v+(b[i]-v)*k);
  const CI={ dia:{g:['#2a78dc','#7fc0f4','#e2f3ff'],l:'#ffffff',s:'#9fbce2',n:.5,fx:7,fy:9}, tarde:{g:['#3f3a86','#cf6488','#ffc070'],l:'#ffd68a',s:'#7c4a8c',n:.44,fx:4,fy:15}, noche:{g:['#050a2a','#142a72','#3f62b4'],l:'#b4c6f6',s:'#0e1848',n:.44,fx:5,fy:9}, tormenta:{g:['#141b30','#3c4c68','#90a2b4'],l:'#d2dee8',s:'#1a2238',n:.33,fx:5,fy:13} };
  const cielo=(lz,aur)=>una('c'+lz+(aur?'a':''),()=>{ const q=CI[lz], g=q.g.map(hx), L=hx(q.l), S=hx(q.s); return tex(1024,512,(x,y)=>{ const el=cl((.5-y)*2,-.02,1), a=sm(0,.62,Math.max(0,el)); let c=a<.4?mz(g[2],g[1],a/.4):mz(g[1],g[0],(a-.4)/.6); if(el<-.01) return [...c,1];
-   const wx=fbm(x*q.fx,y*q.fy,5,3,q.fx)*.55, f=fbm(x*q.fx+wx,y*q.fy+wx,9,6,0), b=fbm(x*q.fx+wx,(y+.022)*q.fy+wx,9,6,0), d=sm(q.n,q.n+.2,f)*sm(.0,lz==='tormenta'?.03:.08,el)*(1-.6*sm(.5,.9,el)), li=cl(.52+(f-b)*6.5-(f-q.n)*1.3);
+   const wx=fbm(x*q.fx,y*q.fy,5,3,q.fx)*.55, f=fbm(x*q.fx+wx,y*q.fy+wx,9,6,q.fx), b=fbm(x*q.fx+wx,(y+.022)*q.fy+wx,9,6,q.fx), d=sm(q.n,q.n+.2,f)*sm(.0,lz==='tormenta'?.03:.08,el)*(1-.6*sm(.5,.9,el)), li=cl(.52+(f-b)*6.5-(f-q.n)*1.3);
    if(aur){ const u=x*Math.PI*2, on=el-.3-.07*Math.sin(u*3)-.05*Math.sin(u*7+1), k=sm(-.02,.03,on)*Math.exp(-Math.max(0,on)*6)*(.45+.55*ns(x*90,2,3)); c=c.map((v,i)=>cl(v+k*[.18+on*1.2,.95,.55][i])); }
    if(lz==='noche'&&!d){ const st=h2(Math.floor(x*1024),Math.floor(y*512),2); if(st>.9985&&el>.12) c=mz(c,[1,1,1],.85); }
    return [...mz(c,mz(S,L,li),d*(aur?.35:.92)),1]; }); });

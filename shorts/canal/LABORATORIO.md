@@ -123,3 +123,8 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 - Se activa si `escena.html` carga ese archivo; `gen3d.py` ya lo pone. Lo llevan w18 y w20–w60. Los ya grabados siguen igual: regenerarlos no hace falta. Grabar tarda un 5 % más.
 - Va con todos los w que faltan, así que se compara con w01–w19 (misma luz de cine, sin atmósfera) a los 4 días: porcentaje que se queda y porcentaje medio visto.
 - Siguiente paso posible: objetos con más detalle (rocas, hielo y montañas todavía son formas lisas).
+
+### Medidor de edición (27-dic-2026, idea del dueño: reel de «claude-eyes»)
+- `herramientas/mide_estilo.py <episodio|vídeo.mp4>`: planos, segundos por plano, plano más largo, primer corte y tramos quietos. Acertó 21 de 21 cambios de escena conocidos. `graba_fila.sh` lo pasa solo al terminar cada vídeo. Sirve también para cualquier referencia que esté en disco.
+- Medidos 92 vídeos sin subir (mediana): v = un plano cada 1,7 s y primer corte en 1,2 s · w = 2,0 s y 1,4 s · y = 3,9 s y 4,9 s. **Los y son los que menos cortan justo en los segundos 3-10, donde se va la gente** (2 cortes, frente a 5 en los v). Son planos largos con acción dentro, a propósito, así que se compara antes de tocarlos: retención en el segundo 8 de y contra v, a los 7 días.
+- **Fallo encontrado y arreglado:** la pantalla «¿Qué harías? A / B» se quedaba quieta 5-8 s (w31-w49 impares). Ahora cada tarjeta entra cuando la voz la nombra, con cuatro tomas y las dos latiendo mientras pide la letra.
