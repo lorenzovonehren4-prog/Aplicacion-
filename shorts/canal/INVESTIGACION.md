@@ -49,3 +49,38 @@ Los peores del mismo canal (< 0,2 M): títulos que no dicen nada («Ay no», «�
 14. Y Dodge se levantó vivo, del fuego que él mismo encendió.
 Comentario fijado: «¿Te habrías metido en su fuego, o habrías seguido corriendo?»
 Comprobado: eran 16 (15 paracaidistas, Dodge incluido, y el guarda Jim Harrison); 13 muertos y 3 supervivientes; Rumsey y Sallee salieron por la cresta. Sin confirmar, por eso no se dice: cuántos minutos estuvo Dodge en la ceniza y si salió ileso.
+
+# Canales pequeños con un vídeo que se disparó (27-dic-2026, idea del dueño)
+
+Cómo se hizo: 60 canales de historia de 1.000 a 60.000 suscriptores, vistas públicas leídas con `herramientas/yt_top.py`; 37 tenían datos. «Normal» es la mediana de los shorts leídos, que mezclan recientes y populares: el múltiplo es aproximado.
+**Límites:** se miraron vistas y títulos, no los vídeos (sólo se leyó el texto de dos). YouTube no dejó ver las fechas, así que no se sabe cuáles son canales nuevos.
+
+| Canal | Subs | Normal | Su gran vídeo | Múltiplo |
+|---|---|---|---|---|
+| Historia al Punto | 17.100 | 2.950 | La historia de México en 1 min · 2,7 M (Argentina 807 mil, España 280 mil) | x915 |
+| DatHistorico | 4.390 | 2.600 | Napoleón contra 6 países a la vez · 1,6 M | x615 |
+| Ecos de la Historia | 20.400 | 3.900 | Hielo en el desierto · 1,3 M | x333 |
+| Misterios de la historia | 45.800 | 5.300 | Descubrimiento de Thomas Townsend · 1,3 M | x245 |
+| Lo que la Historia Enseña | 13.700 | 7.550 | ¿Barcos tirados por mulas? · 1,8 M (coches a leña 868 mil) | x238 |
+| La Historia IA | 43.400 | 16.000 | Cómo eran las mujeres del pasado · 3,7 M | x231 |
+| Relatos Bélicos | 22.400 | 10.500 | Irena Sendler, el ángel de Varsovia · 1,2 M | x114 |
+| Historia en 60 | 53.400 | 19.000 | El día que desapareció la Unión Soviética · 2 M | x105 |
+| Pasado En La Historia | 9.110 | 14.000 | Justa Grata Honoria · 876 mil (80.000 hombres… 400 mil) | x63 |
+| Historia para Novatos | 6.840 | 7.350 | Moctezuma vs Cortés · 385 mil | x52 |
+
+## Qué se repite (en los títulos)
+1. **Cómo se las arreglaban sin tecnología**: hielo en el desierto, barcos con mulas, coches a leña, aire acondicionado de hace 3.000 años, fábrica sin electricidad. En dos canales es la serie entera de sus mejores vídeos: no fue suerte.
+2. **El país de quien mira**: México, Argentina, España, Chile, Moctezuma. Nosotros casi no hacemos Perú en serie.
+3. **Uno contra muchos**: Napoleón contra 6, un ejército 10 veces mayor.
+4. **Una imagen imposible en 3 a 6 palabras**, que se entiende sin saber historia.
+No copiar: los de animales y «su hija lo ignoró» son historias sin fuente, y los de sadismo no son para el canal.
+
+## Propuestas para el lunes (SIN verificar: comprobar los datos antes de escribir)
+1. El barco que subieron en mulas al Titicaca (vapor Yavarí). La mejor: junta el patrón 1 y el 2.
+2. El puente de hierba que se rehace cada año (Q'eswachaka).
+3. La historia del Perú en un minuto.
+4. Agua bajo el desierto de Nazca (puquios). Ojo: hay un vídeo de las líneas (e15), esto es otra cosa.
+5. Pescado fresco del mar en el Cusco, con corredores (chasquis; «se cuenta»).
+6. La papa que congelaban para que durara años (chuño).
+7. 168 contra miles: Cajamarca, 1532 (con respeto y cifras comprobadas).
+8. Cómo se dormía en la Edad Media.
