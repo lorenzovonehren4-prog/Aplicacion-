@@ -85,7 +85,7 @@ EP('w49-leonov-1','1965','EL PASEO ESPACIAL','El astronauta que no cabía en su 
 ("Y todavía no lo sabía. Afuera, todo iba perfecto.",'desierto:dia','grua,baja','cohete 0 -7 1.4 >0,7,0','','1965','shake'),
 ("Alexéi Leonov flotó doce minutos, atado a la nave con un cable.",'espacio:espacio','orbita,lejos','tierra 0 -8 1.6 @-1','astronauta 0 0 20 alivio saluda','12 MINUTOS'),
 ("Pero en el vacío, su traje se empezó a inflar como un globo.",'espacio:espacio','cerca,cara','tierra 5 -10 1','astronauta 0 .3 0 alarma brazos','EL TRAJE CRECE'),
-("Se puso tan duro, que ya no podía meterse por la entrada.",'espacio:espacio','baja,lado','tierra -5 -10 1; capsula 2.6 -2.4 1','astronauta 0 .3 -30 alarma','NO CABE'),
+("Se puso tan duro, que ya no podía meterse por la entrada.",'espacio:espacio','baja,lado','atascado .3 0; tierra 0 -7 1.6','','NO CABE'),
 ("Y en unos cinco minutos, se iba a quedar a oscuras.",'espacio:espacio','lejos,cara','tierra 0 -9 1.4; sol 9 -28 .8 >4,-5,0','astronauta 0 0 0 duda','5 MINUTOS'),
 ("Podía soltar un poco de oxígeno por una válvula, pero era muy peligroso.",'espacio:espacio','cara,orbita','capsula 3 -5 .9','astronauta 0 .3 0 duda piensa','LA VÁLVULA'),
 ("¿Tú qué harías? ¿A, avisar a la Tierra, o B, abrir la válvula? Comenta tu letra, y mira la parte dos.",'espacio:espacio','heroe,amplio','tierra 0 -9 1.4 @-1','','¿QUÉ HARÍAS?','AB=Avisar a la Tierra|Abrir la válvula'),
