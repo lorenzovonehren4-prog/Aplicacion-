@@ -33,6 +33,8 @@ def rms(x, v, t=.95): y = x * (v / np.sqrt((x ** 2).mean())); return np.where(np
 def pico(x, v=.9): return (x * v / np.abs(x).max()).astype(np.float32)
 def orillas(x, a=.004, b=.06): x = x.copy(); k, m = int(a * SR), min(len(x) // 2, int(b * SR)); x[:k] *= np.linspace(0, 1, k); x[-m:] *= np.linspace(1, 0, m) ** 1.5; return x
 def ataca(x, um=.12, antes=.008): i = int(np.argmax(np.abs(x) > np.abs(x).max() * um)); return x[max(0, i - int(antes * SR)):]
+def cuerpo(f0, f1, d, s): t = np.arange(int(s * SR)) / SR; return (np.sin(2 * np.pi * np.cumsum(f1 + (f0 - f1) * np.exp(-t * 28)) / SR) * np.exp(-t * d)).astype(np.float32)   # golpe grave de la carrocería
+def suma(a, b, g): o = np.zeros(max(len(a), len(b)), np.float32); o[:len(a)] += a; o[:len(b)] += b * g; return o
 def unabocina(i, a, b, hi=7000): x = ataca(lee(i, a, b), .25); return orillas(pico(eq(x, 180, hi)), .006, .09)
 # ---- motores: de un acelerón real salen 9 lazos en fase (motores.py). carro → grabación, tramos limpios, rango del tono, velocidad
 ACEL = { 'sedan': (106553, [(7.7, 9.2), (9, 11.2), (11, 13.3), (13, 16)], 38, 260, 1), 'brisa': (205505, [(.8, 5.8)], 50, 130, 1), 'bambino': (176641, [(1.3, 4.2), (4.7, 9.2)], 50, 170, 1.14),
@@ -50,10 +52,10 @@ def efectos():
     lazo('t_bus', rms(wsola(parejo(eq(lee(325809, 0, 2), 40, 5000)), 2.2), .2))
     lazo('llanta', rms(wsola(eq(lee(76804, 7.5, 9.3), 300, 10000), 4, .5), .2))
     lazo('grava', rms(cierra(parejo(eq(lee(97605, 19, 27), 90, 10000), .5), .6), .17)); lazo('rodar', rms(cierra(parejo(eq(lee(404975, 12, 18.6), 40, 7000), .5), .6), .2)); lazo('viento', rms(cierra(parejo(lee(400992, 2.8, 10.4, 'afftdn=nr=8'), .6), .8), .17))
-    lazo('lluvia', rms(cierra(eq(lee(369492, 1, 14), 90, 12500), 1.2), .15)); lazo('olas', rms(cierra(eq(lee(372020, 9, 23, 'afftdn=nr=6'), 70, 9000), 1.5), .15)); lazo('grillos', rms(cierra(eq(lee(146033, 5.5, 12, 'afftdn=nr=12'), 1500, 12000), .6), .1))
+    gotas, chorro = (rms(eq(lee(i, 1, 14), 90, 12500), .15) for i in (394792, 369492)); lazo('lluvia', rms(cierra(gotas * .5 + chorro * .5, 1.2), .15)); lazo('olas', rms(cierra(eq(lee(372020, 9, 23, 'afftdn=nr=6'), 70, 9000), 1.5), .15)); lazo('grillos', rms(cierra(eq(lee(146033, 5.5, 12, 'afftdn=nr=12'), 1500, 12000), .6), .1))
     lazo('gente', rms(cierra(eq(lee(263523, 4, 15), 150, 8000), 1.2), .14)); lazo('rumor', rms(cierra(parejo(eq(lee(394913, 7, 17, 'afftdn=nr=6'), 50, 5000), .8), 1.2), .14)); lazo('publico', rms(cierra(eq(lee(397434, 2, 14), 150, 9000), 1.5), .16)); lazo('sirena', rms(cierra(eq(lee(159753, 4.5, 14.5), 250, 7000), .8), .18))
     una('choque0', orillas(pico(ataca(eq(lee(346299, 3.4, 6.4), 45))), .002, .5)); una('choque1', orillas(pico(ataca(eq(lee(420356, 0, 2.3), 45), .06)), .002, .4)); una('choque2', orillas(pico(ataca(eq(lee(426021, 1.3, 3.1), 45))), .002, .5))
-    una('tope', orillas(pico(ataca(eq(lee(346300, 3.5, 4.4), 70, 9000))), .002, .25)); una('vidrio', orillas(pico(ataca(eq(lee(233606, 0, 2), 500))), .002, .3))
+    una('tope', orillas(pico(suma(tono(pico(ataca(eq(lee(369051), 60, 9000), .08))[:int(.9 * SR)], .85), cuerpo(110, 48, 16, .35), .45)), .002, .18)); una('vidrio', orillas(pico(ataca(eq(lee(233606, 0, 2), 500))), .002, .3))
     una('puerta', orillas(pico(ataca(lee(369051, 0, 1.3), .05)), .003, .2)); una('puerta2', orillas(pico(ataca(lee(335092, 0, 1.6), .05)), .003, .2))
     una('arr_v8', orillas(pico(eq(lee(433584, 1, 4.6), 45)), .05, 1)); una('arr_gt', orillas(pico(eq(lee(26184, 0, 3.6), 45)), .05, 1.2)); una('arranca', orillas(pico(eq(lee(387674, 0, 3.4), 60)), .05, .8))
     una('boc_sedan', unabocina(322130, 0, 1)); una('boc_brisa', unabocina(125520, 0, .9)); una('boc_bambino', unabocina(170243, 0, .45)); una('boc_combi', unabocina(179861, 0, 1.3)); una('boc_suv', unabocina(175844, 0, 1)); una('boc_rayo', unabocina(431841, 0, 1)); una('boc_bus', unabocina(141273, 0, 1.3, 3500))
