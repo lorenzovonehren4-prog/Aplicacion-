@@ -29,13 +29,14 @@ if (rest[0] === '--fotos') {
   }
   await browser.close(); process.exit(0);
 }
-if (rest[0] === '--inicio') { // rehace sólo los 3 primeros segundos (un tramo) y los empalma con el resto del vídeo ya grabado
+if (rest[0] === '--inicio') { // rehace sólo los 3 primeros segundos (--inicio 2: los 6 primeros, dos tramos) y los empalma con el resto del vídeo ya grabado
+  const NT = Math.max(1, +rest[1] || 1);
   const v = path.join(dir, path.basename(dir) + '.mp4'), T = path.join(dir, '.ini'), HQ = await page.evaluate(() => !!window.__HQ); fs.mkdirSync(T, { recursive: true });
   const x = (...a) => new Promise((ok, mal) => spawn('ffmpeg', ['-v', 'error', '-y', ...a], { stdio: 'inherit' }).on('close', c => c ? mal(new Error('ffmpeg ' + c)) : ok()));
-  for (let i = 0; i < 90; i++) { await page.evaluate(t => window.setT(t), i / FPS); await page.screenshot({ path: path.join(T, String(i).padStart(3, '0') + '.jpg'), type: 'jpeg', quality: HQ ? 97 : 92 }); }
+  for (let i = 0; i < 90 * NT; i++) { await page.evaluate(t => window.setT(t), i / FPS); await page.screenshot({ path: path.join(T, String(i).padStart(3, '0') + '.jpg'), type: 'jpeg', quality: HQ ? 97 : 92 }); }
   await browser.close(); const a = path.join(T, 'a.mp4'), b = path.join(T, 'b.mp4'), l = path.join(T, 'l.txt');
   await x('-framerate', String(FPS), '-i', path.join(T, '%03d.jpg'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '10M', '-bufsize', '20M', '-pix_fmt', 'yuv420p', a);
-  await x('-ss', '3', '-i', v, '-an', '-c', 'copy', b); fs.writeFileSync(l, `file '${a}'\nfile '${b}'`);
+  await x('-ss', String(3 * NT), '-i', v, '-an', '-c', 'copy', b); fs.writeFileSync(l, `file '${a}'\nfile '${b}'`);
   await x('-f', 'concat', '-safe', '0', '-i', l, '-i', v, '-map', '0:v', '-map', '1:a', '-c', 'copy', '-movflags', '+faststart', path.join(T, 'v.mp4'));
   fs.renameSync(path.join(T, 'v.mp4'), v); fs.rmSync(T, { recursive: true }); console.log('inicio nuevo', dir); process.exit(0);
 }
