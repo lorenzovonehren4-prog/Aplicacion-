@@ -1,0 +1,135 @@
+{
+ "fecha": "2027-01-01",
+ "predicciones": {
+  "y28-wald": {
+   "se_quedan": 30,
+   "entiendo_en": 1,
+   "curiosidad": 6,
+   "imagen": 5,
+   "frase": 5,
+   "falla": "La animación se ve barata y el tema del avión es aburrido.",
+   "arreglo": "Empieza con un plano cerrado del avión destruido y una pregunta impactante directa.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y01-otis": {
+   "se_quedan": 35,
+   "entiendo_en": 1,
+   "curiosidad": 6,
+   "imagen": 5,
+   "frase": 5,
+   "falla": "La animación se ve muy genérica, barata y el estilo visual es aburrido.",
+   "arreglo": "Empieza con un plano cerrado del personaje en peligro y un sonido de tensión.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y22-compuerta": {
+   "se_quedan": 28,
+   "entiendo_en": 1,
+   "curiosidad": 4,
+   "imagen": 3,
+   "frase": 3,
+   "falla": "Estética visual de juego barato y poco profesional que genera rechazo inmediato.",
+   "arreglo": "Usar imágenes reales del desastre o una animación de alta calidad más impactante.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y07-puente-hierba": {
+   "se_quedan": 35,
+   "entiendo_en": 1,
+   "curiosidad": 6,
+   "imagen": 5,
+   "frase": 4,
+   "falla": "La animación parece un juego móvil genérico y poco interesante visualmente.",
+   "arreglo": "Muestra un clip real de personas cortando un puente real para generar impacto inmediato.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y25-citicorp": {
+   "se_quedan": 28,
+   "entiendo_en": 1,
+   "curiosidad": 4,
+   "imagen": 3,
+   "frase": 3,
+   "falla": "La animación se ve barata, genérica y el estilo visual es poco atractivo.",
+   "arreglo": "Empieza con un plano real impactante de un edificio siendo demolido o un misterio.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y29-carretas": {
+   "se_quedan": 30,
+   "entiendo_en": 1,
+   "curiosidad": 4,
+   "imagen": 3,
+   "frase": 3,
+   "falla": "La animación se ve muy barata y el estilo visual es poco atractivo.",
+   "arreglo": "Comenzar con una acción impactante o un conflicto visual claro en lugar de texto.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y08-hormigon-romano": {
+   "se_quedan": 35,
+   "entiendo_en": 1,
+   "curiosidad": 4,
+   "imagen": 3,
+   "frase": 3,
+   "falla": "La animación se ve barata, infantil y el tema histórico es aburrido.",
+   "arreglo": "Muestra un primer plano impactante de una estructura romana colapsando bajo el agua.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y24-gavillas": {
+   "se_quedan": 35,
+   "entiendo_en": 1,
+   "curiosidad": 6,
+   "imagen": 4,
+   "frase": 5,
+   "falla": "La estética de dibujo animado simple parece poco seria para un tema histórico.",
+   "arreglo": "Empieza con una imagen real de un tsunami impactante antes de pasar al dibujo.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y03-davy": {
+   "se_quedan": 35,
+   "entiendo_en": 1,
+   "curiosidad": 6,
+   "imagen": 5,
+   "frase": 7,
+   "falla": "La estética de dibujo animado infantil resta seriedad a un tema peligroso.",
+   "arreglo": "Mostrar una explosión real o un clip de archivo impactante en el primer segundo.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y06-hielo-desierto": {
+   "se_quedan": 28,
+   "entiendo_en": 1,
+   "curiosidad": 3,
+   "imagen": 4,
+   "frase": 3,
+   "falla": "La animación se ve muy barata y el chiste es demasiado predecible.",
+   "arreglo": "Empieza con un plano real impactante del desierto y una pregunta intrigante sobre hielo.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y09-cupula-brunelleschi": {
+   "se_quedan": 28,
+   "entiendo_en": 2,
+   "curiosidad": 3,
+   "imagen": 4,
+   "frase": 2,
+   "falla": "La animación es muy básica y el inicio es lento y aburrido.",
+   "arreglo": "Muestra el resultado final del desastre al principio para generar impacto visual inmediato.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "y02-dazzle": {
+   "se_quedan": 30,
+   "entiendo_en": 1,
+   "curiosidad": 3,
+   "imagen": 4,
+   "frase": 3,
+   "falla": "La animación se ve barata y el tema de barcos no engancha nada.",
+   "arreglo": "Empieza con un plano detalle impactante o una pregunta intrigante sobre los submarinos.",
+   "modelo": "gemini-3.1-flash-lite"
+  },
+  "w51-ratas-hanoi": {
+   "se_quedan": 35,
+   "entiendo_en": 1,
+   "curiosidad": 6,
+   "imagen": 5,
+   "frase": 7,
+   "falla": "La estética de dibujo animado infantil parece poco seria para un tema histórico.",
+   "arreglo": "Mostrar una imagen real o impactante de la plaga de ratas en el inicio.",
+   "modelo": "gemini-3.1-flash-lite"
+  }
+ }
+}

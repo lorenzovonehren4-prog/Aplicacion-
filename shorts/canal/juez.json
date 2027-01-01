@@ -258,5 +258,405 @@
 "falla": "La animación es muy básica, parece contenido infantil de baja calidad visual.",
 "arreglo": "Empieza con una imagen real impactante del Coliseo y un texto grande llamativo.",
 "modelo": "gemini-3.1-flash-lite"
+},
+"e07-salem": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "La imagen es genérica, estática y el texto es demasiado pequeño y aburrido.",
+"arreglo": "Muestra una ilustración impactante de una bruja siendo juzgada con un texto grande llamativo.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"e14-tutankamon": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 5,
+"frase": 4,
+"falla": "El texto es demasiado pequeño y el inicio es lento y aburrido.",
+"arreglo": "Muestra un primer plano impactante de una tumba real y una pregunta directa.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"e15-nazca": {
+"se_quedan": 15,
+"entiendo_en": 1,
+"curiosidad": 3,
+"imagen": 4,
+"frase": 3,
+"falla": "El diseño visual es genérico, aburrido y parece un video educativo escolar antiguo.",
+"arreglo": "Muestra una toma aérea real y espectacular de las líneas de Nazca inmediatamente.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"e16-qeswachaka": {
+"se_quedan": 30,
+"entiendo_en": 2,
+"curiosidad": 4,
+"imagen": 6,
+"frase": 3,
+"falla": "El inicio es lento y el texto en pantalla es demasiado pequeño.",
+"arreglo": "Muestra el puente real de cerca y empieza con una pregunta impactante directamente.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"e17-hedy-lamarr": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 3,
+"falla": "La animación es muy básica, parece un video infantil de bajo presupuesto.",
+"arreglo": "Muestra una foto real de Hedy Lamarr y un titular impactante sobre su invento.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"e20-cable-atlantico": {
+"se_quedan": 35,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "El texto es demasiado pequeño y el mapa no aporta nada visualmente interesante.",
+"arreglo": "Muestra un mapa animado del cable conectándose y un título grande y llamativo.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"f01-lustig": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 7,
+"imagen": 4,
+"frase": 6,
+"falla": "La estética de dibujo animado se siente barata y poco profesional para YouTube.",
+"arreglo": "Usar imágenes reales de la Torre Eiffel o un estilo de animación más pulido.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"f02-mary-celeste": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 3,
+"falla": "Estética de presentación de PowerPoint barata y texto demasiado lento y aburrido.",
+"arreglo": "Muestra un barco real abandonado en medio del mar con música de suspenso.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"f03-zanzibar": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 4,
+"falla": "La estética es muy básica, parece una presentación de diapositivas de escuela.",
+"arreglo": "Muestra una imagen impactante de una batalla real en lugar de un reloj.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"f04-yamaguchi": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 3,
+"frase": 5,
+"falla": "La animación se ve muy barata y el estilo visual es poco atractivo.",
+"arreglo": "Usa imágenes reales de archivo o una animación de mayor calidad desde el inicio.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"f08-emus": {
+"se_quedan": 35,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "La animación es muy básica y el texto tarda demasiado en aparecer completo.",
+"arreglo": "Muestra al emu y al soldado juntos desde el inicio con un título impactante.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"h20-vuelo-739": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "La animación se ve barata y el inicio es demasiado lento y aburrido.",
+"arreglo": "Empieza con una imagen real del avión y un texto impactante sobre su desaparición.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"h22-anjikuni": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "La animación es muy básica y el texto aparece demasiado lento en pantalla.",
+"arreglo": "Muestra una imagen impactante del pueblo nevado y el texto completo de golpe.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"h23-taured": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 7,
+"imagen": 4,
+"frase": 6,
+"falla": "La animación se ve muy barata y genérica, parece contenido de relleno.",
+"arreglo": "Empieza con una imagen real del pasaporte o el hombre para generar impacto visual.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"h25-mina-holandes": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 3,
+"falla": "La animación es muy básica, parece contenido de baja calidad para niños.",
+"arreglo": "Usar imágenes reales de la mina o un estilo visual más cinematográfico y serio.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"h26-terminal": {
+"se_quedan": 35,
+"entiendo_en": 2,
+"curiosidad": 7,
+"imagen": 4,
+"frase": 6,
+"falla": "La animación es muy básica y el texto se lee demasiado lento.",
+"arreglo": "Muestra una foto real del hombre en el aeropuerto y acelera la locución.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"h27-belmez": {
+"se_quedan": 35,
+"entiendo_en": 2,
+"curiosidad": 7,
+"imagen": 5,
+"frase": 6,
+"falla": "El diseño visual es monótono, aburrido y parece un meme de bajo presupuesto.",
+"arreglo": "Muestra una foto real y perturbadora de las caras desde el primer segundo.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"h28-huellas-nieve": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "El texto es demasiado pequeño y la animación es lenta y aburrida.",
+"arreglo": "Muestra las huellas grandes desde el inicio y narra la pregunta con más energía.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"h31-avion-quieto": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "El diseño visual es genérico, aburrido y parece un video de bajo presupuesto.",
+"arreglo": "Muestra un clip real de un avión suspendido en el aire, no una animación.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"h32-voynich": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 3,
+"frase": 5,
+"falla": "La animación se ve muy barata y el estilo visual es poco atractivo.",
+"arreglo": "Usa imágenes reales del manuscrito Voynich con un narrador con voz más intrigante.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i01-violet-jessop": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 3,
+"frase": 5,
+"falla": "La animación es muy básica y el texto es difícil de leer rápido.",
+"arreglo": "Usa una imagen real del Titanic y un gancho visual más impactante al inicio.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i02-phineas-gage": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 7,
+"imagen": 4,
+"frase": 6,
+"falla": "La estética de dibujo animado infantil resta seriedad a un tema impactante.",
+"arreglo": "Mostrar una recreación más realista o impactante del accidente desde el primer segundo.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i03-melaza": {
+"se_quedan": 35,
+"entiendo_en": 2,
+"curiosidad": 7,
+"imagen": 6,
+"frase": 5,
+"falla": "El texto es repetitivo y la imagen inicial es confusa y poco clara.",
+"arreglo": "Muestra la ola de melaza impactando edificios inmediatamente con un texto impactante y directo.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i07-laika": {
+"se_quedan": 15,
+"entiendo_en": 2,
+"curiosidad": 3,
+"imagen": 4,
+"frase": 3,
+"falla": "El diseño visual es genérico, infantil y parece contenido de baja calidad.",
+"arreglo": "Muestra una imagen real de Laika con un texto impactante sobre su destino final.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i08-halifax": {
+"se_quedan": 15,
+"entiendo_en": 2,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 3,
+"falla": "La animación es de baja calidad y el tema histórico es muy aburrido.",
+"arreglo": "Muestra una explosión real impactante en el primer segundo con un texto muy grande.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i10-mansa-musa": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "La estética de dibujo animado infantil no encaja con un tema histórico serio.",
+"arreglo": "Usa una imagen real o una ilustración épica de Mansa Musa con oro real.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i12-pompeya": {
+"se_quedan": 15,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 3,
+"falla": "El diseño visual es genérico, aburrido y parece un video de stock barato.",
+"arreglo": "Muestra un molde de yeso real de una víctima de Pompeya inmediatamente al inicio.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i13-lisboa": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 4,
+"imagen": 5,
+"frase": 3,
+"falla": "El texto es demasiado pequeño y la imagen parece una ilustración genérica aburrida.",
+"arreglo": "Muestra un edificio colapsando o escombros reales con un texto grande y urgente.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i14-tunguska": {
+"se_quedan": 35,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 5,
+"frase": 4,
+"falla": "El texto es demasiado largo y lento, no genera impacto visual inmediato.",
+"arreglo": "Muestra un impacto visual impactante y una pregunta corta en pantalla desde el inicio.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i15-krakatoa": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 7,
+"imagen": 8,
+"frase": 6,
+"falla": "El texto sobre la imagen es repetitivo, aburrido y parece contenido de relleno.",
+"arreglo": "Elimina el texto innecesario y muestra un clip impactante de la explosión volcánica real.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"i20-onoda": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 7,
+"imagen": 4,
+"frase": 6,
+"falla": "La estética de dibujo animado infantil no encaja con un tema bélico serio.",
+"arreglo": "Usar imágenes reales de archivo del soldado japonés para generar impacto visual inmediato.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"j04-lucy": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 4,
+"imagen": 5,
+"frase": 3,
+"falla": "El texto es demasiado lento y el esqueleto no genera impacto visual inmediato.",
+"arreglo": "Muestra un primer plano del cráneo y lanza la pregunta clave en un segundo.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"j05-penicilina": {
+"se_quedan": 30,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "El texto es repetitivo y la imagen de fondo es poco clara inicialmente.",
+"arreglo": "Muestra a Alexander Fleming sorprendido ante el moho desde el primer segundo del video.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"j09-napoleon-altura": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "El estilo visual es infantil y parece un video de bajo presupuesto.",
+"arreglo": "Usa una imagen histórica real de Napoleón con un zoom dinámico y música intrigante.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"ketchup": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 7,
+"imagen": 4,
+"frase": 6,
+"falla": "La estética de dibujo animado barato se siente como contenido infantil de relleno.",
+"arreglo": "Usa una imagen real impactante de una botella antigua de ketchup con texto grande.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"leonardo-paracaidas": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 3,
+"falla": "Estilo visual infantil y genérico que parece contenido de relleno poco interesante.",
+"arreglo": "Mostrar el boceto original de Leonardo Da Vinci con un efecto visual impactante inicial.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"napoleon-conejos": {
+"se_quedan": 35,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "La animación es muy básica y el estilo visual parece infantil o barato.",
+"arreglo": "Empieza con una imagen real de Napoleón y un texto impactante sobre su derrota.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"nintendo": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "La estética de dibujo animado se siente barata y poco profesional visualmente.",
+"arreglo": "Usa imágenes reales de Nintendo antiguas y un avión para captar atención inmediata.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"novela-titanic": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 7,
+"imagen": 4,
+"frase": 6,
+"falla": "El diseño visual es repetitivo, aburrido y parece una presentación de diapositivas antigua.",
+"arreglo": "Muestra un clip real del Titanic o una recreación dinámica en lugar de texto.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"twain-halley": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 6,
+"imagen": 3,
+"frase": 4,
+"falla": "La animación es de baja calidad y el texto es demasiado pequeño.",
+"arreglo": "Muestra a Mark Twain con un diseño más profesional y un gancho visual impactante.",
+"modelo": "gemini-3.1-flash-lite"
 }
 }
