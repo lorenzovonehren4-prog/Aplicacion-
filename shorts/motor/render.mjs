@@ -68,9 +68,9 @@ async function obrero(pg) {
 const pags = [page]; for (let i = 1; i < Math.min(+process.env.PAR || 1, cola.length); i++) pags.push(await abrir(await chromium.launch()));
 await Promise.all(pags.map(obrero)); await Promise.all(pags.map(p => p.context().browser().close()));
 const lista = path.join(TD, 'lista.txt'); fs.writeFileSync(lista, Array.from({ length: K }, (_, k) => `file '${tramo(k)}'`).join('\n'));
-// ganancia fija (el loudnorm dinámico subía el silencio de antes del giro y el golpe salía disparado) y AAC a 320k (a 192k se pasaba de 0 dB)
+// ganancia fija (el loudnorm dinámico subía el silencio de antes del giro y el golpe salía disparado) y AAC a 320k (a 192k se pasaba de 0 dB); el lowpass evita picos del AAC en los golpes secos (w22 llegó a +2,3 dB)
 const med = spawnSync('ffmpeg', ['-hide_banner', '-i', path.join(dir, 'audio.wav'), '-af', 'ebur128', '-f', 'null', '-'], { encoding: 'utf8' }).stderr.match(/I:\s*(-?[\d.]+) LUFS/g).pop().match(/-?[\d.]+/)[0];
 await cierra(spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, '-i', path.join(dir, 'audio.wav'), '-c:v', 'copy',
-  '-af', `volume=${(-14.3 - med).toFixed(2)}dB,aresample=192000,alimiter=limit=0.75:level=0:attack=1:release=60`, '-ar', '48000', '-c:a', 'aac', '-b:a', '320k', '-movflags', '+faststart', out], { stdio: 'inherit' }));
+  '-af', `volume=${(-14.3 - med).toFixed(2)}dB,lowpass=f=15500,aresample=192000,alimiter=limit=0.72:level=0:attack=1:release=60`, '-ar', '48000', '-c:a', 'aac', '-b:a', '320k', '-movflags', '+faststart', out], { stdio: 'inherit' }));
 fs.rmSync(TD, { recursive: true, force: true });
 console.log('listo', out);
