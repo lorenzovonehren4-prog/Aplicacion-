@@ -6,7 +6,7 @@ EP('w51-ratas-hanoi','1902','COLAS POR DINERO','Pagaban por cada cola de rata y 
 ("En un solo día mataron más de veinte mil, y no alcanzaba.",'ciudad:tarde','dron,baja','rata -2 -2 1.1 >2,0,0; rata 1.6 -3 1.1 >-2,0,0; rata 0 -6 1 >2,0,0; barril 3 -4','policia 0 .6 0 alarma','20 000 EN UN DÍA','shake'),
 ("Entonces ofrecieron una moneda a quien trajera una cola.",'interior:sala','cerca,cara','mesa 0 -1.8; colas -.5 -1.8 .9 @1.55; moneda 1.3 -1.6 .5 @2.2','hombre 1.6 .5 -30 normal señala; campesino -1.6 .5 30 sorpresa','UNA MONEDA'),
 ("Llegaban montones de colas, y todo parecía un éxito. Pero algo no cuadraba.",'interior:tarde','grua,cara','mesa 0 -1.8; colas 0 -1.8 1.3 @1.55','hombre -1.5 .4 30 risa brazos; policia 1.6 .2 -30 alivio','¡FUNCIONA!'),
-("Alguien vio ratas vivas, corriendo sin cola. ¿Por qué no las mataban?",'ciudad:dia','lejos,lado','ratasincola 0 -.6 1.5 >3,0,0; ratasincola -3 -2.4 1.1 >3,0,0','policia 1.6 -1.6 -25 sorpresa; mujer -1.8 -2 25 miedo','¿SIN COLA?'),
+("Alguien vio ratas vivas, corriendo sin cola. ¿Por qué no las mataban?",'ciudad:dia','lejos,lado','ratasincola 0 -.6 1.5 >3,0,0; ratasincola -3 -2.4 1.1 >3,0,0','policia 3.3 -4.6 -25 sorpresa; mujer -3.4 -4.8 25 miedo','¿SIN COLA?'),
 ("Las soltaban para que tuvieran más crías. Y en las afueras, encontraron criaderos de ratas.",'campo:dia','cerca,cara','jaula 0 -1.8 1.1; rata -.8 -1.8 .8 @.3; rata .9 -1.8 .8 @.3','campesino -2 .6 30 burla; policia 2 .5 -30 enojo','EL NEGOCIO'),
 ("Cancelaron el premio. ¿Tú también habrías criado ratas?",'campo:tarde','heroe,amplio','rata 1.5 0 1.4; interrogacion 0 -3','campesino -1.8 0 20 burla','¿Y TÚ?'),
 ])
@@ -47,7 +47,7 @@ EP('w55-nellie-bly','1889','72 DÍAS','La vuelta al mundo con una sola maleta �
 ("En Francia se desvió para conocer a Julio Verne, el autor del libro.",'interior:sala','lado,cara','libro 2.6 -2 .8 @1; silla -3 -2','sabio 1.1 .2 -30 alivio saluda; viajera -1.1 .2 30 alivio saluda','JULIO VERNE'),
 ("Y siguió en barco y en tren: Egipto, Ceilán, Hong Kong y Japón. Pero no iba sola en esto.",'mapamundi:dia','amplio,dron','','','LA RUTA','MAPA=-74,40.7,Nueva York>-1.4,50.9,Inglaterra>32.3,30,Egipto>79.9,6.9,Ceilán>114.2,22.3,Hong Kong>139.7,35.5,Japón'),
 ("En Hong Kong se entera de algo: otra periodista le está haciendo una carrera, al revés. ¿Quién ganó?",'ciudad:tarde','cerca,cara','periodico 1.7 -.8 .8','viajera -.8 .4 20 sorpresa','¡UNA RIVAL!','shake'),
-("Nellie Bly llegó en setenta y dos días, y le ganó por cuatro.",'ciudad:dia','heroe,grua','tren 0 -9 1; bandera_eeuu -3 -3','viajera 0 .4 0 risa brazos; mujer -2.2 -1 30 alivio saluda; hombre 2.2 -1 -30 sorpresa','¡72 DÍAS!'),
+("Nellie Bly llegó en setenta y dos días, y le ganó por cuatro.",'ciudad:dia','heroe,grua','tren 0 -9 1; bandera_eeuu -3 -3','viajera 0 .4 0 risa brazos; mujer -2.2 -1 30 alivio saluda; hombre 2.2 -1 -30 alivio','¡72 DÍAS!'),
 ("¿Tú qué meterías en una sola maleta?",'ciudad:tarde','heroe,amplio','maleta 1.7 -1; interrogacion 0 -3.4','viajera -1.8 0 20 burla','¿QUÉ LLEVAS?'),
 ])
 EP('w56-grau','1879','LA CARTA DE GRAU','Hundió un barco y salvó a sus enemigos ⚓',['El Peruano: Combate naval de Iquique','Infobae Perú: Caballero de los Mares','Currículum Nacional de Chile: cartas de Miguel Grau y Carmela Carvajal','Wikipedia: Battle of Iquique'],[
@@ -56,7 +56,7 @@ EP('w56-grau','1879','LA CARTA DE GRAU','Hundió un barco y salvó a sus enemigo
 ("Perú y Chile estaban en guerra, y pelearon frente a Iquique.",'mar:dia','dron,baja','huascar -2.4 -9 .9 >2,0,0; barco 3 -11 .9','','IQUIQUE','shake'),
 ("El capitán chileno, Arturo Prat, había muerto peleando en el barco peruano. ¿Y qué hizo el peruano?",'mar:tarde','cerca,lejos','huascar 0 -10 1; bandera_blanca -3 -3','marinero -1.4 .2 25 triste; marinero 1.5 .2 -25 triste','ARTURO PRAT'),
 ("Miguel Grau hizo algo inesperado: le escribió a la viuda.",'interior:noche','cara,cerca','mesa 0 -1.8; carta 0 -1.8 .9 @2.2; lampara 3.2 -2.6','grau -1.6 .4 30 triste escribe','UNA CARTA'),
-("Le mandó la espada de su esposo, y le dijo que había sido muy valiente.",'interior:sala','grua,cara','mesa 0 -1.8; carta -.6 -1.8 .8 @2.2; cofre 1.1 -1.8 .5 @1.5','mujer 0 .7 0 triste','LA ESPADA'),
+("Le mandó la espada de su esposo, y le dijo que había sido muy valiente.",'interior:sala','grua,cara','mesa 0 -1.8; espada 0 -1.6 .75 @1.55; carta -1.9 -2.2 .5 @1.6','mujer 0 .7 0 triste','LA ESPADA'),
 ("Ella le dio las gracias. Y a él, hasta hoy, lo llaman el Caballero de los Mares.",'mar:tarde','heroe,cara','huascar 0 -12 1; sol 5 -30','grau 0 .4 0 normal saluda','EL CABALLERO'),
 ("Meses después, Grau también murió en combate. En el mismo mar.",'mar:tarde','heroe,amplio','huascar -2 -14 .8','grau -1.8 0 20 duda','EL MISMO MAR'),
 ])
