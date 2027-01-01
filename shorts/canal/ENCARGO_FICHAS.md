@@ -52,7 +52,7 @@ Con personajes, el motor pone solo una cubierta de barco bajo sus pies; si la fr
 - La carpa de circo (`tienda`) no sirve para expediciones: usar `carpa`. Enfermedades: `virus` si es virus, `bacteria` sólo si es bacteria.
 - `python3 herramientas/cambia.py cambios.json` cambia escenas sin tocar el texto ni la voz; `reescribe.py` cambia el texto.
 
-## Segunda frase (obligatorio desde el 26-dic-2026)
+## Segunda frase (recomendado; el 1-ene-2027 se vio que no explica la caída)
 Nada de «Se llamaba…», «Era…», «Fue en mil…» en la frase 2: ahí se va más de la mitad de la gente que perdemos. La frase 2 sube la apuesta (qué peligro hay, qué salió mal, por qué parece imposible). El nombre, el año y el lugar van en `big` (rótulo). El nombre se dice cuando la historia ya engancha, en la 3 o después.
 
 ### Objetos y personajes añadidos con w51–w60

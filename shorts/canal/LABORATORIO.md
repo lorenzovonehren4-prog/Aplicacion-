@@ -80,7 +80,7 @@ Pedido del dueño (23-dic-2026): «indaga, prueba, pero que cada semana hayas us
 Idea traída por el dueño (inicio / medio / final con fugas). Mediana del público que sigue mirando: seg. 1 → 1,25 · 3 → 1,17 · 4 → 1,16 · 5 → 1,06 · 6 → 0,93 · 8 → 0,72 · 10 → 0,63 · 15 → 0,54 · 20 → 0,46 · 30 → 0,40.
 - De toda la gente que se pierde: 9 % en los segundos 0-3, **55 % entre el 3 y el 10**, 27 % en el medio y 6 % en el último 10 %. El gancho aguanta y el final no es el problema.
 - La caída más fuerte empieza en el segundo 4 o 5 en 47 de 56 vídeos: es cuando acaba el gancho y empieza «Se llamaba…», «Era…», «Fue en mil…». Coincide en casi todos, pero aún no está probado que sea la causa: se comprueba con esta tanda.
-- **Regla:** la segunda frase nunca presenta. Avanza: peligro, consecuencia o rareza. Nombre, año y lugar van en el rótulo. `validar3d.py` avisa si no se cumple.
+- **(CORREGIDO el 1-ene-2027: la causa no era la segunda frase, ver «La caída del segundo 4».)** Queda como gusto, no como regla: la segunda frase nunca presenta. Avanza: peligro, consecuencia o rareza. Nombre, año y lugar van en el rótulo. `validar3d.py` avisa si no se cumple.
 - Hecho: 21 historias recortadas con `herramientas/recorta.py` (sin gastar voz), 8 reescritas para narrar el 27-dic; pausa tras la primera frase de 0,14 s como mucho; más cambios de imagen en las frases 2 y 3; cierre medio segundo más corto.
 - Se mide: público en el segundo 8 (ahora 0,72; meta 0,95) en v11-v50, a los 7 días de publicarse.
 
@@ -163,3 +163,18 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 - **Lo que mejoró más las escenas al revisarlas:** que el objeto haga lo que dice la frase en ese momento (el puente cae al decir «cayó», la nube tapa el Sol, el caza vuela al lado del bombardero) y que el lugar se reconozca solo (Big Ben, San Basilio, Santa Sofía). Antes salía un objeto genérico quieto. En los guiones nuevos, pedirlo desde la ficha.
 - **Arranque con la cosa en marcha (1-ene-2027):** mirados los 3 primeros segundos de 67 vídeos por publicar. Los `y` arrancan con acción; en los `v` y `w` muchos abrían con una cara tranquila o un objeto quieto. Rehechos 7 (v12, v14, v16, v18, w06, w13, w16): los dos escaladores en la punta con el viento, la mano que suelta la sal, el avión que se mete en la nube, lo que contaba Marco Polo en globos, el barco que se parte contra las rocas, la marinera que gira y sale con bigote, y el emperador (antes salía un niño en su lugar). Se guardan en `herramientas/arranques.json` y se graban en unos minutos con `node motor/render.mjs <ep> --inicio 2` (sólo los 6 primeros segundos).
 - **Comparación:** v11, v13, v15 y v43 llevan la portada con Cronos gritando en el primer segundo; v12, v14, v16 y v18 llevan la acción. Mirar cuánta gente se queda (`engagedViews / views`) en unos y en otros a los 7 días de publicados.
+
+### La caída del segundo 4 no la causa el guion (1-ene-2027, 62 vídeos con curva)
+- La curva empieza a bajar a los **4,2 s de media (desviación 0,4)** en casi todos, tenga el vídeo 30 o 72 segundos. Comparada con el momento en que empieza la segunda frase (16 vídeos con tiempos exactos): **correlación 0,0**. Parece cosa de cómo se mide o de cómo la gente pasa los shorts. No volver a diseñar para «salvar el segundo 4».
+- Lo que sí cambia de un vídeo a otro es **cuántos siguen en el segundo 12** (34 % a 71 % de los que había en el 3,5). Usar esa cifra (`r12`) y los segundos vistos.
+- 55 comienzos puntuados a ciegas (pregunta abierta, mismo tema, mito, peligro, acción, visual, famoso): **ninguno predice** r12 ni los segundos vistos (la mayor, acción, −0,27, al revés de lo que creíamos). No inventar reglas de guion con esto.
+- Por formato (se quedan al aparecer / siguen en el 12 / segundos vistos):
+
+| | se quedan | r12 | segundos |
+|---|---|---|---|
+| `y` ingenio, 42-73 s (6) | 59 % | 0,55 | 29,0 |
+| `v` biografía rápida, 32-38 s (10) | 55 % | 0,43 | 18,1 |
+| estilos antiguos (46) | 46 % | 0,52 | 24,9 |
+
+- El `v` atrae, pero es el que peor aguanta; a igual duración, los otros llegan a 0,51. El `y` es el único bueno en las tres. Son 6 vídeos, con otra voz y otras fechas: indicio, no prueba.
+- **Decisión:** las historias nuevas se hacen en formato `y` (un objeto raro, cómo funciona por dentro). Los `v` y `w` ya hechos se publican intercalados con `y`. Se revisa cuando haya 12 `y` publicados.

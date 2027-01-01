@@ -46,6 +46,10 @@ def portada(d,vid): return run_composio_tool('YOUTUBE_UPDATE_THUMBNAIL',{'videoI
 - Si un vídeo nuevo no tiene portada: añadir su escena a `herramientas/portadas.json` y `node herramientas/portada.mjs <episodio>`.
 - **Pendientes de portada** (ya subidos): y23-sismo-dragones `_3773ces5Pw`, y16-dengue-balde `Z3su2yAoHNw`, y21-dodge `eu9m7zRoFLg`, y18-corte-luz `8B9IvdcW6H8`, y17-dengue-fiebre `PWOqu0NLLDw`, y26-aceite-mar `zzUGS278Uuw`, y20-huaico `HICgymIXvPo`, y27-rizo `Nkah0FBQu5Q`, y30-sal `Wv-sb6poIRY`, y19-luz-equilibrio `0iW6lVTLVWM`.
 
+## Intercalar (1-ene-2027)
+
+Los `y` retienen mejor que los `v` (ver LABORATORIO, «La caída del segundo 4»). No gastar todos los `y` seguidos: desde el 5-ene-2027, cada día 1 `y` y 2 entre `v` y `w`, hasta que haya más `y`.
+
 ## Orden de los v (experimento del arranque, ver LABORATORIO.md)
 
 Después de los y, alternando con y sin portada en movimiento: v43 v12 v11 v14 v13 v16 v15 v18 v17 v20 v19 v23 v22 v25 v24 v27 v26 v30 v28 v32 v31 v35 v34 v39 v36 v44 v46 v47. No cambiar el orden ni ponerles más cambios a unos que a otros.
