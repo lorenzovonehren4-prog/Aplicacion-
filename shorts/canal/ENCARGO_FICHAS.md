@@ -70,3 +70,8 @@ Nada de «Se llamaba…», «Era…», «Fue en mil…» en la frase 2: ahí se 
 - Escena en `portadas.json`: `cosas` = [objeto, x, y, z, ancho, alto, giro] (se encajan solas; lo gigante va en y≈4.8, z=-3), `gente` admite tamaño (`noble@.9`). `original: 1.1` usa ese segundo del propio vídeo sin textos: va bien en las historias «y», que ya abren fuerte. Vigilar gorras y cascos de otra época.
 - La portada enseña algo que sale en el vídeo. No copiar el gallo ni los monstruos de otros canales.
 - YouTube admite portada propia en Shorts (9:16, con límite diario).
+
+## Animales y revisión
+- Deja aire entre personas y animales: persona a un lado (x ±1,8) y animal al otro, o animal al fondo (z −5) entre dos personas separadas (x ±2). Ratas a escala 0,8–1,1; `validar3d.py` no debe dar ningún AVISO.
+- El giro de la historia se ve en pantalla (la rata con la cola vendada), no sólo se dice.
+- Revisión obligatoria a tamaño grande por un segundo agente (director exigente, dos rondas) antes de grabar.

@@ -198,3 +198,11 @@ Sale de un reel de @soymati_ia que mandó el dueño («¿tus personajes se ven p
 - **La historia:** algo raro → todos se burlan → una pista → tenía razón. Orden para los guiones nuevos. La burla sin fuente se narra, no se cita.
 - **Regrabados con esto** (además llevan el sonido nuevo): los de la lista de abajo. Los demás siguen con la imagen anterior; en el experimento del arranque, tenerlo en cuenta al comparar.
 
+## Animales dibujados de nuevo y director exigente (1-ene-2027)
+- Queja del dueño: «ratas mal hechas, personajes pegados con los animales». Causa: todos los animales compartían un cuerpo de tubo, y el vídeo se aprobó mirando miniaturas.
+- `motor/animales.js`: cada animal tiene cuerpo de una pieza, patas que se doblan, trazo fino a la luz y grueso a la sombra, ojos que parpadean y miran, y sombra de contacto. La rata tiene dos posturas (sentada y corriendo).
+- `motor/cortes.js`: en los planos de una persona desaparece el animal (o la otra persona) que la taparía o saldría cortado; el plano general se abre hasta que cabe el ancho real del animal; el plano de un animal va sin gente encima.
+- `herramientas/validar3d.py` avisa si hay una persona pegada a un animal, animales encimados o ratas gigantes.
+- Los vídeos v y w viejos ya cargan `paisaje.js` y `atmosfera.js`: al volver a grabarlos ganan colinas, árboles y cielo nuevos.
+- **Norma:** antes de grabar se miran los fotogramas a tamaño grande y los revisa un segundo agente como director de animación exigente, dos rondas, con nota por área y comparando con las referencias del dueño. En las ratas: animales de 2 a 8, composición de 4 a 6 antes del último arreglo.
+- Por medir: retención de w51 frente a los demás w cuando se publique.
