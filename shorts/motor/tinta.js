@@ -140,7 +140,7 @@ function dibuja(g,o,e){
   const L=.98, manga=T==='traje_espacial'?'#eef2f6':null;
   if(e.pos==='cruza'&&!manga){ for(const s of [-1,1]){ const y=1.3+s*dir*.05; G([s*.42,hombro],[s*.72,1.36],[-s*.2,y]); g.lineWidth=.085; g.strokeStyle=NEG; g.stroke(); elip(-s*.2,y,.075,.075); g.fillStyle=NEG; g.fill(); } return; }
   for(const [s,b0] of [[-1,e.bL],[1,e.bR]]){ let b=b0; if(e.pos&&s===dir){ const m=e.pos==='explica'?Math.sin(e.t*4.6)*.1:Math.sin(e.t*1.8)*.03, hx=s*.74, hy=(e.pos==='explica'?1.42:1.28)+m; if(e.pos==='mano') enMano(g,o.mano,hx,hy,s,{G,tinta,elip}); miembro(s*(.41+ancho),hombro,hx,hy,L*.86,-s,manga?.23:.085,manga); elip(hx,hy,.08,.08); g.fillStyle=NEG; g.fill(); if(e.pos==='explica') for(const q of [.5,1,1.5]){ G([hx,hy],[hx+s*Math.cos(q)*.15,hy+Math.sin(q)*.15]); tinta(.045); } continue; } const sx=s*(.41+ancho), hx2=sx+Math.sin(b.z)*L*.88+dir*(-Math.sin(b.x))*L*.86, hy2=hombro-Math.cos(b.z)*Math.cos(b.x)*L*.86, q=Math.abs(b.x)+Math.abs(b.z)<.4, tx=q&&o.semilla%3===1?s*.5:hx2+(q?s*.1:0), ty=q&&o.semilla%3===1?.98:hy2;
-    miembro(sx,hombro,tx,ty,L,q?-s*1:-s*(b.z*s>1.2?-1:1),manga?.23:.085,manga); elip(tx,ty,.075,.075); g.fillStyle=manga?'#c8d0d8':NEG; g.fill(); if(manga) tinta(.05); if(b.x<-1.2&&b.x>-1.8){ G([tx,ty],[tx+dir*.17,ty+.02]); tinta(.06); } }
+    miembro(sx,hombro,tx,ty,L,q?-s*1:-s*(b.z*s>1.2&&b.z*s<2?-1:1),manga?.23:.085,manga); elip(tx,ty,.075,.075); g.fillStyle=manga?'#c8d0d8':NEG; g.fill(); if(manga) tinta(.05); if(b.x<-1.2&&b.x>-1.8){ G([tx,ty],[tx+dir*.17,ty+.02]); tinta(.06); } }
 }
 // objeto que lleva en la mano: ayuda a saber quién es de un vistazo
 function enMano(g,n,x,y,s,{G,tinta,elip}){

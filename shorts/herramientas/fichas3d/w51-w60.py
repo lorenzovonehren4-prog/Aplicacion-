@@ -1,14 +1,14 @@
 ERA={'w51':'xix','w52':'antigua','w53':'moderna','w54':'xx','w55':'xix','w56':'xix','w57':'xx','w58':'xx','w59':'xx','w60':'xix'}
 ALEGRE='w51 w53 w55 w58 w60'
 EP('w51-ratas-hanoi','1902','COLAS POR DINERO','Pagaban por cada cola de rata y salió fatal 🐀',['Wikipedia: Great Hanoi Rat Massacre','Atlas Obscura: Hanoi Rat Massacre 1902','Saigoneer: Michael Vann on the colonial rat hunt'],[
-("Esta ciudad pagaba por cada cola de rata, y cada vez había más ratas.",'ciudad:noche','amplio,cara','rata 0 .6 1.5 >1.5,0,0; rata -2.6 -2 1.2 >2,0,0; rata 2.4 -3 1.2 >-2,0,0','policia -1.8 -1.6 25 alarma','¡RATAS!'),
-("El gobierno tenía miedo de la peste, así que mandó gente a cazarlas en las alcantarillas.",'cueva:noche','lado,cerca','rata 0 -2.4 1.2 >3,0,0; rata -2 -4 1 >3,0,0','obrero -1.3 .2 30 miedo; obrero 1.4 -.4 -30 duda','HANÓI'),
-("En un solo día mataron más de veinte mil, y no alcanzaba.",'ciudad:tarde','dron,baja','rata -2 -2 1.1 >2,0,0; rata 1.6 -3 1.1 >-2,0,0; rata 0 -6 1 >2,0,0; barril 3 -4','policia 0 .6 0 alarma','20 000 EN UN DÍA','shake'),
-("Entonces ofrecieron una moneda a quien trajera una cola.",'interior:sala','cerca,cara','mesa 0 -1.8; colas -.5 -1.8 .9 @1.55; moneda 1.3 -1.6 .5 @2.2','hombre 1.6 .5 -30 normal señala; campesino -1.6 .5 30 sorpresa','UNA MONEDA'),
-("Llegaban montones de colas, y todo parecía un éxito. Pero algo no cuadraba.",'interior:tarde','grua,cara','mesa 0 -1.8; colas 0 -1.8 1.3 @1.55','hombre -1.5 .4 30 risa brazos; policia 1.6 .2 -30 alivio','¡FUNCIONA!'),
-("Alguien vio ratas vivas, corriendo sin cola. ¿Por qué no las mataban?",'ciudad:dia','lejos,lado','ratasincola 0 -.6 1.5 >3,0,0; ratasincola -3 -2.4 1.1 >3,0,0','policia 3.3 -4.6 -25 sorpresa; mujer -3.4 -4.8 25 miedo','¿SIN COLA?'),
-("Las soltaban para que tuvieran más crías. Y en las afueras, encontraron criaderos de ratas.",'campo:dia','cerca,cara','jaula 0 -1.8 1.1; rata -.8 -1.8 .8 @.3; rata .9 -1.8 .8 @.3','campesino -2 .6 30 burla; policia 2 .5 -30 enojo','EL NEGOCIO'),
-("Cancelaron el premio. ¿Tú también habrías criado ratas?",'campo:tarde','heroe,amplio','rata 1.5 0 1.4; interrogacion 0 -3','campesino -1.8 0 20 burla','¿Y TÚ?'),
+("Esta ciudad pagaba por cada cola de rata, y cada vez había más ratas.",'ciudad:noche','amplio,lado','rata 1.3 1 1.1; rata -1.9 1.5 .9; rata 2.5 -2.6 1 >-.5,0,0; rata -2.4 -3.4 1 >.5,0,0','policia -.5 -1 12 alarma','¡RATAS!'),
+("El gobierno tenía miedo de la peste, así que mandó gente a cazarlas en las alcantarillas.",'cueva:noche','lado,cerca','rata .1 1.1 1.05; rata -.2 -4.2 .9 >.25,0,0; rata 2.7 -5 .9','obrero -1.75 -.8 30 miedo; obrero 1.75 -1 -30 duda señala','HANÓI'),
+("En un solo día mataron más de veinte mil, y no alcanzaba.",'ciudad:tarde','dron,frente','rata -1.5 .5 1; rata .6 -8 1; barril 3 -5','policia 1.35 -.7 -12 alarma brazos','20 000 EN UN DÍA','shake'),
+("Entonces ofrecieron una moneda a quien trajera una cola.",'interior:sala','cerca,cara','mesa 0 -1.8; colas -.5 -1.7 .9 @1.5; moneda 1.3 -1.6 .5 @2.2','hombre 1.9 .3 -30 normal explica; campesino -1.7 .3 30 risa','UNA MONEDA'),
+("Llegaban montones de colas, y todo parecía un éxito. Pero algo no cuadraba.",'interior:tarde','grua,cara','mesa 0 -1.8; colas 0 -1.7 1.3 @1.5','hombre -1.5 .4 30 risa brazos; policia 1.6 .2 -30 alivio','¡FUNCIONA!'),
+("Alguien vio ratas vivas, corriendo sin cola. ¿Por qué no las mataban?",'ciudad:dia','lado,cerca','ratasincola .55 .7 1.35; ratasincola -.4 -4.6 1','policia 2.5 -2.6 -25 sorpresa; mujer -1.75 -1 25 miedo @0 >.01,0,0','¿SIN COLA?'),
+("Las soltaban para que tuvieran más crías. Y en las afueras, encontraron criaderos de ratas.",'campo:dia','cerca,cara','jaula 0 -1.8 1.1; rata -.75 -1.8 .85 @.3; rata .7 -1.9 .85 @.3','campesino -2.3 .3 30 burla explica; policia 2.35 .3 -30 enojo','EL NEGOCIO'),
+("Cancelaron el premio. ¿Tú también habrías criado ratas?",'campo:tarde','heroe,amplio','rata -2.3 -2.6 1.15; interrogacion 0 -6 1.3; jaula 3 -4 .8','','¿Y TÚ?'),
 ])
 EP('w52-cesar-piratas','75 a. C.','EL REHÉN MANDÓN','Los piratas pidieron poco por él y se ofendió 🏴‍☠️',['Livius: Plutarch, Caesar and the pirates','History.com: Julius Caesar and the pirates','Plutarch, Life of Caesar (LacusCurtius)'],[
 ("Unos piratas capturaron a este joven, y él se ofendió, porque pedían muy poco por él.",'mar:dia','amplio,cara','barco 0 -11 1','cesar 0 .4 0 enojo brazos; pirata -2.2 -.6 30 sorpresa; pirata 2.2 -.6 -30 burla','EL REHÉN'),
