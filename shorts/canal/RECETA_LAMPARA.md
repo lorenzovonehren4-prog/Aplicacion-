@@ -25,3 +25,7 @@ Datos: dos fuentes por historia; lo dudoso va como «se cuenta».
 De cada 8 historias, 4 siguen esta receta tal cual y 4 llevan **la única prueba de la semana**, que se elige y se apunta en `LABORATORIO.md`. En la ficha se marca cuál es cuál. La del 28-dic-2026 es «La fórmula» de `INVESTIGACION.md`. Antes de grabar, pasar la lista `viral-youtube-shorts/assets/shorts-vvsa-checklist.md`.
 
 **Antes de escribir:** leer en `GUIA_VIRAL.md` las secciones «Movimiento» y «claude-animated-shorts».
+
+## Orden de la historia (añadido el 1-ene-2027)
+**Algo raro** (ya en marcha en el primer segundo) → **todos se burlan** → **una pista** que se ve en pantalla → **tenía razón**. Si no hay fuente de que se burlaran, se narra («nadie le hizo caso» sólo si consta) o se cambia por «nadie lo entendía».
+

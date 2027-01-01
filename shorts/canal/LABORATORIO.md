@@ -189,3 +189,12 @@ El dueño insistió: «busca mejores sonidos… busca igualar esos sonidos». Es
 - **Ojo:** si YouTube avisa de derechos por una pieza, quitarla del catálogo y pasar `remezcla.sh`.
 - **Voz con la mezcla nueva** (palabras que entiende Whisper): primero salió peor que antes (puente inca 93,0 %) y costó encontrar por qué. Por capas, en el puente: voz sola 96,0; voz + música 97,5; con efectos 93,0. La música a 15 dB no estorba; los efectos sí, porque en las consonantes flojas (s, f) el programa creía que no había voz y los subía. Ahora aguantan bajados toda la palabra (unos 14 dB) y suenan enteros en los huecos: 96,0, igual que la voz sola.
 - **Ojo al medir:** el audio sacado de un mp4 va a 48 kHz y el de `audio.wav` a 44,1; hay que remuestrear con la frecuencia real. Con la equivocada, el vídeo viejo sonaba un 9 % más lento y parecía más claro.
+
+## Sombra larga y suelo con piedritas (1-ene-2027)
+Sale de un reel de @soymati_ia que mandó el dueño («¿tus personajes se ven pegados?»), que mide los vídeos de Ricks Clips. Sus tres consejos y cómo estamos:
+- **La sombra:** el muñeco es plano y su sombra larga sobre el suelo 3D es lo que lo mete en el mundo. La nuestra caía hacia atrás y apenas se veía. Ahora, al aire libre, el sol va detrás y a un lado, y una luz baja de frente rellena. En interiores y calles estrechas no cambia. `E.sol=0` lo apaga.
+- **El suelo:** cientos de piedritas 3D con su propia sombra (arena, tierra, campo, nieve, montaña). No en los decorados a medida de los `y`: su suelo no es plano y quedaban flotando.
+- **Mídelo:** dice «casi sin cortes y la cámara se mueve el 99 %». El nuestro: el fondo se mueve el 98-100 % del tiempo (el puente inca, 79 %). Lo de «casi sin cortes» lo dice el reel; no lo hemos medido, y choca con los 36 shorts que miramos (los más vistos cortan más). No se tocan los cortes.
+- **La historia:** algo raro → todos se burlan → una pista → tenía razón. Orden para los guiones nuevos. La burla sin fuente se narra, no se cita.
+- **Regrabados con esto** (además llevan el sonido nuevo): los de la lista de abajo. Los demás siguen con la imagen anterior; en el experimento del arranque, tenerlo en cuenta al comparar.
+
