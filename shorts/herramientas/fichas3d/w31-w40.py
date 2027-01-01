@@ -76,7 +76,7 @@ EP('w37-le-gentil-1','1761','LA CITA CON VENUS','Cruzó el mundo por Venus y lle
 ("¿Tú qué harías? ¿A, volver a casa, o B, esperar ocho años? Comenta tu letra, y mira la parte dos.",'playa:tarde','heroe,amplio','barco 0 -18 1.1; telescopio -3 -2','','¿QUÉ HARÍAS?','AB=Volver a casa|Esperar ocho años'),
 ])
 EP('w38-le-gentil-2','1769','OCHO AÑOS ESPERANDO','Esperó ocho años a Venus… y llegó una nube (Parte 2) ☁️',FL,[
-("Este astrónomo esperó ocho años para ver a Venus, y le salió todavía peor.",'playa:tarde','amplio,cara','transito 0 -8 1.1 @2; nube -3 -6 .8; telescopio -2.2 -1.4','cientifico 0 0 0 alarma','8 AÑOS'),
+("Este astrónomo esperó ocho años para ver a Venus, y le salió todavía peor.",'playa:tarde','amplio,cara','transito 0 -8 1.1 @2; nubegris -2.6 -6 .8; telescopio -2.2 -1.4','cientifico 0 0 0 alarma','8 AÑOS'),
 ("En ese tiempo recorrió islas, dibujó mapas y estudió los vientos.",'selva:dia','lado,cara','mapa 2.4 -1.6 .8 @2.4','cientifico 0 0 20 alivio escribe','SE QUEDÓ'),
 ("Y hasta construyó un observatorio en la India, sólo para ese día.",'playa:noche','subir,cara','torre 0 -8 .8; telescopio 2 -1','cientifico -.6 0 20 alivio señala','SU OBSERVATORIO'),
 ("Por fin llegó la mañana que estaba esperando.",'playa:dia','heroe,cerca','telescopio 1.4 -.4; transito 0 -14 1 @4','cientifico -.6 0 20 alivio brazos','EL GRAN DÍA'),
