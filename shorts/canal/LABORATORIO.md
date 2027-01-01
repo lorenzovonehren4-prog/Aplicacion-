@@ -148,3 +148,15 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 - Nosotros teníamos 5,4 % igual por todos lados, parpadeo de 3, y cámara a velocidad constante. Ahora: línea fina arriba a la izquierda y gruesa abajo a la derecha, parpadeo de 2, **los ojos miran primero y la cabeza los sigue**, y la cámara arranca y frena suave en ~1,1 s y luego sigue muy despacio.
 - Nuestros planos son más cortos (1,7-2,0 s). No se tocan hasta tener datos de retención.
 - OpenChatCut (editor de vídeo): no se pudo abrir desde aquí; no hace falta, montamos con nuestro motor.
+
+### Por qué nos quedamos en ~1.000 vistas (1-ene-2027, 69 vídeos con más de 100 vistas; datos en `canal/datos-1ene2027.json`)
+- **Casi todos se paran entre 900 y 1.300 vistas**, se vean al 43 % o al 116 %. Las vistas no siguen al % visto (correlación 0,04) y sí algo a **cuántos se quedan en vez de pasar de largo** (`engagedViews / views`, correlación 0,47). Es una relación, no una prueba de causa.
+- De cada 100 personas a las que les aparece un short nuestro, **se quedan 49**. Ese es el número a subir; mirarlo siempre en el estudio semanal.
+- El estilo tinta retiene más al aparecer: `v` e `y` 55 %, estilos antiguos 41-49 %.
+- Los mejores al aparecer: y26 aceite en el mar 65 %, y27 rizo 63 %, v08 rayos X 61 %, y23 sismo 58 %, y30 sal 58 %. Los peores: ketchup 24 %, novela del Titanic 31 %, penicilina 32 % (estilo antiguo, abren con un objeto quieto o un nombre).
+- Los `y` duran 57 s de media y se ven 27,6 s; los `v` duran 34 s y se ven 17,9 s. La duración no espanta al aparecer.
+- La gente se va sobre todo entre los segundos 4 y 11, en los dos formatos.
+- **A probar después de la prueba del rótulo:** que el primer fotograma ya enseñe la cosa imposible en movimiento (y26: el mar que se alisa; y27: el vagón dando la vuelta).
+- Comentarios: casi cero en todo el canal. La serie A/B (w31-w50) es la primera que los pide de verdad.
+- Público: México 31 %, EE. UU. 13 %, Argentina 9 %, Perú 8 %; 6 de cada 10 tienen de 25 a 44 años.
+

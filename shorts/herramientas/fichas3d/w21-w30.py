@@ -71,14 +71,14 @@ EP('w27-krikaliov','1991','ATRAPADO EN ÓRBITA','Su país desapareció mientras 
 ("¿Y tú, te habrías quedado allá arriba?",'espacio:espacio','heroe,amplio','tierra 0 -6 1.3 @-.6; interrogacion 2.4 -1 .9','astronauta -1.9 0 20 duda','¿TE QUEDAS?'),
 ])
 EP('w28-gimli','1983','AVIÓN SIN GASOLINA','Un avión sin combustible por confundir libras y kilos ✈️',['FAA Lessons Learned: Air Canada C-GAUN','CBC Archives: Gimli Glider emergency','AOPA: The Gimli Glider'],[
-("Este avión se quedó sin combustible en pleno vuelo, con sesenta y un pasajeros.",'mar:dia','amplio,cara','avion 0 -3 1.2 @4','','SIN COMBUSTIBLE'),
-("Iba a doce mil metros de altura, cruzando Canadá, y todavía le faltaba mucho para llegar.",'campo:dia','grua,lado','avion -3 -8 1 @8 >6,0,0','','1983'),
-("Y de pronto, se apagaron los dos motores.",'mar:tarde','cerca,baja','avion 0 -4 1.3 @4.5 >1,-1,0','','SILENCIO','shake'),
-("¿Cómo pasó? Cuando lo cargaron, confundieron las libras con los kilos, y llevaba la mitad.",'interior:sala','cara,lado','barril -2.8 -1.6 .8; barril 3 -1.6 .45','obrero -1.2 .2 25 sorpresa; ingeniero 1.2 .2 -25 alarma piensa','LIBRAS O KILOS'),
-("Pero tuvieron mucha suerte, porque el comandante sabía volar planeadores. Y les hacía falta una pista.",'campo:tarde','cara,orbita','avion 0 -10 .8 @7','capitan 0 .2 0 alivio saluda','PLANEADORES'),
-("Apuntó a una base militar vieja. Pero ahora era un circuito de carreras, y estaba llena de familias.",'campo:dia','dron,cerca','coche -2 -5 .8; coche 3 -6 .8; bandera_blanca 0 -4','hombre -1.6 .6 20 sorpresa; nino 0 .9 0 alarma señala; mujer 1.6 .6 -20 alarma','¡HAY GENTE!'),
-("Aterrizó sin motores, arrastrando la nariz del avión, y no murió nadie.",'campo:tarde','baja,amplio','avion -4 -6 1.3 @1.3 >5,0,0; polvo -4 -7 .5','','¡TODOS VIVOS!','shake'),
-("Y ese avión, el que se quedó sin combustible, siguió volando unos veinticinco años más.",'campo:dia','heroe,amplio','avion 0 -9 1.1 @4.5','capitan -1.9 0 20 alivio saluda','25 AÑOS MÁS'),
+("Este avión se quedó sin combustible en pleno vuelo, con sesenta y un pasajeros.",'cielo:dia','amplio,cara','jet 0 -2 1 @2.6','','SIN COMBUSTIBLE'),
+("Iba a doce mil metros de altura, cruzando Canadá, y todavía le faltaba mucho para llegar.",'cielo:dia','lado,baja','jet -1.5 -4 1 @2.8 >3,0,0','','1983'),
+("Y de pronto, se apagaron los dos motores.",'cielo:tarde','cerca,baja','jet 0 -2 1 @3 >.6,-1,0','','SILENCIO','shake'),
+("¿Cómo pasó? Cuando lo cargaron, confundieron las libras con los kilos, y llevaba la mitad.",'interior:sala','cara,lado','medidor 0 -1.6 1','obrero -2 .5 25 sorpresa; ingeniero 2 .5 -25 alarma piensa','LIBRAS O KILOS'),
+("Pero tuvieron mucha suerte, porque el comandante sabía volar planeadores. Y les hacía falta una pista.",'campo:tarde','cara,orbita','jet 0 -10 .8 @7','capitan 0 .2 0 alivio saluda','PLANEADORES'),
+("Apuntó a una base militar vieja. Pero ahora era un circuito de carreras, y estaba llena de familias.",'campo:dia','dron,cerca','pista 0 0 1; coche -2 -5 .8; coche 2.4 -7 .8','hombre -1.6 .6 20 sorpresa; nino 0 .9 0 alarma señala; mujer 1.6 .6 -20 alarma','¡HAY GENTE!'),
+("Aterrizó sin motores, arrastrando la nariz del avión, y no murió nadie.",'campo:tarde','baja,amplio','pista 0 0 1; jetnariz -2.6 -3 1 >4,0,0','','¡TODOS VIVOS!','shake'),
+("Y ese avión, el que se quedó sin combustible, siguió volando unos veinticinco años más.",'cielo:dia','heroe,amplio','jet 0 -3 1 @2.8','','25 AÑOS MÁS'),
 ])
 EP('w29-caramelos','1948','LLUVIA DE CHOCOLATE','El piloto que bombardeó Berlín con chocolate 🍫',['PBS American Experience: Gail Halvorsen','Smithsonian Magazine: The Berlin Candy Bomber','U.S. Air Force: Candy Bomber'],[
 ("Este piloto bombardeó Berlín… con chocolate.",'ciudad:dia','amplio,cara','paracaidas -2.6 -3 .7 @5 >0,-3,0; paracaidas 2.6 -4 .7 @6 >0,-3,0; dulces -2 -.6 .8','capitan 0 0 0 alivio saluda','¿CHOCOLATE?'),
@@ -94,10 +94,10 @@ EP('w30-la-cosa','1945','EL REGALO ESPÍA','Unos niños le regalaron un micrófo
 ("Unos niños le regalaron un micrófono espía a un embajador, y él lo colgó en su pared.",'interior:sala','amplio,cara','sello 0 -1.4 1 @3.6','nino -1.4 .3 25 alivio; nina 0 .6 0 alivio; noble 1.5 0 -30 sorpresa','UN REGALO'),
 ("Parecía un regalo precioso: el escudo de Estados Unidos, tallado en madera.",'interior:dia','cerca,orbita','bandera_eeuu -3 -3; bandera 3 -3; sello 0 -2 1.1 @3.2','noble 0 .4 0 alivio brazos','EL ESCUDO'),
 ("Lo puso en su despacho de Moscú, y nadie sospechó nada.",'interior:sala','cara,lado','sello 0 -4 1 @4.4; mesa 0 -1.8','noble -1 .2 20 normal escribe','EN LA PARED'),
-("Pero adentro había un aparato escondido, que transmitía todas las conversaciones.",'interior:noche','cerca,cara','sello 0 -2 1.2 @3.4; interrogacion 2.8 -1.6 .7','capitan -1.4 .3 25 normal; noble 1.4 .3 -25 normal','ESCUCHABAN','shake'),
-("Y no tenía cables ni pilas. ¿Entonces cómo funcionaba?",'laboratorio:sala','cara,orbita','mesa 0 -1.7; sello 0 -1.7 .5 @2.2','cientifico -1.4 .2 25 sorpresa; cientifica 1.4 .2 -25 duda piensa','SIN PILAS'),
+("Pero adentro había un aparato escondido, que transmitía todas las conversaciones.",'interior:noche','cerca,cara','cosadentro 0 -2 1','capitan -1.4 .3 25 normal; noble 1.4 .3 -25 normal','ESCUCHABAN','shake'),
+("Y no tenía cables ni pilas. ¿Entonces cómo funcionaba?",'laboratorio:sala','cara,orbita','cosadentro 0 -1.8 .9','cientifico -1.4 .2 25 sorpresa; cientifica 1.4 .2 -25 duda piensa','SIN PILAS'),
 ("Sólo se encendía cuando los espías le mandaban ondas de radio desde afuera.",'calle_nueva:noche','lado,baja','coche -3 -4 .9; radio 0 -1 .8','periodista -1.3 .2 25 normal; hombre 1.3 .2 -25 normal señala','ONDAS DE RADIO'),
-("Funcionó siete años. Pasaron varios embajadores, y nadie se dio cuenta.",'interior:sala','baja,cara','sello 0 -1.6 1.2 @3.4','soldado -1.5 .2 25 alarma señala; noble 1.5 .2 -25 alarma','7 AÑOS'),
+("Funcionó siete años. Pasaron varios embajadores, y nadie se dio cuenta.",'interior:sala','baja,cara','sello -2.6 -4 .7 @4.2','soldado -1.5 .2 25 alarma señala; noble 1.5 .2 -25 alarma','7 AÑOS'),
 ("Cuando lo encontraron, lo llamaron La Cosa. Llevaba siete años en la pared, escuchándolo todo.",'interior:noche','heroe,amplio','sello -2.4 -2 .9 @3','','LA COSA'),
 ])
 CONTADOR={'w27': {'de': [1, 1], 'a': [6, 311], 'texto': 'Día', 'u': ''}, 'w21': {'de': [3, 0], 'a': [6, 54], 'texto': 'Han pasado', 'u': 'años'}}

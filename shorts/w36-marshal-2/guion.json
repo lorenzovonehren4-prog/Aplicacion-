@@ -2,41 +2,166 @@
  {
   "id": "s0",
   "t": "Este papá tenía que elegir: entregar su castillo, o arriesgar la vida de su hijo.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.61,
+  "pal": [
+   0,
+   0.24,
+   0.54,
+   0.74,
+   1.0,
+   1.5,
+   2.12,
+   2.26,
+   2.7,
+   3.1,
+   3.54,
+   3.74,
+   3.94,
+   4.12,
+   4.26
+  ]
  },
  {
   "id": "s1",
   "t": "Y eligió el castillo.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 1.23,
+  "pal": [
+   0,
+   0.14,
+   0.56,
+   0.68
+  ]
  },
  {
   "id": "s2",
   "t": "Según la crónica de la familia, dijo que tenía el martillo y el yunque para hacer hijos mejores.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 5.0,
+  "pal": [
+   0,
+   0.29,
+   0.41,
+   0.77,
+   0.87,
+   0.97,
+   1.65,
+   1.83,
+   1.97,
+   2.23,
+   2.43,
+   2.89,
+   3.05,
+   3.13,
+   3.49,
+   3.83,
+   4.13,
+   4.39
+  ]
  },
  {
   "id": "s3",
   "t": "Entonces el rey mandó preparar la catapulta.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.04,
+  "pal": [
+   0,
+   0.4,
+   0.6,
+   0.8,
+   1.02,
+   1.4,
+   1.5
+  ]
  },
  {
   "id": "s4",
   "t": "Pero cuando tuvo al niño delante, no fue capaz.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.87,
+  "pal": [
+   0,
+   0.19,
+   0.49,
+   0.75,
+   0.97,
+   1.17,
+   1.97,
+   2.15,
+   2.35
+  ]
  },
  {
   "id": "s5",
   "t": "Se cuenta que hasta acabó jugando con él en su tienda.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.45,
+  "pal": [
+   0,
+   0.18,
+   0.4,
+   0.58,
+   0.76,
+   1.1,
+   1.48,
+   1.68,
+   1.82,
+   1.94,
+   2.06
+  ]
  },
  {
   "id": "s6",
   "t": "Y ese niño, Guillermo Marshal, llegó a gobernar Inglaterra como regente, y con unos setenta años todavía ganó una batalla.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 7.16,
+  "pal": [
+   0.01,
+   0.13,
+   0.33,
+   0.95,
+   1.19,
+   1.93,
+   2.09,
+   2.25,
+   2.59,
+   3.13,
+   3.31,
+   4.33,
+   4.59,
+   4.75,
+   4.91,
+   5.19,
+   5.61,
+   5.97,
+   6.49,
+   6.65
+  ]
  },
  {
   "id": "s7",
   "t": "¿Tú qué crees: su papá fue cruel, o sabía que el rey no se iba a atrever?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 4.4,
+  "pal": [
+   0,
+   0.11,
+   0.21,
+   1.03,
+   1.21,
+   1.53,
+   1.65,
+   1.89,
+   2.45,
+   2.87,
+   3.01,
+   3.13,
+   3.41,
+   3.53,
+   3.69,
+   3.87,
+   4.07
+  ]
  }
 ]

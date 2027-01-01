@@ -2,41 +2,182 @@
  {
   "id": "s0",
   "t": "Este astrónomo cruzó medio mundo para ver a Venus, y llegó tarde.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 3.65,
+  "pal": [
+   0,
+   0.24,
+   0.76,
+   1.18,
+   1.34,
+   1.68,
+   1.92,
+   2.1,
+   2.18,
+   2.38,
+   2.9,
+   3.16
+  ]
  },
  {
   "id": "s1",
   "t": "Se subió a un barco en Francia más de un año antes, para no perdérselo.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.56,
+  "pal": [
+   0,
+   0.17,
+   0.49,
+   0.57,
+   0.65,
+   0.91,
+   1.01,
+   1.39,
+   1.65,
+   1.81,
+   1.93,
+   2.07,
+   2.41,
+   2.79,
+   2.93
+  ]
  },
  {
   "id": "s2",
   "t": "Quería ver cómo Venus pasaba por delante del Sol, que es algo rarísimo.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.66,
+  "pal": [
+   0,
+   0.26,
+   0.44,
+   0.64,
+   0.9,
+   1.34,
+   1.54,
+   1.92,
+   2.1,
+   2.54,
+   2.68,
+   2.84,
+   3.0
+  ]
  },
  {
   "id": "s3",
   "t": "Pero había guerra, y los ingleses tomaron la ciudad de la India a la que iba.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.72,
+  "pal": [
+   0,
+   0.16,
+   0.42,
+   0.72,
+   1.22,
+   1.36,
+   1.78,
+   2.1,
+   2.24,
+   2.46,
+   2.66,
+   2.76,
+   2.98,
+   3.2,
+   3.22,
+   3.38
+  ]
  },
  {
   "id": "s4",
   "t": "Así que el gran día lo agarró en medio del mar.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.4,
+  "pal": [
+   0,
+   0.24,
+   0.42,
+   0.52,
+   0.72,
+   0.94,
+   1.22,
+   1.56,
+   1.68,
+   1.9,
+   2.12
+  ]
  },
  {
   "id": "s5",
   "t": "Y como el barco se movía tanto, no pudo medir nada bien.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.95,
+  "pal": [
+   0,
+   0.13,
+   0.31,
+   0.43,
+   0.67,
+   0.83,
+   1.11,
+   1.73,
+   1.83,
+   2.05,
+   2.33,
+   2.53
+  ]
  },
  {
   "id": "s6",
   "t": "La siguiente oportunidad era en ocho años. Y después de esa, había que esperar más de un siglo.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.34,
+  "pal": [
+   0,
+   0.17,
+   0.39,
+   0.97,
+   1.37,
+   1.59,
+   1.85,
+   2.13,
+   2.61,
+   2.87,
+   3.05,
+   3.27,
+   3.65,
+   3.87,
+   4.15,
+   4.51,
+   4.69,
+   4.87
+  ]
  },
  {
   "id": "s7",
   "t": "¿Tú qué harías? ¿A, volver a casa, o B, esperar ocho años? Comenta tu letra, y mira la parte dos.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 6.08,
+  "pal": [
+   0,
+   0.13,
+   0.23,
+   0.99,
+   1.47,
+   1.73,
+   1.81,
+   1.97,
+   2.53,
+   2.99,
+   3.31,
+   3.47,
+   4.13,
+   4.51,
+   4.67,
+   5.05,
+   5.17,
+   5.37,
+   5.49,
+   5.65
+  ]
  }
 ]

@@ -1,0 +1,554 @@
+[
+{
+"carpeta": "y26-aceite-mar",
+"se_quedan": 65,
+"vistas": 1041,
+"visto": 43,
+"seg": 30,
+"dur": 70
+},
+{
+"carpeta": "y27-rizo",
+"se_quedan": 63,
+"vistas": 1134,
+"visto": 45,
+"seg": 29,
+"dur": 64
+},
+{
+"carpeta": "v08-rayos-x",
+"se_quedan": 61,
+"vistas": 1065,
+"visto": 52,
+"seg": 18,
+"dur": 35
+},
+{
+"carpeta": "e17-hedy-lamarr",
+"se_quedan": 59,
+"vistas": 614,
+"visto": 80,
+"seg": 39,
+"dur": 49
+},
+{
+"carpeta": "y23-sismo-dragones",
+"se_quedan": 58,
+"vistas": 883,
+"visto": 48,
+"seg": 34,
+"dur": 71
+},
+{
+"carpeta": "y30-sal",
+"se_quedan": 58,
+"vistas": 982,
+"visto": 48,
+"seg": 32,
+"dur": 67
+},
+{
+"carpeta": "y16-dengue-balde",
+"se_quedan": 57,
+"vistas": 980,
+"visto": 47,
+"seg": 19,
+"dur": 40
+},
+{
+"carpeta": "?",
+"se_quedan": 57,
+"vistas": 485,
+"visto": 39,
+"seg": 29,
+"dur": 74
+},
+{
+"carpeta": "v03-arquimedes",
+"se_quedan": 57,
+"vistas": 1316,
+"visto": 46,
+"seg": 16,
+"dur": 35
+},
+{
+"carpeta": "h31-avion-quieto",
+"se_quedan": 57,
+"vistas": 1200,
+"visto": 53,
+"seg": 19,
+"dur": 36
+},
+{
+"carpeta": "v02-julio-cesar",
+"se_quedan": 56,
+"vistas": 1112,
+"visto": 64,
+"seg": 21,
+"dur": 33
+},
+{
+"carpeta": "v06-bastilla",
+"se_quedan": 56,
+"vistas": 1066,
+"visto": 48,
+"seg": 16,
+"dur": 33
+},
+{
+"carpeta": "h27-belmez",
+"se_quedan": 56,
+"vistas": 1136,
+"visto": 61,
+"seg": 20,
+"dur": 33
+},
+{
+"carpeta": "napoleon-conejos",
+"se_quedan": 56,
+"vistas": 1016,
+"visto": 49,
+"seg": 18,
+"dur": 37
+},
+{
+"carpeta": "v05-apolo-11",
+"se_quedan": 55,
+"vistas": 1028,
+"visto": 49,
+"seg": 16,
+"dur": 33
+},
+{
+"carpeta": "i10-mansa-musa",
+"se_quedan": 54,
+"vistas": 1071,
+"visto": 57,
+"seg": 18,
+"dur": 32
+},
+{
+"carpeta": "e01-colon-vikingos",
+"se_quedan": 54,
+"vistas": 536,
+"visto": 68,
+"seg": 35,
+"dur": 51
+},
+{
+"carpeta": "v04-magallanes",
+"se_quedan": 53,
+"vistas": 1108,
+"visto": 52,
+"seg": 19,
+"dur": 37
+},
+{
+"carpeta": "v01-troya",
+"se_quedan": 53,
+"vistas": 1033,
+"visto": 60,
+"seg": 22,
+"dur": 37
+},
+{
+"carpeta": "v10-espartaco",
+"se_quedan": 53,
+"vistas": 1019,
+"visto": 54,
+"seg": 17,
+"dur": 31
+},
+{
+"carpeta": "v09-guerra-mundos",
+"se_quedan": 53,
+"vistas": 1044,
+"visto": 62,
+"seg": 19,
+"dur": 31
+},
+{
+"carpeta": "v07-peste-negra",
+"se_quedan": 53,
+"vistas": 1020,
+"visto": 45,
+"seg": 15,
+"dur": 33
+},
+{
+"carpeta": "e06-vomitorios",
+"se_quedan": 52,
+"vistas": 1035,
+"visto": 67,
+"seg": 23,
+"dur": 34
+},
+{
+"carpeta": "f03-zanzibar",
+"se_quedan": 52,
+"vistas": 1030,
+"visto": 50,
+"seg": 16,
+"dur": 32
+},
+{
+"carpeta": "e05-gran-muralla",
+"se_quedan": 51,
+"vistas": 629,
+"visto": 98,
+"seg": 47,
+"dur": 48
+},
+{
+"carpeta": "h22-anjikuni",
+"se_quedan": 51,
+"vistas": 1028,
+"visto": 69,
+"seg": 27,
+"dur": 39
+},
+{
+"carpeta": "y20-huaico",
+"se_quedan": 50,
+"vistas": 1013,
+"visto": 56,
+"seg": 27,
+"dur": 48
+},
+{
+"carpeta": "j04-lucy",
+"se_quedan": 49,
+"vistas": 810,
+"visto": 43,
+"seg": 14,
+"dur": 33
+},
+{
+"carpeta": "f01-lustig",
+"se_quedan": 49,
+"vistas": 1214,
+"visto": 77,
+"seg": 26,
+"dur": 34
+},
+{
+"carpeta": "h26-terminal",
+"se_quedan": 48,
+"vistas": 1019,
+"visto": 75,
+"seg": 35,
+"dur": 47
+},
+{
+"carpeta": "e04-tierra-redonda",
+"se_quedan": 48,
+"vistas": 408,
+"visto": 50,
+"seg": 21,
+"dur": 42
+},
+{
+"carpeta": "h23-taured",
+"se_quedan": 48,
+"vistas": 1020,
+"visto": 63,
+"seg": 22,
+"dur": 35
+},
+{
+"carpeta": "e03-cascos-vikingos",
+"se_quedan": 48,
+"vistas": 1037,
+"visto": 53,
+"seg": 26,
+"dur": 49
+},
+{
+"carpeta": "i15-krakatoa",
+"se_quedan": 48,
+"vistas": 1085,
+"visto": 47,
+"seg": 18,
+"dur": 38
+},
+{
+"carpeta": "i07-laika",
+"se_quedan": 48,
+"vistas": 1090,
+"visto": 47,
+"seg": 17,
+"dur": 36
+},
+{
+"carpeta": "h25-mina-holandes",
+"se_quedan": 48,
+"vistas": 1040,
+"visto": 116,
+"seg": 40,
+"dur": 34
+},
+{
+"carpeta": "i14-tunguska",
+"se_quedan": 48,
+"vistas": 1017,
+"visto": 59,
+"seg": 19,
+"dur": 32
+},
+{
+"carpeta": "cannas",
+"se_quedan": 48,
+"vistas": 1011,
+"visto": 85,
+"seg": 38,
+"dur": 45
+},
+{
+"carpeta": "?",
+"se_quedan": 47,
+"vistas": 396,
+"visto": 49,
+"seg": 32,
+"dur": 65
+},
+{
+"carpeta": "cleopatra",
+"se_quedan": 47,
+"vistas": 674,
+"visto": 59,
+"seg": 20,
+"dur": 34
+},
+{
+"carpeta": "leonardo-paracaidas",
+"se_quedan": 46,
+"vistas": 841,
+"visto": 44,
+"seg": 20,
+"dur": 45
+},
+{
+"carpeta": "e20-cable-atlantico",
+"se_quedan": 46,
+"vistas": 304,
+"visto": 72,
+"seg": 31,
+"dur": 43
+},
+{
+"carpeta": "i12-pompeya",
+"se_quedan": 46,
+"vistas": 1010,
+"visto": 80,
+"seg": 26,
+"dur": 32
+},
+{
+"carpeta": "h20-vuelo-739",
+"se_quedan": 46,
+"vistas": 957,
+"visto": 44,
+"seg": 22,
+"dur": 50
+},
+{
+"carpeta": "y18-corte-luz",
+"se_quedan": 46,
+"vistas": 107,
+"visto": 58,
+"seg": 30,
+"dur": 52
+},
+{
+"carpeta": "f08-emus",
+"se_quedan": 46,
+"vistas": 1090,
+"visto": 56,
+"seg": 17,
+"dur": 30
+},
+{
+"carpeta": "e14-tutankamon",
+"se_quedan": 46,
+"vistas": 1047,
+"visto": 63,
+"seg": 26,
+"dur": 41
+},
+{
+"carpeta": "h28-huellas-nieve",
+"se_quedan": 45,
+"vistas": 1043,
+"visto": 49,
+"seg": 20,
+"dur": 41
+},
+{
+"carpeta": "e15-nazca",
+"se_quedan": 45,
+"vistas": 914,
+"visto": 61,
+"seg": 28,
+"dur": 46
+},
+{
+"carpeta": "i20-onoda",
+"se_quedan": 44,
+"vistas": 1043,
+"visto": 73,
+"seg": 26,
+"dur": 36
+},
+{
+"carpeta": "i13-lisboa",
+"se_quedan": 44,
+"vistas": 889,
+"visto": 51,
+"seg": 18,
+"dur": 35
+},
+{
+"carpeta": "nintendo",
+"se_quedan": 44,
+"vistas": 938,
+"visto": 42,
+"seg": 21,
+"dur": 50
+},
+{
+"carpeta": "i02-phineas-gage",
+"se_quedan": 44,
+"vistas": 1022,
+"visto": 105,
+"seg": 37,
+"dur": 35
+},
+{
+"carpeta": "i01-violet-jessop",
+"se_quedan": 44,
+"vistas": 993,
+"visto": 84,
+"seg": 44,
+"dur": 52
+},
+{
+"carpeta": "e16-qeswachaka",
+"se_quedan": 43,
+"vistas": 607,
+"visto": 48,
+"seg": 19,
+"dur": 40
+},
+{
+"carpeta": "i08-halifax",
+"se_quedan": 43,
+"vistas": 227,
+"visto": 43,
+"seg": 15,
+"dur": 35
+},
+{
+"carpeta": "f02-mary-celeste",
+"se_quedan": 42,
+"vistas": 423,
+"visto": 69,
+"seg": 22,
+"dur": 32
+},
+{
+"carpeta": "y19-luz-equilibrio",
+"se_quedan": 41,
+"vistas": 209,
+"visto": 43,
+"seg": 20,
+"dur": 47
+},
+{
+"carpeta": "e07-salem",
+"se_quedan": 40,
+"vistas": 957,
+"visto": 47,
+"seg": 22,
+"dur": 47
+},
+{
+"carpeta": "j09-napoleon-altura",
+"se_quedan": 40,
+"vistas": 384,
+"visto": 62,
+"seg": 24,
+"dur": 39
+},
+{
+"carpeta": "f04-yamaguchi",
+"se_quedan": 40,
+"vistas": 1015,
+"visto": 57,
+"seg": 17,
+"dur": 30
+},
+{
+"carpeta": "carne-picada",
+"se_quedan": 39,
+"vistas": 959,
+"visto": 67,
+"seg": 29,
+"dur": 43
+},
+{
+"carpeta": "twain-halley",
+"se_quedan": 38,
+"vistas": 432,
+"visto": 77,
+"seg": 30,
+"dur": 39
+},
+{
+"carpeta": "anticitera",
+"se_quedan": 38,
+"vistas": 1035,
+"visto": 64,
+"seg": 21,
+"dur": 33
+},
+{
+"carpeta": "h32-voynich",
+"se_quedan": 37,
+"vistas": 586,
+"visto": 52,
+"seg": 21,
+"dur": 40
+},
+{
+"carpeta": "i03-melaza",
+"se_quedan": 36,
+"vistas": 454,
+"visto": 60,
+"seg": 22,
+"dur": 37
+},
+{
+"carpeta": "j05-penicilina",
+"se_quedan": 32,
+"vistas": 755,
+"visto": 78,
+"seg": 28,
+"dur": 36
+},
+{
+"carpeta": "novela-titanic",
+"se_quedan": 31,
+"vistas": 321,
+"visto": 55,
+"seg": 24,
+"dur": 44
+},
+{
+"carpeta": "ketchup",
+"se_quedan": 24,
+"vistas": 339,
+"visto": 53,
+"seg": 24,
+"dur": 45
+}
+]
