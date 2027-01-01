@@ -87,7 +87,7 @@ def paris(var,q):
     for s in(-1,1): X=s*(w/2-.7); m.box(X-.5,d*.35,H+2,X+.5,d*.65,H+5.4,'#e9cdb4'); [m.cyl((X,d*.4+k*.9,H+5.4),.14,.6,6 if q else 4,'#c8674a') for k in range(4 if q else 2)]
     n=int(w//7); sw=w/n
     for i in range(n): x=-w/2+sw*(i+.5); k=(i+var*2)%4; tienda(m,x,sw*.88,3.4,celda([2,6,6,2][k],[1,1,2,2][k],2,1)); toldo(m,x,4.35,sw*.86,celda([6,5,3,6][k],3),1.3,.5,q)
-    letrero(m,0,4.62,4.4,[4,1,6,4][var],-.3); return m,w,d,H+3.6
+    letrero(m,0,4.24,3.5,[4,1,6,4][var],-.66); return m,w,d,H+3.6
 def roma(var,q):
     w,pisos,bays,d=[(17,3,5,13),(13,4,4,12),(22,3,6,14),(15,3,4,13)][var]; m=M(); r=random.Random(80+var); S='#f7ead6'; h0=4.4; hp=3.6; bw=w/bays; hs=[h0]+[hp]*pisos
     H=panel(m,w,d,pisos,hs,bays,'#ffffff',PINTURA,celda(4,4)); z=h0
@@ -160,11 +160,11 @@ def palma(var,q):
                     q4=[pr[0],p,p+s*e*w+z,pr[0]+s*e*w+pr[2]]; u0=c[0]+(c[2]-c[0])*pr[1]; u1=c[0]+(c[2]-c[0])*t; vm=(c[1]+c[3])/2; ve=c[3] if e>0 else c[1]; m.f(q4 if e>0 else q4[::-1],'#ffffff',HOJA,[(u0,vm),(u1,vm),(u1,ve),(u0,ve)] if e>0 else [(u0,ve),(u1,ve),(u1,vm),(u0,vm)],top+Vector((0,0,-3)),0)
             pr=(p,t,z)
     return m
-def copa(m,cen,rx,rz,cel,n,q,col1,col2,seed):
-    r=random.Random(seed); cen=Vector(cen); o=M(); o.esfera(cen,rx*.86,9 if q else 6,6 if q else 4,'#ffffff',HOJA,esc=(1,1,rz/rx))
+def copa(m,cen,rx,rz,cel,n,q,col1,col2,seed,g0=.6):
+    r=random.Random(seed); cen=Vector(cen); o=M(); o.esfera(cen,rx*(.74 if q else .84),9 if q else 6,6 if q else 4,'#ffffff',HOJA,esc=(1,1,rz/rx))
     for p,_,k,uv,sm,ao in o.F: z=sum(v.z for v in p)/len(p); t=max(0,min(1,(z-cen.z)/rz*.5+.5)); a,b=hx(col1),hx(col2); m.F.append((p,tuple(a[i]+(b[i]-a[i])*t for i in range(3)),k,uv,80,.5))
-    for i in range(n if q else n//2):
-        u=r.uniform(-.55,1); a=i*2.399; s=math.sqrt(1-u*u); d=Vector((math.cos(a)*s,math.sin(a)*s,u)); p=cen+Vector((d.x*rx*.86,d.y*rx*.86,d.z*rz*.86)); x=d.orthogonal().normalized(); y=d.cross(x); R=Matrix.Rotation(r.random()*6,3,d); g=rx*(.55 if q else .75); t=.55+.45*(u*.5+.5); hoja_carta(m,p,R@x*g,R@y*g,cel,cen+Vector((0,0,-rz)),(t,t,t))
+    for i in range(int(n*1.9) if q else n//2):
+        u=r.uniform(-.8,1); a=i*2.399; s=math.sqrt(1-u*u); d=Vector((math.cos(a)*s,math.sin(a)*s,u)); e=r.uniform(.72,.98); p=cen+Vector((d.x*rx*e,d.y*rx*e,d.z*rz*e)); d=(d+Vector((r.uniform(-.55,.55),r.uniform(-.55,.55),r.uniform(-.1,.6)))).normalized(); x=d.orthogonal().normalized(); y=d.cross(x); R=Matrix.Rotation(r.random()*6,3,d); g=rx*(g0*r.uniform(.8,1.15) if q else .75); t=.5+.5*(u*.5+.5)+r.uniform(-.07,.07); hoja_carta(m,p,R@x*g,R@y*g,cel,cen+Vector((0,0,-rz)),(t,t,t))
 def arbol(tipo,var,q):
     m=M(); n=7 if q else 4
     if tipo=='platano':                                                    # calles de París
@@ -174,7 +174,7 @@ def arbol(tipo,var,q):
         H=9+var*2; m.viga((0,0,0),(.35,.1,H*.55),.5,'#8f6250',LISO,n,w2=.36); m.viga((.35,.1,H*.55),(.1,0,H),.36,'#9a6a55',LISO,n,w2=.24); [m.viga((.25,0,H*.72),(math.cos(a)*2.3,math.sin(a)*2.3,H+.2),.18,'#9a6a55',LISO,4,w2=.08) for a in(0.5,2.6,4.6)]
         for a,rr,z,s in((.5,2,H+.5,2.5),(2.6,2,H+.6,2.5),(4.6,2,H+.4,2.5),(0,0,H+1.2,2.9)): copa(m,(math.cos(a)*rr,math.sin(a)*rr,z),s,s*.42,celda(4,5),11,q,'#2d5a4a','#7fb07a',int(a*9)+var)
     elif tipo=='cipres':
-        H=8+var*2.5; m.viga((0,0,0),(0,0,1.2),.3,'#7d5648',LISO,4); copa(m,(0,0,1+H*.42),1.15,H*.46,celda(4,5),22,q,'#28503f','#5f9468',var)
+        H=8+var*2.5; m.viga((0,0,0),(0,0,1.2),.3,'#7d5648',LISO,4); copa(m,(0,0,1+H*.42),1.15,H*.46,celda(4,5),30,q,'#28503f','#5f9468',var,.8)
     elif tipo=='abeto':
         H=7+var*2; m.viga((0,0,0),(0,0,H*.3),.34,'#7a5547',LISO,5)
         for i in range(4): z=H*(.18+.19*i); rr=H*(.27-.055*i); m.cyl((0,0,z),rr,H*.34,8 if q else 5,['#2f6350','#3a7159','#478063','#5a9470'][i],HOJA,r2=0,sm=60)

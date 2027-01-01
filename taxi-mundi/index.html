@@ -20,12 +20,13 @@
 <script>
 // carga los archivos uno por uno y muestra el avance real
 (() => {
-  const L = [['vendor/three.min.js', 490, 'Afinando el motor…'], ['src/modelos.js', 5070, 'Trayendo los modelos…'], ['src/mapa.js', 20], ['src/mundo.js', 40], ['src/grafica.js', 55], ['src/vehiculos.js', 35], ['src/juego.js', 45], ['src/sonido.js', 12], ['src/red.js', 12], ['src/interfaz.js', 40], ['src/principal.js', 10]];
+  const L = [['vendor/three.min.js', 490], ['src/modelos.js', 5070], ['src/mapa.js', 20], ['src/mundo.js', 40], ['src/grafica.js', 55], ['src/vehiculos.js', 35], ['src/juego.js', 45], ['src/sonido.js', 48], ['src/red.js', 12], ['src/interfaz.js', 46], ['src/tutorial.js', 14], ['src/principal.js', 10]];
   const T = document.getElementById('cargaT'), B = document.getElementById('cargaB'), tot = L.reduce((s, l) => s + l[1], 0) * 1.5; let va = 0;
   window.avance = (f, t) => { B.style.transform = 'scaleX(' + Math.min(1, f) + ')'; if (t) T.textContent = t; };
   window.fallo = t => { T.textContent = t; document.getElementById('carga').classList.add('mal'); };
-  const sig = i => { if (i >= L.length) { TM.arranca(); return; } const [u, p, t] = L[i]; avance(va / tot, t); const s = document.createElement('script'); s.src = u; s.onload = () => { va += p; avance(va / tot); sig(i + 1); }; s.onerror = () => fallo('No se pudo cargar una parte del juego. Recarga la página.'); document.body.appendChild(s); };
-  sig(0);
+  // bajan todos a la vez y se ejecutan en orden
+  avance(.02, 'Trayendo la ciudad…'); let n = 0;
+  for (const [u, p] of L) { const s = document.createElement('script'); s.src = u; s.async = false; s.onload = () => { va += p; avance(va / tot); if (++n == L.length) TM.arranca(); }; s.onerror = () => fallo('No se pudo cargar una parte del juego. Recarga la página.'); document.body.appendChild(s); }
 })();
 </script>
 </body>

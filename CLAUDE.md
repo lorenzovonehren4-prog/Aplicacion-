@@ -22,8 +22,11 @@ Pruebas: `CHROMIUM_PATH=... node portal/tests/portal.mjs --shots` y `node portal
 
 Juego 3D de taxi para computadora, con su propia página (no está en el portal). Un solo mundo abierto: playa art déco, París, Roma, Andes y autódromo. Scripts clásicos con espacio de nombres `TM`.
 
-- `src/mapa.js` (trazos de calles y alturas), `mundo.js` (edificios, casas, choques), `grafica.js` (three.js: niveles de detalle, oclusión, reflejos, luz), `vehiculos.js` (física, tráfico, rutas, piloto), `juego.js` (taxi, carreras, policía, economía, cámara; guardado `taxi_mundi_v1`), `red.js` (amigos con la capacidad `room`, sólo `presence`), `sonido.js` (todo sintetizado), `interfaz.js` y `principal.js` (bucle, teclado, clima).
+- `src/mapa.js` (trazos de calles y alturas), `mundo.js` (edificios, casas, choques), `grafica.js` (three.js: niveles de detalle, oclusión, reflejos, luz), `vehiculos.js` (física, tráfico, rutas, piloto), `juego.js` (taxi, carreras, policía, economía, cámara; guardado `taxi_mundi_v1`), `red.js` (amigos con la capacidad `room`, sólo `presence`), `sonido.js` (todo sintetizado), `interfaz.js`, `tutorial.js` (lección de 11 pasos `PASOS` y consejos de primera vez `CONS`) y `principal.js` (bucle, teclado, clima).
 - `src/modelos.js` no se edita a mano: sale de Blender con `tools/atlas.py` y `tools/exporta.py` (necesita `bpy`, `pillow` y las alturas reales de Machu Picchu).
+- Fluidez: `calienta()` sube todo a la tarjeta gráfica antes de jugar; `ponEscala()` baja píxeles sin recrear nada y el bucle la ajusta solo; con `op.qa` también baja la calidad. Para pruebas: `?q=0|1|2` fija la calidad y `?frio=1` salta el calentamiento.
+- Sonido: `Sonido.prepara()` fabrica los lazos durante la carga (motor por carro en `MOTOR`, temas de radio en `TEMAS`). La reverberación se crea con la frecuencia del contexto: Chrome rechaza otra. Una función de sombreador que use `fwidth` va en `FS_MOD`, no en `COMUN`.
+- Guardado: `tut` (lección vista), `lic` (premio cobrado), `tips` (consejos ya mostrados). Las pruebas ponen `S.tut = 1` para entrar directo.
 - Yaw 0 mira a −Z; se maneja por la derecha; los materiales van en el alfa del color (`LISO`, `METAL`, `NEON`, `PINTURA`…).
 - Lo que llega de otros jugadores se valida en `red.js` y entra con `textContent`.
-- Pruebas: `for p in manejo taxi carreras garaje; do node taxi-mundi/tests/juego.mjs $p & done; wait` y `node taxi-mundi/tests/en_linea.mjs` (dos jugadores con sala falsa).
+- Pruebas: `for p in manejo taxi carreras garaje leccion ayuda; do node taxi-mundi/tests/juego.mjs $p & done; wait` (de a 4 a la vez), `node taxi-mundi/tests/en_linea.mjs` (dos jugadores con sala falsa) y `node taxi-mundi/tests/sonido.mjs [carpeta]` (graba el audio fuera de línea y mide niveles).

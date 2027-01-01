@@ -99,7 +99,11 @@ def manijas(m,bv,ys,z):
 def volante(m,c,r=.19,tilt=.5):
     c=Vector(c); R=Matrix.Translation(c)@Matrix.Rotation(-tilt,4,'X'); P=[R@Vector((math.cos(a/12*math.tau)*r,0,math.sin(a/12*math.tau)*r)) for a in range(13)]; m.tubo(P,.018,NEGRO,n=5); m.viga(R@Vector((-r,0,0)),R@Vector((r,0,0)),.05,NEGRO); m.viga(c,c+Vector((0,.35,-.12)),.05,NEGRO)
 def asiento(m,x,y,z,col,w=.5):
-    o=M(); o.esfera((0,.02,.1),.3,10,6,col,esc=(w/.6,.95,.42)); o.esfera((0,-.25,.42),.34,10,7,col,esc=(w/.68,.4,1.08)); o.esfera((0,-.3,.85),.13,8,5,col,esc=(1.15,.6,.85)); m.add(o,T(x,y,z))
+    o=M(); o.esfera((0,.02,.1),.3,10,6,col,esc=(w/.6,.95,.42)); B=Matrix.Rotation(.2,4,'X')
+    for zz,ww,hh,g in((.1,w*.98,.5,.15),(.56,w*.62,.2,.12)):                       # respaldo y cabecera de una pieza, con costura
+        n=6; P=[(ww/2*s*(1-.10*abs(k)),zz+hh*j) for s,j,k in((-1,0,0),(1,0,0),(1,1,1),(-1,1,1))]; F=[B@Vector((px,-.22+g/2,pz)) for px,pz in P]; K=[B@Vector((px*.9,-.22-g/2,pz)) for px,pz in P]; o.quad(K[0],K[1],K[2],K[3],col); o.quad(F[1],F[0],F[3],F[2],col); [o.quad(F[i],F[(i+1)%4],K[(i+1)%4],K[i],'#ffd9cf') for i in range(4)]; [o.quad(K[i],K[(i+1)%4],F[(i+1)%4],F[i],'#ffd9cf') for i in range(4)]
+    for s in(-1,0,1): o.quad(*[B@Vector((s*w*.27+dx,-.3-.005,zz)) for dx,zz in((-.012,.14),(.012,.14),(.012,.56),(-.012,.56))],'#ff9a90')
+    m.add(o,T(x,y,z))
 
 # ---------- fichas ----------
 def det_brisa(m,bv,q):
@@ -111,7 +115,7 @@ def det_brisa(m,bv,q):
     faros(m,bv,.63,.66,.46,.05,inc=.06); pegar(m,bv,0,.36,1.1,.18,'y+',NEGRO,LISO,nx,2,.01,.02); puertas(m,bv,(-.55,.78),.36,.8); manijas(m,bv,(-.36,),.72); espejos(m,.62,.93,.84)
     if q:
         m.box(-.68,.5,.42,.68,.72,.83,'#352c42'); m.box(-.14,-.55,.36,.14,.5,.56,'#ffe7e2')
-        for s in(-1,1): asiento(m,s*.37,-.18,.33,'#ff8f88'); m.esfera((s*.37,-.72,.8),.2,8,5,'#ffffff',PINTURA,z0=0,esc=(1,1.5,.5))
+        for s in(-1,1): asiento(m,s*.37,-.18,.33,'#fff1e2'); m.esfera((s*.37,-.72,.8),.2,8,5,'#ffffff',PINTURA,z0=0,esc=(1,1.5,.5))
         volante(m,(-.37,.36,.78)); m.box(-.12,.49,.6,.12,.505,.78,'#8fe9e0',NEON)
     for s in(-1,1): m.tubo([(s*.78,.86,.8),(s*.69,.52,1.2)],.028,NEGRO,n=6)
     m.tubo([(-.69,.52,1.2),(-.35,.475,1.245),(.35,.475,1.245),(.69,.52,1.2)],.03,NEGRO,n=6); m.tubo([(-.78,.86,.8),(-.4,.97,.82),(.4,.97,.82),(.78,.86,.8)],.022,NEGRO,n=5)
