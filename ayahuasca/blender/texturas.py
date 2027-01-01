@@ -97,7 +97,7 @@ def licores(D, cols):   # una celda por garrafón: líquido a contraluz, cuello 
     Image.fromarray((np.clip(im, 0, 1)*255).astype(np.uint8)).save(D+'/licores.png')
 def varias(W, D, w):   # veta neutra para teñir, muro con mota suave y la luz de los marcos
     gris((w-w.mean())/(w.std()+1e-6)*.07+.84).resize((512, 512), Image.LANCZOS).save(D+'/veta.png'); m = np.array(Image.open(W+'/texturas/painted_plaster_wall_diff.jpg').convert('L').resize((512, 512))).astype(float); gris((m-m.mean())/(m.std()+1e-6)*.025+.93).save(D+'/muro.png')
-    y, x = np.mgrid[:128, :128]/127; d = np.minimum(np.minimum(x, 1-x), np.minimum(y, 1-y)); gris(np.clip(.33+.45*np.exp(-d/.13)+.3*np.exp(-d/.035), 0, 1)).save(D+'/marcoLuz.png')
+    y, x = np.mgrid[:128, :128]/127; s = lambda k: sum(np.exp(-d/k) for d in (x, 1-x, y, 1-y)); gris(np.clip(.34+.66*(1-np.exp(-1.0*s(.085)-1.3*s(.025))), 0, 1)).save(D+'/marcoLuz.png')
 def frascos(W, D):   # recorta 42 frascos de la foto enderezada
     f = W+'/fotos/frascos.png'; o = Image.new('RGB', (7*84, 6*96), (150, 90, 90))
     if os.path.exists(f):

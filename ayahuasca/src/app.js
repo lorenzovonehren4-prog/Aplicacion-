@@ -130,15 +130,16 @@ let calidad = Math.min(devicePixelRatio || 1, 2);
 const funde = f => { const v = $('#fundido'); v.classList.add('v'); setTimeout(() => { f(); setTimeout(() => v.classList.remove('v'), 60); }, quieto ? 0 : 280); };
 function pararse() { if (!asiento) return; const a = asiento; asiento = null; cuerpo.classList.remove('sentado'); yo.z = suelo(a.x, a.y, a.z + .2);
   for (let r = .8; r < 3; r += .2) for (const d of [0, .5, -.5, 1, -1, 1.5, -1.5, 2.2, -2.2]) { const g = a.ve * rad + d, x = a.x - Math.sin(g) * r, y = a.y + Math.cos(g) * r, q = { x, y, z: yo.z }; choca(q); if (Math.hypot(q.x - x, q.y - y) < .02 && cuartoEn(x, y, yo.z) === a.q) { yo.x = x; yo.y = y; return; } } }
-function irA(id) { const c = cuartos[id]; funde(() => { asiento = guia = meta = null; cuerpo.classList.remove('sentado', 'guiando'); [yo.x, yo.y] = c.ir; yo.z = suelo(yo.x, yo.y, c.z[0] + .3); yo.g = c.ir[2] * rad; yo.m = c.mira || 0; botones(); }); }
-function sentarse(a) { funde(() => { guia = meta = null; asiento = a; cuerpo.classList.remove('guiando'); cuerpo.classList.add('sentado'); Object.assign(yo, { x: a.x, y: a.y, z: a.z, g: a.ve * rad, m: -.03 }); botones(); pista('Estás en: ' + a.n + '. Arrastra para mirar alrededor.', 4); }); }
-function guiar() { funde(() => { asiento = meta = null; cuerpo.classList.remove('sentado'); cuerpo.classList.add('guiando'); const p = P.recorrido[0].p[0]; Object.assign(yo, { x: p[0], y: p[1], z: suelo(p[0], p[1], 0), g: 0, m: 0 }); guia = { i: 0, j: 0, espera: 0 }; botones(); }); }
+function irA(id) { const c = cuartos[id]; funde(() => { paraOnda(); asiento = guia = meta = null; cuerpo.classList.remove('sentado', 'guiando'); [yo.x, yo.y] = c.ir; yo.z = suelo(yo.x, yo.y, c.z[0] + .3); yo.g = c.ir[2] * rad; yo.m = c.mira || 0; botones(); }); }
+function sentarse(a) { funde(() => { paraOnda(); guia = meta = null; asiento = a; cuerpo.classList.remove('guiando'); cuerpo.classList.add('sentado'); Object.assign(yo, { x: a.x, y: a.y, z: a.z, g: a.ve * rad, m: -.03 }); botones(); pista('Estás en: ' + a.n + '. Arrastra para mirar alrededor.', 4); }); }
+function guiar() { funde(() => { paraOnda(); asiento = meta = null; cuerpo.classList.remove('sentado'); cuerpo.classList.add('guiando'); const p = P.recorrido[0].p[0]; Object.assign(yo, { x: p[0], y: p[1], z: suelo(p[0], p[1], 0), g: 0, m: 0 }); guia = { i: 0, j: 0, espera: 0 }; botones(); }); }
 function botones() { const s = $('#sentar'), p = $('#parar'); p.hidden = !(asiento || guia); p.textContent = asiento ? 'Levantarme' : 'Seguir por mi cuenta'; if (asiento || guia) s.hidden = true; sucio = true; }
 let visto = false;
 function armarse() {   // repite la onda desde donde uno está
   onda.value = -1.2; centro.value.copy(V3(yo.x, yo.y, yo.z + 1)); $('#hoja').hidden = true; if (halos) halos.visible = false; armarse.p = -1;
 }
 const PASOS = [[-9, 'Plano: la cuadrícula es de medio metro'], [1.2, 'Maqueta: los muebles, medidos en las fotos'], [7.2, 'Materiales y luz']];
+function paraOnda() { if (onda.value < 98) { onda.value = 99; halos.visible = true; visto = true; } }   // al saltar a otro cuarto se corta
 function avanzaOnda(dt) {
   if (onda.value > 98) return; onda.value += dt * (onda.value < 0 ? .75 : 2.3 + onda.value * .12); const i = PASOS.findLastIndex(p => onda.value >= p[0]); if (i !== armarse.p) { armarse.p = i; pista(PASOS[i][1], 3.4); }
   if (onda.value > 27) { onda.value = 99; halos.visible = true; if (!visto) { visto = true; pista(ayuda(), 7); } }
@@ -172,18 +173,18 @@ function mover(dt) {
 function hud() {
   const id = cuartoEn(yo.x, yo.y, yo.z) || aqui; if (id !== aqui) { aqui = id; $('#donde b').textContent = cuartos[id].nombre; if (!guia) notaDe(cuartos[id]); }
   let c = null, d = 1.9; const libre = !asiento && !guia;
-  for (const a of ASIENTOS) { const l = Math.hypot(a.x - yo.x, a.y - yo.y), mismo = Math.abs(a.z - yo.z) < 1.2; a.s.visible = libre && mismo && l < 9 && cuartos[a.q] && a.q === aqui; if (libre && mismo && l < d) { d = l; c = a; } }
+  for (const a of ASIENTOS) { const l = Math.hypot(a.x - yo.x, a.y - yo.y), mismo = Math.abs(a.z - yo.z) < 1.2; a.s.visible = libre && mismo && l < 9 && l > 1.25 && cuartos[a.q] && a.q === aqui; if (libre && mismo && l < d) { d = l; c = a; } }
   const b = $('#sentar'); if (b.a !== c || b.hidden !== !c) { b.a = c; b.hidden = !c; if (c) b.textContent = 'Sentarme aquí'; }
   $('#yo').setAttribute('transform', `translate(${yo.x.toFixed(2)} ${(-Math.min(yo.y, -P.web.plano[1] - .8)).toFixed(2)}) rotate(${(-yo.g / rad).toFixed(0)})`);
   mostrar([...new Set([[0, 0], [.7, 0], [-.7, 0], [0, .7], [0, -.7]].map(([a, b]) => cuartoEn(yo.x + a, yo.y + b, yo.z)).filter(Boolean))]);
 }
-let antes = 0, lentos = 0, cuenta = 0, suma = 0, reloj = 0;
+let bajar = false, antes = 0, lentos = 0, cuenta = 0, suma = 0, reloj = 0;
 function cuadro(t) {
-  requestAnimationFrame(cuadro); const bruto = (t - antes) / 1000; antes = t; if (!listo || document.hidden || (!dentro && !visible)) return; const dt = Math.min(bruto, .05); viento.value = reloj += dt;
-  if (dentro) { mover(dt); avanzaOnda(dt); const b = quieto || asiento ? 0 : Math.sin(yo.paso * 4.4) * .018; cam.position.copy(V3(yo.x, yo.y, yo.z + yo.ojo + b)); cam.rotation.set(yo.m, yo.g, 0); hud(); }
+  requestAnimationFrame(cuadro); const bruto = (t - antes) / 1000; antes = t; if (!listo || document.hidden || (!dentro && !visible)) return; const dt = Math.min(bruto, .05); viento.value = reloj += dt; if (bajar) { bajar = false; medida(); }   // antes de dibujar: cambiar el tamaño borra el lienzo
+  if (dentro) { mover(dt); avanzaOnda(Math.min(bruto, .25)); const b = quieto || asiento ? 0 : Math.sin(yo.paso * 4.4) * .018; cam.position.copy(V3(yo.x, yo.y, yo.z + yo.ojo + b)); cam.rotation.set(yo.m, yo.g, 0); hud(); }
   else { const a = quieto ? .3 : Math.sin(reloj * .16), alto = cam.aspect < 1; mostrar(['jardin']); const [y0, z0, y1, z1] = P.web.portada; cam.position.copy(V3(a * 1.6, y0, z0)); cam.lookAt(V3(a * .3, y1, z1 + (alto ? -.35 : 0))); }
   R.render(E, cam);
-  if (bruto < .25) { suma += bruto; if (++cuenta === 45) { const f = suma / 45; suma = cuenta = 0; if (f > 1 / 38 && calidad > .8) { calidad = Math.max(.8, calidad * .82); medida(); } } }
+  if (bruto < .25) { suma += bruto; if (++cuenta === 45) { const f = suma / 45; suma = cuenta = 0; if (f > 1 / 38 && calidad > .8) { calidad = Math.max(.8, calidad * .82); bajar = true; } } }
 }
 
 /* ---------- dedos, ratón y teclado ---------- */
