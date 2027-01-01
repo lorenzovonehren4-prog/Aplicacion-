@@ -2,41 +2,165 @@
  {
   "id": "s0",
   "t": "Millones de personas se acostaron un cuatro de octubre, y se despertaron el día quince.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.59,
+  "pal": [
+   0,
+   0.46,
+   0.68,
+   1.0,
+   1.22,
+   1.6,
+   1.88,
+   2.12,
+   2.34,
+   2.7,
+   3.04,
+   3.18,
+   3.72,
+   3.9,
+   4.08
+  ]
  },
  {
   "id": "s1",
   "t": "Y nadie durmió de más. Les habían borrado diez días del calendario. ¿Por qué?",
-  "gap": 0.2
+  "gap": 0.19,
+  "dur": 4.28,
+  "pal": [
+   0,
+   0.13,
+   0.37,
+   0.67,
+   0.77,
+   1.41,
+   1.53,
+   1.85,
+   2.23,
+   2.53,
+   2.89,
+   3.09,
+   3.93,
+   4.03
+  ]
  },
  {
   "id": "s2",
   "t": "El error venía de la antigua Roma: su año duraba unos once minutos de más.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.21,
+  "pal": [
+   0.06,
+   0.4,
+   0.62,
+   0.96,
+   1.08,
+   1.2,
+   1.56,
+   2.24,
+   2.36,
+   2.54,
+   2.84,
+   3.04,
+   3.42,
+   3.72,
+   3.92
+  ]
  },
  {
   "id": "s3",
   "t": "Parece poco, pero siglo tras siglo, se juntaron diez días enteros.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 4.15,
+  "pal": [
+   0.05,
+   0.41,
+   1.05,
+   1.23,
+   1.57,
+   1.79,
+   2.09,
+   2.43,
+   2.85,
+   3.17,
+   3.53
+  ]
  },
  {
   "id": "s4",
   "t": "Así que el papa Gregorio trece dio la orden de saltárselos.",
-  "gap": 0.2
+  "gap": 0.36,
+  "dur": 3.21,
+  "pal": [
+   0.06,
+   0.42,
+   0.56,
+   0.66,
+   0.82,
+   1.26,
+   1.52,
+   1.96,
+   2.1,
+   2.32,
+   2.48
+  ]
  },
  {
   "id": "s5",
   "t": "Santa Teresa murió justo esa noche, y al día siguiente ya era quince.",
-  "gap": 0.2
+  "gap": 0.29,
+  "dur": 3.64,
+  "pal": [
+   0,
+   0.23,
+   0.57,
+   0.95,
+   1.19,
+   1.45,
+   1.63,
+   2.13,
+   2.25,
+   2.39,
+   2.75,
+   3.07,
+   3.19
+  ]
  },
  {
   "id": "s6",
   "t": "Inglaterra no quiso. Tardó ciento setenta años, y tuvo que borrar once.",
-  "gap": 0.2
+  "gap": 0.24,
+  "dur": 3.97,
+  "pal": [
+   0.06,
+   0.8,
+   0.9,
+   1.44,
+   1.72,
+   1.935,
+   2.18,
+   2.68,
+   2.96,
+   3.16,
+   3.32,
+   3.62
+  ]
  },
  {
   "id": "s7",
   "t": "¿Y si tu cumpleaños caía en esos diez días?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 2.43,
+  "pal": [
+   0.06,
+   0.37,
+   0.45,
+   0.57,
+   1.05,
+   1.39,
+   1.53,
+   1.71,
+   1.95
+  ]
  }
 ]

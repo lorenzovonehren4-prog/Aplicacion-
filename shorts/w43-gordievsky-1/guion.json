@@ -2,41 +2,175 @@
  {
   "id": "s0",
   "t": "Iba a ser el jefe de los espías rusos en Londres, y trabajaba en secreto para los británicos.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 5.13,
+  "pal": [
+   0,
+   0.22,
+   0.36,
+   0.52,
+   0.66,
+   0.98,
+   1.14,
+   1.24,
+   1.68,
+   2.14,
+   2.3,
+   2.66,
+   3.08,
+   3.58,
+   3.68,
+   4.08,
+   4.28,
+   4.44
+  ]
  },
  {
   "id": "s1",
   "t": "Llevaba más de diez años pasando secretos, y nadie se había dado cuenta.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.89,
+  "pal": [
+   0,
+   0.34,
+   0.6,
+   0.76,
+   1.04,
+   1.28,
+   1.68,
+   2.28,
+   2.6,
+   2.88,
+   3.1,
+   3.26,
+   3.44
+  ]
  },
  {
   "id": "s2",
   "t": "Hasta que un día le llega un telegrama: tiene que volver a Moscú.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.54,
+  "pal": [
+   0,
+   0.22,
+   0.42,
+   0.58,
+   0.82,
+   1.0,
+   1.26,
+   1.48,
+   2.44,
+   2.6,
+   2.76,
+   2.96,
+   3.18
+  ]
  },
  {
   "id": "s3",
   "t": "Le dicen que es para confirmar su ascenso.",
-  "gap": 0.2
+  "gap": 0.36,
+  "dur": 2.01,
+  "pal": [
+   0,
+   0.11,
+   0.33,
+   0.53,
+   0.69,
+   0.85,
+   1.41,
+   1.53
+  ]
  },
  {
   "id": "s4",
   "t": "Pero él empieza a sospechar. ¿Y si alguien lo delató?",
-  "gap": 0.2
+  "gap": 0.45,
+  "dur": 3.03,
+  "pal": [
+   0,
+   0.18,
+   0.4,
+   0.68,
+   0.88,
+   1.82,
+   2.0,
+   2.06,
+   2.36,
+   2.54
+  ]
  },
  {
   "id": "s5",
   "t": "Si se queda en Londres, está a salvo, pero pierde el puesto por el que trabajó tanto.",
-  "gap": 0.2
+  "gap": 0.42,
+  "dur": 3.97,
+  "pal": [
+   0,
+   0.18,
+   0.3,
+   0.48,
+   0.64,
+   0.96,
+   1.24,
+   1.36,
+   1.86,
+   2.06,
+   2.4,
+   2.5,
+   2.74,
+   3.0,
+   3.06,
+   3.14,
+   3.58
+  ]
  },
  {
   "id": "s6",
   "t": "Y si vuelve, y ya lo saben, lo van a matar.",
-  "gap": 0.2
+  "gap": 0.43,
+  "dur": 2.54,
+  "pal": [
+   0,
+   0.13,
+   0.23,
+   0.57,
+   0.91,
+   1.05,
+   1.17,
+   1.77,
+   1.89,
+   2.07,
+   2.17
+  ]
  },
  {
   "id": "s7",
   "t": "¿Tú qué harías? ¿A, volver a Moscú, o B, quedarte en Londres? Comenta tu letra, y mira la parte dos.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 6.56,
+  "pal": [
+   0,
+   0.1,
+   0.22,
+   0.48,
+   1.5,
+   1.82,
+   1.9,
+   2.28,
+   2.66,
+   3.24,
+   3.52,
+   3.66,
+   4.46,
+   4.72,
+   4.88,
+   5.2,
+   5.52,
+   5.78,
+   5.9,
+   6.1
+  ]
  }
 ]

@@ -2,41 +2,187 @@
  {
   "id": "s0",
   "t": "Este gato le costó millones a la CIA, porque lo querían convertir en espía.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.76,
+  "pal": [
+   0,
+   0.26,
+   0.62,
+   0.94,
+   1.34,
+   1.86,
+   2.1,
+   2.16,
+   2.46,
+   3.04,
+   3.24,
+   3.58,
+   4.16,
+   4.28
+  ]
  },
  {
   "id": "s1",
   "t": "Le pusieron un micrófono en la oreja, y una antena escondida en el pelo.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.68,
+  "pal": [
+   0,
+   0.12,
+   0.46,
+   0.64,
+   1.14,
+   1.24,
+   1.34,
+   1.64,
+   2.04,
+   2.2,
+   2.6,
+   3.12,
+   3.24,
+   3.36
+  ]
  },
  {
   "id": "s2",
   "t": "La idea era que se sentara cerca de unos espías, en un parque, y lo grabara todo.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.46,
+  "pal": [
+   0,
+   0.15,
+   0.37,
+   0.61,
+   0.77,
+   0.89,
+   1.29,
+   1.55,
+   1.79,
+   1.95,
+   2.71,
+   2.87,
+   2.97,
+   3.63,
+   3.67,
+   3.77,
+   4.07
+  ]
  },
  {
   "id": "s3",
   "t": "Porque, ¿quién va a sospechar de un gato?",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 1.82,
+  "pal": [
+   0,
+   0.51,
+   0.67,
+   0.77,
+   0.87,
+   1.25,
+   1.39,
+   1.47
+  ]
  },
  {
   "id": "s4",
   "t": "Pero había un problema, que conoce cualquiera que tenga gato: no hacía caso.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.6,
+  "pal": [
+   0,
+   0.16,
+   0.44,
+   0.64,
+   1.42,
+   1.58,
+   2.06,
+   2.62,
+   2.78,
+   3.04,
+   3.72,
+   3.98,
+   4.22
+  ]
  },
  {
   "id": "s5",
   "t": "¿Y cómo terminó? Se cuenta que, en la primera prueba, el gato cruzó la calle, y lo atropelló un taxi.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.81,
+  "pal": [
+   0,
+   0.11,
+   0.29,
+   1.27,
+   1.49,
+   1.73,
+   1.97,
+   2.09,
+   2.19,
+   2.45,
+   2.79,
+   3.27,
+   3.51,
+   3.93,
+   4.05,
+   4.33,
+   4.69,
+   4.81,
+   5.25,
+   5.37
+  ]
  },
  {
   "id": "s6",
   "t": "Pero un técnico dijo que no: el gato vivió, y lo cancelaron porque no se podía entrenar.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.26,
+  "pal": [
+   0,
+   0.12,
+   0.32,
+   0.7,
+   0.92,
+   1.08,
+   1.68,
+   1.84,
+   2.1,
+   3.02,
+   3.14,
+   3.26,
+   3.78,
+   4.02,
+   4.28,
+   4.44,
+   4.72
+  ]
  },
  {
   "id": "s7",
   "t": "Millones de dólares, y el gato hizo lo que hacen todos los gatos: lo que le dio la gana.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 5.21,
+  "pal": [
+   0.06,
+   0.54,
+   0.7,
+   1.42,
+   1.56,
+   1.7,
+   1.96,
+   2.2,
+   2.36,
+   2.5,
+   2.74,
+   3.08,
+   3.32,
+   4.04,
+   4.26,
+   4.4,
+   4.52,
+   4.72,
+   4.84
+  ]
  }
 ]

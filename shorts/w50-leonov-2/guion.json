@@ -2,41 +2,169 @@
  {
   "id": "s0",
   "t": "Este astronauta se salvó en el espacio, y casi lo pierde todo en un bosque.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.71,
+  "pal": [
+   0,
+   0.24,
+   0.92,
+   1.12,
+   1.5,
+   1.62,
+   1.72,
+   2.08,
+   2.62,
+   2.92,
+   3.12,
+   3.4,
+   3.64,
+   4.1,
+   4.26
+  ]
  },
  {
   "id": "s1",
   "t": "Su traje se había inflado, y no podía entrar, así que abrió la válvula sin avisarle a nadie.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 5.01,
+  "pal": [
+   0,
+   0.18,
+   0.48,
+   0.66,
+   0.82,
+   1.22,
+   1.64,
+   1.76,
+   2.0,
+   2.72,
+   2.98,
+   3.14,
+   3.34,
+   3.48,
+   3.84,
+   4.1,
+   4.56,
+   4.66
+  ]
  },
  {
   "id": "s2",
   "t": "Sintió un hormigueo, que era mala señal, pero el traje cedió, y pudo entrar.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.64,
+  "pal": [
+   0,
+   0.4,
+   0.54,
+   1.28,
+   1.4,
+   1.58,
+   1.76,
+   2.64,
+   2.84,
+   2.98,
+   3.26,
+   3.6,
+   4.0,
+   4.24
+  ]
  },
  {
   "id": "s3",
   "t": "Y no había terminado, porque después falló el sistema para volver a la Tierra.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.42,
+  "pal": [
+   0,
+   0.14,
+   0.3,
+   0.48,
+   1.32,
+   1.64,
+   2.06,
+   2.7,
+   2.8,
+   3.24,
+   3.48,
+   3.74,
+   3.9,
+   3.98
+  ]
  },
  {
   "id": "s4",
   "t": "Tuvieron que frenar a mano, y cayeron lejísimos de donde los esperaban.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.77,
+  "pal": [
+   0,
+   0.29,
+   0.43,
+   0.73,
+   0.79,
+   1.01,
+   1.55,
+   1.99,
+   2.65,
+   2.85,
+   3.01,
+   3.19
+  ]
  },
  {
   "id": "s5",
   "t": "Era un bosque congelado, con lobos y osos.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.54,
+  "pal": [
+   0,
+   0.18,
+   0.38,
+   0.68,
+   1.56,
+   1.68,
+   2.02,
+   2.18
+  ]
  },
  {
   "id": "s6",
   "t": "Pasaron dos noches de frío, y salieron esquiando hasta un helicóptero.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.99,
+  "pal": [
+   0,
+   0.41,
+   0.67,
+   1.07,
+   1.17,
+   1.47,
+   1.89,
+   2.27,
+   2.77,
+   3.17,
+   3.39
+  ]
  },
  {
   "id": "s7",
   "t": "¿A ti qué te daría más miedo: el espacio, o ese bosque?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 3.18,
+  "pal": [
+   0,
+   0.13,
+   0.27,
+   0.43,
+   0.53,
+   0.81,
+   0.97,
+   1.57,
+   1.67,
+   2.03,
+   2.57,
+   2.75
+  ]
  }
 ]

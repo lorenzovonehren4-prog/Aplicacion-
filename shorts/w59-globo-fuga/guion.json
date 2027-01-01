@@ -2,41 +2,174 @@
  {
   "id": "s0",
   "t": "Este globo lo cosieron dos familias en su casa, para escapar de su país.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 3.93,
+  "pal": [
+   0,
+   0.22,
+   0.6,
+   0.74,
+   1.08,
+   1.42,
+   1.9,
+   2.06,
+   2.2,
+   2.5,
+   2.84,
+   3.28,
+   3.42,
+   3.54
+  ]
  },
  {
   "id": "s1",
   "t": "Si los descubrían, iban a la cárcel. Y en la frontera había guardias y minas.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.41,
+  "pal": [
+   0,
+   0.15,
+   0.29,
+   0.85,
+   1.31,
+   1.41,
+   1.47,
+   1.91,
+   2.41,
+   2.51,
+   2.59,
+   2.93,
+   3.13,
+   3.65,
+   3.93
+  ]
  },
  {
   "id": "s2",
   "t": "Compraban la tela de a poco, en ciudades distintas, para que nadie sospechara.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.96,
+  "pal": [
+   0,
+   0.38,
+   0.54,
+   0.7,
+   0.86,
+   0.94,
+   1.18,
+   1.54,
+   1.84,
+   2.46,
+   2.8,
+   2.92,
+   3.28
+  ]
  },
  {
   "id": "s3",
   "t": "Una familia lo intenta primero, pero el globo se moja en una nube, y cae antes de cruzar.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.93,
+  "pal": [
+   0,
+   0.21,
+   0.59,
+   0.75,
+   1.13,
+   1.81,
+   1.99,
+   2.11,
+   2.31,
+   2.49,
+   2.83,
+   2.93,
+   3.07,
+   3.31,
+   3.65,
+   3.95,
+   4.35,
+   4.49
+  ]
  },
  {
   "id": "s4",
   "t": "Y la policía encontró el globo, y los empezó a buscar. Ya no había marcha atrás.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.32,
+  "pal": [
+   0,
+   0.11,
+   0.23,
+   0.61,
+   0.97,
+   1.09,
+   1.39,
+   1.63,
+   1.75,
+   2.11,
+   2.19,
+   2.93,
+   3.17,
+   3.29,
+   3.53,
+   3.95
+  ]
  },
  {
   "id": "s5",
   "t": "Entonces cosieron otro más grande, y una noche subieron los ocho, cuatro eran niños.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.33,
+  "pal": [
+   0,
+   0.43,
+   0.93,
+   1.35,
+   1.57,
+   1.85,
+   2.39,
+   2.57,
+   2.83,
+   3.41,
+   3.59,
+   4.35,
+   4.71,
+   4.85
+  ]
  },
  {
   "id": "s6",
   "t": "Cayeron a oscuras. ¿De qué lado estaban? Un policía les dijo: están en el oeste.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.39,
+  "pal": [
+   0.01,
+   0.41,
+   0.49,
+   1.41,
+   1.51,
+   1.59,
+   1.85,
+   2.89,
+   3.09,
+   3.47,
+   3.61,
+   4.27,
+   4.61,
+   4.83,
+   4.95
+  ]
  },
  {
   "id": "s7",
   "t": "¿Tú te habrías subido?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 0.91,
+  "pal": [
+   0.02,
+   0.18,
+   0.26,
+   0.5
+  ]
  }
 ]

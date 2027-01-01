@@ -2,42 +2,170 @@
  {
   "id": "s0",
   "t": "Podía derribar a su enemigo, y en vez de eso, lo protegió.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 3.39,
+  "pal": [
+   0,
+   0.28,
+   0.78,
+   0.84,
+   0.94,
+   1.6,
+   1.76,
+   1.86,
+   1.96,
+   2.08,
+   2.56,
+   2.78
+  ]
  },
  {
   "id": "s1",
   "t": "Franz Stigler no disparó. Se puso a su lado, casi ala con ala.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.56,
+  "pal": [
+   0.06,
+   0.54,
+   1.0,
+   1.44,
+   2.3,
+   2.46,
+   2.6,
+   2.74,
+   2.78,
+   3.02,
+   3.38,
+   3.96,
+   4.22
+  ]
  },
  {
   "id": "s2",
   "t": "Y voló con él hasta el mar, para que los cañones alemanes no le dispararan.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.65,
+  "pal": [
+   0.06,
+   0.27,
+   0.49,
+   0.67,
+   0.77,
+   0.95,
+   1.07,
+   1.19,
+   1.59,
+   1.69,
+   1.83,
+   2.13,
+   2.65,
+   2.95,
+   3.05
+  ]
  },
  {
   "id": "s3",
   "t": "Después saludó al piloto americano, y se dio la vuelta.",
-  "gap": 0.2
+  "gap": 0.49,
+  "dur": 3.61,
+  "pal": [
+   0.06,
+   0.84,
+   1.36,
+   1.48,
+   1.72,
+   2.2,
+   2.68,
+   2.82,
+   3.04,
+   3.18
+  ]
  },
  {
   "id": "s4",
   "t": "El bombardero llegó a Inglaterra. Y Stigler no se lo contó a sus jefes, porque le podía costar la vida.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 5.61,
+  "pal": [
+   0.06,
+   0.38,
+   0.78,
+   1.08,
+   1.3,
+   2.22,
+   2.44,
+   2.84,
+   3.18,
+   3.3,
+   3.4,
+   3.6,
+   3.68,
+   3.8,
+   4.2,
+   4.44,
+   4.62,
+   4.88,
+   5.2,
+   5.3
+  ]
  },
  {
   "id": "s5",
   "t": "Décadas más tarde, el americano, Charlie Brown, puso un anuncio para buscarlo.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.74,
+  "pal": [
+   0.06,
+   0.65,
+   0.87,
+   1.43,
+   1.51,
+   2.29,
+   2.45,
+   3.13,
+   3.39,
+   3.57,
+   3.95,
+   4.15
+  ]
  },
  {
   "id": "s6",
   "t": "Y un día le llegó una carta: era él. Fueron amigos hasta que murieron, el mismo año.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 6.13,
+  "pal": [
+   0,
+   0.1,
+   0.24,
+   0.44,
+   0.9,
+   1.14,
+   1.36,
+   2.24,
+   2.54,
+   3.52,
+   3.96,
+   4.26,
+   4.5,
+   4.68,
+   5.52,
+   5.6,
+   5.8
+  ]
  },
  {
   "id": "s7",
   "t": "¿Tú habrías buscado a tu enemigo?",
   "gap": 0.5,
-  "dur": 1.467
+  "dur": 1.46,
+  "pal": [
+   0,
+   0.1,
+   0.44,
+   0.84,
+   0.96,
+   1.04
+  ]
  }
 ]

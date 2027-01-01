@@ -2,41 +2,179 @@
  {
   "id": "s0",
   "t": "Este hombre pasó ciento treinta y tres días solo, en una balsa, en medio del océano.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.43,
+  "pal": [
+   0,
+   0.24,
+   0.56,
+   0.96,
+   1.348,
+   1.792,
+   1.903,
+   2.18,
+   2.56,
+   3.0,
+   3.078,
+   3.183,
+   3.34,
+   3.5,
+   3.78,
+   3.96
+  ]
  },
  {
   "id": "s1",
   "t": "Y no nadaba bien, así que se ató una cuerda a la muñeca, por si se caía.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 4.05,
+  "pal": [
+   0,
+   0.15,
+   0.31,
+   0.65,
+   1.21,
+   1.45,
+   1.61,
+   1.75,
+   1.97,
+   2.13,
+   2.53,
+   2.63,
+   2.69,
+   3.25,
+   3.41,
+   3.53,
+   3.65
+  ]
  },
  {
   "id": "s2",
   "t": "Un submarino había hundido su barco, y le quedaban galletas y algo de agua. ¿Y después?",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 5.29,
+  "pal": [
+   0,
+   0.16,
+   0.66,
+   0.98,
+   1.38,
+   1.58,
+   2.2,
+   2.3,
+   2.38,
+   2.66,
+   3.14,
+   3.46,
+   3.7,
+   3.84,
+   4.64,
+   4.78
+  ]
  },
  {
   "id": "s3",
   "t": "Cuando se acabaron, sacó el resorte de su linterna, y lo dobló para hacer un anzuelo.",
-  "gap": 0.2
+  "gap": 0.49,
+  "dur": 4.16,
+  "pal": [
+   0,
+   0.16,
+   0.32,
+   0.98,
+   1.26,
+   1.34,
+   1.68,
+   1.84,
+   1.94,
+   2.42,
+   2.66,
+   2.78,
+   3.06,
+   3.24,
+   3.58,
+   3.7
+  ]
  },
  {
   "id": "s4",
   "t": "Bebía agua de lluvia, y pescaba. Hasta se comió un tiburón.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.6,
+  "pal": [
+   0.05,
+   0.37,
+   0.71,
+   0.85,
+   1.21,
+   1.43,
+   2.23,
+   2.49,
+   2.69,
+   3.01,
+   3.21
+  ]
  },
  {
   "id": "s5",
   "t": "Vio pasar barcos y aviones, pero nadie lo rescató. ¿Cómo salió de ahí?",
-  "gap": 0.2
+  "gap": 0.33,
+  "dur": 4.2,
+  "pal": [
+   0.02,
+   0.2,
+   0.46,
+   0.94,
+   1.08,
+   1.66,
+   1.82,
+   2.22,
+   2.36,
+   3.38,
+   3.62,
+   3.86,
+   3.94
+  ]
  },
  {
   "id": "s6",
   "t": "Unos pescadores lo encontraron cerca de Brasil. Y se bajó caminando.",
-  "gap": 0.2
+  "gap": 0.42,
+  "dur": 3.74,
+  "pal": [
+   0.06,
+   0.37,
+   0.87,
+   1.05,
+   1.57,
+   1.83,
+   2.01,
+   2.27,
+   2.71,
+   2.83,
+   3.17
+  ]
  },
  {
   "id": "s7",
   "t": "Ciento treinta y tres días en medio del mar. Y ni siquiera nadaba bien.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 4.47,
+  "pal": [
+   0,
+   0.07,
+   0.71,
+   0.87,
+   1.27,
+   1.65,
+   2.01,
+   2.31,
+   2.51,
+   2.71,
+   3.17,
+   3.31,
+   3.77,
+   4.17
+  ]
  }
 ]
