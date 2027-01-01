@@ -7,11 +7,13 @@ const hex=c=>{ const n=parseInt(c.slice(1),16); return [n>>16,n>>8&255,n&255]; }
 const mez=(a,b,k)=>{ const A=hex(a),B=hex(b); return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*k).toString(16).padStart(2,'0')).join(''); };
 const osc=(c,k)=>mez(c,'#1a0c04',k), cla=(c,k)=>mez(c,'#ffe2a0',k);
 const vivos=[]; let tono='#ffffff';
+// hacia dónde mira: cada 2 s elige un lado; los ojos llegan en una décima y la cabeza los sigue después. Devuelve [cabeza, ojos] de -1 a 1
+const vista=(t,s)=>{ const P=2.1, n=Math.floor(t/P), k=t-n*P, d=i=>[0,.9,-.9,0,.7][Math.floor(rnd(i*7.3+s*3.1)*5)], a=d(n-1), b=d(n), su=q=>{ q=Math.max(0,Math.min(1,q)); return q*q*(3-2*q); }; return [a+(b-a)*su((k-.16)/.34),a+(b-a)*su(k/.1)]; };
 
 // Caras exageradas: enojo, burla, risa, triste y miedo. Dibujan ojos, cejas y boca; k = parpadeo.
 function gesticula(C,g,o,e,F){ const {G,elip,tinta,fx,dir,giro,parp,cp,by}=F, h=e.habla||0, t=e.t+o.semilla, trazo=(w,c=NEG)=>{ g.lineWidth=w; g.strokeStyle=c; g.stroke(); };
   const ojo=(x,y,w,h2,px,py,r)=>{ elip(x,y,w,h2); g.fillStyle='#fffdf6'; g.fill(); tinta(.034); elip(x+px,y+py,r,r*1.15); g.fillStyle=NEG; g.fill(); };
-  const mira=giro*.03;
+  const mira=giro*.03+(F.oj||0);
   if(C==='enojo'){ for(const s of [-1,1]){ const x=s*.215+fx; if(parp){ G([x-.1,.05],[x,.02,x+.1,.05]); tinta(.05); } else ojo(x,.05,.135,.145,mira,-.01,.042);
       G([x-s*.17,.12],[x+s*.02,.2,x+s*.17,.32]); trazo(.085); }
     const a=.1+h*.09, w=.25; G([fx-w,by-a*.7],[fx-w*1.05,by+a*.6,fx-w*.6,by+a],[fx,by+a*.8,fx+w*.6,by+a],[fx+w*1.05,by+a*.6,fx+w,by-a*.7],[fx,by-a*.35,fx-w,by-a*.7]); g.closePath(); g.fillStyle='#fffaf0'; g.fill(); tinta(.042);
@@ -43,7 +45,9 @@ function dibuja(g,o,e){
   const res=Math.sin(e.t*2.6)*.012, G=(...p)=>{ g.beginPath(); p.forEach((q,i)=>i?(q.length===2?g.lineTo(...q):q.length===4?g.quadraticCurveTo(...q):g.bezierCurveTo(...q)):g.moveTo(...q)); };
   const tinta=(w=.062)=>{ g.lineWidth=w; g.strokeStyle=NEG; g.stroke(); };
   const grad=(c,x0,x1,y0,y1)=>{ const l=g.createLinearGradient(x0,y1,x1,y0); l.addColorStop(0,cla(c,.24)); l.addColorStop(.4,c); l.addColorStop(1,osc(c,.42)); return l; };
-  const pinta=(c,x0=-.5,x1=.5,y0=.7,y1=1.9,w)=>{ g.fillStyle=grad(c,x0,x1,y0,y1); g.fill(); tinta(w); };
+  // línea con peso (medido en la referencia: 2,3 % de la cabeza en el lado de la luz, 7,5 % en la sombra): una copia negra desplazada abajo a la derecha
+  const peso=(k,f)=>{ g.shadowColor=NEG; g.shadowBlur=0; g.shadowOffsetX=g.shadowOffsetY=k*S; f(); g.shadowColor='transparent'; g.shadowOffsetX=g.shadowOffsetY=0; };
+  const pinta=(c,x0=-.5,x1=.5,y0=.7,y1=1.9,w=.062)=>{ g.fillStyle=grad(c,x0,x1,y0,y1); g.lineWidth=w*.72; g.strokeStyle=NEG; peso(w*.5,()=>g.stroke()); g.fill(); g.stroke(); };
   const elip=(x,y,a,b,r=0)=>{ g.beginPath(); g.ellipse(x,y,a,b,r,0,2*PI); };
   const caja=(x,y,w,h,c,lw=.04)=>{ g.beginPath(); g.roundRect(x,y,w,h,.03); g.fillStyle=c; g.fill(); tinta(lw); };
   // miembro de dos huesos: de A a B con codo hacia fuera
@@ -80,14 +84,14 @@ function dibuja(g,o,e){
     if(!['casaca','bata','toalla','traje_espacial'].includes(T)){ G([-.475,.99],[0,.91,.475,.99],[.465,.87],[0,.79,-.465,.87]); g.closePath(); g.fillStyle=desnuda?r2:'#2a180c'; g.fill(); tinta(.03); if(!esp&&!desnuda) caja(giro*.12-.075,.82,.15,.15,'#ffc21e',.03); } }
   if(o.bufanda){ G([-.34,1.86],[0,1.62,.34,1.86],[.36,1.72],[0,1.5,-.36,1.72]); g.closePath(); pinta('#ffc61a',-.4,.4,1.5,1.9,.05); G([.1,1.66],[.26,1.65],[.32+Math.sin(e.t*3)*.05,1.16],[.13+Math.sin(e.t*3)*.05,1.13]); g.closePath(); pinta('#ffc61a',0,.4,1.1,1.7,.05); }
   // ---- cabeza ----
-  const R=o.nino?.68:.63, hx=giro*.05+Math.sin(e.cy)*.04, hy=2.3+res*2, fx=giro*.2+Math.sin(e.cy)*.08;
+  const R=o.nino?.68:.63, [VC,VO]=vista(e.t+o.semilla*.37,o.semilla), hx=giro*.05+Math.sin(e.cy)*.04+VC*.03, hy=2.3+res*2, fx=giro*.2+Math.sin(e.cy)*.08+VC*.085, oj=(VO-VC)*.05;
   g.save(); g.translate(hx,hy); g.rotate((e.cz||0)*.8+Math.sin(e.t*1.4)*.025);
   const cp=o.pelo||'#4a2e18', SO=o.sombrero, ho=o.color;
   if(o.largo&&o.calvo){ for(const s of [-1,1]){ G([s*.5,.16],[s*.74,.0,s*.7,-.3],[s*.78,-.5,s*.66,-.62],[s*.6,-.56,s*.56,-.66],[s*.44,-.62,s*.3,-.4]); g.closePath(); pinta(cp,-.6,.6,-.8,.4); } }
   else if(o.largo){ G([-.6,.2],[-.86,-.5,-.6,-.78],[0,-.95,.6,-.78],[.86,-.5,.6,.2]); g.closePath(); pinta(cp,-.6,.6,-.8,.4); }
   if(o.mono){ elip(-fx*.6,R*1.02,.24,.22); pinta(cp,-.2,.2,.5,.9); }
   if(SO==='capucha'){ elip(0,-.02,R*1.17,R*1.17); pinta(ropa,-.7,.7,-.7,.7); }
-  elip(0,0,R,R*.98); { const l=g.createRadialGradient(-.18,.2,.1,0,0,R*1.1); l.addColorStop(0,cla(piel,.35)); l.addColorStop(.65,piel); l.addColorStop(1,osc(piel,.3)); g.fillStyle=esp&&!o.calvo?cp:l; g.fill(); tinta(.068); }
+  elip(0,0,R,R*.98); { const l=g.createRadialGradient(-.18,.2,.1,0,0,R*1.1); l.addColorStop(0,cla(piel,.35)); l.addColorStop(.65,piel); l.addColorStop(1,osc(piel,.3)); g.fillStyle=esp&&!o.calvo?cp:l; peso(.04,()=>tinta(.044)); g.fill(); tinta(.044); }
   g.save(); elip(0,0,R-.03,R*.98-.03); g.clip();
   if(!esp){
     if(e.cara==='enojo'||e.cara==='miedo'){ const l=g.createLinearGradient(0,R,0,-R*.7), c=e.cara==='enojo'?'226,40,24':'96,140,220'; l.addColorStop(0,`rgba(${c},.85)`); l.addColorStop(.55,`rgba(${c},.45)`); l.addColorStop(1,`rgba(${c},0)`); g.fillStyle=l; g.fillRect(-R,-R,2*R,2*R); }
@@ -96,16 +100,16 @@ function dibuja(g,o,e){
     g.globalAlpha=.3; for(const s of [-1,1]){ elip(s*.36+fx,-.17,.11,.07); g.fillStyle='#e07a4a'; g.fill(); } g.globalAlpha=1;
     if(o.barba){ G([-.62,.12],[-.5+fx,-.14,-.3+fx,-.2],[fx,-.13,.3+fx,-.2],[.5+fx,-.14,.62,.12],[.7,-.8],[-.7,-.8]); g.closePath(); g.fillStyle=o.barba; g.fill(); tinta(.045); }
     // ojos, cejas y boca según la expresión
-    const C=e.cara, pz=(e.t+o.semilla*.73)%2.8, parp=pz<.11||(pz>.95&&pz<1.06), sus=C==='sorpresa'||C==='alarma', NV=NUEVAS.includes(C);
-    if(!NV) for(const s of [-1,1]){ const x=s*.215+fx, y=.05; if(parp){ G([x-.09,y],[x,y-.04,x+.09,y]); tinta(.045); } else if(C==='alivio'&&o.semilla%2===0){ G([x-.1,y-.02],[x,y+.12,x+.1,y-.02]); tinta(.05); }
-      else { const h=sus?.17:.125, w=sus?.125:.082; if(sus){ elip(x,y,w,h); g.fillStyle='#fffaf0'; g.fill(); tinta(.036); elip(x+giro*.03,y,.055,.075); g.fillStyle=NEG; g.fill(); } else { elip(x,y,w,h); g.fillStyle=NEG; g.fill(); } elip(x+.025,y+.045,.024,.03); g.fillStyle='#fff'; g.fill();
+    const C=e.cara, pz=(e.t+o.semilla*.73)%2.8, parp=pz<.067||(o.semilla%3===0&&pz>.2&&pz<.267), sus=C==='sorpresa'||C==='alarma', NV=NUEVAS.includes(C);
+    if(!NV) for(const s of [-1,1]){ const x=s*.215+fx+(sus?0:oj), y=.05; if(parp){ G([x-.09,y],[x,y-.04,x+.09,y]); tinta(.045); } else if(C==='alivio'&&o.semilla%2===0){ G([x-.1,y-.02],[x,y+.12,x+.1,y-.02]); tinta(.05); }
+      else { const h=sus?.17:.125, w=sus?.125:.082; if(sus){ elip(x,y,w,h); g.fillStyle='#fffaf0'; g.fill(); tinta(.036); elip(x+giro*.03+oj,y,.055,.075); g.fillStyle=NEG; g.fill(); } else { elip(x,y,w,h); g.fillStyle=NEG; g.fill(); } elip(x+.025,y+.045,.024,.03); g.fillStyle='#fff'; g.fill();
         if(C==='duda'){ g.beginPath(); g.rect(x-.14,y+.03,.28,.2); g.fillStyle=piel; g.fill(); G([x-.12,y+.035],[x+.12,y+.035]); tinta(.04); } }
       const by=.27+(sus?.07:0), inc=C==='alarma'?-.06:C==='duda'?(s>0?.07:-.03):C==='alivio'?-.02:.0; G([x-s*.11,by-inc*-1*1],[x,by+.05,x+s*.11,by+inc]); g.lineWidth=.055; g.strokeStyle=o.barba?osc(o.barba,.35):osc(cp,.3); g.stroke();
       if(o.barba||o.calvo){ G([x-.08,y-.17],[x,y-.21,x+.08,y-.17]); g.globalAlpha=.5; tinta(.02); g.globalAlpha=1; } }
     const by=-.27, h=e.habla||0; G([fx-.02,-.03],[fx+.05*dir,-.1],[fx-.02,-.11]); g.globalAlpha=.65; tinta(.028); g.globalAlpha=1;
     if(o.bigote){ for(const s of [-1,1]){ G([fx,by+.12],[fx+s*.2,by+.16,fx+s*.34,by+.02],[fx+s*.16,by+.01,fx,by+.05]); g.closePath(); g.fillStyle=o.bigote; g.fill(); tinta(.03); } }
     const my=by-(o.bigote?.05:0);
-    if(NV) gesticula(C,g,o,e,{G,elip,tinta,fx,dir,giro,parp,cp,piel,by:my-.02});
+    if(NV) gesticula(C,g,o,e,{G,elip,tinta,fx,dir,giro,parp,cp,piel,oj,by:my-.02});
     else if(h>.12||sus){ const a=sus&&h<=.12?.1:.05+h*.12; elip(fx,my,.1+h*.03,a); g.fillStyle='#5a1410'; g.fill(); g.save(); g.clip(); elip(fx,my-a*.8,.09,a*.6); g.fillStyle='#e0605a'; g.fill(); if(h>.3){ g.fillStyle='#fff8ea'; g.fillRect(fx-.1,my+a*.5,.2,a*.5); } g.restore(); elip(fx,my,.1+h*.03,a); tinta(.036); }
     else if(C==='duda'){ G([fx-.12,my-.03],[fx,my+.05,fx+.12,my-.02]); tinta(.045); } else if(C==='alivio'){ G([fx-.17,my+.05],[fx,my-.14,fx+.17,my+.05]); g.closePath(); g.fillStyle='#fff8ea'; g.fill(); tinta(.042); } else { G([fx-.12,my+.01],[fx,my-.06,fx+.13,my+.03]); tinta(.045); }
     if(C==='alarma'){ G([fx+.44*dir,.3],[fx+.36*dir,.14,fx+.44*dir,.12],[fx+.52*dir,.14,fx+.44*dir,.3]); g.closePath(); g.fillStyle='#8ad0f0'; g.fill(); tinta(.026); }

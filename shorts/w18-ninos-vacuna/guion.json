@@ -2,41 +2,173 @@
  {
   "id": "s0",
   "t": "Hace más de doscientos años, una vacuna cruzó el océano dentro de veintidós niños.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.67,
+  "pal": [
+   0,
+   0.16,
+   0.38,
+   0.5,
+   0.74,
+   1.52,
+   1.7,
+   2.06,
+   2.46,
+   2.6,
+   3.0,
+   3.38,
+   3.56,
+   4.06
+  ]
  },
  {
   "id": "s1",
   "t": "La viruela estaba matando a muchísima gente en América, y no había neveras. ¿Cómo la llevabas?",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 5.08,
+  "pal": [
+   0.04,
+   0.22,
+   0.48,
+   0.74,
+   1.12,
+   1.2,
+   1.78,
+   2.02,
+   2.18,
+   2.8,
+   3.0,
+   3.16,
+   3.4,
+   4.26,
+   4.42,
+   4.56
+  ]
  },
  {
   "id": "s2",
   "t": "Al médico Francisco Balmis se le ocurrió una cadena humana.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.54,
+  "pal": [
+   0.05,
+   0.29,
+   0.51,
+   1.07,
+   1.41,
+   1.79,
+   1.87,
+   2.25,
+   2.53,
+   3.01
+  ]
  },
  {
   "id": "s3",
   "t": "Vacunaban a un niño, le salían unas ampollas, y con ese líquido vacunaban al siguiente.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 4.66,
+  "pal": [
+   0.05,
+   0.39,
+   0.55,
+   0.63,
+   1.19,
+   1.27,
+   1.53,
+   1.71,
+   2.43,
+   2.51,
+   2.73,
+   2.91,
+   3.31,
+   3.99,
+   4.17
+  ]
  },
  {
   "id": "s4",
   "t": "Los niños eran huérfanos, y los cuidaba Isabel Zendal, que se subió al barco con su propio hijo.",
-  "gap": 0.2
+  "gap": 0.42,
+  "dur": 4.89,
+  "pal": [
+   0,
+   0.16,
+   0.34,
+   0.6,
+   1.12,
+   1.38,
+   1.5,
+   1.82,
+   2.26,
+   2.94,
+   3.0,
+   3.1,
+   3.36,
+   3.5,
+   3.76,
+   3.96,
+   4.12,
+   4.4
+  ]
  },
  {
   "id": "s5",
   "t": "Y si la cadena se rompía una sola vez, todo estaba perdido.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.58,
+  "pal": [
+   0,
+   0.11,
+   0.19,
+   0.31,
+   0.59,
+   0.71,
+   1.05,
+   1.41,
+   1.67,
+   2.35,
+   2.53,
+   3.01
+  ]
  },
  {
   "id": "s6",
   "t": "Pero funcionó. La vacuna llegó a América, y después hasta Filipinas.",
-  "gap": 0.2
+  "gap": 0.33,
+  "dur": 4.15,
+  "pal": [
+   0,
+   0.29,
+   1.23,
+   1.41,
+   1.71,
+   1.97,
+   2.15,
+   2.39,
+   2.77,
+   3.05,
+   3.35
+  ]
  },
  {
   "id": "s7",
   "t": "Veintidós niños cruzaron el océano. Y la vacuna iba en sus brazos.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 4.23,
+  "pal": [
+   0,
+   0.39,
+   0.93,
+   1.47,
+   1.61,
+   1.99,
+   2.47,
+   2.59,
+   2.99,
+   3.43,
+   3.59,
+   3.75
+  ]
  }
 ]

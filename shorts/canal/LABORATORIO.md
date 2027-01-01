@@ -133,5 +133,18 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 - Comparado en su captura (y26 Franklin frente a un short de ferrocarril en 3D y uno de dibujo plano): personaje, rótulo y acción aguantan; perdíamos en el **mundo** (árboles de bolas, césped liso, montañas vacías, cielo sin detalle) y en el **gancho escrito** («BEN FRANKLIN» sólo pone el nombre; el otro pregunta «¿Y si … la tenía?»).
 - `motor/paisaje.js`: árboles con hojas, pinos, montañas de roca con nieve, piedras, matas con flores, laderas, bosque lejano y nubes de algodón. Lo llevan w18 y w20-w60, y todo lo nuevo (`gen3d.py`). Grabar tarda un 3 % más. Personajes tumbados centrados (salían sin cabeza en w46).
 - Las historias con decorado propio (`herramientas/props/*.js`) reciben `PS`: usar `PS.arbol()`, `PS.pino()`, `PS.monte(r,h,color,nieve)`, `PS.roca()`, `PS.arbusto()` y `new MeshLambertMaterial({map:PS.pasto('#7cc04e')})` en vez de esferas y conos.
-- **Regla para el rótulo del primer plano:** pregunta o peligro, no un nombre propio. 
-- Pendiente: ciudad y coche (`auto`) siguen siendo cajas.
+- ~~Regla para el rótulo del primer plano: pregunta o peligro~~. **Retirada el 1-ene-2027: no estaba probada** (ver «Los primeros 4 segundos»).
+- Ciudad y coches: hechos el 1-ene-2027 (`PS.avenida`, `PS.edificio`, `PS.coche(viejo,color)`, `PS.farola`).
+
+### Los primeros 4 segundos (1-ene-2027)
+- Mirados 36 shorts de 6 canales (3 muy vistos y 3 flojos de cada uno). Muestra pequeña: orienta, no demuestra.
+- Rótulo grande con título: 8 de 18 muy vistos y 6 de 18 flojos. **No se ve diferencia.** En los 3 canales de historias animadas, 7 de 9 muy vistos no llevan rótulo, sólo la palabra que se dice.
+- Lo que sí cambia en esos 3 canales: la acción ya está en marcha (8 de 9 contra 5 de 9) y hay más cortes (2,2 contra 1,3).
+- Primera frase de los muy vistos: **alguien hace algo físico y absurdo con un objeto**, con número («le hizo 2000 agujeros a un puente nuevo»). La de los flojos da la fecha o describe un estado («En 1960, cuatro soldados…»).
+- **Prueba en marcha:** 22 historias `w` empiezan SIN rótulo amarillo y 20 CON él (lista `SINTITULO` en `herramientas/gen3d.py`; las dos partes de una historia van en el mismo grupo). Se espera que sin rótulo se vaya menos gente en los 3 primeros segundos. Se mide con audienceWatchRatio en el segundo 3 y el % visto, con al menos 5 vídeos o 300 vistas por grupo.
+
+### Números del estilo de referencia (1-ene-2027, fotos del tutorial que mandó el dueño)
+- Según el tutorial (10 shorts medidos por su autor; no lo hemos comprobado): contorno de la cabeza 2,3 % en el lado de la luz y 7,5 % en la sombra; parpadeo de 2 fotogramas; movimiento de cámara de 1,1 s; plano de 2,7 s.
+- Nosotros teníamos 5,4 % igual por todos lados, parpadeo de 3, y cámara a velocidad constante. Ahora: línea fina arriba a la izquierda y gruesa abajo a la derecha, parpadeo de 2, **los ojos miran primero y la cabeza los sigue**, y la cámara arranca y frena suave en ~1,1 s y luego sigue muy despacio.
+- Nuestros planos son más cortos (1,7-2,0 s). No se tocan hasta tener datos de retención.
+- OpenChatCut (editor de vídeo): no se pudo abrir desde aquí; no hace falta, montamos con nuestro motor.
