@@ -55,6 +55,15 @@ var TM = globalThis.TM = globalThis.TM || {};
   TM.CIRCUITO = [[470, 330], [565, 420], [520, 560], [360, 600], [230, 530], [90, 610], [-90, 610], [-180, 500], [-110, 385], [60, 400], [180, 400], [300, 320]];
   via('Autódromo Mundi', 'pista', TM.CIRCUITO, { cerrada: 1 }); via('Acceso Norte', 'calle', [[50, 60], [70, 210], [60, 400]]); via('Acceso Sur', 'calle', [[0, 790], [20, 700], [0, 612]]);
 
+  // ---- gasolineras y talleres: tipo, nombre, calle, punto de la calle (x, z) y lado ----
+  TM.SERVICIOS = [
+    ['gasolinera', 'Gasolina Playa Norte', 'Avenida Coral', 1160, -350, 1], ['gasolinera', 'Gasolina Neón', 'Avenida Neón', 1082, 212, -1],
+    ['gasolinera', 'Gasolina Muelle', 'Muelle Norte', -1225, -401, -1], ['gasolinera', 'Gasolina Bulevar', 'Bulevar del Sur', -612, 13, 1],
+    ['gasolinera', 'Gasolina Aurelia', 'Via Aurelia', -1210, 400, 1], ['gasolinera', 'Gasolina Tiburtina', 'Via Tiburtina', -536, 702, -1],
+    ['gasolinera', 'Gasolina del Inca', 'Paso de los Andes', 318, -627, -1], ['gasolinera', 'Gasolina Autódromo', 'Acceso Norte', 62, 138, 1],
+    ['taller', 'Taller Coral', 'Avenida Coral', 1197, 348, -1], ['taller', 'Taller Saint-Germain', 'Saint-Germain', -655, -182, 1], ['taller', 'Taller Condotti', 'Via Condotti', -1268, 661, 1],
+    ['taller', 'Taller del Lago', 'Camino del Lago', -180, -104, -1], ['taller', 'Taller Autódromo', 'Acceso Norte', 70, 262, 1],
+  ];
   // ---- regiones y terreno natural ----
   const caja = (x, z, x0, z0, x1, z1, b) => ss(x0 - b, x0, x) * (1 - ss(x1, x1 + b, x)) * ss(z0 - b, z0, z) * (1 - ss(z1, z1 + b, z));
   const rio = TM.RIO = [[-1900, -380], [-1600, -372], [-1446, -360], [-1290, -338], [-1150, -328], [-1010, -328], [-880, -332], [-780, -366], [-698, -390], [-570, -404], [-445, -396], [-330, -330], [-200, -260], [-90, -240]];

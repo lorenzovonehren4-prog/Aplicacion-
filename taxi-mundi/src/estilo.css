@@ -211,3 +211,46 @@ input[type=range] { accent-color: var(--sol); width: 170px; height: 44px; pointe
 #foto .lente { display: flex; align-items: center; gap: 8px; } #foto .lente input { width: 110px; pointer-events: auto; }
 #foto .ulti { position: absolute; right: 16px; top: 64px; display: grid; gap: 6px; width: 220px; pointer-events: none; text-align: right; text-shadow: 0 1px 3px rgba(20, 8, 36, .85); font-weight: 650; }
 #foto .ulti canvas { width: 100%; border: 4px solid var(--crema); border-radius: 4px; }
+
+/* GPS */
+#gps { left: 50%; top: 14px; transform: translateX(-50%); width: clamp(290px, calc(100vw - 760px), 430px); background: var(--panel); border-radius: 14px; overflow: hidden; text-shadow: none; }
+#gps .gi { display: flex; align-items: center; gap: 14px; padding: 12px 16px 11px; }
+#gps .fl { width: 62px; height: 62px; flex: none; fill: none; stroke: var(--sol); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+#gps .fl[data-k=ron] { stroke-width: 2.5; }
+#gps .fl2 { width: 30px; height: 30px; display: block; margin: 0 auto; fill: none; stroke: var(--suave); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+#gps .gi b { display: block; font: 400 32px/1 var(--tit); color: var(--sol); font-variant-numeric: tabular-nums; }
+#gps .que { display: block; font-weight: 700; font-size: 17px; line-height: 1.25; margin-top: 3px; }
+#gps .cal { display: block; color: var(--suave); font-size: 15px; line-height: 1.25; }
+#gps .lue { flex: none; text-align: center; font-size: 13px; color: var(--suave); }
+#gps .ale { background: #a02a3c; padding: 5px 16px; font-weight: 700; font-size: 15px; }
+#gps .eta { display: flex; gap: 14px; align-items: baseline; padding: 7px 16px 8px; background: #140a26; font-size: 15px; white-space: nowrap; }
+#gps .eta b { color: var(--menta); font-weight: 750; }
+#gps .des { margin-left: auto; color: var(--suave); overflow: hidden; text-overflow: ellipsis; }
+.congps #estre { top: 168px; } .congps #derr { top: 206px; } .congps #grande { top: 34%; }
+#lim { right: 222px; bottom: 50px; width: 52px; height: 52px; border-radius: 50%; display: grid; place-content: center; background: #fff; color: #1b1030; box-shadow: inset 0 0 0 6px #d8263c; font: 400 20px/1 var(--tit); text-shadow: none; }
+#lim.pasa { background: #d8263c; color: #fff; box-shadow: inset 0 0 0 6px #fff, 0 0 0 2px #d8263c; }
+
+.vdentro #vel, .vdentro #zona { text-shadow: 0 0 3px var(--noche), 0 0 8px var(--noche), 0 0 14px var(--noche); }
+.vdentro #pista { background: var(--panel); border-radius: 12px; padding: 7px 14px; }
+
+/* gasolina */
+.sig { width: 20px; height: 20px; flex: none; fill: currentColor; }
+#vel .gas { display: flex; align-items: center; gap: 8px; margin-top: 7px; color: var(--crema); }
+#vel .gas .sig { width: 17px; height: 17px; filter: drop-shadow(0 1px 2px rgba(20, 8, 36, .8)); }
+#vel .gas .nit { flex: 1; margin: 0; } #vel .gas .nit i { background: var(--crema); transform-origin: 0 0; }
+#vel .gas.bajo { color: var(--sol); } #vel .gas.bajo i { background: var(--sol); }
+#vel .gas.seco { color: var(--mal); animation: late 1s infinite; } #vel .gas.seco i { background: var(--mal); }
+@keyframes late { 50% { opacity: .45; } }
+#llena { left: 50%; bottom: 84px; transform: translateX(-50%); width: 300px; background: var(--panel); border-radius: 14px; padding: 13px 16px 15px; display: grid; gap: 7px; text-shadow: none; }
+#llena b { font: 400 20px/1.1 var(--tit); color: var(--sol); } #llena .nit { height: 10px; background: #140a26; } #llena .nit i { display: block; height: 100%; background: var(--sol); transform-origin: 0 0; }
+
+#mapa .arr .caja { max-width: 292px; }
+/* destinos del mapa y vistas del garaje */
+#mapa .dest { position: absolute; left: 16px; bottom: 16px; top: auto; width: 292px; max-height: calc(100% - 176px); padding: 14px; gap: 6px; }
+#mapa .dest button { display: flex; align-items: center; gap: 10px; text-align: left; padding: 7px 11px; line-height: 1.2; }
+#mapa .dest em { display: block; font-style: normal; font-weight: 500; font-size: 13px; color: var(--suave); }
+#mapa .dest .gas { fill: #ffe38a; } #mapa .dest .taller { fill: #ffb27a; } #mapa .dest .casa { fill: var(--menta); } #mapa .dest .lugar { fill: var(--rosa); }
+.vistas { position: absolute; left: 18px; bottom: 18px; display: flex; flex-wrap: wrap; gap: 6px; padding: 6px; background: var(--panel); border-radius: 14px; max-width: calc(100% - 476px); } .vistas button { min-height: 36px; padding: 5px 11px; font-size: 14px; } .vistas [aria-pressed=true] { background: var(--crema); color: var(--noche); box-shadow: none; }
+@media (max-width: 1080px) { #gps { left: auto; right: 18px; top: 122px; transform: none; width: 250px; } #gps .fl { width: 44px; height: 44px; } #gps .gi b { font-size: 25px; } #gps .lue, #gps .des { display: none; } .congps #mas { top: 270px; } .congps #estre { top: 14px; } .congps #derr { top: 64px; } .congps #grande { top: 23%; } }
+@media (max-width: 760px) { .vistas { bottom: auto; top: 14px; left: 14px; right: 14px; max-width: none; } #mapa .dest { display: none; } #lim { display: none; } }
+@media (prefers-reduced-motion: reduce) { #vel .gas.seco { animation: none; } }

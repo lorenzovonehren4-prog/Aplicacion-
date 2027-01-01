@@ -171,6 +171,7 @@ def sign(x,y,w,h,txt,bg,fg,border=None,sz=78):
 S=[('HOTEL AURORA','#ff6f91','#fff6ec'),('CAFÉ','#6b2f3a','#ffe7c2'),('GELATO','#5cc7b2','#ffffff'),('PIZZERIA','#b5382f','#fff0d0'),('BOULANGERIE','#2f4f7f','#ffe9b0'),('TRATTORIA','#3f6b45','#fff3d6'),('LIBRAIRIE','#3c5a4b','#f6e3b2'),('BEACH CLUB','#7a5cc9','#ffe9f2')]
 for i,(t,b,f) in enumerate(S): sign((i%4)*512,6*U+(i//4)*128,512,128,t,b,f,f)
 im=Image.new('RGBA',(U,U),(255,255,255,255)); put(im,0,7)
+sign(0,7*U,256,64,'GASOLINA','#ff5a7a','#fff6ec','#fff6ec',46); sign(0,7*U+192,256,64,'TALLER','#2f4f7f','#ffd23f','#ffd23f',46)   # el blanco liso queda en la franja del medio
 im=Image.new('RGBA',(U,U),(28,26,36,255)); d=ImageDraw.Draw(im)   # ajedrez de taxi
 for j in range(2):
     for i in range(8):

@@ -59,6 +59,8 @@
     ['mejora', J => J.S.plata >= 1300 && !J.car && !Object.values(J.S.autos).some(a => Object.values(a.m || {}).some(n => n > 0)), 'Ya te alcanza para mejorar el motor o las llantas. Ve a tu garaje: la casita celeste del mapa.'],
     ['nivel', J => J.nivel >= 2 && !J.car, 'Cada nivel abre carreras con premios más grandes. Míralas todas en la pausa.', 'KeyP'],
     ['amigos', J => J.red && J.red.on && J.red.P.size > 0, 'Hay alguien más en la ciudad. Con las teclas 1 a 8 le hablas; párate a su lado y usa la tecla para subir a su carro.', 'KeyF'],
+    ['taller', J => !J.taxi.via && !J.car && J.W.serv.some(c => c.t == 'taller' && H(c.x - J.yo.x, c.z - J.yo.z) < 75), 'Ese taller pinta, decora y mejora tu carro. Entra despacio y usa la tecla.', 'KeyF'],
+    ['camara', J => J.t > 100 && J.cam.m == 0 && J.yo.rap > 12 && !J.ui.tactil, 'Hay siete vistas. Prueba la de adentro del carro.', 'KeyC'],
     ['radio', J => J.t > 150 && !J.ui.tactil, 'Cada ciudad tiene su emisora. Con esta tecla eliges otra.', 'KeyN'],
   ];
   let ta = 0, tb = 0, esp = 6;

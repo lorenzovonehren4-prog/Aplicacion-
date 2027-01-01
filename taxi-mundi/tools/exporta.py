@@ -1,7 +1,7 @@
 # Arma src/modelos.js con todos los modelos, el trim sheet y el relieve real de Machu Picchu.
 # Uso: python exporta.py <atlas.png> <carpeta con teselas terrarium z12> <salida.js>
 import sys,time,io,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from autos2 import *; from hitos import *; from casa import *
+from autos2 import *; from hitos import *; from servicio import *
 from PIL import Image
 atlas,tes,sal=sys.argv[1:4]; O={}; t0=time.time(); tot=[0,0]
 def pon(n,m,ao=3.,rayos=32,suelo=True,mete=.05,**x):
@@ -27,6 +27,8 @@ for i in range(2): pon(f'roca{i}',roca(i),1,20)
 for k,m in props().items(): pon(k,m,1.5,24,True,.15)
 for v in range(4): pon(f'persona{v}',persona(v),.5,24)
 for q in(1,0): pon(f'casa_{q}',casa(q),4,40,True,.8,w=27.4,d=16,h=8.6)
+for q in(1,0): pon(f'gasolinera_{q}',gasolinera(q),4,40 if q else 20,True,.8,w=24,d=16,h=7); pon(f'taller_{q}',taller(q),4,40 if q else 20,True,.8,w=18,d=16,h=8)
+pon('habitaculo',habitaculo(),.35,40,False); pon('aguja',aguja(),.05,8,False); pon('habtecho',habtecho(),.35,24,False); pon('timon',timon(),.2,16,False)
 for k in range(3): pon(f'aleron{k}',aleron(k),.5,0,False)
 for k in range(4): pon(f'techo{k}',techo(k),.5,16,False)
 a,b,c=rueda_gigante(1); pon('gran_soporte',a,5,20); pon('gran_aro',b,1,0,False); pon('gran_cabina',c,1,16,False)

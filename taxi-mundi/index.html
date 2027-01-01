@@ -20,7 +20,7 @@
 <script>
 // carga los archivos uno por uno y muestra el avance real
 (() => {
-  const L = [['vendor/three.min.js', 490], ['src/modelos.js', 7490], ['src/mapa.js', 20], ['src/mundo.js', 40], ['src/grafica.js', 55], ['src/vehiculos.js', 35], ['src/frases.js', 11], ['src/juego.js', 45], ['src/sonido.js', 26], ['src/audio/efectos.js', 3820], ['src/red.js', 12], ['src/interfaz.js', 46], ['src/tutorial.js', 14], ['src/extras.js', 16], ['src/principal.js', 10]];
+  const L = [['vendor/three.min.js', 490], ['src/modelos.js', 7490], ['src/mapa.js', 20], ['src/mundo.js', 40], ['src/grafica.js', 55], ['src/vehiculos.js', 35], ['src/frases.js', 11], ['src/juego.js', 45], ['src/sonido.js', 26], ['src/audio/efectos.js', 3820], ['src/red.js', 12], ['src/interfaz.js', 46], ['src/tutorial.js', 14], ['src/extras.js', 16], ['src/camaras.js', 8], ['src/servicios.js', 11], ['src/gps.js', 14], ['src/principal.js', 10]];
   const T = document.getElementById('cargaT'), B = document.getElementById('cargaB'), tot = L.reduce((s, l) => s + l[1], 0) * 1.5; let va = 0;
   window.avance = (f, t) => { B.style.transform = 'scaleX(' + Math.min(1, f) + ')'; if (t) T.textContent = t; };
   window.fallo = t => { T.textContent = t; document.getElementById('carga').classList.add('mal'); };
