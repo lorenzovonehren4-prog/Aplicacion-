@@ -206,3 +206,10 @@ Sale de un reel de @soymati_ia que mandó el dueño («¿tus personajes se ven p
 - Los vídeos v y w viejos ya cargan `paisaje.js` y `atmosfera.js`: al volver a grabarlos ganan colinas, árboles y cielo nuevos.
 - **Norma:** antes de grabar se miran los fotogramas a tamaño grande y los revisa un segundo agente como director de animación exigente, dos rondas, con nota por área y comparando con las referencias del dueño. En las ratas: animales de 2 a 8, composición de 4 a 6 antes del último arreglo.
 - Por medir: retención de w51 frente a los demás w cuando se publique.
+
+## ¿Se puede poner nota a un vídeo antes de subirlo? (1-ene-2027, idea del dueño: reel «Predictor de Viralidad»)
+- El «cerebro» de esos reels se parece al modelo TRIBE v2 de Meta: predice actividad cerebral, no vistas, y su licencia (CC BY-NC) no permite uso comercial. No se usa.
+- Hecho: `herramientas/nota.py` mide los 5 primeros segundos (luz, color, detalle, movimiento, cortes, volumen) y aprende de los 66 vídeos del canal con dato de «se quedan a mirar».
+- **Resultado: todavía no sirve.** Probado con vídeos que no vio, falla por 5,6 puntos; decir siempre la media falla por 5,9. Entre los antiguos no acierta (−0,20) y entre los nuevos, 0,24 con sólo 17 vídeos. Lo único que distingue es estilo viejo o nuevo.
+- Por tanto **no se decide nada con esa nota**. Se repite `python3 herramientas/nota.py --aprende` en el estudio de los lunes, con datos nuevos; se usará cuando el acierto entre vídeos del estilo nuevo pase de 0,5 con 40 vídeos o más.
+- Lo que sí vale del reel: mirar el vídeo por tramos (segundos 0, 3, 6, 10, 15, 20) antes de publicar. Ya se hace con la hoja de fotogramas grande.
