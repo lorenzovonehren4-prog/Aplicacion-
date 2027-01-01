@@ -92,8 +92,8 @@ EP('w49-leonov-1','1965','EL PASEO ESPACIAL','El astronauta que no cabía en su 
 ])
 EP('w50-leonov-2','1965','PERDIDOS EN EL HIELO','Salió vivo del espacio y cayó en un bosque 🌲 (Parte 2)',['Smithsonian Air & Space: The Nightmare of Voskhod 2','Wikipedia: Voskhod 2','RussianSpaceWeb: Voskhod 2 landing'],[
 ("Este astronauta se salvó en el espacio, y casi lo pierde todo en un bosque.",'nieve:noche','amplio,cara','capsula 2.4 -3 1; pino -4 -6 1.2; luna -3 -26','astronauta -.6 0 10 alarma','CASI NO VUELVEN'),
-("Su traje se había inflado, y no podía entrar, así que abrió la válvula sin avisarle a nadie.",'espacio:espacio','cerca,orbita','tierra 5 -10 1','astronauta 0 .3 0 duda','LA VÁLVULA'),
-("Sintió un hormigueo, que era mala señal, pero el traje cedió, y pudo entrar.",'espacio:espacio','cara,lado','tierra -5 -10 1','astronauta 0 .2 20 alivio','¡DENTRO!'),
+("Su traje se había inflado, y no podía entrar, así que abrió la válvula sin avisarle a nadie.",'espacio:espacio','cerca,orbita','tierra 5 -10 1; capsula -2.4 -4 1 @2.4','astronauta .5 .3 0 duda','LA VÁLVULA'),
+("Sintió un hormigueo, que era mala señal, pero el traje cedió, y pudo entrar.",'espacio:espacio','cara,lado','tierra -5 -10 1; capsula 2.3 -3.4 1 @2','astronauta -.5 .2 20 alivio','¡DENTRO!'),
 ("Y no había terminado, porque después falló el sistema para volver a la Tierra.",'espacio:espacio','lejos,baja','tierra 0 -9 1.8 @-1; explosion 3 -6 .4 @4','','FALLA TODO','shake'),
 ("Tuvieron que frenar a mano, y cayeron lejísimos de donde los esperaban.",'nieve:tormenta','dron,grua','paracaidas 0 -4 1.3 @6 >0,-4,0','','¿DÓNDE ESTÁN?'),
 ("Era un bosque congelado, con lobos y osos.",'nieve:noche','cerca,lejos','fuego 0 -1.4 .7; oso 4 -9 1.1; pino -4 -6 1.2','astronauta -1.5 .3 30 alarma; astronauta 1.5 .3 -30 duda','LOBOS Y OSOS'),

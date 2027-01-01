@@ -67,12 +67,12 @@ EP('w57-tacoma','1940','EL PUENTE DE GOMA','El puente que se retorcía con el vi
 ("Pero ese día empezó a girar de lado a lado.",'mar:tormenta','orbita,cerca','colgante 0 -7 1 @1','','65 KM/H','shake'),
 ("El hombre salió, y se arrastró hasta la orilla. Pero Tubby, el perro, no se quiso bajar. ¿Quién iba a volver por él?",'campo:tormenta','cara,cerca','coche 2 -4 1; perro 1.6 -.4 .8','hombre -1.2 .5 20 miedo corre','TUBBY'),
 ("Volvió un profesor, y el perro, muerto de miedo, lo mordió.",'campo:tormenta','lado,cara','perro 1.2 -.2 1; coche 3.6 -4 1','sabio -1.2 .4 30 sorpresa brazos','LO INTENTÓ'),
-("El puente se cayó, y sólo murió Tubby. Desde entonces, los puentes se prueban con viento.",'interior:sala','cerca,cara','mesa 0 -2; colgante 0 -2 .24 @1.6','ingeniero -1.7 .4 30 triste; ingeniero 1.7 .4 -30 duda','LA LECCIÓN'),
+("El puente se cayó, y sólo murió Tubby. Desde entonces, los puentes se prueban con viento.",'mar:tormenta','amplio,lado','colgantecaido 0 -9 1.1 @1.8','','LA LECCIÓN'),
 ("¿Tú habrías vuelto por él?",'campo:tarde','heroe,amplio','perro 1.4 0 1; interrogacion 0 -3.4','hombre -1.8 0 20 triste','¿VOLVERÍAS?'),
 ])
 EP('w58-gato-espia','AÑOS 60','EL GATO ESPÍA','La CIA gastó millones en un gato espía 🐱',['Smithsonian: Acoustic Kitty','History.com: CIA spy cat','Wikipedia: Acoustic Kitty','Boundary Stones (WETA): the federal government\'s cat'],[
 ("Este gato le costó millones a la CIA, porque lo querían convertir en espía.",'interior:noche','amplio,cara','gato 0 .4 1.7; mesa 3 -3','hombre -1.8 -.6 25 normal piensa','AGENTE GATO'),
-("Le pusieron un micrófono en la oreja, y una antena escondida en el pelo.",'laboratorio:sala','cerca,cara','mesa .6 -1.8; gato .6 -1.8 1 @1.5','cientifico -1.6 .4 30 normal señala','UN MICRÓFONO'),
+("Le pusieron un micrófono en la oreja, y una antena escondida en el pelo.",'laboratorio:sala','cerca,cara','mesa .6 -1.8; gato .6 -1.8 1 @1.5; microgato .6 -1.8 1 @1.5','cientifico -1.6 .4 30 normal señala','UN MICRÓFONO'),
 ("La idea era que se sentara cerca de unos espías, en un parque, y lo grabara todo.",'campo:dia','lado,cara','gato 0 .9 .9; arbol -4 -6','hombre -1.5 -.8 30 duda; hombre 1.6 -.8 -30 duda','EN EL PARQUE'),
 ("Porque, ¿quién va a sospechar de un gato?",'campo:tarde','cerca,orbita','gato 0 0 1.5; arbol 4 -7','','¿SOSPECHOSO?'),
 ("Pero había un problema, que conoce cualquiera que tenga gato: no hacía caso.",'interior:sala','cara,lado','gato 1.4 .4 1.2 >1.2,0,0; silla -3 -2','cientifico -1.2 .4 30 enojo señala','NO HACE CASO'),

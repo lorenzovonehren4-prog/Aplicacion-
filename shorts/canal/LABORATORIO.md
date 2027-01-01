@@ -159,4 +159,5 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 - **A probar después de la prueba del rótulo:** que el primer fotograma ya enseñe la cosa imposible en movimiento (y26: el mar que se alisa; y27: el vagón dando la vuelta).
 - Comentarios: casi cero en todo el canal. La serie A/B (w31-w50) es la primera que los pide de verdad.
 - Público: México 31 %, EE. UU. 13 %, Argentina 9 %, Perú 8 %; 6 de cada 10 tienen de 25 a 44 años.
-- **Cola de grabación (1-ene):** w18 hecho; en marcha w21, w20, w22-w26; después w27-w38 (escenas revisadas). Faltan por revisar las escenas de w39-w59 y por poner voz a w47, w49, w51, w52, w55, w56 y w60.
+- **Cola de grabación (1-ene):** hechos y revisados w18, w20-w26 y w28; en marcha w30-w34, w37 y w38; después, con las escenas ya revisadas, w27, w29, w35, w36, w39-w46, w48, w50, w53, w54 y w57-w59. Sin voz todavía (cupo): w47, w49, w51, w52, w55, w56 y w60.
+- **Lo que mejoró más las escenas al revisarlas:** que el objeto haga lo que dice la frase en ese momento (el puente cae al decir «cayó», la nube tapa el Sol, el caza vuela al lado del bombardero) y que el lugar se reconozca solo (Big Ben, San Basilio, Santa Sofía). Antes salía un objeto genérico quieto. En los guiones nuevos, pedirlo desde la ficha.
