@@ -99,7 +99,7 @@ EP('w39-nansen-1','1896','KAYAKS A LA DERIVA','Se les escapan los kayaks en el �
 EP('w40-nansen-2','1896','EL SALTO AL HIELO','Nansen, el agua helada y una gran casualidad (Parte 2) 🧊',FN,[
 ("Sus kayaks se van en el Ártico, y si no los alcanza, los dos se mueren.",'hielo:tarde','amplio,cara','kayak 0 -8 1 >1,0,-5','explorador 0 0 170 alarma señala','¿NADAR O NO?'),
 ("Entonces Nansen le dio su reloj a su compañero, se quitó algo de ropa, y saltó al agua helada.",'hielo:dia','cara,baja','kayak 1 -11 1','explorador -1.2 0 170 alarma corre; marinero 1.3 .2 200 alarma brazos','¡SALTÓ!','shake'),
-("Con cada brazada, el frío lo dejaba con menos fuerza.",'mar:tormenta','cerca,lado','kayak 2 -8 1; iceberg -5 -12','explorador 0 0 0 alarma tumbado','SIN FUERZAS'),
+("Con cada brazada, el frío lo dejaba con menos fuerza.",'mar:tormenta','cerca,lado','kayak 2 -8 1; iceberg -5 -12','explorador 0 0 0 alarma brazos','SIN FUERZAS'),
 ("Pero llegó a los kayaks, y logró subirse, agotado.",'mar:dia','grua,cara','kayak 0 -3 1.05; iceberg 6 -14','','LO LOGRÓ'),
 ("Y esa noche cenaron dos aves que él mismo cazó en el camino de vuelta.",'hielo:noche','cerca,cara','carpa -3 -4 .9; fuego 0 -.6 .5; pato 2.2 -1 .7','explorador -1.4 0 40 alivio; marinero 1.2 .2 -40 alivio','LA CENA'),
 ("Días después, se encontró por pura casualidad con otro explorador, un inglés.",'antartida:dia','cara,orbita','perro 3 -1.6 .8; casa 0 -9 .8','explorador -1.2 0 50 sorpresa saluda; hombre 1.2 0 -50 sorpresa saluda','¡JACKSON!'),

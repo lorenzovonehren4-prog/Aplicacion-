@@ -1,20 +1,20 @@
 ERA={'w41':'xx','w42':'xx','w43':'xx','w44':'xx','w45':'xx','w46':'xx','w47':'xx','w48':'xx','w49':'xx','w50':'xx'}
 ALEGRE=''
 EP('w41-bombardero-1','1943','EL ENEMIGO A TIRO','El bombardero que no podía defenderse ✈️ ¿A o B?',['Wikipedia: Charlie Brown and Franz Stigler incident','Air & Space Forces Magazine: Valor, When an Enemy Was a Friend','Aerocorner: Franz Stigler Spared a Dying B-17'],[
-("Este piloto alemán tenía enfrente un avión enemigo que casi no se podía defender.",'mar:tormenta','amplio,lado','bimotor 0 -5 1.2 @4 >3,.4,0; humo -2 -6 .9 @4 >3,.4,0','','INDEFENSO'),
-("El avión americano volvía destrozado de un ataque, y todavía tenía que cruzar el mar.",'campo:tarde','dron,grua','bimotor 0 -4 1.1 @4 >4,0,0; explosion -3 -9 .5 @5','','1943','shake'),
-("Tenía la nariz rota, los motores dañados, y varios heridos adentro.",'campo:tormenta','baja,lejos','bimotor 0 -5 1.2 @3.6 >1,-.8,0; humo 1 -5 .8 @3.8 >1,-.8,0','','ROTO'),
-("El alemán, Franz Stigler, despegó para rematarlo.",'campo:dia','cara,heroe','bandera_blanca 3 -3','soldado_azul 0 .4 90 normal corre','STIGLER'),
+("Este piloto alemán tenía enfrente un avión enemigo que casi no se podía defender.",'cielo:tormenta','amplio,lado','fortalezarota 0 -3 1.05 @3.2','','INDEFENSO'),
+("El avión americano volvía destrozado de un ataque, y todavía tenía que cruzar el mar.",'cielo:tarde','dron,grua','fortalezarota -1 -5 1 @3 >1,0,0; explosion -5 -14 .5 @5; explosion 5 -16 .4 @2','','1943','shake'),
+("Tenía la nariz rota, los motores dañados, y varios heridos adentro.",'cielo:tormenta','baja,lejos','fortalezarota 0 -2 1.15 @2.8','','ROTO'),
+("El alemán, Franz Stigler, despegó para rematarlo.",'cielo:dia','cara,heroe','caza -1.5 -2 1.2 @2.8 >1.5,.3,0','','STIGLER'),
 ("Porque si derribaba uno más, estaba muy cerca de ganar una medalla.",'interior:sala','cerca,cara','moneda 0 -2.4 1 @2.4; mesa 0 -2.6','soldado_azul -1.4 .3 30 duda piensa','LA MEDALLA'),
-("Pero se acercó, y según contó, por los agujeros vio a los heridos.",'mar:tormenta','lado,orbita','bimotor 0 -4 1.5 @3','','LOS HERIDOS'),
-("Y se acordó de lo que le había dicho su jefe: nunca le dispares a alguien en paracaídas.",'desierto:tarde','cara,grua','paracaidas 2.4 -5 1 @5 >0,-3,0','capitan -1.3 0 35 normal señala; soldado_azul 1.3 0 -35 duda','LA NORMA'),
-("¿Tú qué harías? ¿A, derribarlo, o B, dejarlo escapar? Comenta tu letra, y mira la parte dos.",'mar:tarde','heroe,amplio','bimotor 0 -9 1 @4','','¿QUÉ HARÍAS?','AB=Derribarlo|Dejarlo escapar'),
+("Pero se acercó, y según contó, por los agujeros vio a los heridos.",'cielo:tormenta','lado,orbita','fortalezarota .6 -5 1.1 @3.6; caza -.8 -.6 .8 @1.3','','LOS HERIDOS'),
+("Y se acordó de lo que le había dicho su jefe: nunca le dispares a alguien en paracaídas.",'campo:dia','cara,grua','paracaidas 0 -4 1 @3.4 >0,-1.5,0','capitan -1.3 0 35 normal señala; soldado_azul 1.3 0 -35 duda','LA NORMA'),
+("¿Tú qué harías? ¿A, derribarlo, o B, dejarlo escapar? Comenta tu letra, y mira la parte dos.",'cielo:tarde','heroe,amplio','fortalezarota 0 -9 .95 @1.6','','¿QUÉ HARÍAS?','AB=Derribarlo|Dejarlo escapar'),
 ])
 EP('w42-bombardero-2','1943','EL SALUDO','Tenía al enemigo a tiro y pasó esto ✈️ (Parte 2)',['Wikipedia: Charlie Brown and Franz Stigler incident','Air & Space Forces Magazine: Valor, When an Enemy Was a Friend','MiGFlug: Franz Stigler, The Enemy Pilot Who Escorted a B-17 Home'],[
-("Podía derribar a su enemigo, y en vez de eso, lo protegió.",'mar:tormenta','amplio,lado','bimotor 0 -5 1.2 @4 >3,.2,0; humo -2 -6 .9 @4 >3,.2,0','','LO PROTEGIÓ'),
-("Franz Stigler no disparó. Se puso a su lado, casi ala con ala.",'mar:tarde','lado,cara','bimotor 0 -4 1.4 @3.4 >1,.3,0','','NO DISPARÓ'),
-("Y voló con él hasta el mar, para que los cañones alemanes no le dispararan.",'playa:tarde','dron,lejos','bimotor 0 -6 1.1 @4.5 >3,.5,-5','','ESCOLTA'),
-("Después saludó al piloto americano, y se dio la vuelta.",'campo:tarde','cara,heroe','bimotor 1 -12 .8 @5 >4,1,-4','soldado_azul 0 .3 0 alivio saluda','EL SALUDO'),
+("Podía derribar a su enemigo, y en vez de eso, lo protegió.",'cielo:tormenta','amplio,lado','fortalezarota .4 -5 1.1 @3.9; caza -.5 -.8 .85 @1.2','','LO PROTEGIÓ'),
+("Franz Stigler no disparó. Se puso a su lado, casi ala con ala.",'cielo:tarde','lado,cara','caza 0 -1 1.05 @1.4; fortalezarota 0 -7 1.2 @4.6','','NO DISPARÓ'),
+("Y voló con él hasta el mar, para que los cañones alemanes no le dispararan.",'mar:tarde','dron,lejos','fortalezarota 1 -9 1.1 @6.4; caza -2 -6 .9 @4.2','','ESCOLTA'),
+("Después saludó al piloto americano, y se dio la vuelta.",'cielo:tarde','cara,heroe','cazasaluda 0 -1 1.25 @2.4; fortalezarota 3 -14 .9 @5.5','','EL SALUDO'),
 ("El bombardero llegó a Inglaterra. Y Stigler no se lo contó a sus jefes, porque le podía costar la vida.",'interior:noche','cerca,cara','mesa 0 -2.4; lampara 3.2 -2.6','soldado_azul -1.3 .4 25 alarma; capitan 1.4 -.4 -30 duda','EL SECRETO'),
 ("Décadas más tarde, el americano, Charlie Brown, puso un anuncio para buscarlo.",'interior:sala','orbita,cerca','mesa 0 -1.8; carta 0 -1.8 .8 @2.2','sabio -1.4 .2 40 duda escribe','LO BUSCÓ'),
 ("Y un día le llegó una carta: era él. Fueron amigos hasta que murieron, el mismo año.",'campo:dia','grua,cara','carta 0 -3 1 @3.4','sabio -1 .3 35 alivio saluda; sabio 1 .3 -35 alivio saluda','AMIGOS'),
