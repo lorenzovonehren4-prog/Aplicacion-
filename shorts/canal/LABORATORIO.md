@@ -187,4 +187,4 @@ El dueño insistió: «busca mejores sonidos… busca igualar esos sonidos». Es
 - **Efectos:** 86 grabaciones CC0 de FSD50K elegidas entre unos 9 candidatos por sonido. En `herramientas/sonidos.json` van a mano, palabra por palabra (15-25 por vídeo); en los demás, si una escena queda muda, suena lo que se ve.
 - **Prueba:** comparar r12 de los publicados desde el 2-ene con los de antes.
 - **Ojo:** si YouTube avisa de derechos por una pieza, quitarla del catálogo y pasar `remezcla.sh`.
-
+- **Voz con la mezcla nueva** (palabras que entiende Whisper; las cifras «1854» cuentan como fallo sin serlo): los 12 entre 90 y 97 %. Contra su versión anterior: y28 99,0 → 95,9; y24 89,7 → 90,1; y03 93,8 → 92,1. Música 15 dB bajo la voz y efectos 10 dB: no subir más (con 13 dB y los efectos encima, y28 cayó a 92,9).

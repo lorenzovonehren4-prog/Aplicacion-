@@ -19,6 +19,6 @@ EP('y31-chuno','ANDES','LA PAPA QUE DURA 20 AÑOS','Pisan sus propias papas… �
 ("Lo repiten varios días: hielo, sol y pies. Hasta que queda seca, y ligera como un corcho.",'puna:dia','cic,bal','ciclo 0 0; balanza 14 0','',''),
 ("Y como ya no tiene agua, casi nada la puede pudrir.",'corte:dia','bi1,bi2','bichos 0 0','','SIN AGUA'),
 ("Así que aquellas dos papas bajaron de la montaña hasta el mar, seguramente en una caravana de llamas.",'camino:tarde','car1,car2','caravana 0 0','_llamero 5.5 .9 60 normal camina >1.15,0,0',''),
-("Se llama chuño, y todavía se come. Se remoja, se cocina, ¡y a la mesa!",'puna:tarde','so1,so2','sopa 0 0','_ma -1.9 -1.2 15 risa @1.1; _pa 1.9 -1.2 -15 alivio @1.1; _hi 0 -1.3 0 sorpresa brazos @1.25','CHUÑO'),
+("Se llama chuño, y todavía se come. Se remoja, se cocina, ¡y a la mesa!",'puna:tarde','so1,so2','sopa 0 0','_ma -1.9 -1.2 15 risa @1.1; _pa 1.9 -1.2 -15 alivio @1.1; _hi 0 -1.3 0 risa brazos @1.25','CHUÑO'),
 ("¿Y tú? ¿A, pruebas la papa de quinientos años, o B, te quedas con las papas fritas? Comenta tu letra.",'puna:tarde','fin,fin','elige 0 0','_tu 0 -.8 0 duda piensa','¿CUÁL?','AB=La de 500 años|Las papas fritas'),
 ])
