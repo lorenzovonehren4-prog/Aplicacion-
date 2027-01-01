@@ -24,6 +24,14 @@ def estado(vid,publicar=None):   # publicar='2026-12-26T15:00:00Z' programa; Non
     return proxy_execute('PUT','/videos','youtube',query_params={'part':'status'},body={'id':vid,'status':s})
 ```
 
+## Por qué no se publicó del 29-dic-2026 al 1-ene-2027 (y cómo evitarlo)
+
+- A las 3:01 la sesión chocó con el **límite de uso de Claude**: el semanal el 29, 30 y 31, y el de 5 horas el 1 de enero. No fue YouTube. El 1-ene a las 10:17 el cupo compartido de subidas ya estaba agotado.
+- Se añadió un **segundo intento a las 3:36** de Lima (tarea programada aparte).
+- **No trabajar fuerte entre las 22:00 y las 3:01 de Lima**, y guardar uso semanal para las subidas: van antes que investigar o mejorar.
+- Subir **4 al día** aunque se publiquen 3: así se junta un colchón de días ya programados.
+- Si el cupo está agotado, el dueño puede subir a mano desde su teléfono. El 1-ene-2027 se le ofrecieron y28, y01 e y22: **mirar las últimas subidas del canal antes de subirlos**, por si ya lo hizo.
+
 ## Portadas (pedidas por el dueño el 27-dic-2026)
 
 Cada vídeo terminado tiene `<episodio>/portada.jpg` en la rama. Ponerla justo después de subir y programar el vídeo:
