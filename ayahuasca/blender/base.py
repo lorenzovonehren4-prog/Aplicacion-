@@ -5,7 +5,7 @@ from mathutils import Vector
 from PIL import Image
 AQ = os.path.dirname(os.path.abspath(__file__)); W, OUT = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2]); A = sys.argv
 opc = lambda n, d: type(d)(A[A.index(n)+1]) if n in A else d
-P = json.load(open(AQ+'/../plano.json')); T = P['grosor']; t0 = time.time(); rad = math.radians; os.makedirs(OUT, exist_ok=True)
+P = json.load(open(AQ+'/../privado/plano.json')); T = P['grosor']; t0 = time.time(); rad = math.radians; os.makedirs(OUT, exist_ok=True)
 def di(*a): print(f'[{time.time()-t0:6.1f}s]', *a, flush=True)
 import texturas
 if '--texturas' in A or not os.path.exists(W+'/propias/mechado.png'): texturas.todo(W)
@@ -17,12 +17,12 @@ tx, pr, ft = W+'/texturas/', W+'/propias/', W+'/fotos/'
 M = {
  'pared': dict(t=pr+'muro.png', m=2.4, r=.8), 'azulejo': dict(t=pr+'azulejo.png', n=pr+'azulejo_n.png', m=.9, r=.18), 'pintura': dict(r=.62), 'duelas': dict(t=pr+'duelas.png', n=pr+'duelas_n.png', m=2, r=.2), 'madera': dict(t=pr+'veta.png', m=1.1, r=.4), 'marmol': dict(t=tx+'marble_01_diff.jpg', m=1.6, r=.3),
  'tela': dict(t=pr+'terciopelo.png', m=.8, r=.95, v=1), 'mechado': dict(t=pr+'mechado.png', n=pr+'mechado_n.png', r=.92, v=1), 'capitone': dict(t=pr+'capitone.png', n=pr+'capitone_n.png', m=.34, r=.9, v=1), 'boton': dict(r=.25, e2=.25), 'cuero': dict(r=.4), 'lino': dict(t=pr+'lino.png', m=.3, r=.95), 'cueroC': dict(t=pr+'capitone.png', n=pr+'capitone_n.png', m=.34, r=.4),
- 'laca': dict(r=.28), 'oro': dict(c='#b08648', r=.34, k=.4), 'plata': dict(c='#a9a69c', r=.4, k=.15), 'acero': dict(c='#c9ced2', r=.25, k=.9), 'cristal': dict(r=.08, e2=.35),
+ 'laca': dict(r=.28), 'oro': dict(c='#b08648', r=.34, k=.4), 'plata': dict(c='#a9a69c', r=.4, k=.15), 'acero': dict(c='#c9ced2', r=.25, k=.9), 'cristal': dict(r=.06, e2=.45),
  'puerta': dict(t=pr+'hojaPuerta.png', r=.38), 'hojaVidrio': dict(t=pr+'hojaVidrio.png', r=.38, a=1, doble=1), 'montante': dict(t=pr+'montante.png', r=.4, a=1, doble=1), 'calado': dict(t=pr+'calado.png', r=.45, a=1, doble=1), 'roseton': dict(t=pr+'roseton.png', r=.6, a=1, doble=1),
  'andinoR': dict(t=pr+'andinoR.png', r=.95), 'andinoA': dict(t=pr+'andinoA.png', r=.95), 'andinoM': dict(t=pr+'andinoM.png', r=.95), 'andinoN': dict(t=pr+'andinoN.png', r=.95),
  'hoja': dict(r=.7, doble=1), 'pasto': dict(t=tx+'leafy_grass_diff.jpg', m=2.5, r=.95), 'empedrado': dict(t=tx+'cobblestone_floor_08_diff.jpg', n=tx+'cobblestone_floor_08_nor.jpg', m=2, r=.7), 'terracota': dict(t=tx+'patio_tiles_diff.jpg', n=tx+'patio_tiles_nor.jpg', m=2.4, r=.6),
  'periodicos': dict(t=ft+'periodicos.png', r=.9), 'vidrio': dict(c='#9fb4bd', r=.05, vidrio=1),
- 'foco': dict(c='#ffe2b0', e=9), 'luz': dict(e=1), 'panel': dict(c='#fff8ee', e=1.5), 'licores': dict(t=pr+'licores.png', e=.95), 'vitrinas': dict(t=ft+'vitrinas.png', e=.75, ev=1, foto=1), 'frasco': dict(t=pr+'frasco.png', e=.85), 'flecos': dict(t=pr+'flecos.png', e=1.9, ev=1.15, doble=1), 'marcoLuz': dict(t=pr+'marcoLuz.png', e=1.25)}
+ 'foco': dict(c='#ffe2b0', e=9), 'luz': dict(e=1), 'panel': dict(c='#fff8ee', e=1.5), 'licores': dict(t=pr+'licores.png', e=1.05, ev=1, foto=1), 'vitrinas': dict(t=ft+'vitrinas.png', e=.7, ev=1, foto=1), 'frasco': dict(t=pr+'frasco.png', e=.85), 'flecos': dict(t=pr+'flecos.png', e=1.9, ev=1.15, doble=1), 'marcoLuz': dict(t=pr+'marcoLuz.png', e=1.1, ev=1.1, foto=1)}
 for i in range(6): M[f'mascara{i}'] = dict(t=f'{ft}m{i}.png', r=.35, a=1, foto=1, e=.6, ev=1)   # foto: la luz ya viene en la foto
 MB = {}
 def material(n):
@@ -52,6 +52,10 @@ class lugar:   # coloca lo que se dibuje dentro en (x, y, z), girado g grados
     def __init__(s, x, y, z=0, g=0, e=1): c, n = math.cos(rad(g)), math.sin(rad(g)); s.m = (np.array([[c, -n, 0], [n, c, 0], [0, 0, 1]])*e, np.array([x, y, z], float))
     def __enter__(s): TR.append(s.m)
     def __exit__(s, *a): TR.pop()
+def mundo(p):   # de las coordenadas de `lugar` a las de la casa
+    p = np.array(p, float)
+    for R, t in reversed(TR): p = R @ p+t
+    return tuple(float(x) for x in p)
 def pieza(q, mat, V, F, uv=None, suave=False, fijo=False):
     V = np.asarray(V, float).reshape(-1, 3); m, _, c = mat.partition(':')
     if not fijo and len(F) > 2:   # que las caras miren hacia afuera
@@ -149,10 +153,10 @@ def hojas(q, c, R, n, tam, cols, aplana=.8):
 
 # ---------- luces que sólo existen al hornear ----------
 def luz(p, w, c='#ffb060', r=.08):
-    l = bpy.data.lights.new('l', 'POINT'); l.energy = w; l.color = lin(c); l.shadow_soft_size = r; o = bpy.data.objects.new('l', l); o.location = p; col.objects.link(o)
+    l = bpy.data.lights.new('l', 'POINT'); l.energy = w; l.color = lin(c); l.shadow_soft_size = r; o = bpy.data.objects.new('l', l); o.location = mundo(p); col.objects.link(o)
 def foco(p, a, w, c='#ffe0b8', ang=50, r=.04, mezcla=.6):
-    l = bpy.data.lights.new('f', 'SPOT'); l.energy = w; l.color = lin(c); l.spot_size = rad(ang); l.spot_blend = mezcla; l.shadow_soft_size = r; o = bpy.data.objects.new('f', l); o.location = p; o.rotation_euler = (Vector(a)-Vector(p)).to_track_quat('-Z', 'Y').to_euler(); col.objects.link(o)
+    p, a = mundo(p), mundo(a); l = bpy.data.lights.new('f', 'SPOT'); l.energy = w; l.color = lin(c); l.spot_size = rad(ang); l.spot_blend = mezcla; l.shadow_soft_size = r; o = bpy.data.objects.new('f', l); o.location = p; o.rotation_euler = (Vector(a)-Vector(p)).to_track_quat('-Z', 'Y').to_euler(); col.objects.link(o)
 def area(p, a, w, c, sx, sy, giro=0):
-    l = bpy.data.lights.new('a', 'AREA'); l.energy = w; l.color = lin(c); l.shape = 'RECTANGLE'; l.size, l.size_y = sx, sy; o = bpy.data.objects.new('a', l); o.location = p; o.rotation_euler = (Vector(a)-Vector(p)).to_track_quat('-Z', 'Y').to_euler(); o.rotation_euler.rotate_axis('Z', rad(giro)); col.objects.link(o)
+    p, a = mundo(p), mundo(a); l = bpy.data.lights.new('a', 'AREA'); l.energy = w; l.color = lin(c); l.shape = 'RECTANGLE'; l.size, l.size_y = sx, sy; o = bpy.data.objects.new('a', l); o.location = p; o.rotation_euler = (Vector(a)-Vector(p)).to_track_quat('-Z', 'Y').to_euler(); o.rotation_euler.rotate_axis('Z', rad(giro)); col.objects.link(o)
 HALOS = []
-def bombilla(q, p, t=.5, r=.03): bola(q, 'foco', p, r, 6, 4, (1, 1, 1.5)); HALOS.append([*p, t])
+def bombilla(q, p, t=.5, r=.03): bola(q, 'foco', p, r, 6, 4, (1, 1, 1.5)); HALOS.append([*mundo(p), t])

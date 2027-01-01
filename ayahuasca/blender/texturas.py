@@ -9,9 +9,9 @@ def bulto(a, b, hondo=1, linea=1):   # forma del acolchado: (a, b) enteros = bot
     fa, fb = np.abs(a-np.round(a)), np.abs(b-np.round(b)); d = np.hypot(fa, fb); e = np.minimum(fa, fb); lomo = (np.sin(np.pi*a)**2*np.sin(np.pi*b)**2)**.3
     return np.clip(.5+.5*lomo-linea*.2*np.exp(-e/.045)*(.4+.6*np.exp(-d/.2))-hondo*.36*np.exp(-(d/.12)**1.3), 0, 1)
 def capitone(D, nom, diag=True):   # rombos con pliegue y botón (respaldos)
-    n = 512; y, x = np.mgrid[:n, :n]/n; a, b = (x+y, x-y) if diag else (x*4, y*4); h = bulto(a, b, 1, 1 if diag else .3)
+    n = 512; y, x = np.mgrid[:n, :n]/n; a, b = (x+y, x-y) if diag else (x*4, y*4); h = bulto(a, b, 1, .7 if diag else .3)
     da, db = a-np.round(a), b-np.round(b); d = np.hypot(da, db); t = np.arctan2(db, da); r = np.random.default_rng(2); h = h+.07*np.sin(t*7+np.round(a)*2+np.sin(t*3)*1.3)*np.exp(-d/.13)*(1-np.exp(-(d/.05)**2)); h = nd.gaussian_filter(h, 1.6, mode='wrap')
-    bo = d < (.042 if diag else .055); h[bo] = h[bo]*.3+.42; normal(h, 24 if diag else 13).save(f'{D}/{nom}_n.png'); c = .3+.7*np.clip(h*1.05, 0, 1)**1.5; c[bo] = .82; c *= 1+.02*r.standard_normal((n, n)); gris(nd.gaussian_filter(c, .6, mode='wrap')).save(f'{D}/{nom}.png')
+    bo = d < (.042 if diag else .055); h[bo] = h[bo]*.3+.42; normal(h, 24 if diag else 13).save(f'{D}/{nom}_n.png'); c = .46+.54*np.clip(h*1.05, 0, 1)**1.5; c[bo] = .8; c *= 1+.02*r.standard_normal((n, n)); gris(nd.gaussian_filter(c, .6, mode='wrap')).save(f'{D}/{nom}.png')
 def azulejo(D):   # mayólica blanca de cocina, 6 x 6
     n = 768; k = 6; y, x = np.mgrid[:n, :n]/n*k; r = np.random.default_rng(9); e = np.minimum(np.minimum(x % 1, 1-x % 1), np.minimum(y % 1, 1-y % 1)); t = r.uniform(.93, 1, (k, k))[y.astype(int), x.astype(int)]
     gris(np.where(e < .018, .62, t*(1-.12*np.exp(-(e-.018)/.02)))).save(D+'/azulejo.png'); normal(np.clip(e/.05, 0, 1)**.6, 5).save(D+'/azulejo_n.png')
@@ -45,7 +45,7 @@ def duelas(D, w):
     gris(o).save(D+'/duelas.png'); h = np.ones((n, n)); h[np.arange(n) % p < 3] = 0; normal(nd.gaussian_filter(h, 2.2, mode='wrap')+nd.gaussian_filter(np.random.default_rng(5).standard_normal((n, n)), (14, 60), mode='wrap')*1.2, .45).save(D+'/duelas_n.png')
 def tinte(w, c, k=.5): g = (w-w.mean())/(w.std()+1e-6)*.12*k+1; return np.clip(g[..., None]*np.array(c)/255, 0, 1)
 def puertas(D, w):
-    v = np.rot90(w); C = (150, 78, 42)
+    v = np.rot90(w); C = (112, 58, 34)
     def base(W_, H_): return Image.fromarray((tinte(np.tile(v, (H_//1024+1, 1))[:H_, :W_], C)*255).astype(np.uint8))
     def marco(im, b, dentro=True):   # panel en relieve con filete oscuro, como en las fotos
         d = ImageDraw.Draw(im); x0, y0, x1, y1 = b
@@ -97,7 +97,7 @@ def licores(D, cols):   # una celda por garrafón: líquido a contraluz, cuello 
     Image.fromarray((np.clip(im, 0, 1)*255).astype(np.uint8)).save(D+'/licores.png')
 def varias(W, D, w):   # veta neutra para teñir, muro con mota suave y la luz de los marcos
     gris((w-w.mean())/(w.std()+1e-6)*.07+.84).resize((512, 512), Image.LANCZOS).save(D+'/veta.png'); m = np.array(Image.open(W+'/texturas/painted_plaster_wall_diff.jpg').convert('L').resize((512, 512))).astype(float); gris((m-m.mean())/(m.std()+1e-6)*.025+.93).save(D+'/muro.png')
-    y, x = np.mgrid[:128, :128]/127; d = np.minimum(np.minimum(x, 1-x), np.minimum(y, 1-y)); gris(.42+.62*np.exp(-d/.09)).save(D+'/marcoLuz.png')
+    y, x = np.mgrid[:128, :128]/127; d = np.minimum(np.minimum(x, 1-x), np.minimum(y, 1-y)); gris(np.clip(.33+.45*np.exp(-d/.13)+.3*np.exp(-d/.035), 0, 1)).save(D+'/marcoLuz.png')
 def frascos(W, D):   # recorta 42 frascos de la foto enderezada
     f = W+'/fotos/frascos.png'; o = Image.new('RGB', (7*84, 6*96), (150, 90, 90))
     if os.path.exists(f):

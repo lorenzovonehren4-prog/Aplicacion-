@@ -10,13 +10,13 @@ VV, FF, QQ, PASA = [], [], [], []
 for o in PROPS+LUM+[arq]:
     b0 = len(VV); VV += [tuple(v.co) for v in o.data.vertices]; cl = [M[m['clave']] for m in o.data.materials]; a = o.data.attributes['q'].data if o is arq else None; qi = None if a else IDX[o.name.rsplit('-', 1)[0]]
     for p in o.data.polygons: FF.append([b0+i for i in p.vertices]); QQ.append(a[p.index].value if a else qi); d = cl[p.material_index]; PASA.append(bool(d.get('a') or d.get('vidrio') or d.get('doble')))
-arbol_ = BVHTree.FromPolygons(VV, FF); r2 = np.random.default_rng(3); ve = {}
+ARC = [s for s in P['suelos'] if 'arco' in s]; arbol_ = BVHTree.FromPolygons(VV, FF); r2 = np.random.default_rng(3); ve = {}
 for c in C:
-    if c['id'] == 'patio': continue
-    s = {c['id']}; pa = c.get('partes', [c['caja']]); z0 = c['z'][0]
+    if not c['ir']: continue
+    s = {c['id']}; pa = c.get('partes', [c['caja']]); pa = pa[:1] if c.get('ext') else pa; z0 = c['z'][0]
     for i in range(opc('--rayos', 26000)):
         b_ = pa[int(r2.integers(len(pa)))]; m = .45; z_ = z0+r2.uniform(1.1, 1.75)
-        if c['id'] == 'jardin' and i % 3 == 0: an, rr = r2.uniform(0, 6.283), r2.uniform(2.3, 3.6); p = Vector((math.cos(an)*rr, -6+math.sin(an)*rr, r2.uniform(-1, 1.75)))
+        if c['id'] == 'jardin' and i % 3 == 0: g_ = ARC[int(r2.integers(len(ARC)))]; cx_, cy_, r0_, r1_, a0_, a1_ = g_['arco']; t_ = r2.uniform(); an, rr = rad(a0_+(a1_-a0_)*t_), r2.uniform(r0_+.2, r1_-.2); p = Vector((cx_+math.cos(an)*rr, cy_+math.sin(an)*rr, g_['z']+(g_.get('z2', g_['z'])-g_['z'])*t_+r2.uniform(1.1, 1.75)))
         else: p = Vector((r2.uniform(b_[0]+m, b_[2]-m), r2.uniform(b_[1]+m, b_[3]-m), z_))
         d = Vector(r2.normal(size=3)*[1, 1, .45]).normalized()
         for _ in range(8):
@@ -26,7 +26,7 @@ for c in C:
             if not PASA[h[2]]: break
             p = h[0]+d*.004
     ve[c['id']] = sorted(s)
-ve['patio'] = sorted(set(ve['balcon']) | {'patio'}); di('se ve desde', {k: len(v) for k, v in ve.items()}, 'barra:', ve['barra'])
+ve['patio'] = sorted(set(ve['balcon']) | {'patio'}); [ve.__setitem__(c['id'], sorted(set(ve['barra']) | {c['id']})) for c in C if c['id'] not in ve]; di('se ve desde', {k: len(v) for k, v in ve.items()}, 'barra:', ve['barra'])
 
 cy.samples = MUESTRAS; b = esc.render.bake; b.use_pass_direct = b.use_pass_indirect = True; b.use_pass_color = False
 bpy.ops.object.select_all(action='DESELECT'); b.target = 'VERTEX_COLORS'

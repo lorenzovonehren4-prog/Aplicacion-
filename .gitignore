@@ -10,3 +10,6 @@ Thumbs.db
 node_modules
 **/tests/capturas/
 __pycache__/
+
+# planos de la casona: no van al repositorio público
+ayahuasca/privado/

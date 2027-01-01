@@ -5,6 +5,9 @@ const b64 = f => fs.readFileSync(f).toString('base64'), lee = f => fs.readFileSy
 const js = (await esbuild.build({ entryPoints: [path.join(aqui, 'src/app.js')], bundle: true, minify: true, write: false, format: 'iife', target: 'es2021', nodePaths: [path.join(nm, 'node_modules')] })).outputFiles[0].text;
 const css = lee('estilo.css').replace('/*F1*/', () => fuente('@fontsource/yeseva-one/files/yeseva-one-latin-400-normal.woff2')).replace('/*F2*/', () => fuente('@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2'));
 const img = {}; for (const f of fs.readdirSync(h)) if (f.endsWith('.webp')) img[f.replace(/^t-/, '').replace('.webp', '')] = 'data:image/webp;base64,' + b64(path.join(h, f));
-const datos = { plano: JSON.parse(fs.readFileSync(path.join(aqui, 'plano.json'))), casa: JSON.parse(fs.readFileSync(path.join(h, 'casa.json'))), img, bin: b64(path.join(h, 'casa.bin')) };
+// las medidas reales viven en privado/ y no se suben
+const P = JSON.parse(fs.readFileSync(path.join(aqui, 'privado/plano.json')));
+const plano = Object.fromEntries(['grosor', 'cuartos', 'muros', 'suelos', 'vallas', 'bloques', 'muebles', 'plantas', 'recorrido', 'web'].map(k => [k, P[k]]));
+const datos = { plano, casa: JSON.parse(fs.readFileSync(path.join(h, 'casa.json'))), img, bin: b64(path.join(h, 'casa.bin')) };
 const html = lee('index.html').replace('/*CSS*/', () => css).replace('<!--DATOS-->', () => `<script>window.DATOS=${JSON.stringify(datos).replace(/</g, '\\u003c')}</script>\n<script>${js.replace(/<\/script/gi, '<\\/script')}</script>`);
 fs.writeFileSync(out, html); console.log(out, (html.length / 1e6).toFixed(1), 'MB');

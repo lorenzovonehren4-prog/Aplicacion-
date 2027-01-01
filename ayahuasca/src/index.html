@@ -3,13 +3,13 @@
 <title>Ayahuasca: la casona en 3D</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="claude:search" content="Página de presentación en borrador del Ayahuasca Restobar, en Barranco, con un recorrido 3D por una maqueta de la casona hecha a partir de fotos: caminar con el celular, sentarse en las mesas, ver el plano y seguir una visita guiada. Tour virtual de restaurante.">
+<meta name="claude:search" content="Página de presentación en borrador del Ayahuasca Restobar, en Barranco, con un recorrido 3D por una maqueta de la casona hecha con sus planos y fotos: caminar con el celular, sentarse en las mesas, ver el plano y seguir una visita guiada. Tour virtual de restaurante.">
 <style>/*CSS*/</style></head>
 <body>
 <div id="escena"><canvas id="lienzo" aria-label="Vista en tres dimensiones de la casona"></canvas><div id="velo"></div></div>
 
 <header id="portada">
-  <p class="aviso">Borrador hecho a partir de fotos: las medidas son aproximadas</p>
+  <p class="aviso">Borrador con las medidas del plano: faltan fotos de algunos cuartos</p>
   <div class="lema">
     <h1>Ayahuasca</h1>
     <p>Entra a la casona de Barranco desde tu celular, camina por sus salones y siéntate a ver la vista de cada mesa.</p>
@@ -20,7 +20,7 @@
 
 <main>
   <section class="banda vino" id="ambientes">
-    <div class="ancho"><h2>Diez ambientes para entrar</h2><p class="intro">Toca uno y apareces ahí.</p><div id="tarjetas"></div></div>
+    <div class="ancho"><h2>Once ambientes para entrar</h2><p class="intro">Toca uno y apareces ahí.</p><div id="tarjetas"></div></div>
   </section>
   <section class="banda teja">
     <div class="ancho dos">
@@ -37,7 +37,7 @@
         <p class="chico">Horarios y reservas: en la página oficial.</p></div>
     </div>
   </section>
-  <footer class="banda vino"><div class="ancho chico">Maqueta hecha en Blender mirando fotos del local. La fachada, el jardín, el patio y la cocina son imaginados hasta tener sus fotos, y la máscara del marco amarillo es provisional. Algunos materiales son de Poly Haven (CC0).</div></footer>
+  <footer class="banda vino"><div class="ancho chico">Maqueta hecha en Blender con los planos de la casa y fotos del local. Faltan fotos de la fachada, el jardín, el patio, la cocina y el salón del bar, así que sus acabados son imaginados, y la máscara del marco amarillo es provisional. Algunos materiales son de Poly Haven (CC0).</div></footer>
 </main>
 
 <div id="tour" hidden>
@@ -49,7 +49,7 @@
   <div id="pista"></div>
   <div class="abajo"><button id="sentar" class="b1" hidden></button><button id="parar" class="b1" hidden></button></div>
   <div id="hoja" hidden role="dialog" aria-label="Plano y asientos"><div class="cab"><h3>¿A dónde vamos?</h3><button id="cierra" class="r" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-    <div id="planos"></div><button id="guiado1" class="b2">Visita guiada</button><h3>Prueba un asiento</h3><div id="asientos"></div></div>
+    <div id="planos"></div><div class="par"><button id="guiado1" class="b2">Visita guiada</button><button id="armado" class="b2">Ver cómo se armó</button></div><h3>Prueba un asiento</h3><div id="asientos"></div></div>
   <div id="fundido"></div>
 </div>
 <!--DATOS-->
