@@ -50,6 +50,8 @@ def gente(s):
             else: g=t
         r.append([n,x,z,round(ry*3.14159/180,3),cara,g]+([y,mv,via] if y or mv or via else []))
     return r
+# prueba del 27-dic-2026 (LABORATORIO): éstos empiezan sin el rótulo grande de título; el resto, con él
+SINTITULO=set('w18 w20 w22 w24 w26 w28 w30 w33 w34 w37 w38 w41 w42 w45 w46 w49 w50 w52 w54 w56 w58 w60'.split())
 STOP=set('el la los las un una unos unas de del que en y a se su sus por con al lo le les no si más pero como cuando este esta ese esa son fue era ser ha han hay muy ya o e ni desde hasta sobre entre sin para porque donde quien cual sabías'.split())
 def generar(path):
     NS['EP']=EP; exec(open(path).read(),NS); ALEGRES.extend(NS.get('ALEGRE','').split())
@@ -82,7 +84,7 @@ def generar(path):
                 if w.lower() not in STOP and len(w)>2: hot.append(w.lower())
             pal=[w for w in re.findall(r'\w+',texto.lower()) if w not in STOP and len(w)>4]
             hot+= sorted(pal,key=len,reverse=True)[:2]
-        ep={**({'vuelta':1} if d.split('-')[0] in NS.get('VUELTA','').split() else {}),**({'estilo':'tinta'} if not re.match(r'v(0\d|10)-',d) else {}),**({'modo':'ingenio'} if d[:3] in NS.get('INGENIO','').split() else {}),**({} if os.path.exists(D+'/voz/.sola') and '"aire"' not in open(D+'/ep.js').read() else {'aire':1}),**({'contador':NS['CONTADOR'][d.split('-')[0]]} if d.split('-')[0] in NS.get('CONTADOR',{}) else {}),'era':era(d),'titulo':titulo,'sub':sub,'hot':'|'.join(sorted(set(hot))),**({'ab':[z.strip() for z in esc[-1][6][3:].split('|')]} if len(esc[-1])>6 and esc[-1][6].startswith('AB=') else {}),'escenas':escenas}
+        ep={**({'vuelta':1} if d.split('-')[0] in NS.get('VUELTA','').split() else {}),**({'estilo':'tinta'} if not re.match(r'v(0\d|10)-',d) else {}),**({'modo':'ingenio'} if d[:3] in NS.get('INGENIO','').split() else {}),**({} if os.path.exists(D+'/voz/.sola') and '"aire"' not in open(D+'/ep.js').read() else {'aire':1}),**({'contador':NS['CONTADOR'][d.split('-')[0]]} if d.split('-')[0] in NS.get('CONTADOR',{}) else {}),'era':era(d),'titulo':titulo,'sintitulo':d.split('-')[0] in SINTITULO,'sub':sub,'hot':'|'.join(sorted(set(hot))),**({'ab':[z.strip() for z in esc[-1][6][3:].split('|')]} if len(esc[-1])>6 and esc[-1][6].startswith('AB=') else {}),'escenas':escenas}
         open(D+'/ep.js','w').write('window.EP='+json.dumps(ep,ensure_ascii=False)+';\n')
         open(D+'/escena.html','w').write('<!doctype html><html lang="es"><head><meta charset="utf-8"></head><body>'+''.join(f'<script src="{s}"></script>' for s in ['../motor/three.min.js','../motor/tres.js','../motor/mundo.js','../motor/mascota.js','../motor/cine.js','../motor/plano.js','../motor/objetos.js','../motor/cuartos.js','../motor/lugares.js','../motor/cortes.js','../motor/animales.js','../motor/historia.js','../motor/tinta.js','../motor/atmosfera.js','../motor/paisaje.js','ep.js',*([f'../herramientas/props/{d}.js'] if os.path.exists(os.path.join(SH,'herramientas/props',d+'.js')) else []),*(['abre.js','../motor/portada.js'] if os.path.exists(D+'/abre.js') else []),'../motor/auto3d.js'])+'</body></html>')
         n=len(esc)
