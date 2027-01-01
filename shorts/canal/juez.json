@@ -1,0 +1,142 @@
+{
+"v01-troya": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 3,
+"imagen": 3,
+"frase": 2,
+"falla": "Animación infantil de baja calidad, parece contenido genérico para niños muy pequeños.",
+"arreglo": "Empieza con una toma épica del caballo en llamas o una batalla intensa real.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"v02-julio-cesar": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 5,
+"falla": "La estética infantil y barata de los personajes resta seriedad al tema histórico.",
+"arreglo": "Usar una recreación visual más realista o cinematográfica desde el primer segundo del video.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"v03-arquimedes": {
+"se_quedan": 30,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 5,
+"falla": "La animación se ve muy infantil, genérica y de baja calidad visual.",
+"arreglo": "Empieza con un plano real impactante de Arquímedes o una recreación cinematográfica de alta calidad.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"v04-magallanes": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "La estética visual es demasiado infantil y parece un video educativo escolar aburrido.",
+"arreglo": "Mostrar un mapa antiguo con una ruta épica y un narrador con voz intrigante.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"v05-apolo-11": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 7,
+"imagen": 5,
+"frase": 6,
+"falla": "La estética visual es demasiado infantil y parece un video educativo genérico.",
+"arreglo": "Mostrar un clip real del alunizaje con un zoom impactante y sonido ambiente original.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"v06-bastilla": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 3,
+"frase": 5,
+"falla": "La animación se ve muy barata y poco profesional para retener mi atención.",
+"arreglo": "Usar imágenes históricas reales o un estilo de animación más dinámico y moderno.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"v07-peste-negra": {
+"se_quedan": 15,
+"entiendo_en": 2,
+"curiosidad": 3,
+"imagen": 2,
+"frase": 3,
+"falla": "La animación se ve muy barata, infantil y el tema es aburrido.",
+"arreglo": "Empieza con una imagen impactante de la peste y una pregunta más urgente.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"v08-rayos-x": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 5,
+"falla": "La animación se ve muy barata, infantil y poco profesional para mi gusto.",
+"arreglo": "Usa imágenes reales o una animación de alta calidad con un estilo más serio.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"v09-guerra-mundos": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 3,
+"frase": 5,
+"falla": "La animación se ve muy barata, infantil y poco profesional para mi gusto.",
+"arreglo": "Usa imágenes reales de archivo de 1938 con un filtro dramático y voz más intensa.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"v10-espartaco": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 5,
+"falla": "La animación se ve barata, infantil y el texto es difícil de leer.",
+"arreglo": "Usa imágenes reales o una animación de alta calidad con un gancho visual impactante.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"y16-dengue-balde": {
+"se_quedan": 20,
+"entiendo_en": 1,
+"curiosidad": 2,
+"imagen": 3,
+"frase": 2,
+"falla": "La animación se ve infantil, de bajo presupuesto y el mensaje es aburrido.",
+"arreglo": "Muestra un primer plano impactante de un mosquito real picando antes de la animación.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"y19-luz-equilibrio": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 5,
+"falla": "La estética de dibujo animado infantil parece poco seria para un tema serio.",
+"arreglo": "Usa imágenes reales de apagones o noticias impactantes en lugar de dibujos animados baratos.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"y20-huaico": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 3,
+"falla": "La animación se ve de baja calidad y el estilo visual es genérico.",
+"arreglo": "Muestra un camión real impactante o un clip de acción intensa en el segundo uno.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"y23-sismo-dragones": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 5,
+"frase": 3,
+"falla": "La animación se ve genérica y el inicio es demasiado lento y aburrido.",
+"arreglo": "Empieza con el terremoto ocurriendo y el dragón soltando la bola inmediatamente.",
+"modelo": "gemini-3.1-flash-lite"
+}
+}

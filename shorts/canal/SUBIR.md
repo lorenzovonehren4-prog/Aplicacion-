@@ -30,6 +30,7 @@ def estado(vid,publicar=None):   # publicar='2026-12-26T15:00:00Z' programa; Non
 - Se añadió un **segundo intento a las 3:36** de Lima (tarea programada aparte).
 - **No trabajar fuerte entre las 22:00 y las 3:01 de Lima**, y guardar uso semanal para las subidas: van antes que investigar o mejorar.
 - Subir **4 al día** aunque se publiquen 3: así se junta un colchón de días ya programados.
+- **1-ene-2027, 17:25 de Lima:** el dueño pidió publicar ya; cupo de subidas agotado (429) y el de lectura también. Se le volvieron a mandar y28, y01 e y22 con sus textos para subirlos a mano. Sin cupo, las últimas subidas se ven en `https://www.youtube.com/feeds/videos.xml?channel_id=UCkJr7fTG3SLU5fni87KZfeg`.
 - Si el cupo está agotado, el dueño puede subir a mano desde su teléfono. El 1-ene-2027 se le ofrecieron y28, y01 e y22: **mirar las últimas subidas del canal antes de subirlos**, por si ya lo hizo.
 
 ## Portadas (pedidas por el dueño el 27-dic-2026)
