@@ -303,8 +303,9 @@ if ACU:  # la orquesta va en estéreo, con un hueco donde vive la voz (1,2-4 kHz
     if habla.any(): mu *= np.sqrt((voice[habla] ** 2).mean()) * 10 ** (-P.get('margen_musica', 15) / 20) / (np.sqrt((mu[habla].mean(1) ** 2).mean()) + 1e-9)
     print('música', EST)
 if ACU:  # los efectos dejan libre la zona de las consonantes mientras hay una palabra encima (si no, «blindarlo» con martillazo no se entiende)
-    _e = lambda x: np.sqrt(np.maximum(lp(x ** 2, 14), 1e-10)); _ve = _e(voice); _v = lp((_ve > .04).astype(float), 8).clip(0, 1)
-    fx = fx - .6 * bp(fx, 900, 5000) * _v; _g = np.clip(.3 * _ve / (_e(fx) * .75 + 1e-6), .12, 1); fx = fx * np.clip(1 - _v + _v * lp(_g, 10), .1, 1)  # con voz encima, el efecto queda al menos 10 dB por debajo; en los huecos suena entero
+    _e = lambda x: np.sqrt(np.maximum(lp(x ** 2, 14), 1e-10)); _ve = _e(voice); _v = lp(maximum_filter1d((_ve > .04).astype(float), int(.3 * SR)), 8).clip(0, 1)  # el ,3 s tapa las consonantes flojas (s, f): antes el efecto subía justo ahí
+    _rv = np.sqrt((voice[_v > .5] ** 2).mean()) if (_v > .5).any() else .2
+    fx = fx - .7 * hp(fx, 1500) * _v; _g = np.clip(.2 * _rv / (_e(fx) * .75 + 1e-6), .05, 1); fx = fx * np.clip(1 - _v + _v * lp(_g, 10), .05, 1)  # con voz encima, el efecto queda unos 14 dB por debajo; en los huecos suena entero
 mix = voice + cama + fx * (.75 if ACU else .6) * (1 - (.6 if ACU else .8) * (1 - duck))
 dl = int(.012 * SR); wide = np.concatenate([np.zeros(dl), (amb * .2 * duck + fx * .12)[:-dl]])
 out = np.stack([mix + wide, mix - wide], 1)
