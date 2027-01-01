@@ -6,7 +6,7 @@ EP('w31-alejandro-copa-1','333 a. C.','LA COPA SOSPECHOSA','¿Medicina o veneno?
 ("Este rey está enfermo, y tiene delante una copa que lo puede curar, o lo puede matar.",'interior:noche','amplio,cara','cama -2.6 -3.4; mesa .2 -1.8 .8; copa .1 -1.6 .7 @1.15','capitan -1 0 20 alarma piensa; sabio 1.3 .2 -30 normal señala','¿CURA O VENENO?'),
 ("Y no es cualquier rey. Es Alejandro Magno, en plena guerra contra Persia.",'campo:tarde','heroe,orbita','caballo -4 -5; carpa 4 -7; bandera 2.8 -3','capitan 0 0 0 normal señala','ALEJANDRO'),
 ("Se bañó en un río helado, y le dio una fiebre altísima.",'mar:dia','lado,grua','roca -4 -4; roca 4 -5 1.3','capitan 0 0 0 alarma brazos','AGUA HELADA'),
-("Estaba tan mal, que casi todos los médicos lo daban por perdido.",'interior:noche','cara,lado','cama 0 -2.6 1.1; lampara 3 -3 .8','sabio -1.8 .2 30 alarma; noble 0 .4 0 duda piensa; sabio 1.8 .2 -30 duda','SIN ESPERANZA'),
+("Estaba tan mal, que casi todos los médicos lo daban por perdido.",'interior:noche','cara,lado','enfermo 0 -2 1; lampara 3.2 -3 .8','sabio -1.8 .2 30 alarma; noble 0 .4 0 duda piensa; sabio 1.8 .2 -30 duda','SIN ESPERANZA'),
 ("Sólo uno, Filipo, se atrevió a prepararle un remedio.",'interior:sala','cerca,cara','mesa 1.2 -1.4 .8; copa 1.2 -1.2 .7 @1.15','sabio -.8 .2 10 normal señala','FILIPO'),
 ("Pero justo entonces llegó una carta de uno de sus generales.",'desierto:tarde','lado,cara','caballo 1.6 -3; carta 0 -2.6 .8 @4.4','soldado 0 0 40 alarma corre','UNA CARTA'),
 ("Y decía que el rey persa le había pagado a Filipo para envenenarlo.",'interior:noche','cerca,cara','carta 0 -2 1.1 @4.4; oro -3 -2 .7','capitan -1.3 0 20 sorpresa; sabio 1.6 -.6 -20 normal','¿ENVENENARLO?','shake'),
@@ -17,7 +17,7 @@ EP('w32-alejandro-copa-2','333 a. C.','EL ÚLTIMO TRAGO','Lo que hizo Alejandro 
 ("El que se la preparó es Filipo, su médico, y está ahí mismo, esperando.",'interior:noche','cerca,cara','mesa 1.6 -1.6 .8; copa 1.5 -1.4 .7 @1.15; carta -1.4 -1 .7 @4','capitan 0 0 0 alarma señala','FILIPO'),
 ("Entonces, según los autores antiguos, le dio la carta para que la leyera.",'interior:sala','lado,cara','carta 0 -.6 .8 @2.8','capitan -1.4 0 50 normal señala; sabio 1.4 0 -50 sorpresa','«LÉELA»'),
 ("Y mientras Filipo la leía, Alejandro se tomó la copa entera.",'interior:noche','cara,orbita','carta 1.6 -.8 .7 @4; copa .3 .4 .6 @1.4','capitan -1 .2 10 alivio piensa; sabio 1.4 0 -20 alarma','SE LA BEBIÓ','shake'),
-("Al principio empeoró. Perdió la voz, y casi se desmayó.",'interior:noche','baja,cerca','cama 0 -2.6 1.1; lampara 3 -3 .8','sabio -1.6 .4 40 alarma brazos; soldado 1.8 .2 -40 alarma','EMPEORA'),
+("Al principio empeoró. Perdió la voz, y casi se desmayó.",'interior:noche','baja,cerca','enfermo 0 -2 1; lampara 3.2 -3 .8','sabio -1.6 .4 40 alarma brazos; soldado 1.8 .2 -40 alarma','EMPEORA'),
 ("Todos pensaron que era veneno. Pero pocos días después se levantó, y salió a saludar a sus soldados.",'campo:dia','cara,grua','bandera 2.8 -3; bandera -2.8 -3','capitan 0 -.4 0 alivio saluda; soldado -2 .8 150 alivio brazos; soldado 2 .8 210 alivio brazos','¡CURADO!'),
 ("La carta estaba equivocada. Y ese mismo año, Alejandro derrotó al rey persa.",'campo:tarde','heroe,lado','caballo -3 -4 1.1; polvo 3.6 -9 .8; bandera 2.8 -3','capitan 0 0 0 alivio señala','VICTORIA EN ISSOS'),
 ("¿Tú confiarías tanto en un amigo?",'interior:sala','heroe,amplio','carta -2.6 -1.4 .9 @3; interrogacion 2.6 -1','','¿CONFIARÍAS?'),
@@ -25,7 +25,7 @@ EP('w32-alejandro-copa-2','333 a. C.','EL ÚLTIMO TRAGO','Lo que hizo Alejandro 
 FT=['Procopio, Guerras I.24, trad. Dewing (LacusCurtius)','Encyclopaedia Romana, Univ. of Chicago: The Nika Riot','World History Encyclopedia: Empress Theodora','The Met: Hagia Sophia, 532-37']
 EP('w33-teodora-1','532','EL IMPERIO EN LLAMAS','El emperador que iba a huir en barco: ¿A o B? 👑',FT,[
 ("Este emperador tiene los barcos listos para escapar de su propia ciudad.",'playa:noche','amplio,cara','barco 0 -14 1.3; cofre -2.8 -1.6 .8','rey 0 0 0 alarma','LISTO PARA HUIR'),
-("Y todo empezó por unas carreras de caballos, en Constantinopla.",'ciudad:dia','lado,grua','caballo -1 -3 1 >2.5,0,0; caballo -2 -5 1 >3,0,0','hombre -1.9 1 150 alivio brazos; mujer 1.9 1 210 alivio brazos','CONSTANTINOPLA'),
+("Y todo empezó por unas carreras de caballos, en Constantinopla.",'campo:dia','lado,grua','hipodromo 0 -2 1','','CONSTANTINOPLA'),
 ("Había dos hinchadas que se odiaban, pero ese día se unieron contra él.",'ciudad:tarde','cara,dron','bandera_azul -2.2 -3; bandera_verde 2 -3','hombre -1.4 .2 30 alarma brazos; campesino 1.4 .2 -30 alarma brazos','UNIDAS CONTRA ÉL'),
 ("Durante días quemaron buena parte del centro.",'ciudad:noche','baja,dron','fuego -2 -5 1.8; fuego 2 -8 2; humo 0 -11 1.2','mujer 0 .4 60 alarma corre','LA CIUDAD ARDE','shake'),
 ("Y en el hipódromo, la gente coronó a otro emperador.",'ciudad:tarde','cara,orbita','corona 0 -1 .7 @4.6; templo 0 -30','noble 0 -1 0 sorpresa; hombre -1.9 .8 150 alivio brazos; obrero 1.9 .8 210 alivio brazos','OTRO EMPERADOR'),
@@ -40,7 +40,7 @@ EP('w34-teodora-2','532','LA VOZ DE TEODORA','La emperatriz que no quiso huir (P
 ("Porque para ella, alguien que ha reinado no puede vivir escondido.",'interior:sala','cerca,heroe','corona 0 -1.6 .8 @4.6','reina -1 0 20 normal; rey 1.2 0 -20 duda','NADA DE HUIR'),
 ("Así que Justiniano se quedó, y mandó a sus generales al hipódromo.",'ciudad:tarde','baja,lado','bandera -2.2 -3','capitan 0 .4 0 normal señala; soldado -1.8 -.6 20 normal camina; soldado 1.8 -.6 -20 normal camina','LOS GENERALES'),
 ("Aplastaron la revuelta, y fue terrible. Procopio habla de treinta mil muertos.",'ciudad:noche','lejos,dron','humo 0 -9 1.4; fuego 2 -8 1','rey 0 0 180 duda','30 000 MUERTOS','shake'),
-("Y donde todo se había quemado, levantó Santa Sofía, que hoy sigue en pie.",'ciudad:dia','subir,grua','templo 0 -30 1.4','obrero -1.6 .2 150 alivio señala; rey 1.4 .2 200 alivio','SANTA SOFÍA'),
+("Y donde todo se había quemado, levantó Santa Sofía, que hoy sigue en pie.",'ciudad:dia','subir,grua','sofia 0 -17 1.15','obrero -1.6 .2 150 alivio señala; rey 1.4 .2 200 alivio','SANTA SOFÍA'),
 ("¿Tú qué crees: Teodora salvó el imperio, o fue demasiado lejos?",'interior:sala','heroe,amplio','corona -2.6 -1.4 .7 @2.6; interrogacion 2.6 -1','','¿TÚ QUÉ OPINAS?'),
 ])
 FM=['World History Encyclopedia: Sir William Marshal','Medievalists.net: How young William Marshal was saved from being catapulted','Wikipedia: William Marshal, 1st Earl of Pembroke','The National Archives (UK): The Battle of Lincoln']
