@@ -22,11 +22,14 @@
     { t: 'Abre el mapa', d: 'Ahí ves todo el mundo: París, Roma, los Andes y las carreras.', d2: 'Toca cualquier lugar y el GPS te lleva. Cierra el mapa para terminar.', k: ['KeyM'], ok: L => { const a = L.J.ui.abierta; if (a == 'mapa') L.dentro = 1; return L.dentro ? a == 'mapa' ? .7 : 1 : 0; } },
   ];
 
+  // lo que dice Lola en cada paso (TM.LOLA, en frases.js)
+  const HABLA = ['acelera', 'dobla', 'frena', 'derrapa', 'nitro', 'camara', 'turno', 'recoge', 'lleva', 'garaje', 'mapa'];
+
   TM.Leccion = class {
     constructor(J) { this.J = J; this.i = -1; this.aros = []; this.fin = 0; const W = J.W, m = W.cercaPista(TM.ox(190), 190) || TM.cercano(W, TM.ox(190), 190), dir = m.dz < 0 ? 1 : -1, p = W.sec(m.e, m.s, TM.carril(m.e, 0, dir)); J.turnoOff(); J.estre = J.calor = 0; J.polis = []; J.yo.en(p[0], p[2], Math.atan2(-m.dx * dir, -m.dz * dir), p[1] + .05); J.yo.nitro = .6; J.camYa = 1; J.cam.m = 0; J.ui.negro(); J.limpiaTrafico(); this.ir(0); }
     get calma() { return this.i < 6; }
-    ir(i) { this.i = i; this.n = 0; this.t = 0; this.esp = 0; this.dentro = 0; this.aros = []; const p = PASOS[i]; if (!p) return this.termina(); p.ini && p.ini(this); this.J.ui.leccion(this, p, PASOS.length); this.habla(p); }
-    habla(p) { const t = this.J.ui.tactil && p.dt || p.d; clearTimeout(this.hT); this.hT = setTimeout(() => { this.J.son.voz(t, { tono: 1.22 }); }, 350); }
+    ir(i) { this.i = i; this.n = 0; this.t = 0; this.esp = 0; this.dentro = 0; this.aros = []; const p = PASOS[i]; if (!p) return this.termina(); p.ini && p.ini(this); this.J.ui.leccion(this, p, PASOS.length); this.habla(); }
+    habla() { const i = this.i; clearTimeout(this.hT); this.hT = setTimeout(() => this.J.son.voz(TM.LOLA[HABLA[i]], 'Lola'), 350); }
     // camino por delante del carro, siguiendo la calle que continúa más derecho
     adelante(n) { const J = this.J, W = J.W, y = J.yo, a = W.cercaPista(y.x, y.z) || TM.cercano(W, y.x, y.z), R = []; let e = a.e, s = a.s, hx = -Math.sin(y.rot), hz = -Math.cos(y.rot), dir = hx * a.dx + hz * a.dz >= 0 ? 1 : -1; if (e.uni) dir = 1; const o = {}; for (let r = 0; r < n; r += 4) { s += dir * 4; if (dir > 0 ? s > e.s1 : s < e.s0) { const nodo = dir > 0 ? e.b : e.a; let b = null, v = -2; for (const q of W.E) { if (q == e || q.tipo == 'pista' || q.a != nodo && q.b != nodo) continue; const d = q.a == nodo ? 1 : -1; if (q.uni && d < 0) continue; TM.enTramo(q, d > 0 ? q.s0 + 2 : q.s1 - 2, o); const c = (o.dx * hx + o.dz * hz) * d; if (c > v) { v = c; b = [q, d]; } } if (!b) break; e = b[0]; dir = b[1]; s = dir > 0 ? e.s0 + 2 : e.s1 - 2; } TM.enTramo(e, s, o); hx = o.dx * dir; hz = o.dz * dir; R.push({ e, s, dir, hx, hz }); } return R; }
     punto(q, u) { const p = this.J.W.sec(q.e, q.s, TM.carril(q.e, 0, q.dir)); return [p[0] - q.hz * u, p[1], p[2] + q.hx * u]; }
@@ -37,11 +40,11 @@
       // círculos: se cumplen al pasar; si te los saltas, aparecen otra vez más adelante
       const a = this.aros[0]; if (a && !this.esp) { const dx = a.x - y.x, dz = a.z - y.z, d = H(dx, dz), del = dx * a.hx + dz * a.hz; if (d < a.r + 1.2) { if (!this.para) { this.aros.shift(); J.son.clic(); J.son.nota && J.son.ok && J.son.nota('arpa', 76 + (3 - this.aros.length) * 3, J.son.c.currentTime, .3, .5, J.son.ui); } } else if (del < -9 || d > 210) { if (this.para) this.pas = 1; else this.pon(this.aros.map((q, i) => [45 + i * 40, q.u, q.r])); } }
       if (this.esp) { this.esp -= dt; if (this.esp <= 0) this.ir(this.i + 1); return; }
-      const v = cl(p.ok(this, dt) || 0, 0, 1); if (PASOS[this.i] != p) return; u.lecAvance(v, this.t > 30 && !u.abierta, this.dentro && p.d2); if (v >= 1) { this.esp = .9; this.aros = []; J.son.bien(); u.lecBien(); } }
+      const v = cl(p.ok(this, dt) || 0, 0, 1); if (PASOS[this.i] != p) return; u.lecAvance(v, this.t > 30 && !u.abierta, this.dentro && p.d2); if (v >= 1) { this.esp = .9; this.aros = []; J.son.bien(); if (this.i < 7 || this.i > 8) J.son.voz(TM.LOLA[['bien', 'bien2', 'bien3'][this.i % 3]], 'Lola'); u.lecBien(); } }
     dibuja(g) { this.aros.forEach((a, i) => g.faro(a.x, a.y, a.z, a.r, i ? 3 : 8, i ? '#8f6bff' : '#ffd23f')); }
     salta() { if (!this.esp) { if (this.i == 7 || this.i == 8) this.J.turnoOff(); this.ir(this.i == 7 ? 9 : this.i + 1); } }
     sale() { const J = this.J; clearTimeout(this.hT); J.lec = null; J.S.tut = 1; J.guarda(); J.ui.leccion(null); }
-    termina() { const J = this.J; this.sale(); J.gps = null; const nueva = !J.S.lic; J.S.lic = 1; if (nueva) { J.paga(500, 'Licencia de taxista'); J.xp(40); } J.son.gana(1); J.ui.licencia(nueva); }
+    termina() { const J = this.J; this.sale(); J.gps = null; const nueva = !J.S.lic; J.S.lic = 1; if (nueva) { J.paga(500, 'Licencia de taxista'); J.xp(40); } J.son.gana(1); setTimeout(() => J.son.voz(TM.LOLA.licencia, 'Lola'), 900); J.ui.licencia(nueva); }
   };
 
   // ---------- consejos: cada uno sale una sola vez, cuando hace falta ----------
@@ -60,6 +63,6 @@
   ];
   let ta = 0, tb = 0, esp = 6;
   TM.consejos = (J, dt) => { if (J.modo != 'mundo' || J.ui.abierta || J.lec || !J.S.op.tips) return; const y = J.yo; // atorado: éste sí se repite
-    ta = (J.K.KeyW || J.K.ArrowUp) && y.rap < .8 && !J.quieto && !J.viajo ? ta + dt : 0; tb -= dt; if (ta > 2.5 && tb < 0) { tb = 30; ta = 0; J.ui.consejo('¿Atorado? Vuelve a la calle.', 'KeyR'); return; }
-    if ((esp -= dt) > 0) return; esp = .5; const S = J.S.tips, c = CONS.find(c => !S[c[0]] && c[1](J)); if (!c) return; S[c[0]] = 1; esp = 14; J.ui.consejo(c[2], c[3]); };
+    ta = (J.K.KeyW || J.K.ArrowUp) && y.rap < .8 && !J.quieto && !J.viajo ? ta + dt : 0; tb -= dt; if (ta > 2.5 && tb < 0) { tb = 30; ta = 0; J.ui.consejo('¿Atorado? Vuelve a la calle.', 'KeyR'); J.son.voz(TM.LOLA.c_atorado, 'Lola'); return; }
+    if ((esp -= dt) > 0) return; esp = .5; const S = J.S.tips, c = CONS.find(c => !S[c[0]] && c[1](J)); if (!c) return; S[c[0]] = 1; esp = 14; J.ui.consejo(c[2], c[3]); J.son.voz(TM.LOLA['c_' + c[0]], 'Lola'); };
 })();

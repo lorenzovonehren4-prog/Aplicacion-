@@ -191,3 +191,5 @@ input[type=range] { accent-color: var(--sol); width: 170px; height: 44px; pointe
 
 /* con botones táctiles el aviso sube para no quedar tapado */
 .tactil #pista { bottom: auto; top: 262px; } .tactil #dice { bottom: auto; top: 300px; }
+.cred { columns: 2 320px; padding-left: 18px; font-size: 13px; max-height: 46vh; overflow: auto; }
+.cred li { break-inside: avoid; margin-bottom: 5px; }
