@@ -159,4 +159,4 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 - **A probar después de la prueba del rótulo:** que el primer fotograma ya enseñe la cosa imposible en movimiento (y26: el mar que se alisa; y27: el vagón dando la vuelta).
 - Comentarios: casi cero en todo el canal. La serie A/B (w31-w50) es la primera que los pide de verdad.
 - Público: México 31 %, EE. UU. 13 %, Argentina 9 %, Perú 8 %; 6 de cada 10 tienen de 25 a 44 años.
-
+- **Cola de grabación (1-ene):** w18 hecho; en marcha w21, w20, w22-w26; después w27-w38 (escenas revisadas). Faltan por revisar las escenas de w39-w59 y por poner voz a w47, w49, w51, w52, w55, w56 y w60.

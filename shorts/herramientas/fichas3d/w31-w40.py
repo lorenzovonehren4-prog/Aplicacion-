@@ -71,7 +71,7 @@ EP('w37-le-gentil-1','1761','LA CITA CON VENUS','Cruzó el mundo por Venus y lle
 ("Quería ver cómo Venus pasaba por delante del Sol, que es algo rarísimo.",'espacio:noche','lejos,heroe','transito 0 -5 1','','VENUS Y EL SOL'),
 ("Pero había guerra, y los ingleses tomaron la ciudad de la India a la que iba.",'playa:tarde','baja,cara','castillo 0 -15; canon -3 -2 .8; explosion 4 -11 .6','soldado_azul -1.3 0 30 alarma señala; soldado_azul 1.4 -.2 -20 normal','PONDICHERRY','shake'),
 ("Así que el gran día lo agarró en medio del mar.",'mar:tarde','dron,amplio','barco 0 -6 1.3; sol 0 -30 1 @5','','EN ALTA MAR'),
-("Y como el barco se movía tanto, no pudo medir nada bien.",'mar:tarde','baja,lado','barco 0 -4 1.5','' ,'IMPOSIBLE','shake'),
+("Y como el barco se movía tanto, no pudo medir nada bien.",'mar:tarde','cerca,lado','ocular 0 -2 1; barco 7 -16 1','' ,'IMPOSIBLE','shake'),
 ("La siguiente oportunidad era en ocho años. Y después de esa, había que esperar más de un siglo.",'interior:noche','cerca,cara','libro -2.4 -1.6 .8 @1; mesa 2.4 -2 .8','cientifico 0 0 0 duda piensa','OCHO AÑOS'),
 ("¿Tú qué harías? ¿A, volver a casa, o B, esperar ocho años? Comenta tu letra, y mira la parte dos.",'playa:tarde','heroe,amplio','barco 0 -18 1.1; telescopio -3 -2','','¿QUÉ HARÍAS?','AB=Volver a casa|Esperar ocho años'),
 ])
@@ -80,7 +80,7 @@ EP('w38-le-gentil-2','1769','OCHO AÑOS ESPERANDO','Esperó ocho años a Venus�
 ("En ese tiempo recorrió islas, dibujó mapas y estudió los vientos.",'selva:dia','lado,cara','mapa 2.4 -1.6 .8 @2.4','cientifico 0 0 20 alivio escribe','SE QUEDÓ'),
 ("Y hasta construyó un observatorio en la India, sólo para ese día.",'playa:noche','subir,cara','torre 0 -8 .8; telescopio 2 -1','cientifico -.6 0 20 alivio señala','SU OBSERVATORIO'),
 ("Por fin llegó la mañana que estaba esperando.",'playa:dia','heroe,cerca','telescopio 1.4 -.4; transito 0 -14 1 @4','cientifico -.6 0 20 alivio brazos','EL GRAN DÍA'),
-("Y una nube tapó el Sol, justo mientras pasaba Venus.",'playa:tormenta','cara,baja','nube 0 -5 1.1; telescopio 1.8 -.6','cientifico 0 0 0 sorpresa','¡UNA NUBE!','shake'),
+("Y una nube tapó el Sol, justo mientras pasaba Venus.",'playa:dia','cara,baja','solnube 0 -5 1; telescopio 2.6 -1','cientifico 0 0 0 sorpresa','¡UNA NUBE!','shake'),
 ("Después tardó más de dos años en volver a Francia.",'mar:tormenta','dron,lado','barco 0 -6 1.3 >3,0,0','','EL REGRESO'),
 ("Y cuando llegó, lo daban por muerto. Su familia se estaba repartiendo la herencia, y otro tenía su puesto.",'interior:sala','cara,lado','cofre 0 -2 .9; oro 0 -.8 .4','noble -1.9 .2 30 alivio; cientifico 0 .6 0 sorpresa brazos; mujer 1.9 .2 -30 sorpresa','«¡ESTÁ VIVO!»'),
 ("Al final recuperó el puesto, y se casó. ¿Tú habrías esperado esos ocho años?",'interior:sala','heroe,amplio','telescopio -2.6 -1.4; interrogacion 2.6 -1','','¿HABRÍAS ESPERADO?'),
