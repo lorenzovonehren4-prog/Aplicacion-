@@ -95,7 +95,7 @@ EP('w20-tycho-brahe','1566','EL ASTRÓNOMO SIN NARIZ','El genio de la nariz de m
 ("Se cuenta que la pelea fue por matemáticas, para ver quién sabía más.",'campo:noche','lado,cara','luna 4 -24; arbol -6 -7','noble -1.6 0 60 alarma señala; hombre 1.6 0 -60 alarma señala','EL DUELO','shake'),
 ("Pero era tan bueno mirando el cielo, que el rey de Dinamarca le regaló una isla entera.",'playa:dia','grua,dron','castillo 0 -13 1.1; bandera 3.4 -4','rey -1.6 0 30 alivio señala; noble 1.4 0 -30 sorpresa','UNA ISLA'),
 ("Y ahí, Tycho Brahe midió las estrellas como nadie, cuando todavía no existía el telescopio. Pero de noche, su casa era otra cosa.",'campo:noche','subir,cara','torre 4 -14 1; luna -4 -24; mesa 2.2 -1.6 .7; libro 2.2 -1.6 .6 @1.4','noble -.8 0 30 alivio señala','SIN TELESCOPIO'),
-("En sus cenas había un bufón debajo de la mesa.",'interior:sala','cerca,cara','mesa 0 -1.4; silla 3 -2 .9','noble -2 .2 40 alivio; hombre 0 0 0 alivio saluda','EL BUFÓN'),
+("En sus cenas había un bufón debajo de la mesa.",'interior:sala','cerca,cara','mesabufon 0 -1.2 1','','EL BUFÓN'),
 ("Y dicen que tenía un alce de mascota, que una noche tomó demasiada cerveza, y se cayó por las escaleras.",'interior:noche','lado,cara','alce .4 -1.2 .95; barril -2.8 -1.4 .9; cubo 3 0 .6','','EL ALCE'),
 ("Él murió días después de un banquete. Según Kepler, se aguantó las ganas de ir al baño por educación.",'interior:sala','cara,cerca','mesa 2.8 -2.4 .8; tycho 0 -1.6 .95','','POR EDUCACIÓN'),
 ("Con sus datos, Kepler descubrió cómo se mueven los planetas. Y todo, gracias a un hombre sin nariz.",'espacio:espacio','heroe,amplio','tierra -2.8 -7 .9; tycho -.4 -2.8 .8','','SIN NARIZ'),

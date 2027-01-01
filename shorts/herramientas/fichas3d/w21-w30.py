@@ -12,11 +12,11 @@ EP('w21-kanakuri','1912','54 AÑOS PARA LLEGAR','Tardó más de 54 años en acab
 ])
 EP('w22-u1206','1945','EL INODORO FATAL','Un submarino de guerra perdido por un inodoro 🚽',['Wikipedia: German submarine U-1206','uboat.net: patrol info for U-1206','Mental Floss: The toilet malfunction that sank a U-boat'],[
 ("Este submarino de guerra se perdió por culpa de su inodoro.",'fondo:dia','amplio,lado','submarino 0 -8 1.3; inodoro 0 -1 .85','','¿EL INODORO?'),
-("Y eso que era un inodoro muy moderno, pensado sólo para submarinos.",'bunker:sala','dron,lado','inodoro 0 -1.2 1','capitan -2 .2 35 alivio señala','U-1206'),
-("Se podía usar a mucha profundidad, donde el agua aprieta con muchísima fuerza.",'bunker:sala','cara,cerca','inodoro 0 -1.4 .9','ingeniero -2 .2 35 alivio señala; marinero 2 .2 -35 duda','ALTA PRESIÓN'),
-("Pero tenía una trampa: había que abrir y cerrar las válvulas en el orden exacto.",'bunker:noche','lado,cara','inodoro 2.2 -1.4 .85; libro -.2 -1.6 .8 @2.2','capitan -1 .2 25 duda piensa','EL ORDEN EXACTO'),
-("Según la versión más conocida, alguien se equivocó, y el mar entró a chorro.",'bunker:noche','cerca,baja','ola 0 -5 .7; inodoro 0 -1.6 .8','marinero -1.5 .5 -20 alarma brazos; capitan 1.5 .5 20 alarma','¡AGUA!','shake'),
-("El agua llegó a las baterías, y se empezó a formar un gas tóxico. Sólo quedaba una salida.",'bunker:noche','cara,orbita','humo -2.8 -2 .8; humo 2.8 -2 .8','marinero 0 .4 0 alarma','GAS TÓXICO'),
+("Y eso que era un inodoro muy moderno, pensado sólo para submarinos.",'interior:sala','dron,lado','inodoro 0 -1.2 1','capitan -2 .2 35 alivio señala','U-1206'),
+("Se podía usar a mucha profundidad, donde el agua aprieta con muchísima fuerza.",'interior:sala','cara,cerca','inodoro 0 -1.4 .9','ingeniero -2 .2 35 alivio señala; marinero 2 .2 -35 duda','ALTA PRESIÓN'),
+("Pero tenía una trampa: había que abrir y cerrar las válvulas en el orden exacto.",'interior:sala','lado,cara','inodoro 2.2 -1.4 .85; libro -.2 -1.6 .8 @2.2','capitan -1 .2 25 duda piensa','EL ORDEN EXACTO'),
+("Según la versión más conocida, alguien se equivocó, y el mar entró a chorro.",'interior:sala','cerca,baja','ola 0 -5 .7; inodoro 0 -1.6 .8','marinero -1.5 .5 -20 alarma brazos; capitan 1.5 .5 20 alarma','¡AGUA!','shake'),
+("El agua llegó a las baterías, y se empezó a formar un gas tóxico. Sólo quedaba una salida.",'interior:sala','cara,orbita','humo -2.8 -2 .8; humo 2.8 -2 .8','marinero 0 .4 0 alarma','GAS TÓXICO'),
 ("Subir. Ahí los atacó un avión, y la tripulación hundió el submarino.",'mar:tormenta','lejos,baja','submarino 0 -5 1.2 >0,-4,0; explosion 5 -9 .8','','HUNDIDO','shake'),
 ("Lo inventaron para que el submarino no tuviera que subir. Y por su culpa, tuvo que subir.",'fondo:noche','heroe,amplio','submarino 0 -7 1.1','','TUVO QUE SUBIR'),
 ])
@@ -31,24 +31,24 @@ EP('w23-peigneur','1980','EL LAGO QUE SE VACIÓ','Perforaron un lago… y se fue
 ("¿Y para ti, de quién fue la culpa?",'playa:dia','heroe,amplio','interrogacion 0 -3','ingeniero -1.8 0 25 duda; minero 1.8 0 -25 duda','¿QUIÉN FUE?'),
 ])
 EP('w24-skylab','1979','MULTA A LA NASA','Multaron a la NASA por tirar basura desde el espacio 🛰️',['NASA History: Skylab reenters Earth\'s atmosphere','Guinness World Records: first fine for littering from space','Mental Floss: NASA\'s unpaid $400 littering ticket'],[
-("A la NASA le pusieron una multa por tirar basura… desde el espacio.",'desierto:dia','amplio,cara','multa 0 0 .85 @.1; barril -3 -2 .8','policia -1.3 0 30 normal señala; ingeniero 1.3 0 -30 sorpresa','¡MULTA!'),
+("A la NASA le pusieron una multa por tirar basura… desde el espacio.",'desierto:dia','amplio,cara','multa 0 0 .85 @.1; pedazos -3.2 -3 .7','policia -1.3 0 30 normal señala; ingeniero 1.3 0 -30 sorpresa','¡MULTA!'),
 ("Su estación espacial, el Skylab, se estaba cayendo a la Tierra sin control.",'espacio:espacio','orbita,grua','tierra 0 -12 2 @-3; skylab 0 -3 .9 >.6,-1.2,0','','SKYLAB'),
 ("Pesaba más de setenta toneladas. ¿Y dónde iba a caer? Nadie lo sabía.",'bunker:noche','cara,lado','mapa 0 -5 1 @3.2','ingeniero -1.4 .2 25 alarma piensa; cientifica 1.4 .2 -25 duda','¿DÓNDE CAERÁ?'),
 ("Al final se rompió encima de Australia, en plena noche.",'desierto:noche','baja,lejos','skylab 0 -8 1 @7 >1.6,-4,0; explosion -3 -16 1 @11 >3,-6,0','','AUSTRALIA','shake'),
-("Cayeron pedazos por todas partes, pero no hubo ningún herido. Y ahí empezó lo divertido.",'desierto:dia','dron,cerca','barril -2.6 -2 .8; barril 3 -3 .7; vaca 0 -2.4 1','campesino 0 .8 0 sorpresa brazos','CERO HERIDOS'),
+("Cayeron pedazos por todas partes, pero no hubo ningún herido. Y ahí empezó lo divertido.",'desierto:dia','cerca,cara','pedazos 0 -2.2 1; vaca 3 -5.5 .9','campesino -2.2 .6 28 sorpresa brazos','CERO HERIDOS'),
 ("Un chico de diecisiete años agarró un pedazo, viajó a Estados Unidos, y un periódico le dio diez mil dólares.",'calle_nueva:dia','cara,lado','oro 2.8 -1 .8','hombre -1.1 .2 25 alivio brazos; periodista 1.1 .2 -25 sorpresa','10 000 $'),
 ("Y el municipio le mandó la multa a la NASA: cuatrocientos dólares. La pagaron treinta años después los oyentes de una radio.",'interior:sala','cerca,cara','mesa 0 -1.8; radio .9 -1.8 .7 @1.45; multa -2.6 -2.6 .8 @.6','hombre -1.5 .2 25 alivio; mujer 1.5 .2 -25 alivio saluda','400 $'),
 ("Así que ya sabes: si tiras basura, aunque sea desde el espacio, te llega la multa.",'espacio:espacio','heroe,amplio','tierra 0 -5 1.2 @-.4','','LA MULTA'),
 ])
 EP('w25-radio','1928','CHICAS QUE BRILLABAN','Brillaban en la oscuridad y nadie les dijo por qué ☢️',['Library of Congress: Radium Girls, living dead women','NIST: New Jersey\'s Radium Girls','ORAU: Radium Girls'],[
-("Estas mujeres volvían del trabajo brillando en la oscuridad.",'calle_nueva:noche','amplio,cara','lampara -3.4 -3; luna 3 -26; brillo -1.3 0 1; brillo 1.3 0 1','mujer -1.3 .2 20 alivio saluda; mujer 1.3 .2 -20 alivio','BRILLABAN'),
+("Estas mujeres volvían del trabajo brillando en la oscuridad.",'calle_nueva:noche','amplio,cara','lampara -3.4 -3; luna 3 -26; brillo -1.3 -.7 1.15; brillo 1.3 -.7 1.15','mujer_brillo -1.3 .2 20 alivio saluda; mujer_brillo 1.3 .2 -20 alivio','BRILLABAN'),
 ("Les parecía divertido, y nadie les había dicho que esa pintura era peligrosa.",'interior:sala','lado,cerca','mesa 0 -1.7; relojito 0 -1.6 .5 @1.42; brillo 0 -1.6 .6 @1.3; lampara 3 -2','mujer -1.2 .2 20 normal escribe; mujer 1.2 .2 -20 normal escribe','RADIO'),
 ("Pintaban relojes con radio, y para afinar el pincel, les enseñaron a usar los labios.",'interior:sala','cara,cerca','mesa 0 -1.7; relojito 1.3 -1.6 .45 @1.42','mujer 0 .2 0 duda','CON LOS LABIOS'),
 ("Les decían que no pasaba nada, y algunas hasta se pintaban las uñas. Pero alguien sí lo sabía.",'interior:tarde','orbita,cara','mesa -3 -2.4 .8','noble 1.5 0 -30 alivio señala; mujer -.9 .2 25 alivio brazos','«ES SEGURO»'),
 ("Mientras tanto, los químicos de la empresa se protegían con pantallas de plomo.",'laboratorio:sala','lado,baja','muro 0 -4 .5','cientifico -1.4 0 25 duda; cientifico 1.4 0 -25 duda','CON PROTECCIÓN','shake'),
 ("Entonces empezaron a enfermarse. Se les rompían los huesos, y se les dañaba la mandíbula.",'interior:noche','cerca,cara','cama 0 -2 1.2','mujer -1.8 .4 30 alarma; enfermera 1.8 .4 -30 alarma','ENFERMAS'),
 ("Cinco de ellas demandaron a la empresa, consiguieron un acuerdo, y su caso ayudó a cambiar las leyes.",'ciudad:dia','baja,amplio','','mujer -1.4 .3 15 normal; mujer 0 .8 0 alivio brazos; mujer 1.4 .3 -15 normal','CINCO MUJERES'),
-("¿Tú conocías su historia?",'calle_nueva:noche','heroe,amplio','interrogacion 0 -3; brillo -1.8 0 1','mujer -1.8 0 20 alivio saluda','¿LO SABÍAS?'),
+("¿Tú conocías su historia?",'calle_nueva:noche','heroe,amplio','interrogacion 0 -3; brillo -1.8 -.7 1.15','mujer_brillo -1.8 0 20 alivio saluda','¿LO SABÍAS?'),
 ])
 EP('w26-sugihara','1940','EL CÓNSUL','Desobedeció a su país y salvó miles de vidas ✍️',['Yad Vashem: Chiune Sugihara','USHMM Holocaust Encyclopedia: Chiune Sugihara','Jewish Virtual Library: Chiune Sugihara'],[
 ("Con una pluma y un poco de tinta, este hombre salvó a miles de personas.",'interior:sala','amplio,cara','mesa 0 -1.5; visado 0 -1.5 .6 @1.45','noble 0 .2 0 normal escribe','UNA PLUMA'),
