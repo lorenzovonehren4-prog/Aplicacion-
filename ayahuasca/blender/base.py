@@ -130,7 +130,7 @@ def bola(q, mat, c, r, n=8, k=5, achata=(1, 1, 1)):
 def moldura(q, mat, a, b, dentro, perfil, z, paso=.8):
     a, b, d = np.array(a, float), np.array(b, float), np.array(dentro, float); L = np.linalg.norm(b-a); u = (b-a)/L; n = max(1, round(L/paso)); k = len(perfil); der = u[0]*d[1]-u[1]*d[0] > 0
     for j in range(k-1):
-        V = [(*(a+u*L*i/n+d*perfil[j+e][0]), z+perfil[j+e][1]) for i in range(n+1) for e in (0, 1)]; pieza(q, mat, V, [[i*2, i*2+2, i*2+3, i*2+1][::-1 if der else 1] for i in range(n)], None, False, True)
+        c_ = min(.14/L, .3); ts = [0, c_]+[i/n for i in range(1, n) if c_+.05 < i/n < .95-c_]+[1-c_, 1]; V = [(*(a+u*L*t+d*perfil[j+e][0]), z+perfil[j+e][1]) for t in ts for e in (0, 1)]; pieza(q, mat, V, [[i*2, i*2+2, i*2+3, i*2+1][::-1 if der else 1] for i in range(len(ts)-1)], None, False, True)
 def plano(q, mat, pts, uv=((0, 0), (1, 0), (1, 1), (0, 1)), nu=1, nv=1):
     p = np.array(pts, float); f = lambda s, t, x: tuple((x[0]*(1-s)+x[1]*s)*(1-t)+(x[3]*(1-s)+x[2]*s)*t); uv = np.array(uv, float); V, U = [], []
     for i in range(nu+1):

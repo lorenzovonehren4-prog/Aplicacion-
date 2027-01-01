@@ -13,9 +13,9 @@ El segundo piso es una cuadrícula de 3 × 3. Arriba: cocina, botellas (con el b
 - `blender/aerea.py <carpeta> <salida.png> [muestras] [tamaño %]` y `blender/rotulos.py`: vista aérea sin techo, con números y nombres (`rotulos.json`).
 - `blender/bajar.py <carpeta>`: baja cinco materiales CC0 de Poly Haven.
 - `blender/base.py` (materiales, formas y luces), `blender/muebles.py` (cada mueble, mirando las fotos; `tapizado` hace los cojines y puffs con ribete, parches, puntos y bandas de tejido), `blender/cocina.py` (la cocina, con medidas del plano y acabados inventados).
-- `blender/casa.py <carpeta> <salida>`: levanta la casa y, con `blender/hornea.py`, hornea la luz y la exporta. Con `--fotos 24 --cuarto barra,palos` sólo saca fotos de los ambientes; con `--vistas "x,y,z,giro,mira,campo;…"`, desde donde uno quiera; `--reves 1 --fotos 2` pinta de rojo las caras al revés. El horneado bueno: `--muestras 224 --muestrasMapa 144`. Necesita `bpy` 5.2, scipy y Pillow con Python 3.13.
+- `blender/casa.py <carpeta> <salida>`: levanta la casa y, con `blender/hornea.py`, hornea la luz y la exporta. Con `--fotos 24 --cuarto barra,palos` sólo saca fotos de los ambientes; con `--vistas "x,y,z,giro,mira,campo;…"`, desde donde uno quiera; `--reves 1 --fotos 2` pinta de rojo las caras al revés. El horneado bueno: `--muestras 112 --muestrasMapa 112 --rayos 26000` (unos 20 minutos). Necesita `bpy` 5.2, scipy y Pillow con Python 3.13.
 - `blender/tarjetas.py <fotos> <salida>`: pasa esas fotos a `.webp` para la página.
-- `blender/luz.py <salida>`: limpia el mapa de luz.
+- `blender/luz.py <salida> [1|2]`: limpia la luz de muros y muebles (2, más fuerte, para un horneado rápido) y rellena lo que quedó dentro de un muro.
 - `armar.mjs <salida> <archivo.html> <carpeta con node_modules>`: junta todo en un solo HTML. Necesita `three`, `esbuild`, `@fontsource/yeseva-one` y `@fontsource-variable/figtree`.
 - `pruebas/recorrido.mjs <archivo.html> <capturas> [logica|celular|compu]`: prueba el recorrido.
 
