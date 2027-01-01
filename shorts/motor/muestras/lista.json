@@ -7,196 +7,228 @@
 "max": 1
 },
 "reloj": {
-"de": "metronome-ticking-01",
+"de": "freesound 199066",
 "s": 1.6,
 "v": 0.6,
-"re": "\\brelojes?\\b|cinco segundos"
+"re": "\\brelojes?\\b|cinco segundos",
+"real": 1
 },
 "puerta": {
-"de": "door-creak-01",
+"de": "freesound 367052",
 "s": 1.4,
 "v": 0.6,
-"re": "\\bpuertas?\\b|despacho"
+"re": "\\bpuertas?\\b|despacho",
+"real": 1
 },
 "reja": {
-"de": "iron-gate-01",
+"de": "freesound 54269",
 "s": 1.5,
 "v": 0.6,
-"re": "\\bpreso\\b|encerrad|prisi|bastilla|atrapad"
+"re": "\\bpreso\\b|encerrad|prisi|bastilla|atrapad",
+"real": 1
 },
 "ola": {
-"de": "flood-water-rush-01",
+"de": "freesound 316744",
 "s": 2.2,
 "v": 0.7,
-"re": "\\bolas?\\b|entr. a chorro|remolino|\\blago\\b|inund"
+"re": "\\bolas?\\b|entr. a chorro|remolino|\\blago\\b|inund",
+"real": 1
 },
 "mar": {
-"de": "river-ambience-05",
+"de": "freesound 376796",
 "s": 2.0,
 "v": 0.5,
-"re": "\\bmar\\b|oc.ano|\\b(una|la|su) flota\\b|\\bbarcos?\\b|submarino|nav.os"
+"re": "\\bmar\\b|oc.ano|\\b(una|la|su) flota\\b|\\bbarcos?\\b|submarino|nav.os",
+"real": 1
 },
 "remo": {
-"de": "rowing-oar-stroke-01",
+"de": "freesound 321255",
 "s": 1.4,
 "v": 0.6,
-"re": "\\bbotes?\\b|zarp|embarc"
+"re": "\\bbotes?\\b|zarp|embarc",
+"real": 1
 },
 "viento": {
-"de": "blizzard-wind-01",
+"de": "freesound 151849",
 "s": 2.2,
-"v": 0.6,
-"re": "tormenta|tif.n|\\bviento|\\bnieve|\\bhelad|invierno"
+"v": 0.5,
+"re": "tormenta|tif.n|\\bviento|\\bnieve|\\bhelad|invierno",
+"real": 1
 },
 "hielo": {
-"de": "ice-crack-01",
+"de": "freesound 135446",
 "s": 1.2,
 "v": 0.7,
-"re": "\\bhielo\\b"
+"re": "\\bhielo\\b",
+"real": 1
 },
 "llama": {
-"de": "fire-electric-whoosh-flame-36",
+"de": "freesound 147252",
 "s": 1.4,
 "v": 0.6,
-"re": "llamas|prendi|\\bard(i|í)|incendio|antorcha|\\bfuego\\b|quemar|humo"
+"re": "llamas|prendi|\\bard(i|í)|incendio|antorcha|\\bfuego\\b|quemar|humo",
+"real": 1
 },
 "avion": {
-"de": "airplane-engine-01",
+"de": "freesound 189446",
 "s": 2.0,
 "v": 0.5,
-"re": "\\bavi.n|\\bpiloto|aeropuerto|bombarde"
+"re": "\\bavi.n|\\bpiloto|aeropuerto|bombarde",
+"real": 1
 },
 "tren": {
-"de": "subway-train-01",
+"de": "freesound 195466",
 "s": 2.0,
 "v": 0.5,
-"re": "\\btren(es)?\\b|\\bmetro\\b|locomotora"
+"re": "\\btren(es)?\\b|\\bmetro\\b|locomotora",
+"real": 1
 },
 "cohete": {
-"de": "jet-engine-01",
+"de": "freesound 186933",
 "s": 2.0,
-"v": 0.5,
-"re": "despeg|estaci.n|c.psula"
+"v": 0.45,
+"re": "despeg|estaci.n|c.psula",
+"real": 1
 },
 "moneda": {
-"de": "coin-dropped-on-wooden-table-01",
+"de": "freesound 419469",
 "s": 1.0,
 "v": 0.7,
-"re": "\\boro\\b|dinero|fortuna|libras|pesos\\b|premio|multa|d.lares|ahorros|\\bpagar\\b"
+"re": "\\boro\\b|dinero|fortuna|libras|pesos\\b|premio|multa|d.lares|ahorros|\\bpagar\\b",
+"real": 1
 },
 "papel": {
-"de": "paper-fabric-crumple-36",
+"de": "freesound 426429",
 "s": 1.0,
 "v": 0.7,
-"re": "papeles|patente|peri.dico|\\bmapas?\\b|mensaje"
+"re": "papeles|patente|peri.dico|\\bmapas?\\b|mensaje",
+"real": 1
 },
 "pluma": {
-"de": "marker-writing-01",
+"de": "freesound 337090",
 "s": 1.2,
 "v": 0.7,
-"re": "escribi|firm|\\bpluma|pincel|alfabeto|\\bleyes\\b"
+"re": "escribi|firm|\\bpluma|pincel|alfabeto|\\bleyes\\b",
+"real": 1
 },
 "telefono": {
-"de": "service-bell-01",
+"de": "freesound 132602",
 "s": 1.2,
 "v": 0.45,
-"re": "tel.fono"
+"re": "tel.fono",
+"real": 1
 },
 "cadena": {
-"de": "chainmail-01",
+"de": "freesound 386173",
 "s": 1.1,
 "v": 0.6,
-"re": "grilletes|\\barmas\\b|esclavo"
+"re": "grilletes|\\barmas\\b|esclavo",
+"real": 1
 },
 "espada": {
-"de": "steel-spike-scrape-01",
+"de": "freesound 182694",
 "s": 1.0,
 "v": 0.6,
-"re": "batalla|\\blucha|ej.rcitos?|\\bguerra\\b"
+"re": "batalla|\\blucha|ej.rcitos?|\\bguerra\\b",
+"real": 1
 },
 "flecha": {
-"de": "arrow-flyby-01",
+"de": "freesound 60021",
 "s": 0.9,
 "v": 0.7,
-"re": "arqueros|flecha"
+"re": "arqueros|flecha",
+"real": 1
 },
 "disparo": {
-"de": "shotgun-01",
+"de": "freesound 266977",
 "s": 1.4,
 "v": 0.6,
-"re": "dispar|ametrallad"
+"re": "dispar|ametrallad",
+"real": 1
 },
 "boom": {
-"de": "cinematic-boom-01",
+"de": "freesound 251759",
 "s": 2.0,
-"v": 0.7,
-"re": "terremoto|explosi|ca.onazo|volc.n|\\bestrell(ó|aron)|\\bcay. en la puerta"
+"v": 0.8,
+"re": "terremoto|explosi|ca.onazo|volc.n|\\bestrell(ó|aron)|\\bcay. en la puerta",
+"real": 1
 },
 "martillo": {
-"de": "hammer-01",
+"de": "freesound 347841",
 "s": 1.2,
 "v": 0.6,
-"re": "carpintero|construy|constructor|levantaron|\\btaller"
+"re": "carpintero|construy|constructor|levantaron|\\btaller",
+"real": 1
 },
 "sierra": {
-"de": "hand-saw-01",
+"de": "freesound 404060",
 "s": 1.2,
 "v": 0.55,
-"re": "madera"
+"re": "madera",
+"real": 1
 },
 "pala": {
-"de": "shovel-digging-earth-01",
+"de": "freesound 174936",
 "s": 1.3,
 "v": 0.6,
-"re": "cavar|zanja|\\benterrar|perforaba|taladro|\\bmina\\b"
+"re": "cavar|zanja|\\benterrar|perforaba|taladro|\\bmina\\b",
+"real": 1
 },
 "roca": {
-"de": "rock-crumbling-01",
+"de": "freesound 132929",
 "s": 1.5,
 "v": 0.65,
-"re": "\\broca|piedra|grieta|estatua|muralla|\\bteja\\b"
+"re": "\\broca|piedra|grieta|estatua|muralla|\\bteja\\b",
+"real": 1
 },
 "cristal": {
-"de": "glass-shatter-01",
+"de": "freesound 115916",
 "s": 1.2,
 "v": 0.6,
-"re": "cristal|romperse|se rompi"
+"re": "cristal|romperse|se rompi",
+"real": 1
 },
 "copa": {
-"de": "glass-clink-01",
+"de": "freesound 269395",
 "s": 0.8,
-"v": 0.6,
-"re": "vaso de vino|cerveza|banquete|\\bcenas|\\bboda\\b|\\bbaile\\b"
+"v": 0.5,
+"re": "vaso de vino|cerveza|banquete|\\bcenas|\\bboda\\b|\\bbaile\\b",
+"real": 1
 },
 "beber": {
-"de": "bottle-pour-01",
+"de": "freesound 369293",
 "s": 1.4,
 "v": 0.55,
-"re": "\\bbeb(er|e|i)|\\bcaf.\\b|elixir|\\bleche\\b"
+"re": "\\bbeb(er|e|i)|\\bcaf.\\b|elixir|\\bleche\\b",
+"real": 1
 },
 "morder": {
-"de": "apple-bite-01",
+"de": "freesound 365554",
 "s": 0.8,
 "v": 0.7,
-"re": "comi.ndose|patatas|chicle|chocolate|dulces|caramelo|pasteles"
+"re": "comi.ndose|patatas|chicle|chocolate|dulces|caramelo|pasteles",
+"real": 1
 },
 "publico": {
-"de": "crowd-cheer-43",
+"de": "freesound 400587",
 "s": 2.2,
 "v": 0.55,
-"re": "p.blico|la gente enloqueci|cruz. la meta|entr. primero|se salvaron"
+"re": "p.blico|la gente enloqueci|cruz. la meta|entr. primero|se salvaron",
+"real": 1
 },
 "murmullo": {
-"de": "busy-market-crowd-murmur-walla-01",
+"de": "freesound 147692",
 "s": 2.0,
 "v": 0.5,
-"re": "\\bmiles de personas|la gente|cafeter.as|rumores|tripulaci"
+"re": "\\bmiles de personas|la gente|cafeter.as|rumores|tripulaci",
+"real": 1
 },
 "risa": {
-"de": "crowd-laughter-22",
+"de": "freesound 219778",
 "s": 1.6,
-"v": 0.45,
-"re": "\\bse r[ií](e|ó)|\\bburla|buf.n"
+"v": 0.5,
+"re": "\\bse r[ií](e|ó)|\\bburla|buf.n",
+"real": 1
 },
 "marcha": {
 "de": "marching-footsteps-01",
@@ -212,10 +244,11 @@
 "max": 1
 },
 "campana": {
-"de": "temple-bell-01",
+"de": "freesound 120831",
 "s": 2.0,
 "v": 0.5,
-"re": "\\bor.culo|\\bpapa\\b|\\bdios\\b|muri. solo|\\btumba\\b"
+"re": "\\bor.culo|\\bpapa\\b|\\bdios\\b|muri. solo|\\btumba\\b",
+"real": 1
 },
 "latido": {
 "de": "horror-heartbeat-34",
@@ -237,10 +270,11 @@
 "max": 1
 },
 "noche": {
-"de": "night-ambience-01",
+"de": "freesound 263865",
 "s": 2.0,
-"v": 0.55,
-"re": "\\bnoche\\b|oscuridad|a oscuras"
+"v": 0.42,
+"re": "\\bnoche\\b|oscuridad|a oscuras",
+"real": 1
 },
 "radio": {
 "de": "radio-carrier-lock-01",
@@ -249,16 +283,18 @@
 "re": "ondas de radio|micr.fono|transmit|aparato escondido"
 },
 "rata": {
-"de": "rat-squeak-01",
+"de": "freesound 217767",
 "s": 0.9,
 "v": 0.5,
-"re": "\\brata|\\bpeste\\b"
+"re": "\\brata|\\bpeste\\b",
+"real": 1
 },
 "cuervo": {
-"de": "crow-call-sequence-01",
+"de": "freesound 346318",
 "s": 1.6,
 "v": 0.45,
-"re": "murci.lago|\\bcad.ver"
+"re": "murci.lago|\\bcad.ver",
+"real": 1
 },
 "bandera": {
 "de": "scroll-unroll-01",
@@ -273,16 +309,18 @@
 "re": "se colg.|el sistema|se apagaron|fall. el"
 },
 "teclas": {
-"de": "mouse-scroll-wheel-01",
+"de": "freesound 433599",
 "s": 0.8,
 "v": 0.5,
-"re": "computadoras|internet|login"
+"re": "computadoras|internet|login",
+"real": 1
 },
 "foto": {
-"de": "office-camera-08",
+"de": "freesound 338220",
 "s": 0.8,
 "v": 0.6,
-"re": "\\bfoto|medallas?\\b"
+"re": "\\bfoto|medallas?\\b",
+"real": 1
 },
 "idea": {
 "de": "feedback-achievement-39",
@@ -291,10 +329,11 @@
 "re": "(?<!nunca )funcionó\\b(?! siete)|la idea fue|se concedi"
 },
 "aplauso": {
-"de": "crowd-applause-01",
+"de": "freesound 340357",
 "s": 2.0,
 "v": 0.5,
-"re": "aplaud|homenaje|leyenda nacional|con honores"
+"re": "aplaud|homenaje|leyenda nacional|con honores",
+"real": 1
 },
 "quemador": {
 "de": "flamethrower-01",
@@ -303,9 +342,332 @@
 "re": "aire caliente|globo fueron|primer globo"
 },
 "aire": {
-"de": "air-hiss-01",
+"de": "freesound 367125",
 "s": 1.2,
 "v": 0.5,
-"re": "se infla|inflado|v.lvula|\\bgas\\b|.ter\\b"
+"re": "se infla|inflado|v.lvula|\\bgas\\b|.ter\\b",
+"real": 1
+},
+"chapoteo": {
+"de": "freesound 364700",
+"s": 1.2,
+"v": 0.6,
+"re": "moj(ó|ado|ada)|charco|chapote",
+"real": 1
+},
+"burbujas": {
+"de": "freesound 332658",
+"s": 1.2,
+"v": 0.6,
+"re": "bajo el agua|burbuj|se hundi|hundid[oa]|submarin",
+"real": 1
+},
+"gota": {
+"de": "freesound 386437",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bgotas?\\b|gote",
+"real": 1
+},
+"verter": {
+"de": "freesound 108429",
+"s": 1.2,
+"v": 0.6,
+"re": "vert(er|i)|\\bllen(a|ó|an) (el|la|una?) (vaso|copa|botella|jarra)",
+"real": 1
+},
+"gaviota": {
+"de": "freesound 166703",
+"s": 1.2,
+"v": 0.45,
+"re": "\\bpuerto\\b|muelle|\\bisla\\b",
+"real": 1
+},
+"trueno": {
+"de": "freesound 414050",
+"s": 1.2,
+"v": 0.7,
+"re": "trueno|rel.mpago|\\brayos?\\b(?! (x|equis))",
+"real": 1
+},
+"lluvia": {
+"de": "freesound 50057",
+"s": 1.2,
+"v": 0.5,
+"re": "\\blluvia|llov(er|i)|diluvi",
+"real": 1
+},
+"fosforo": {
+"de": "freesound 248237",
+"s": 1.2,
+"v": 0.6,
+"re": "f.sforo|encend(ió|er|ieron|iendo) (la|el|una?|su)",
+"real": 1
+},
+"portazo": {
+"de": "freesound 389674",
+"s": 1.2,
+"v": 0.6,
+"re": "encierr|cerr(ó|aron) la puerta|dio un portazo",
+"real": 1
+},
+"toc": {
+"de": "freesound 193872",
+"s": 1.2,
+"v": 0.6,
+"re": "\\btoca(n|ron)? (a )?la puerta|llam(a|ó|an) a la puerta",
+"real": 1
+},
+"llaves": {
+"de": "freesound 81000",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bllaves?\\b",
+"real": 1
+},
+"madera": {
+"de": "freesound 378292",
+"s": 1.2,
+"v": 0.6,
+"re": "se parti|se romp(e|i.)(?! el (vidrio|cristal))|se quiebra|tablas",
+"real": 1
+},
+"rasga": {
+"de": "freesound 427911",
+"s": 1.2,
+"v": 0.6,
+"re": "rasg|se rompi. el pantal|arranc(ó|a|an) (la|el|una?) (p.gina|hoja)",
+"real": 1
+},
+"libro": {
+"de": "freesound 327519",
+"s": 1.2,
+"v": 0.6,
+"re": "\\blibros?\\b|diario|cuaderno",
+"real": 1
+},
+"golpe": {
+"de": "freesound 346693",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bcay(ó|eron)\\b|se cae|se desplom|tropez|aplast|chocó|choca",
+"real": 1
+},
+"pasos": {
+"de": "freesound 166510",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bcamin(a|ó|an|aba|ando|aron)\\b|\\bpasos\\b|entr(ó|a) en la",
+"real": 1
+},
+"correr": {
+"de": "freesound 316924",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bcorr(e|en|ió|ieron|iendo|ían)\\b|huy(e|ó|eron|en)\\b|escap(a|ó|an|aron)\\b",
+"real": 1
+},
+"risas": {
+"de": "freesound 262975",
+"s": 1.2,
+"v": 0.5,
+"re": "todos se r|se rieron|se r.en|carcajad",
+"real": 1
+},
+"asombro": {
+"de": "freesound 333412",
+"s": 1.2,
+"v": 0.6,
+"re": "nadie (lo )?(cre|pod.a creer)|de repente|de pronto|no lo pod.an creer",
+"real": 1
+},
+"grito": {
+"de": "freesound 220822",
+"s": 1.2,
+"v": 0.5,
+"re": "\\bgrit(a|ó|an|aron|ando|os?)\\b",
+"real": 1
+},
+"suspiro": {
+"de": "freesound 389998",
+"s": 1.2,
+"v": 0.6,
+"re": "cansad|agotad|se rindi|suspir",
+"real": 1
+},
+"tos": {
+"de": "freesound 87411",
+"s": 1.2,
+"v": 0.6,
+"re": "\\benferm|\\btos\\b|veneno",
+"real": 1
+},
+"ronquido": {
+"de": "freesound 108522",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bdorm|se qued. dormid|ronc",
+"real": 1
+},
+"llanto": {
+"de": "freesound 319019",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bllor",
+"real": 1
+},
+"campanita": {
+"de": "freesound 149268",
+"s": 1.2,
+"v": 0.45,
+"re": "por fin lo logr|lo logr(ó|aron)",
+"real": 1
+},
+"motor": {
+"de": "freesound 138099",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bmotor(es)?\\b|cami(ó|o)n|\\bautos?\\b|\\bcarros?\\b",
+"real": 1
+},
+"bocina": {
+"de": "freesound 182474",
+"s": 1.2,
+"v": 0.4,
+"re": "bocina|tr.fico",
+"real": 1
+},
+"sirena": {
+"de": "freesound 268809",
+"s": 1.2,
+"v": 0.35,
+"re": "bombero|sirena|alarma",
+"real": 1
+},
+"canon": {
+"de": "freesound 239137",
+"s": 1.2,
+"v": 0.8,
+"re": "ca.(ó|o)n(es|azo)?\\b",
+"real": 1
+},
+"perro": {
+"de": "freesound 420451",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bperr[oa]s?\\b",
+"real": 1
+},
+"galope": {
+"de": "freesound 175356",
+"s": 1.2,
+"v": 0.6,
+"re": "galop|cabalg",
+"real": 1
+},
+"metralla": {
+"de": "freesound 165391",
+"s": 1.2,
+"v": 0.6,
+"re": "ametrallad",
+"real": 1
+},
+"gallina": {
+"de": "freesound 411424",
+"s": 1.2,
+"v": 0.45,
+"re": "gallin|\\bgallo|\\bpollo",
+"real": 1
+},
+"gato": {
+"de": "freesound 51809",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bgat[oa]s?\\b",
+"real": 1
+},
+"caballo": {
+"de": "freesound 392237",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bcaballos?\\b|jinete|caballer",
+"real": 1
+},
+"vaca": {
+"de": "freesound 233134",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bvacas?\\b|ovejas?|\\bganado|cabras?\\b",
+"real": 1
+},
+"pajaros": {
+"de": "freesound 235175",
+"s": 1.2,
+"v": 0.4,
+"re": "\\bp.jaros?|\\baves?\\b|amanec|a la ma.ana siguiente",
+"real": 1
+},
+"moscas": {
+"de": "freesound 170759",
+"s": 1.2,
+"v": 0.45,
+"re": "\\bmoscas?|mosquito|zancudo|insecto|\\babejas?",
+"real": 1
+},
+"rana": {
+"de": "freesound 354132",
+"s": 1.2,
+"v": 0.6,
+"re": "\\branas?\\b|\\bsapos?\\b",
+"real": 1
+},
+"rugido": {
+"de": "freesound 185069",
+"s": 1.2,
+"v": 0.6,
+"re": "\\ble(ó|o)n(es)?\\b|\\bosos?\\b|\\btigres?\\b",
+"real": 1
+},
+"pop": {
+"de": "freesound 142645",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bcorchos?\\b|globo",
+"real": 1
+},
+"freir": {
+"de": "freesound 235537",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bcocin|fre.r|sart.n",
+"real": 1
+},
+"resorte": {
+"de": "freesound 368265",
+"s": 1.2,
+"v": 0.45,
+"re": "rebot|\\bsalt(a|ó|an)\\b|resorte",
+"real": 1
+},
+"palanca": {
+"de": "freesound 193058",
+"s": 1.2,
+"v": 0.6,
+"re": "palanca|engranaj|mecanismo|m.quina",
+"real": 1
+},
+"tela": {
+"de": "freesound 336579",
+"s": 1.2,
+"v": 0.6,
+"re": "\\bvelas?\\b|\\btelas?\\b|bandera|\\bcapa\\b|paraca",
+"real": 1
+},
+"sal": {
+"de": "freesound 144200",
+"s": 1.2,
+"v": 0.5,
+"re": "\\bsal\\b|arena|azúcar|granos?\\b|trigo|harina",
+"real": 1
 }
 }

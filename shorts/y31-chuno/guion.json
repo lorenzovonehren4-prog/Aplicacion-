@@ -1,0 +1,124 @@
+[
+ {
+  "id": "s0",
+  "t": "Esta familia está pisando toda su cosecha de papas. ¡Descalza, y sobre el hielo!",
+  "gap": 0.35,
+  "pausa": 0.35,
+  "son": []
+ },
+ {
+  "id": "s1",
+  "t": "Parece una locura, pero así una papa puede durar hasta veinte años.",
+  "gap": 0.3,
+  "pausa": 0.3,
+  "son": []
+ },
+ {
+  "id": "s2",
+  "t": "Y hay una prueba. En dos mil veinticuatro, unos arqueólogos cavaban en la costa del Perú, y encontraron una vasija enterrada.",
+  "gap": 0.2,
+  "pausa": 0.2,
+  "son": [
+   [
+    "encontró",
+    "idea"
+   ]
+  ]
+ },
+ {
+  "id": "s3",
+  "t": "Adentro había dos papas. ¡De hace quinientos años!",
+  "gap": 0.45,
+  "pausa": 0.45,
+  "son": []
+ },
+ {
+  "id": "s4",
+  "t": "Pero ahí había un misterio: en la costa esas papas no se pueden hacer. Hace demasiado calor.",
+  "gap": 0.3,
+  "pausa": 0.3,
+  "son": []
+ },
+ {
+  "id": "s5",
+  "t": "Se hacen aquí arriba, en los Andes, a casi cuatro mil metros.",
+  "gap": 0.25,
+  "pausa": 0.25,
+  "son": []
+ },
+ {
+  "id": "s6",
+  "t": "De noche cae la helada, y el agua que hay dentro de la papa se vuelve hielo.",
+  "gap": 0.2,
+  "son": [
+   [
+    "helada",
+    "aire"
+   ]
+  ]
+ },
+ {
+  "id": "s7",
+  "t": "Ese hielo la pincha por dentro, como miles de agujas.",
+  "gap": 0.25,
+  "pausa": 0.25,
+  "son": []
+ },
+ {
+  "id": "s8",
+  "t": "Después sale el sol, el hielo se derrite, y la papa queda blanda, como una esponja mojada.",
+  "gap": 0.2,
+  "son": []
+ },
+ {
+  "id": "s9",
+  "t": "¡Y entonces la pisan! Así toda el agua se escapa por los agujeros.",
+  "gap": 0.35,
+  "pausa": 0.35,
+  "son": [
+   [
+    "pisan",
+    "ola"
+   ]
+  ]
+ },
+ {
+  "id": "s10",
+  "t": "Lo repiten varios días: hielo, sol y pies. Hasta que queda seca, y ligera como un corcho.",
+  "gap": 0.3,
+  "pausa": 0.3,
+  "son": []
+ },
+ {
+  "id": "s11",
+  "t": "Y como ya no tiene agua, casi nada la puede pudrir.",
+  "gap": 0.3,
+  "pausa": 0.3,
+  "son": []
+ },
+ {
+  "id": "s12",
+  "t": "Así que aquellas dos papas bajaron de la montaña hasta el mar, seguramente en una caravana de llamas.",
+  "gap": 0.35,
+  "pausa": 0.35,
+  "son": [
+   [
+    "bajaron",
+    "marcha"
+   ]
+  ]
+ },
+ {
+  "id": "s13",
+  "t": "Se llama chuño, y todavía se come. Se remoja, se cocina, ¡y a la mesa!",
+  "gap": 0.4,
+  "pausa": 0.4,
+  "son": []
+ },
+ {
+  "id": "s14",
+  "t": "¿Y tú? ¿A, pruebas la papa de quinientos años, o B, te quedas con las papas fritas? Comenta tu letra.",
+  "gap": 0.12,
+  "son": []
+ }
+]

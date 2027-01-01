@@ -2,7 +2,7 @@
 # Lee guion.json (frases con "gap" opcional) y pista.json ({"plan":[[desde,hasta,tipo,{...}]], "cues":[[cuando,efecto,ganancia,{...}]]}).
 # Tiempos: número, "T:id" (inicio de frase), "E:id" (fin), "F:id:0.5" (fracción de la frase), con "+0.3"/"-0.2" opcional.
 # Escribe timeline.json y audio.wav. Todo sintetizado aquí (sin muestras de terceros).
-import json, sys, re, numpy as np, soundfile as sf
+import json, sys, re, os, numpy as np, soundfile as sf
 from scipy import signal
 d = sys.argv[1]; SR = 44100
 g = json.load(open(f'{d}/guion.json')); P = json.loads(re.sub(r'(?<=[\[:,\s-])\.(\d)', r'0.\1', open(f'{d}/pista.json').read()))
@@ -198,7 +198,9 @@ music = np.zeros(N); fx = np.zeros(N); amb = np.zeros(N); voice = np.zeros(N)
 NOTE = {'re': 73.42, 'mi': 82.41, 'fa': 87.31, 'sol': 98.0, 'la': 110.0, 'do': 65.41}
 # los cortes de imagen caen a mitad de la pausa entre frases (igual que «ini» en auto3d.js)
 CORTES = [(x['start'] + x['dur'] + y['start']) / 2 for x, y in zip(g, g[1:])]
+ACU = P.get('acustica', True) and os.path.exists('/usr/share/sounds/sf3/MuseScore_General_Full.sf3') and len(g) > 3 and not P.get('musica_propia')  # música tocada con instrumentos grabados (orquesta.py)
 for a, b, kind, o in P.get('plan', []):
+    if ACU and kind in ('pad', 'ostinato', 'drums', 'drone'): continue
     t0, t1 = tm(a), tm(b)
     if kind in ('ostinato', 'drums'): t0, t1 = (min(CORTES + [t], key=lambda c: (abs(c - t) > .4 or c == t, abs(c - t))) for t in (t0, t1))
     dd = t1 - t0; rel = [c - t0 for c in CORTES if t0 < c < t1]
@@ -209,9 +211,9 @@ for a, b, kind, o in P.get('plan', []):
     elif kind == 'drums': put(music, drums(dd, o.get('bpm', 104), o.get('pat', 'B0t0b0tt'), rel), t0, o.get('inten', .8) * gn)
     else: put(amb, noise_bed(dd + .3, kind), t0, gn)
 for cue in P.get('cues', []):
+    if ACU and cue[1] in ('sting', 'heartbeat', 'cannon', 'boom', 'bell', 'riser', 'tom', 'clash', 'trumpet', 'gunshot', 'jet', 'rocket'): continue  # los sintéticos puestos por plantilla se van: mandan las grabaciones
     at, name, gn = tm(cue[0]), cue[1], (cue[2] if len(cue) > 2 else 1); o = cue[3] if len(cue) > 3 else {}
     if not (cue[0] == 'T:s0' and name == 'riser' and P.get('golpes', True)): put(fx, SFX[name](o), at, gn)
-import os
 # Subida y golpe (truco de «risers + impacts»): uno en el primer corte de imagen y otro en LA revelación, donde la voz hace su pausa larga
 # (herramientas/giros.json: nº de frase, contando desde 0, para elegirla a mano; en pista.json, «golpes»: false para quitarlos). Los tiempos van a timeline.json para el rebote de cámara.
 GOLPES = []; hueco = np.ones(N)
@@ -219,12 +221,14 @@ if P.get('golpes', True) and len(g) > 3:
     TT = json.load(open(f'{d}/tomas.json')) if os.path.exists(f'{d}/tomas.json') else []; s = g[0]
     if os.path.exists(f'{d}/abre.js') or (TT and TT[0]['t'] < 1.9 and not TT[0]['o']):
         L = [s['start'] + x for x in s.get('pal') or [] if .85 < s['start'] + x < 1.75]; c0 = min(L, key=lambda x: abs(x - 1.2)) if L else 1.15
-        put(fx, sube(c0), 0, .75); put(fx, golpazo(1.4), c0 - .01, .8)
+        put(fx, sube(c0), 0, .35 if ACU else .75); put(fx, golpazo(1.4), c0 - .01, .45 if ACU else .8)
     n_ = len(g); gj = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../herramientas/giros.json'); gi = json.load(open(gj)).get(os.path.basename(os.path.normpath(d)).split('-')[0]) if os.path.exists(gj) else 0
     gi = gi or max(range(max(2, round(n_ * .4)), n_ - 1), key=lambda i: (round(g[i - 1].get('gap', .15), 2), -abs(i / n_ - .72)))
-    c1 = CORTES[gi - 1]; put(fx, sube(1.7), c1 - 1.74, .95); put(fx, golpazo(), c1 - .01, 1.1); GOLPES = [round(c1, 3)]
+    c1 = CORTES[gi - 1]; put(fx, sube(1.7), c1 - 1.74, .5 if ACU else .95); put(fx, golpazo(), c1 - .01, .65 if ACU else 1.1); GOLPES = [round(c1, 3)]
     a_, b_ = int((c1 - .16) * SR), int(c1 * SR); hueco[a_:b_] = .12; hueco = signal.fftconvolve(hueco, np.hanning(int(.05 * SR)) / np.hanning(int(.05 * SR)).sum(), 'same'); hueco[:SR // 10] = 1; hueco[-SR // 10:] = 1
     print('giro en la frase', gi, f'({c1:.1f} s):', g[gi]['t'][:60])
+PANT_GENTE = [('corre', 'correr'), ('escribe', 'pluma'), ('golpea', 'martillo'), ('tumbado', 'ronquido'), ('salta', 'resorte'), ('cae$', 'golpe'), ('camina|empuja', 'pasos'), ('llor', 'llanto'), ('ríe|risa|carcaj', 'risa'), ('susto|sorpresa|asombro', 'asombro'), ('miedo|tiembla', 'latido')]
+PANT_OBJ = [(r'^(barco|bote|balsa|kayak|canoa|lancha|huascar)', 'remo'), (r'^(ola|iceberg|hielos)', 'mar'), ('^fuego|^pavesas|^antorcha', 'llama'), ('^casa|^castillo|^anden|^tienda$', 'puerta'), ('^(luna|lampara$|carpa)', 'noche'), ('^(carta|mapa|periodico|visado|multa|calendario)', 'papel'), ('^(libro|braille)', 'libro'), ('^bandera', 'tela'), ('^(oro|cofre|moneda|corona|sello)', 'moneda'), ('^(roca|muro|estatua|moai|polvo|pedazos)', 'roca'), ('^(tumba|lapida|templo)', 'campana'), ('^(barril|maleta|acuestas|sacos?)', 'golpe'), ('^caballo', 'galope'), ('^(coche|tanque|transito)', 'motor'), ('^perro', 'perro'), ('^gato', 'gato'), ('^(rata|colas)', 'rata'), ('^(vaca|cabra|cerdo|buey)', 'vaca'), ('^(oso|cachalote|elefante)', 'rugido'), ('^(radio|morse)', 'radio'), ('^(telefono)', 'telefono'), ('^(paracaidas|monte|nube|globo|montgolfier|vela)', 'viento'), ('^(vapor|gas|eter|humo)', 'aire'), ('^copa', 'copa'), ('^(taza|cubo|balde|inodoro)', 'verter'), ('^explosion', 'boom'), ('^canon', 'canon'), ('^rejas', 'reja'), ('^(computadora)', 'teclas'), ('^(relojito|reloj)', 'reloj'), ('^(caza|bimotor|avion)', 'avion'), ('^(jet|cohete|capsula|modulo)', 'cohete'), ('^(tren)', 'tren'), ('^(arbol|palma|pino)', 'pajaros'), ('^(sal$|arena)', 'sal'), ('^(boton|palanca|elev|bobina|maqueta|catapulta)', 'palanca'), ('^(campeon|trofeo)', 'publico'), ('^(manzana|pasteles|dulces)', 'morder'), ('^(submarino|pez|periscopio)', 'burbujas'), ('^(vesubio)', 'trueno'), ('^(mesa|silla)', 'toc'), ('^interrogacion', 'pop'), ('^(vaso_caida)', 'cristal')]
 # sonidos reales (CC0, motor/muestras): suenan en la palabra que los nombra. Como mucho dos por frase y cada uno dos veces por vídeo, nunca pegados.
 MU = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'muestras'); usados, ult = {}, -9; HECHOS = []
 def tpal(s, c):  # segundo en que se dice la palabra que empieza en la letra c: medido (voz_sola.py) o, si no, calculado por letras
@@ -234,10 +238,13 @@ def arranque(x, sr):  # cuándo empieza a oírse una muestra (−20 dB bajo su p
     e = np.abs(x if x.ndim == 1 else x.mean(1)); q = np.nonzero(e > e.max() * .1)[0]; return min(.4, q[0] / sr) if len(q) else 0
 if P.get('muestras', True) and os.path.exists(f'{MU}/lista.json'):
     LM = json.load(open(f'{MU}/lista.json')); antes = ''
+    _sj = f'{MU}/../../herramientas/sonidos.json'; _el = json.load(open(_sj)).get(os.path.basename(os.path.normpath(d)).split('-')[0], {}) if ACU and os.path.exists(_sj) else {}
+    for i_, s in enumerate(g):
+        if str(i_) in _el: s['son'] = _el[str(i_)]  # elegidos a mano, palabra por palabra
     for s in g:
         if s.get('voz') == 'N' and antes != 'N' and not usados.get('noticias'): HECHOS.append((max(0, s['start'] - .12), 'noticias')); usados['noticias'] = 1; ult = s['start']
         antes = s.get('voz'); t_ = s['t']; H = []
-        if 'son' in s:  # sonidos elegidos a mano en la ficha
+        if s.get('son'):  # sonidos elegidos a mano en la ficha
             for w_, n_ in s['son']:
                 p_ = t_.lower().find(w_.lower())
                 if p_ < 0 or n_ not in LM: print('SONIDO MAL', s['id'], w_, n_); continue
@@ -249,15 +256,25 @@ if P.get('muestras', True) and os.path.exists(f'{MU}/lista.json'):
         k_ = 0
         for at, n_ in sorted(H):
             if k_ < 2 and usados.get(n_, 0) < LM[n_].get('max', 2) and at - ult > 1.1: HECHOS.append((max(0, at - .05), n_)); usados[n_] = usados.get(n_, 0) + 1; ult = at; k_ += 1
+    # lo que se ve también suena: si una escena se queda muda, su objeto o su gesto pone el sonido (las referencias llevan 11-14 por vídeo)
+    try: ES = json.loads(open(f'{d}/ep.js').read().split('=', 1)[1].strip().rstrip(';'))['escenas']
+    except Exception: ES = []
+    for s, e_ in zip(g, ES):
+        a_, z_ = s['start'], s['start'] + s['dur']
+        if any(a_ - .2 <= at < z_ for at, _ in HECHOS) or (GOLPES and min(abs(a_ - q) for q in GOLPES) < .6): continue
+        c_ = [n_ for r_, n_ in PANT_GENTE for w in e_.get('gente', []) if re.search(r_, ' '.join(map(str, w[4:6])))] + [n_ for o in e_.get('obj', []) for r_, n_ in PANT_OBJ if re.search(r_, o[0])]
+        c_ = [n_ for n_ in c_ if n_ in LM and usados.get(n_, 0) < (1 if n_ in ('risa', 'asombro', 'grito', 'suspiro') else 2)]
+        if c_: n_ = min(c_, key=lambda q: (usados.get(q, 0), c_.index(q))); HECHOS.append((a_ + min(.45, s['dur'] * .15), n_)); usados[n_] = usados.get(n_, 0) + 1
+    HECHOS.sort()
     for at, n_ in HECHOS: x_, r_ = sf.read(f'{MU}/{n_}.ogg'); put(fx, x_, max(0, at - arranque(x_, r_)), LM[n_]['v'] * 1.5)
     print('sonidos', ' '.join(f'{n_}@{at:.1f}' for at, n_ in HECHOS))
 # cortes dentro de la frase (render.mjs --tomas): un soplo muy corto, y un toque cuando aparece el objeto que nombra la voz
 if os.path.exists(f'{d}/tomas.json'):
     for c in json.load(open(f'{d}/tomas.json')):
-        put(fx, whoosh(.2), c['t'] - .1, .3)
-        if c['o']: put(fx, tom(92, .16, .16), c['t'] + .02, .3)
+        put(fx, whoosh(.2), c['t'] - .1, .12 if ACU else .3)
+        if c['o'] and not ACU: put(fx, tom(92, .16, .16), c['t'] + .02, .3)
 if os.path.exists(f'{d}/cortes.json') and P.get('cortes', True):
-    for ct in json.load(open(f'{d}/cortes.json')): put(fx, whoosh(.32), ct - .2, .45); put(fx, tom(48, .35, .2), ct, .35)
+    for ct in json.load(open(f'{d}/cortes.json')): put(fx, whoosh(.32), ct - .2, .16 if ACU else .45); put(fx, tom(48, .35, .2), ct, .12 if ACU else .35)
 for s in g:
     v, sr = sf.read(f"{d}/voz/{s['id']}.wav"); v = signal.resample_poly(v, SR, sr); put(voice, v, s['start'])
 if P.get('reverb', .18):  # sala: cola corta sobre efectos y ambiente
@@ -275,9 +292,17 @@ cama = (music * BED + amb * P.get('amb', .3) * BED) * duck * hueco
 habla = hold > .08
 if habla.any():  # garantía: durante la narración el fondo queda al menos 16 dB por debajo de la voz
     rv = np.sqrt((voice[habla] ** 2).mean()); rb = np.sqrt((cama[habla] ** 2).mean()) + 1e-9; cama *= min(1, rv * 10 ** (-P.get('margen', 16) / 20) / rb)
-mix = voice + cama + fx * .6 * (1 - .8 * (1 - duck))
+if ACU:  # la orquesta va en estéreo, con un hueco donde vive la voz (1,2-4 kHz) y como mínimo «margen» dB por debajo mientras se habla
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import orquesta
+    EST = P.get('musica') or orquesta.elige(d, g); mu = orquesta.toca(TOTAL, CORTES, GOLPES[0] if GOLPES else CORTES[int(len(CORTES) * .7)], EST, sum(map(ord, os.path.basename(os.path.normpath(d)))))
+    mu = mu[:N]; mu = np.stack([hp(c - .45 * bp(c, 1200, 4000), 60) for c in mu.T], 1) * (duck * (.25 + .75 * hueco))[:, None]
+    if habla.any(): mu *= np.sqrt((voice[habla] ** 2).mean()) * 10 ** (-P.get('margen_musica', 15.5) / 20) / (np.sqrt((mu[habla].mean(1) ** 2).mean()) + 1e-9)
+    print('música', EST)
+mix = voice + cama + fx * (.75 if ACU else .6) * (1 - (.6 if ACU else .8) * (1 - duck))
 dl = int(.012 * SR); wide = np.concatenate([np.zeros(dl), (amb * .2 * duck + fx * .12)[:-dl]])
-out = np.stack([mix + wide, mix - wide], 1); f = int(.4 * SR); out[-f:] *= np.linspace(1, 0, f)[:, None]
+out = np.stack([mix + wide, mix - wide], 1)
+if ACU: out = out + mu
+f = int(.4 * SR); out[-f:] *= np.linspace(1, 0, f)[:, None]
 pk = np.abs(out).max(); out = out / pk * .95 if pk > .95 else out
 # envolvente de la voz a 30 fps (0–9) para que las bocas se muevan al ritmo de lo que se dice
 ev = lp(np.abs(voice), 14)[::SR // 30]; ev = np.clip(ev / (np.percentile(ev[ev > 1e-4], 95) + 1e-9) * 9, 0, 9).round().astype(int) if (ev > 1e-4).any() else ev.astype(int)
