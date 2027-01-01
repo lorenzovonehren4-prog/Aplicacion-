@@ -2,41 +2,163 @@
  {
   "id": "s0",
   "t": "Este astrónomo esperó ocho años para ver a Venus, y le salió todavía peor.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.48,
+  "pal": [
+   0,
+   0.2,
+   0.7,
+   1.08,
+   1.54,
+   1.78,
+   2.04,
+   2.22,
+   2.3,
+   2.48,
+   2.96,
+   3.08,
+   3.46,
+   3.96
+  ]
  },
  {
   "id": "s1",
   "t": "En ese tiempo recorrió islas, dibujó mapas y estudió los vientos.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.93,
+  "pal": [
+   0,
+   0.15,
+   0.31,
+   0.55,
+   1.05,
+   1.87,
+   2.21,
+   2.67,
+   2.99,
+   3.31,
+   3.47
+  ]
  },
  {
   "id": "s2",
   "t": "Y hasta construyó un observatorio en la India, sólo para ese día.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.29,
+  "pal": [
+   0,
+   0.11,
+   0.31,
+   0.85,
+   0.95,
+   1.51,
+   1.65,
+   1.75,
+   1.99,
+   2.51,
+   2.73,
+   2.93
+  ]
  },
  {
   "id": "s3",
   "t": "Por fin llegó la mañana que estaba esperando.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 2.52,
+  "pal": [
+   0.06,
+   0.4,
+   0.68,
+   0.92,
+   1.12,
+   1.42,
+   1.68,
+   1.96
+  ]
  },
  {
   "id": "s4",
   "t": "Y una nube tapó el Sol, justo mientras pasaba Venus.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.13,
+  "pal": [
+   0,
+   0.14,
+   0.34,
+   0.62,
+   1.08,
+   1.24,
+   1.42,
+   1.94,
+   2.22,
+   2.78
+  ]
  },
  {
   "id": "s5",
   "t": "Después tardó más de dos años en volver a Francia.",
-  "gap": 0.2
+  "gap": 0.38,
+  "dur": 2.46,
+  "pal": [
+   0,
+   0.29,
+   0.79,
+   1.03,
+   1.17,
+   1.35,
+   1.57,
+   1.75,
+   1.91,
+   2.05
+  ]
  },
  {
   "id": "s6",
   "t": "Y cuando llegó, lo daban por muerto. Su familia se estaba repartiendo la herencia, y otro tenía su puesto.",
-  "gap": 0.2
+  "gap": 0.43,
+  "dur": 5.71,
+  "pal": [
+   0,
+   0.09,
+   0.29,
+   0.59,
+   0.99,
+   1.25,
+   1.41,
+   2.11,
+   2.31,
+   2.65,
+   2.85,
+   3.09,
+   3.57,
+   3.69,
+   3.97,
+   4.51,
+   4.71,
+   5.15,
+   5.35
+  ]
  },
  {
   "id": "s7",
   "t": "Al final recuperó el puesto, y se casó. ¿Tú habrías esperado esos ocho años?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 4.54,
+  "pal": [
+   0,
+   0.21,
+   0.47,
+   0.97,
+   1.03,
+   1.27,
+   1.65,
+   1.77,
+   2.59,
+   2.71,
+   3.01,
+   3.45,
+   3.65,
+   4.17
+  ]
  }
 ]

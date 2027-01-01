@@ -77,7 +77,7 @@ EP('w28-gimli','1983','AVIÓN SIN GASOLINA','Un avión sin combustible por confu
 ("¿Cómo pasó? Cuando lo cargaron, confundieron las libras con los kilos, y llevaba la mitad.",'interior:sala','cara,lado','medidor 0 -1.6 1','obrero -2 .5 25 sorpresa; ingeniero 2 .5 -25 alarma piensa','LIBRAS O KILOS'),
 ("Pero tuvieron mucha suerte, porque el comandante sabía volar planeadores. Y les hacía falta una pista.",'campo:tarde','cara,orbita','jet 0 -10 .8 @7','capitan 0 .2 0 alivio saluda','PLANEADORES'),
 ("Apuntó a una base militar vieja. Pero ahora era un circuito de carreras, y estaba llena de familias.",'campo:dia','dron,cerca','pista 0 0 1; coche -2 -5 .8; coche 2.4 -7 .8','hombre -1.6 .6 20 sorpresa; nino 0 .9 0 alarma señala; mujer 1.6 .6 -20 alarma','¡HAY GENTE!'),
-("Aterrizó sin motores, arrastrando la nariz del avión, y no murió nadie.",'campo:tarde','baja,amplio','pista 0 0 1; jetnariz -2.6 -3 1 >4,0,0','','¡TODOS VIVOS!','shake'),
+("Aterrizó sin motores, arrastrando la nariz del avión, y no murió nadie.",'campo:tarde','baja,amplio','pista 0 -3.4 1; jetnariz -2.6 -3 1 >4,0,0','','¡TODOS VIVOS!','shake'),
 ("Y ese avión, el que se quedó sin combustible, siguió volando unos veinticinco años más.",'cielo:dia','heroe,amplio','jet 0 -3 1 @2.8','','25 AÑOS MÁS'),
 ])
 EP('w29-caramelos','1948','LLUVIA DE CHOCOLATE','El piloto que bombardeó Berlín con chocolate 🍫',['PBS American Experience: Gail Halvorsen','Smithsonian Magazine: The Berlin Candy Bomber','U.S. Air Force: Candy Bomber'],[
