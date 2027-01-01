@@ -138,5 +138,125 @@
 "falla": "La animación se ve genérica y el inicio es demasiado lento y aburrido.",
 "arreglo": "Empieza con el terremoto ocurriendo y el dragón soltando la bola inmediatamente.",
 "modelo": "gemini-3.1-flash-lite"
+},
+"y26-aceite-mar": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 5,
+"frase": 7,
+"falla": "La animación se ve barata y el texto es demasiado lento y aburrido.",
+"arreglo": "Muestra el estanque calmándose instantáneamente con el aceite y luego explica el porqué rápidamente.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"y27-rizo": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 5,
+"frase": 3,
+"falla": "La animación se ve barata y el título es genérico y poco interesante.",
+"arreglo": "Empieza con el momento del impacto o una reacción exagerada para generar curiosidad inmediata.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"y30-sal": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 5,
+"frase": 4,
+"falla": "La animación se ve muy genérica, barata y el ritmo es algo lento.",
+"arreglo": "Empieza con el cuchillo cortando la cuerda inmediatamente para generar impacto visual desde cero.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"anticitera": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 4,
+"frase": 5,
+"falla": "Estética visual muy infantil, genérica y poco atractiva para un adulto cansado.",
+"arreglo": "Mostrar el objeto real antiguo en primer plano con un texto impactante y dinámico.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"cannas": {
+"se_quedan": 15,
+"entiendo_en": 2,
+"curiosidad": 3,
+"imagen": 2,
+"frase": 2,
+"falla": "Estética infantil aburrida, texto genérico y ritmo demasiado lento para un short.",
+"arreglo": "Muestra una recreación impactante de la batalla real en el primer segundo, sin texto.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"carne-picada": {
+"se_quedan": 35,
+"entiendo_en": 1,
+"curiosidad": 7,
+"imagen": 4,
+"frase": 6,
+"falla": "La estética de dibujo animado infantil no encaja con un tema histórico.",
+"arreglo": "Usar imágenes reales de archivo o una ilustración más seria y cinematográfica al inicio.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"cleopatra": {
+"se_quedan": 35,
+"entiendo_en": 2,
+"curiosidad": 7,
+"imagen": 4,
+"frase": 6,
+"falla": "La estética de dibujo animado infantil no encaja con el dato histórico.",
+"arreglo": "Muestra una imagen real de Cleopatra junto a la pirámide con texto impactante.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"e01-colon-vikingos": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 3,
+"falla": "La estética es de dibujo animado infantil y el tema es muy trillado.",
+"arreglo": "Empieza con una imagen real impactante o un dato histórico polémico y visualmente dinámico.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"e03-cascos-vikingos": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 3,
+"falla": "La animación es muy básica, parece contenido infantil de baja calidad visual.",
+"arreglo": "Muestra una imagen real de un casco vikingo histórico para generar contraste inmediato.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"e04-tierra-redonda": {
+"se_quedan": 28,
+"entiendo_en": 2,
+"curiosidad": 4,
+"imagen": 3,
+"frase": 2,
+"falla": "El texto es repetitivo, aburrido y la imagen parece generada por IA barata.",
+"arreglo": "Muestra una imagen impactante de Colón y una pregunta intrigante sobre un mito histórico.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"e05-gran-muralla": {
+"se_quedan": 15,
+"entiendo_en": 1,
+"curiosidad": 2,
+"imagen": 3,
+"frase": 2,
+"falla": "Es un mito muy trillado, la imagen parece un dibujo barato y aburrido.",
+"arreglo": "Muestra un astronauta real o una toma satelital impactante con un dato menos conocido.",
+"modelo": "gemini-3.1-flash-lite"
+},
+"e06-vomitorios": {
+"se_quedan": 28,
+"entiendo_en": 1,
+"curiosidad": 6,
+"imagen": 3,
+"frase": 4,
+"falla": "La animación es muy básica, parece contenido infantil de baja calidad visual.",
+"arreglo": "Empieza con una imagen real impactante del Coliseo y un texto grande llamativo.",
+"modelo": "gemini-3.1-flash-lite"
 }
 }
