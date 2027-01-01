@@ -2,41 +2,168 @@
  {
   "id": "s0",
   "t": "El primer humano que salió al espacio no podía volver a entrar.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 3.32,
+  "pal": [
+   0,
+   0.12,
+   0.36,
+   0.68,
+   0.84,
+   1.08,
+   1.16,
+   1.52,
+   2.0,
+   2.4,
+   2.68,
+   2.9
+  ]
  },
  {
   "id": "s1",
   "t": "Y todavía no lo sabía. Afuera, todo iba perfecto.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.15,
+  "pal": [
+   0,
+   0.1,
+   0.4,
+   0.64,
+   0.76,
+   1.46,
+   2.2,
+   2.32,
+   2.6
+  ]
  },
  {
   "id": "s2",
   "t": "Alexéi Leonov flotó doce minutos, atado a la nave con un cable.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.72,
+  "pal": [
+   0,
+   0.53,
+   0.93,
+   1.35,
+   1.65,
+   2.37,
+   2.69,
+   2.75,
+   2.85,
+   3.05,
+   3.21,
+   3.35
+  ]
  },
  {
   "id": "s3",
   "t": "Pero en el vacío, su traje se empezó a inflar como un globo.",
-  "gap": 0.2
+  "gap": 0.3,
+  "dur": 3.03,
+  "pal": [
+   0,
+   0.14,
+   0.26,
+   0.34,
+   0.68,
+   1.0,
+   1.3,
+   1.42,
+   1.84,
+   1.88,
+   2.2,
+   2.44,
+   2.64
+  ]
  },
  {
   "id": "s4",
   "t": "Se puso tan duro, que ya no podía meterse por la entrada.",
-  "gap": 0.2
+  "gap": 0.19,
+  "dur": 2.91,
+  "pal": [
+   0.03,
+   0.25,
+   0.47,
+   0.75,
+   1.01,
+   1.31,
+   1.45,
+   1.53,
+   1.79,
+   2.25,
+   2.39,
+   2.51
+  ]
  },
  {
   "id": "s5",
   "t": "Y en unos cinco minutos, se iba a quedar a oscuras.",
-  "gap": 0.2
+  "gap": 0.27,
+  "dur": 2.71,
+  "pal": [
+   0.03,
+   0.23,
+   0.31,
+   0.47,
+   0.77,
+   1.15,
+   1.53,
+   1.67,
+   1.81,
+   1.99,
+   2.17
+  ]
  },
  {
   "id": "s6",
   "t": "Podía soltar un poco de oxígeno por una válvula, pero era muy peligroso.",
-  "gap": 0.2
+  "gap": 0.44,
+  "dur": 3.67,
+  "pal": [
+   0.01,
+   0.37,
+   0.65,
+   0.81,
+   0.93,
+   1.09,
+   1.53,
+   1.67,
+   1.81,
+   2.35,
+   2.55,
+   2.77,
+   3.07
+  ]
  },
  {
   "id": "s7",
   "t": "¿Tú qué harías? ¿A, avisar a la Tierra, o B, abrir la válvula? Comenta tu letra, y mira la parte dos.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 6.38,
+  "pal": [
+   0,
+   0.1,
+   0.22,
+   0.98,
+   1.54,
+   1.8,
+   1.88,
+   1.96,
+   2.54,
+   2.78,
+   3.26,
+   3.5,
+   3.64,
+   3.96,
+   4.72,
+   4.88,
+   5.26,
+   5.42,
+   5.66,
+   5.78,
+   5.96
+  ]
  }
 ]

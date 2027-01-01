@@ -2,41 +2,173 @@
  {
   "id": "s0",
   "t": "Esta periodista dio la vuelta al mundo sola, con una sola maleta.",
-  "gap": 0.25
+  "gap": 0.14,
+  "dur": 4.34,
+  "pal": [
+   0,
+   0.26,
+   0.84,
+   1.26,
+   1.46,
+   1.76,
+   2.02,
+   2.22,
+   2.66,
+   3.08,
+   3.44,
+   3.74
+  ]
  },
  {
   "id": "s1",
   "t": "Su jefe le había dicho que eso sólo lo podía hacer un hombre.",
-  "gap": 0.2
+  "gap": 0.2,
+  "dur": 3.35,
+  "pal": [
+   0.06,
+   0.33,
+   0.61,
+   0.77,
+   0.91,
+   1.13,
+   1.33,
+   1.61,
+   2.07,
+   2.25,
+   2.53,
+   2.81,
+   2.95
+  ]
  },
  {
   "id": "s2",
   "t": "Y ella quería ganarle a un personaje de novela, que tardó ochenta días.",
-  "gap": 0.2
+  "gap": 0.18,
+  "dur": 4.48,
+  "pal": [
+   0.06,
+   0.32,
+   0.56,
+   0.9,
+   1.38,
+   1.52,
+   1.64,
+   2.14,
+   2.3,
+   2.7,
+   2.96,
+   3.32,
+   3.82
+  ]
  },
  {
   "id": "s3",
   "t": "En Francia se desvió para conocer a Julio Verne, el autor del libro.",
-  "gap": 0.2
+  "gap": 0.21,
+  "dur": 3.77,
+  "pal": [
+   0.06,
+   0.3,
+   0.68,
+   0.9,
+   1.28,
+   1.44,
+   1.8,
+   1.94,
+   2.28,
+   2.86,
+   2.9,
+   3.18,
+   3.42
+  ]
  },
  {
   "id": "s4",
   "t": "Y siguió en barco y en tren: Egipto, Ceilán, Hong Kong y Japón. Pero no iba sola en esto.",
-  "gap": 0.2
+  "gap": 0.23,
+  "dur": 6.51,
+  "pal": [
+   0.06,
+   0.32,
+   0.64,
+   0.8,
+   1.18,
+   1.34,
+   1.5,
+   2.08,
+   2.6,
+   3.56,
+   3.68,
+   3.94,
+   4.24,
+   5.12,
+   5.36,
+   5.56,
+   5.74,
+   6.02,
+   6.18
+  ]
  },
  {
   "id": "s5",
   "t": "En Hong Kong se entera de algo: otra periodista le está haciendo una carrera, al revés. ¿Quién ganó?",
-  "gap": 0.2
+  "gap": 0.35,
+  "dur": 6.19,
+  "pal": [
+   0.06,
+   0.28,
+   0.46,
+   0.78,
+   0.92,
+   1.22,
+   1.4,
+   1.64,
+   2.36,
+   2.88,
+   3.04,
+   3.3,
+   3.62,
+   3.9,
+   4.58,
+   4.74,
+   5.66,
+   5.88
+  ]
  },
  {
   "id": "s6",
   "t": "Nellie Bly llegó en setenta y dos días, y le ganó por cuatro.",
-  "gap": 0.2
+  "gap": 0.5,
+  "dur": 3.94,
+  "pal": [
+   0,
+   0.48,
+   0.76,
+   1.06,
+   1.26,
+   1.603,
+   1.689,
+   1.86,
+   2.38,
+   2.76,
+   2.86,
+   3.2,
+   3.38
+  ]
  },
  {
   "id": "s7",
   "t": "¿Tú qué meterías en una sola maleta?",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 2.23,
+  "pal": [
+   0,
+   0.2,
+   0.46,
+   0.96,
+   1.18,
+   1.38,
+   1.68
+  ]
  }
 ]

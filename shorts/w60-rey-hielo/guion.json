@@ -2,41 +2,185 @@
  {
   "id": "s0",
   "t": "Todos se rieron de este hombre, porque quería vender hielo en el Caribe.",
-  "gap": 0.25
+  "gap": 0.09,
+  "dur": 3.26,
+  "pal": [
+   0,
+   0.22,
+   0.388,
+   0.78,
+   0.9,
+   1.1,
+   1.34,
+   1.68,
+   1.98,
+   2.2,
+   2.6,
+   2.7,
+   2.8
+  ]
  },
  {
   "id": "s1",
   "t": "Y al principio tenían razón: el hielo llegó, y nadie se lo compró.",
-  "gap": 0.2
+  "gap": 0.25,
+  "dur": 3.9,
+  "pal": [
+   0.06,
+   0.23,
+   0.31,
+   0.63,
+   1.09,
+   1.77,
+   1.91,
+   2.21,
+   2.43,
+   2.83,
+   3.25,
+   3.41,
+   3.51
+  ]
  },
  {
   "id": "s2",
   "t": "Se llenó de deudas, y lo metieron a la cárcel varias veces. ¿Y cómo lo arregló?",
-  "gap": 0.2
+  "gap": 0.22,
+  "dur": 4.29,
+  "pal": [
+   0.06,
+   0.3,
+   0.52,
+   0.62,
+   1.12,
+   1.24,
+   1.32,
+   1.6,
+   1.72,
+   1.8,
+   2.16,
+   2.5,
+   3.42,
+   3.58,
+   3.76,
+   3.9
+  ]
  },
  {
   "id": "s3",
   "t": "Cortaba hielo de los lagos, y lo tapaba con aserrín para que no se derritiera.",
-  "gap": 0.2
+  "gap": 0.18,
+  "dur": 3.98,
+  "pal": [
+   0.06,
+   0.53,
+   0.97,
+   1.03,
+   1.17,
+   1.57,
+   1.75,
+   1.87,
+   2.15,
+   2.35,
+   2.73,
+   2.93,
+   3.09,
+   3.29,
+   3.43
+  ]
  },
  {
   "id": "s4",
   "t": "Y a los bares se lo regalaba, hasta que la gente se acostumbró a las bebidas frías.",
-  "gap": 0.2
+  "gap": 0.21,
+  "dur": 4.06,
+  "pal": [
+   0.06,
+   0.27,
+   0.33,
+   0.47,
+   0.71,
+   0.83,
+   0.91,
+   1.33,
+   1.73,
+   1.87,
+   1.97,
+   2.17,
+   2.35,
+   2.85,
+   2.93,
+   3.09,
+   3.41
+  ]
  },
  {
   "id": "s5",
   "t": "Entonces hizo lo imposible: mandó un barco de hielo hasta la India.",
-  "gap": 0.2
+  "gap": 0.23,
+  "dur": 4.24,
+  "pal": [
+   0.06,
+   0.6,
+   0.88,
+   1.02,
+   2.08,
+   2.36,
+   2.5,
+   2.86,
+   2.98,
+   3.32,
+   3.6,
+   3.78
+  ]
  },
  {
   "id": "s6",
   "t": "Cuatro meses cruzando el calor, y al llegar, todavía quedaban unas cien toneladas.",
-  "gap": 0.2
+  "gap": 0.47,
+  "dur": 4.77,
+  "pal": [
+   0,
+   0.43,
+   0.87,
+   1.41,
+   1.51,
+   2.13,
+   2.15,
+   2.25,
+   2.49,
+   3.01,
+   3.49,
+   3.67,
+   4.03
+  ]
  },
  {
   "id": "s7",
   "t": "Frederic Tudor murió rico. Y seguro que más de uno de los que se rieron, acabó pidiendo la bebida con hielo.",
-  "gap": 0.12
+  "gap": 0.12,
+  "dur": 6.0,
+  "pal": [
+   0,
+   0.47,
+   0.87,
+   1.35,
+   2.17,
+   2.29,
+   2.59,
+   2.79,
+   2.97,
+   3.15,
+   3.31,
+   3.45,
+   3.55,
+   3.67,
+   3.77,
+   4.07,
+   4.63,
+   5.01,
+   5.13,
+   5.47,
+   5.61
+  ]
  }
 ]
