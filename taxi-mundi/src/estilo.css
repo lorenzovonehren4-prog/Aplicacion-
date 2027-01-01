@@ -193,3 +193,21 @@ input[type=range] { accent-color: var(--sol); width: 170px; height: 44px; pointe
 .tactil #pista { bottom: auto; top: 262px; } .tactil #dice { bottom: auto; top: 300px; }
 .cred { columns: 2 320px; padding-left: 18px; font-size: 13px; max-height: 46vh; overflow: auto; }
 .cred li { break-inside: avoid; margin-bottom: 5px; }
+
+/* metas del día */
+.metas { display: grid; gap: 8px; }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; }
+.meta .num { color: var(--sol); font-weight: 700; }
+.meta .barrita { flex: 0 0 100%; height: 6px; background: #140a26; }
+.meta .barrita i { display: block; height: 100%; background: var(--rosa); transform-origin: 0 0; }
+.meta.ya .barrita i { background: var(--menta); } .meta.ya .num { color: var(--menta); }
+
+/* modo foto */
+.enfoto #avisos { display: none; }
+#foto { cursor: grab; touch-action: none; }
+#foto:active { cursor: grabbing; }
+#foto .pist { position: absolute; top: 14px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px); background: var(--panel); border-radius: 12px; padding: 8px 16px; pointer-events: none; text-align: center; }
+#foto .bar { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 24px); display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; background: var(--panel); border-radius: 14px; padding: 10px 14px; cursor: default; }
+#foto .lente { display: flex; align-items: center; gap: 8px; } #foto .lente input { width: 110px; pointer-events: auto; }
+#foto .ulti { position: absolute; right: 16px; top: 64px; display: grid; gap: 6px; width: 220px; pointer-events: none; text-align: right; text-shadow: 0 1px 3px rgba(20, 8, 36, .85); font-weight: 650; }
+#foto .ulti canvas { width: 100%; border: 4px solid var(--crema); border-radius: 4px; }

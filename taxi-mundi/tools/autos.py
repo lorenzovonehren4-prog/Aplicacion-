@@ -34,54 +34,56 @@ def pegar(m,bv,cx,cy,w,h,eje,col,code=LISO,nx=8,ny=2,off=.012,curva=0,inc=0,bord
             if cel: f=lambda a,b:(cel[0]+(cel[2]-cel[0])*(1-a if flip else a),cel[1]+(cel[3]-cel[1])*b); uv=[f(i/nx,j/ny),f((i+1)/nx,j/ny),f((i+1)/nx,(j+1)/ny),f(i/nx,(j+1)/ny)]
             if flip: q=q[::-1]; uv=uv and uv[::-1]
             m.f(q,col,code,uv,50,.5)
-def cabina(est,lev,techo,pilares,col_vidrio='#3a3350',abierta=False):
+def cabina(est,lev,techo,pilares,tapa=0):
     """est: (y, z base, z techo, medio ancho base, medio ancho techo). Devuelve malla con techo pintado y vidrio."""
     V=[];F=[];K=[];n=len(est);r=10
     for (y,zb,zt,wb,wt) in est:
         V+=[Vector(p) for p in[(-wb,y,zb),(-(wb*.55+wt*.45),y,zb+(zt-zb)*.55),(-wt,y,zt-.1*(zt-zb)),(-wt*.88,y,zt-.005),(-wt*.45,y,zt+.02),(wt*.45,y,zt+.02),(wt*.88,y,zt-.005),(wt,y,zt-.1*(zt-zb)),(wb*.55+wt*.45,y,zb+(zt-zb)*.55),(wb,y,zb)]]
     for i in range(n-1):
         for j in range(r-1):
-            a=i*r+j; F.append((a+1,a,a+r,a+r+1)); K.append(2 if (j in(2,3,4,5,6) and techo[i]) or (i in pilares and j not in(2,3,4,5,6)) else 3)
-    F.append(tuple(range(r))); K.append(3); F.append(tuple((n-1)*r+j for j in range(r))[::-1]); K.append(3)
+            a=i*r+j; F.append((a,a+1,a+r+1,a+r)); K.append(2 if (j in(2,3,4,5,6) and techo[i]) or (i in pilares and j not in(2,3,4,5,6)) else 3)
+    F.append(tuple(range(r))[::-1]); K.append(2 if tapa else 3); F.append(tuple((n-1)*r+j for j in range(r))); K.append(3)
     return subdividir(V,F,K,lev)
 def rueda(R=.34,A=.24,estilo=0,q=1):
-    m=M(); n=20 if q else 10
+    m=M(); n=20 if q else 10; bl=estilo==3
     m.cyl((-A/2,0,0),R*.93,.03,n,GOMA,r2=R,axis='x',cap=False); m.cyl((-A/2+.03,0,0),R,A-.06,n,GOMA,axis='x',cap=False); m.cyl((A/2-.03,0,0),R,.03,n,GOMA,r2=R*.93,axis='x',cap=False)
     for s in(-1,1):
-        o=M(); o.cyl((A/2,0,0),R*.93,-.012,n,GOMA,r2=R*.74,axis='x',cap=False); o.cyl((A/2-.012,0,0),R*.74,-.03,n,'#fbf1f0',METAL,r2=R*.66,axis='x',cap=False); o.f([(A/2-.045,math.cos(i/n*math.tau)*R*.66,math.sin(i/n*math.tau)*R*.66) for i in range(n)],'#b9aebf' if estilo==0 else '#2e2838',METAL)
-        ray=[9,5,6][estilo]
+        o=M(); (o.cyl((A/2,0,0),R*.93,-.004,n,GOMA,r2=R*.88,axis='x',cap=False),o.cyl((A/2-.004,0,0),R*.88,-.008,n,'#fff6ee',r2=R*.7,axis='x',cap=False)) if bl else o.cyl((A/2,0,0),R*.93,-.012,n,GOMA,r2=R*.74,axis='x',cap=False); o.cyl((A/2-.012,0,0),R*.74,-.03,n,'#fbf1f0',METAL,r2=R*.66,axis='x',cap=False); o.f([(A/2-.045,math.cos(i/n*math.tau)*R*.66,math.sin(i/n*math.tau)*R*.66) for i in range(n)],'#b9aebf' if estilo in(0,3) else '#2e2838',METAL)
+        ray=[9,5,6,0][estilo]
         for i in range(ray if q else 0):
             a=i/ray*math.tau; d=Vector((0,math.cos(a),math.sin(a))); p=Vector((0,-math.sin(a),math.cos(a))); w=R*(.085 if estilo==0 else .13); x=A/2-.02
             A0=d*R*.12+Vector((x,0,0)); B0=d*R*.7+Vector((x-.008,0,0)); o.f([A0-p*w*.7,B0-p*w,B0+p*w,A0+p*w*.7],'#fff6f4' if estilo!=1 else '#d8d2e4',METAL)
-        o.cyl((A/2-.03,0,0),R*.17,.025,10 if q else 6,'#ffffff',METAL,axis='x')
+        o.cyl((A/2-.03,0,0),R*(.5 if bl else .17),.035 if bl else .025,(14 if bl else 10) if q else 6,'#ffffff',METAL,r2=R*.2 if bl else None,axis='x')
         m.add(o,None if s==1 else Matrix.Rotation(math.pi,4,'Z'))
     for f in range(len(m.F)):
         p,c,k,uv,sm,ao=m.F[f]; m.F[f]=(p,c,k,uv,sm,0 if k==METAL else .3)
     return m
+def cilin(y,z,rr,x0,x1,q):
+    """cilindro para recortar un paso de rueda"""
+    V=[];n=20 if q else 12
+    for x in(x0,x1): V+=[Vector((x,y+math.cos(i/n*math.tau)*rr,z+math.sin(i/n*math.tau)*rr)) for i in range(n)]
+    F=[(i,(i+1)%n,n+(i+1)%n,n+i)[::-1] for i in range(n)]+[tuple(range(n)),tuple(range(n,2*n))[::-1]]; ob=objeto(V,F); bm=bmesh.new(); bm.from_mesh(ob.data); bmesh.ops.recalc_face_normals(bm,faces=bm.faces); bm.to_mesh(ob.data); bm.free(); return ob
 def ensamblar(E,q):
     """E: ficha del auto. q=1 detalle, q=0 versión lejana (pocos triángulos)."""
     limpiar(); lev=2 if q else 1; L,W=E['L'],E['W']; R=E['R']; m=M(); cortes=[]
-    def cilin(y,rr,hw):
-        V=[];n=20 if q else 12
-        for x in(-hw,hw): V+=[Vector((x,y+math.cos(i/n*math.tau)*rr,E['zr']+math.sin(i/n*math.tau)*rr)) for i in range(n)]
-        F=[(i,(i+1)%n,n+(i+1)%n,n+i)[::-1] for i in range(n)]+[tuple(range(n))[::-1][::-1],tuple(range(n,2*n))[::-1]]; ob=objeto(V,F); bm=bmesh.new(); bm.from_mesh(ob.data); bmesh.ops.recalc_face_normals(bm,faces=bm.faces); bm.to_mesh(ob.data); bm.free(); return ob
-    for y in(E['yf'],E['yr']): cortes.append(cilin(y,R*1.17,W))
+    EJ=(E['yr'],) if E.get('tri') else (E['yf'],E['yr'])
+    for y in EJ: cortes+=[cilin(y,E['zr'],R*1.17,s*(W/2-.27),s*W,q) for s in(-1,1)] if E.get('bajo') else [cilin(y,E['zr'],R*1.17,-W,W,q)]   # bajo: el capó queda por debajo del paso de rueda
     if E.get('hueco') and q:
         x,y0,y1,z0,z1=E['hueco']; V=[Vector((a*x*(.94 if c==z0 else 1),b,c)) for c in(z0,z1) for a,b in((-1,y0),(1,y0),(1,y1),(-1,y1))]; cu=objeto(V,[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)]); bv=cu.modifiers.new('b','BEVEL'); bv.width=.1; bv.segments=3; cortes.append(cu)
     V,F,K=carroceria(L,W,E['est'],lev,E.get('faldon'),cortes); V,F,K=subdividir(V,F,K,lev,cortes)
     mats=[]; fal=E.get('faldon') or NEGRO
     for f,k in zip(F,K):
-        c=sum((V[i] for i in f),Vector())/len(f); dr=min(math.hypot(c.y-y,c.z-E['zr']) for y in(E['yf'],E['yr']))
+        c=sum((V[i] for i in f),Vector())/len(f); dr=min(math.hypot(c.y-y,c.z-E['zr']) for y in EJ)
         if dr<R*1.13: mats.append((hx(NEGRO),LISO))
         elif E.get('hueco') and q and abs(c.x)<E['hueco'][0]-.01 and E['hueco'][1]+.01<c.y<E['hueco'][2]-.01 and c.z<E['hueco'][4] and c.z<max(V[i].z for i in f)+.5 and dentro(c,E['hueco']): mats.append((hx(E.get('interior',CUERO)),LISO))
         elif E.get('dos') and c.z>E['dos'][0]: mats.append((hx(E['dos'][1]),LISO))
         elif k==1: mats.append((hx(fal),LISO) if E.get('faldon')!='pintura' else (hx('#e9dfe6'),PINTURA))
         else: mats.append((hx('#ffffff'),PINTURA))
     m.malla(V,F,mats,40); bv=m.bvh()
-    for y in(E['yf'],E['yr']):                                                # fondo del paso de rueda
+    for y in EJ:                                                              # fondo del paso de rueda
         for s in(-1,1): x=s*(W/2-.34); m.box(min(x,x-s*.02),y-R,E['zr']-R*.4,max(x,x-s*.02),y+R,E['zr']+R,NEGRO)
     if E.get('cab'):
-        Vc,Fc,Kc=cabina(E['cab'],lev if q else 1,E['techo'],E['pil']); tc=(hx(E['dos'][1]),LISO) if E.get('dos') else (hx('#ffffff'),PINTURA)
+        Vc,Fc,Kc=cabina(E['cab'],lev if q else 1,E['techo'],E['pil'],E.get('tapa',0)); tc=(hx(E['dos'][1]),LISO) if E.get('dos') else (hx('#ffffff'),PINTURA)
         m.malla(Vc,Fc,[tc if k==2 else (hx('#4a4264'),VIDRIO) for k in Kc],40)
     E['det'](m,bv,q); return m
 def dentro(c,h): x,y0,y1,z0,z1=h; return z0-.02<=c.z<z1-.02 and (abs(c.x)<x-.02)
@@ -168,11 +170,12 @@ def det_combi(m,bv,q):
         pegar(m,bv,s*.72,.92,.13,.3,'y-','#ff4a5c',STOP,2,3,.014); o=M(); o.cyl((0,0,0),.15,.05,14 if q else 8,'#fff4ee',METAL,axis='y'); o.cyl((0,.05,0),.12,.012,14 if q else 8,'#fff8de',NEON,axis='y'); r=bv.ray_cast(Vector((s*.56,6,.84)),Vector((0,-1,0))); m.add(o,T(s*.56,r[0].y-.03,.84))
         pegar(m,bv,s*.56,.62,.2,.07,'y+','#ffb04a',NEON,2,1,.016)
     for e in('y+','y-'): pegar(m,bv,0,.42,1.6,.13,e,'#fff4ee',METAL,8 if q else 3,1,.05)
+    b2=m.bvh(); pegar(m,b2,0,1.56,1.16,.5,'y-',NEGRO,LISO,8 if q else 3,4 if q else 1,.008); pegar(m,b2,0,1.56,1.06,.42,'y-','#4a4264',VIDRIO,8 if q else 3,4 if q else 1,.016)
     pegar(m,bv,0,.66,.42,.11,'y-','#ffffff',LISO,2,1,.015,cel=celda(1,7.75,1,.25)); pegar(m,bv,0,1.02,.3,.3,'y+','#fff4ee',METAL,4,4,.014); puertas(m,bv,(-.5,.5,1.25),.45,1.08); manijas(m,bv,(.66,-.36),.98); espejos(m,1.62,1.3,.84)
     m.box(-.62,-1.5,1.98,.62,.7,2.02,NEGRO)
     for i in range(5): y=-1.4+i*.5; m.box(-.64,y,2.02,.64,y+.05,2.06,'#c98a4a')
     m.box(-.5,-1.2,2.06,0,-.5,2.34,'#e0705f'); m.box(.05,-1.25,2.06,.5,-.7,2.26,'#6aa8c9'); m.box(-.4,-.3,2.06,.35,.3,2.3,'#e8b65a')
-COMBI=dict(L=4.5,W=1.82,R=.34,zr=.34,yf=1.36,yr=-1.34,dos=(1.02,'#fff3e6'),det=det_combi,
+COMBI=dict(L=4.5,tapa=1,W=1.82,R=.34,zr=.34,yf=1.36,yr=-1.34,dos=(1.02,'#fff3e6'),det=det_combi,
  est=[(-1,.46,.56,1.0,1.12,.78),(-.96,.34,.52,1.02,1.18,.88),(-.6,.28,.5,1.02,1.18,.91),(-.2,.27,.5,1.02,1.18,.91),(.3,.27,.5,1.02,1.18,.91),(.7,.28,.5,1.02,1.18,.91),(.93,.32,.52,1.0,1.16,.86),(1,.42,.56,.96,1.08,.74)],
  cab=[(-2.16,1.1,1.5,.8,.7),(-2.0,1.1,1.9,.86,.72),(-1.0,1.1,1.97,.88,.74),(-.86,1.1,1.97,.88,.74),(.3,1.1,1.98,.88,.74),(.44,1.1,1.98,.88,.74),(1.5,1.1,1.92,.87,.72),(1.95,1.1,1.56,.83,.72),(2.14,1.1,1.2,.78,.72)],techo=[1,1,1,1,1,1,0,0],pil=(0,2,4))
 def bus(q):

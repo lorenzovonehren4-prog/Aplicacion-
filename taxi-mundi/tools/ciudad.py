@@ -20,6 +20,22 @@ def ventana(m,x,z,w,h,cel,marco,q,g=.14,p=.12,rep=True,code=VENTANA,cm=LISO):
         m.quad((D[0],-p,D[1]),(C[0],-p,C[1]),(B[0],-p,B[1]),(A[0],-p,A[1]),marco,cm); m.quad((A[0],-p,A[1]),(B[0],-p,B[1]),(B[0],y,B[1]),(A[0],y,A[1]),marco,cm); m.quad((C[0],-p,C[1]),(D[0],-p,D[1]),(D[0],0,D[1]),(C[0],0,C[1]),marco,cm)
     if rep: m.box(x-w/2-g*1.6,-p*2,z-g-.12,x+w/2+g*1.6,0,z-g,marco,cm,skip='+y')
 def en_lado(m,o,w,d,lado): m.add(o,T(w/2,d/2,0,math.pi/2) if lado>0 else T(-w/2,d/2,0,-math.pi/2))
+def en_atras(m,o,w,d): m.add(o,T(0,d,0,math.pi))
+def vano(o,x,z,w,h,cel,marco,q,code=VENTANA):
+    """Ventana con marco simple: 12 triángulos de cerca, 2 de lejos."""
+    if q: o.box(x-w/2-.13,-.1,z-.13,x+w/2+.13,0,z+h+.13,marco,LISO,skip='+y'); o.quad((x-w/2,-.115,z),(x+w/2,-.115,z),(x+w/2,-.115,z+h),(x-w/2,-.115,z+h),'#ffffff',code,cel,ao=.5)
+    else: o.quad((x-w/2,-.03,z),(x+w/2,-.03,z),(x+w/2,-.03,z+h),(x-w/2,-.03,z+h),'#ffffff',code,cel,ao=.5)
+def mural(o,x,z,w,i,q):
+    """Anuncio pintado en la pared (proporción 2 a 1)."""
+    h=w/2
+    if q: o.box(x-w/2-.14,-.1,z-.14,x+w/2+.14,0,z+h+.14,'#fff4ee',LISO,skip='+y')
+    o.quad((x-w/2,-.12,z),(x+w/2,-.12,z),(x+w/2,-.12,z+h),(x-w/2,-.12,z+h),'#ffffff',VENTANA,celda(2+i*2,7,2,1),ao=.3)
+def enredadera(o,x,z,w,h,r,q):
+    c=celda(3,5)
+    for i in range(7 if q else 3): a=r.uniform(-.5,.5); b=(i+.5)/(7 if q else 3); t=r.uniform(.8,1.25)*(1 if q else 1.5); o.quad((x+a*w-t,-.16-.03*i,z+b*h-t),(x+a*w+t,-.16-.03*i,z+b*h-t),(x+a*w+t,-.3-.03*i,z+b*h+t),(x+a*w-t,-.3-.03*i,z+b*h+t),['#ffffff','#e6ffd8','#d6f0c8'][i%3],HOJA,c,ao=.4)
+def banda(o,l,z,h,col,q,sal=.14):
+    if q: o.box(-l/2,-sal,z,l/2,0,z+h,col,LISO,skip='+y')
+    else: o.quad((-l/2,-.04,z),(l/2,-.04,z),(l/2,-.04,z+h),(-l/2,-.04,z+h),col)
 def toldo(m,x,z,w,cel,sal=1.5,cae=.7,q=1):
     u0,v0,u1,v1=cel; y=-.05; m.quad((x-w/2,-sal,z-cae),(x+w/2,-sal,z-cae),(x+w/2,y,z),(x-w/2,y,z),'#ffffff',LISO,cel); m.quad((x-w/2,y,z-.04),(x+w/2,y,z-.04),(x+w/2,-sal,z-cae-.04),(x-w/2,-sal,z-cae-.04),'#cbb0c0',LISO,cel); m.quad((x-w/2,-sal,z-cae-.28),(x+w/2,-sal,z-cae-.28),(x+w/2,-sal,z-cae),(x-w/2,-sal,z-cae),'#f4e8ee',LISO,cel)
     if q:
@@ -42,10 +58,18 @@ def miami(var,q):
             else: ventana(m,x,z+.9,bw*.66,1.75,celda(r.choice([0,0,1,1,2]),0),B,q,.1,.1,False)
         if q or p==0: m.box(-w/2-.55,-.6,z+2.95,w/2+.55,.02,z+3.15,B,LISO,skip='+y'); m.box(-w/2-.57,-.63,z+3.02,w/2+.57,-.6,z+3.08,neon,NEON,skip='+y')
         for s in(-1,1):
-            o=M()
-            for k in(-1,1): ventana(o,k*d*.24,z+.9,2.4,1.6,celda(r.choice([0,1,2]),0),B,0)
+            o=M(); banda(o,d,z-.05,.16,B,q)
+            if p==pisos-1 and q: o.box(-d/2,-.17,z+3.1,d/2,-.02,z+3.17,neon,NEON,skip='+y')
+            if p==1 and s==(1 if var%2 else -1): mural(o,0,z+.22,6.1,var%3,q)
+            else:
+                for k in(-1,0,1): vano(o,k*d*.3,z+.95,2.2,1.6,celda(r.choice([0,1,2]),0),B,q)
             en_lado(m,o,w,d,s)
+        o=M(); nb=max(3,bays-1)
+        for i in range(nb): vano(o,-w/2+w*(i+.5)/nb,z+.95,1.9,1.6,celda(r.choice([0,1,2,2]),0),B,0)
+        banda(o,w,z-.05,.16,B,q); en_atras(m,o,w,d)
         z+=3.5
+    for s in(-1,1):
+        o=M(); tienda(o,-d*.2,5.6,3.3,celda([0,4,0][(var+(s>0))%3],[1,1,2][(var+(s>0))%3],2,1)); toldo(o,-d*.2,4.35,5.8,celda(3+(var+(s>0))%2,3),1.3,.55,q); vano(o,d*.28,.1,1.7,2.9,celda(2,3),B,q); banda(o,d,0,.28,'#f3cdd6',q,.12); en_lado(m,o,w,d,s)
     if var in(0,1,3):                                                       # torre central con neones
         x=-w/2+bw*(torre+.5); t=bw*.42; top=H+[3.2,4.5,3.6][[0,1,3].index(var)]; m.box(x-t,-1.0,4.4,x+t,.6,top,'#ffffff',PINTURA,skip='-z'); m.box(x-t*.6,-1.0,top,x+t*.6,.5,top+1,B,LISO)
         for k in(-.72,0,.72): m.box(x+t*k-.1,-1.3,5,x+t*k+.1,-1.0,top+.5,B,LISO,skip='+y'); m.box(x+t*k-.05,-1.36,5.2,x+t*k+.05,-1.3,top+.3,[neon,LILA,CORAL][int(k*1.4+1)],NEON,skip='+y')
@@ -73,10 +97,17 @@ def paris(var,q):
                 for i in range(bays): x=-w/2+bw*i+.4; m.box(x-.15,-.6,z-.62,x+.15,0,z-.12,S,LISO,skip='+y')
         else: m.box(-w/2-.05,-.2,z-.14,w/2+.05,0,z+.02,S,LISO,skip='+y')
         for s in(-1,1):
-            o=M()
-            for k in(-1,1): ventana(o,k*d*.22,z+.5,1.2,2.1,celda(r.choice([3,4]),0),S,0)
+            o=M(); banda(o,d,z-.14,.16,S,q,.18)
+            if p==1 and s>0 and var in(1,3): mural(o,0,z+.3,5.4,2,q)
+            else:
+                for k in(-1,0,1): vano(o,k*d*.3,z+.45,1.25,2.15,celda(r.choice([3,4]),0),S,q)
             en_lado(m,o,w,d,s)
+        o=M(); nb=max(3,bays-1)
+        for i in range(nb): vano(o,-w/2+w*(i+.5)/nb,z+.45,1.25,2.1,celda(r.choice([3,4,4]),0),S,0)
+        banda(o,w,z-.14,.16,S,q,.18); en_atras(m,o,w,d)
         z+=3.35
+    for s in(-1,1):
+        k=(var+(s>0))%4; o=M(); tienda(o,-d*.2,5.6,3.4,celda([2,6,6,2][k],[1,1,2,2][k],2,1)); toldo(o,-d*.2,4.35,5.8,celda([6,5,3,6][k],3),1.1,.5,q); vano(o,d*.28,.1,1.6,2.9,celda(0,3),S,q); en_lado(m,o,w,d,s)
     m.box(-w/2-.35,-.6,H-.15,w/2+.35,0,H+.3,S,LISO); m.box(-w/2-.2,0,H-.15,w/2+.2,d+.2,H+.3,S,LISO,skip='-y')
     a=[(-w/2,.15),(w/2,.15),(w/2,d),(-w/2,d)]; t=1.5; h=3.3; b=[(-w/2+t*.6,.15+t),(w/2-t*.6,.15+t),(w/2-t*.6,d-t),(-w/2+t*.6,d-t)]; zc=celda(1,4)
     for i in range(4): j=(i+1)%4; m.quad((*a[i],H+.3),(*a[j],H+.3),(*b[j],H+.3+h),(*b[i],H+.3+h),'#ffffff',METAL,zc)
@@ -98,9 +129,19 @@ def roma(var,q):
                 for s in(-1,1): X=x+s*(.65+.5+.1); m.quad((X-.42,-.14,z+.78),(X+.42,-.14,z+.78),(X+.42,-.14,z+2.78),(X-.42,-.14,z+2.78),'#ffffff',LISO,(6/8+(.004 if s<0 else .0645),1-1/8+.004,6/8+(.0605 if s<0 else .121),1-.004)); q and m.box(X-.42,-.13,z+.78,X+.42,-.02,z+2.78,'#3d705f',LISO,skip='-y +y')
             if q and p==0 and var==2: m.f([(x-.95,-.2,z+2.98),(x+.95,-.2,z+2.98),(x,-.2,z+3.45)],S); m.box(x-.95,-.25,z+2.9,x+.95,0,z+3.0,S,LISO,skip='+y')
         m.box(-w/2-.08,-.16,z-.1,w/2+.08,0,z+.12,S,LISO,skip='+y')
-        for s in(-1,1):
-            o=M(); ventana(o,-d*.2,z+.8,1.3,1.9,celda(5,0),S,0); ventana(o,d*.2,z+.8,1.3,1.9,celda(6,0),S,0,code=LISO); en_lado(m,o,w,d,s)
+        for s in(-1,2):
+            o=M(); L=w if s==2 else d; nb=bays-1 if s==2 else 3; banda(o,L,z-.1,.22,S,q,.16)
+            for i in range(nb):
+                x=-L/2+L*(i+.5)/nb; cer=r.random()<.3; vano(o,x,z+.8,1.25,1.9,celda(6 if cer else 5,0),S,q if s!=2 else 0,LISO if cer else VENTANA)
+                if not cer:
+                    for t in(-1,1): X=x+t*1.14; o.quad((X-.38,-.13,z+.78),(X+.38,-.13,z+.78),(X+.38,-.13,z+2.72),(X-.38,-.13,z+2.72),'#ffffff',LISO,(6/8+(.004 if t<0 else .0645),1-1/8+.004,6/8+(.0605 if t<0 else .121),1-.004))
+            if s==2: en_atras(m,o,w,d)
+            else: en_lado(m,o,w,d,-1); en_lado(m,o,w,d,1)
         z+=hp
+    for s in(-1,1):
+        o=M(); k=(var+(s>0))%3; tienda(o,-d*.2,5.2,3.3,[celda(2,2,2,1),celda(0,2,2,1),celda(6,1,2,1)][k]); toldo(o,-d*.2,4.15,5.4,celda(5+k%2,3),1.3,.5,q); vano(o,d*.28,.1,1.7,2.8,celda(1,3),S,q,LISO); banda(o,d,0,.5,'#d9c6ae',q,.12)
+        if s>0 or var%2: enredadera(o,d*.36*(-1 if var==2 else 1),3.6,1.5,5.5,r,q)
+        en_lado(m,o,w,d,s)
     e=1.0; t=celda(0,4); a=[(-w/2-e,-e),(w/2+e,-e),(w/2+e,d+e),(-w/2-e,d+e)]; k=min(w,d)/2-1.5; b=[(-w/2+k,k),(w/2-k,k),(w/2-k,d-k),(-w/2+k,d-k)]; hr=2.5; n=max(2,int(w/4))
     m.box(-w/2-e,-e,H-.12,w/2+e,d+e,H+.08,'#8a5a3c',LISO)
     for i in range(4):
@@ -127,6 +168,17 @@ def andes(var,q):
             if k==0 and i==n//2: m.quad((x-.7,-.06,.1),(x+.7,-.06,.1),(x+.7,-.06,2.4),(x-.7,-.06,2.4),'#8fc0e8',LISO,celda(1,3)); continue
             ventana(m,x,z+1,1.1,1.25,celda(5,0),az,q,.12,.1)
         if k==1: m.box(-w*.4,-1.2,3.15,w*.4,0,3.3,az,LISO,skip='+y'); c=celda(7,5); [m.quad((-w*.4+w*.8*i/3,-1.15,3.3),(-w*.4+w*.8*(i+1)/3,-1.15,3.3),(-w*.4+w*.8*(i+1)/3,-1.15,4.2),(-w*.4+w*.8*i/3,-1.15,4.2),'#ffffff',LISO,c,ao=0) for i in range(3)]
+    for s in(-1,1):
+        o=M()
+        for k in range(p):
+            for i in(-1,1): vano(o,i*d*.24,k*3.2+1,1.0,1.2,celda(5,0),az,q)
+        if p>1: banda(o,d,3.1,.16,az,q,.1)
+        if s<0: enredadera(o,d*.34,.8,.9,2.4,r,q)
+        en_lado(m,o,w,d,s)
+    o=M()
+    for k in range(p):
+        for i in range(n): vano(o,-w/2+bw*(i+.5),k*3.2+1,1.0,1.2,celda(5,0),az,0)
+    en_atras(m,o,w,d)
     e=.8; t=celda(0,4)
     for s in(0,1):
         a,b=((-w/2-e,-e),(w/2+e,-e)) if s==0 else ((w/2+e,d+e),(-w/2-e,d+e)); N=max(2,int(w/4))

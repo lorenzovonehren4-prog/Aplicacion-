@@ -1,7 +1,7 @@
 /* Lección de manejo dentro del mundo (11 pasos con Lola, la voz de la central) y consejos de primera vez. */
 (() => {
   const { cl, H } = TM.util, PI = Math.PI;
-  const TEC = { KeyW: 'W', KeyA: 'A', KeyS: 'S', KeyD: 'D', Space: 'Espacio', ShiftLeft: 'Shift', KeyC: 'C', KeyT: 'T', KeyF: 'F', KeyM: 'M', KeyR: 'R', KeyN: 'N', KeyP: 'P', KeyH: 'H', KeyY: 'Y' };
+  const TEC = { KeyW: 'W', KeyA: 'A', KeyS: 'S', KeyD: 'D', Space: 'Espacio', ShiftLeft: 'Shift', KeyC: 'C', KeyT: 'T', KeyF: 'F', KeyM: 'M', KeyR: 'R', KeyN: 'N', KeyP: 'P', KeyH: 'H', KeyY: 'Y', KeyG: 'G' };
   const TAC = { KeyW: 'Gas', KeyA: '◀', KeyS: 'Freno', KeyD: '▶', Space: 'Mano', ShiftLeft: 'Nitro', KeyT: 'Taxi', KeyF: 'Usar', KeyM: 'Menú', KeyP: 'Menú', KeyC: 'Arrastra' };
   const MAN = { KeyW: 'RT', KeyA: 'Palanca ◀', KeyS: 'LT', KeyD: 'Palanca ▶', Space: 'A', ShiftLeft: 'B', KeyC: 'Y', KeyT: 'Cruceta ▲', KeyF: 'X', KeyM: 'View', KeyR: 'Cruceta ▼', KeyP: 'Menu', KeyH: 'RB' };
   // nombre de la tecla según con qué se esté jugando: teclado, mando o pantalla táctil

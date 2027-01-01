@@ -1,17 +1,18 @@
 # Arma src/modelos.js con todos los modelos, el trim sheet y el relieve real de Machu Picchu.
 # Uso: python exporta.py <atlas.png> <carpeta con teselas terrarium z12> <salida.js>
 import sys,time,io,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from autos import *; from hitos import *; from casa import *
+from autos2 import *; from hitos import *; from casa import *
 from PIL import Image
 atlas,tes,sal=sys.argv[1:4]; O={}; t0=time.time(); tot=[0,0]
 def pon(n,m,ao=3.,rayos=32,suelo=True,mete=.05,**x):
     o=cerrar(m,ao,rayos,suelo,mete=mete); O[n]=paquete(n,*o); O[n].update(x); tot[0]+=len(o[0]); tot[1]+=len(o[1])//3
 for k,(E,w) in AUTOS.items():
-    x=dict(L=E['L'],W=E['W'],R=E['R'],yf=E['yf'],yr=E['yr'],ru=w)
+    x=dict(L=E['L'],W=E['W'],R=E['R'],yf=E['yf'],yr=E['yr'],ru=w,**({'tri':1} if E.get('tri') else {}))
     for q in(1,0): pon(f'{k}_{q}',ensamblar(E,q),.9,48 if q else 16,**x)
-for i in range(3):
+for i in range(4):
     for q in(1,0): pon(f'rueda{i}_{q}',rueda(.35,.25,i,q),.3,24 if q else 0,False)
 for q in(1,0): pon(f'bus_{q}',bus(q),1.5,24,L=11,W=2.5,R=.48,yf=3.4,yr=-3.4,ru=1)
+for q in(1,0): pon(f'camion_{q}',camion(q),1.2,40 if q else 16,L=7.5,W=2.24,R=.48,yf=2.75,yr=-2.35,ru=1)
 pon('letrero',letrero_taxi(),.3,0); pon('sirena',sirena(),.3,0); pon('robot',robot(),.5,32)
 for n,fn,c in(('mi',miami,5),('pa',paris,4),('ro',roma,4),('an',andes,3),('to',torre,3)):
     for v in range(c):
