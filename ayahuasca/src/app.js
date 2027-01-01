@@ -144,7 +144,7 @@ function avanzaOnda(dt) {
   if (onda.value > 98) return; onda.value += dt * (onda.value < 0 ? .75 : 2.3 + onda.value * .12); const i = PASOS.findLastIndex(p => onda.value >= p[0]); if (i !== armarse.p) { armarse.p = i; pista(PASOS[i][1], 3.4); }
   if (onda.value > 27) { onda.value = 99; halos.visible = true; if (!visto) { visto = true; pista(ayuda(), 7); } }
 }
-const ayuda = () => tactil ? 'Camina con la palanca y arrastra para mirar. También puedes tocar el piso.' : 'Camina con las flechas o WASD y arrastra para mirar. También puedes hacer clic en el piso.';
+const ayuda = () => tactil ? 'Palanca: arriba caminas, a los lados giras. O toca el piso y te llevo ahí.' : 'Camina con las flechas o WASD y arrastra para mirar. O haz clic en el piso y te llevo ahí.';
 function entrar(id, modo) {
   if (!listo) return; dentro = true; cuerpo.classList.add('dentro'); ojo.hidden = false; $('#hoja').hidden = true; $('#nota').hidden = true; scrollTo(0, 0); medida(); if (modo === 'guia') guiar(); else irA(id || 'jardin');
   if (modo === 'guia') return; if (visto || quieto || id !== 'jardin') pista(ayuda(), 7); else setTimeout(() => dentro && !guia && armarse(), 290);
@@ -152,7 +152,40 @@ function entrar(id, modo) {
 function salir() { dentro = false; onda.value = 99; if (halos) halos.visible = true; asiento = guia = meta = null; cuerpo.classList.remove('dentro', 'sentado', 'guiando'); ojo.hidden = true; for (const a of ASIENTOS) if (a.s) a.s.visible = false; medida(); $('#entrar').focus({ preventScroll: true }); }
 const notaDe = c => { const n = $('#nota'); n.textContent = c.texto; const e = document.createElement('em'); e.textContent = c.remodelacion ? 'La arquitecta: ' + c.remodelacion : 'Nota de la arquitecta: por escribir.'; n.append(e); };
 
+/* ---------- tocar el piso: busca un camino que rodee muebles y pase por las puertas ---------- */
+const PX = .15, LIBRE = new Map();
+function pisa(i, j, z) {   // altura del piso en esa casilla, o null si ahí no cabe una persona
+  const x = i * PX, y = j * PX, h = suelo(x, y, z); if (h < -5 || Math.abs(h - z) > .45) return null;
+  const k = (i + 400) * 1000 + j + 400 + Math.round(h + 5) * 1e6; let l = LIBRE.get(k); if (l === undefined) { const q = { x, y, z: h }; choca(q); LIBRE.set(k, l = Math.hypot(q.x - x, q.y - y) < .08); } return l ? h : null;
+}
+function recto(a, b) {   // ¿se puede ir derecho de a hasta b?
+  const L = Math.hypot(b.x - a.x, b.y - a.y), n = Math.ceil(L / .1); let z = a.z;
+  for (let i = 1; i <= n; i++) { const x = a.x + (b.x - a.x) * i / n, y = a.y + (b.y - a.y) * i / n, h = suelo(x, y, z); if (h < -5 || Math.abs(h - z) > .45) return false; const q = { x, y, z: h }; choca(q); if (Math.hypot(q.x - x, q.y - y) > .05) return false; z = h; } return true;
+}
+function ruta(x, y) {
+  const de = { x: yo.x, y: yo.y, z: yo.z }, fin = { x, y }; if (recto(de, fin)) return [fin];
+  const i0 = Math.round(yo.x / PX), j0 = Math.round(yo.y / PX), dist = (i, j) => Math.hypot(i * PX - x, j * PX - y), nodos = [], ya = new Map(), pila = [];
+  const sube = n => { let c = pila.push(n) - 1; while (c) { const p = (c - 1) >> 1; if (pila[p].f <= n.f) break; pila[c] = pila[p]; c = p; } pila[c] = n; };
+  const saca = () => { const r = pila[0], n = pila.pop(), L = pila.length; if (L) { let c = 0; for (;;) { let h = 2 * c + 1; if (h >= L) break; if (h + 1 < L && pila[h + 1].f < pila[h].f) h++; if (pila[h].f >= n.f) break; pila[c] = pila[h]; c = h; } pila[c] = n; } return r; };
+  const nuevo = (i, j, z, g, de) => { const k = i * 4096 + j + Math.round(z + 5) * 1e8, v = ya.get(k); if (v && v.g <= g + 1e-6) return; const n = { i, j, z, g, de, d: dist(i, j), f: 0 }; n.f = g + n.d * 1.15; ya.set(k, n); sube(n); };
+  for (let a = -2; a <= 2; a++) for (let b = -2; b <= 2; b++) { const h = pisa(i0 + a, j0 + b, yo.z); if (h !== null) nuevo(i0 + a, j0 + b, h, Math.hypot((i0 + a) * PX - yo.x, (j0 + b) * PX - yo.y), null); }
+  let mejor = null, cerca = .1;   // si tocaste un mueble, basta con quedar a su lado
+  for (let r = 0; r < 12 && cerca === .1; r++) for (let a = -r; a <= r; a++) for (let b = -r; b <= r; b++) if (Math.max(Math.abs(a), Math.abs(b)) === r && pisa(Math.round(x / PX) + a, Math.round(y / PX) + b, suelo(x, y, yo.z + 1)) !== null) cerca = Math.max(cerca, .12 + r * PX);
+  for (let v = 0; pila.length && v < 9000; v++) {
+    const n = saca(); if (!mejor || n.d < mejor.d) mejor = n; if (n.d <= cerca) break;
+    for (const [a, b, c] of [[1, 0, 1], [-1, 0, 1], [0, 1, 1], [0, -1, 1], [1, 1, 1.414], [1, -1, 1.414], [-1, 1, 1.414], [-1, -1, 1.414]]) { const h = pisa(n.i + a, n.j + b, n.z); if (h === null || (a && b && (pisa(n.i + a, n.j, n.z) === null || pisa(n.i, n.j + b, n.z) === null))) continue; nuevo(n.i + a, n.j + b, h, n.g + c * PX, n); }
+  }
+  if (!mejor) return []; for (let n = mejor; n; n = n.de) nodos.unshift({ x: n.i * PX, y: n.j * PX, z: n.z });
+  const r = []; let a = de, k = 0; while (k < nodos.length) { let s = k; while (s + 1 < nodos.length && s - k < 60 && recto(a, nodos[s + 1])) s++; r.push(a = nodos[s]); k = s + 1; } return r;   // quita las vueltas de más
+}
+const enMuro = (x, y, z) => MUROS.some(m => { if (z < m.z || z > m.z + m.alto) return false; const dx = x - m.de[0], dy = y - m.de[1], s = dx * m.ux + dy * m.uy; return s > -m.g && s < m.L + m.g && Math.abs(dx * m.uy - dy * m.ux) < m.g && !(m.vanos || []).some(o => ['paso', 'puerta', 'vaiven'].includes(o.tipo) && Math.abs(s - o.en) < o.w / 2 && z < o.z + o.h); });
+const aro = new T.Mesh(new T.RingGeometry(.15, .23, 32).rotateX(-Math.PI / 2), new T.MeshBasicMaterial({ color: 0xff7fb2, transparent: true, depthWrite: false, toneMapped: false })); aro.visible = false; E.add(aro);
+function caminarA(x, y) { const p = ruta(x, y); if (!p.length) return; meta = { p, gira: !mira }; const f = p[p.length - 1]; aro.position.copy(V3(f.x, f.y, suelo(f.x, f.y, (f.z ?? yo.z) + .3) + .02)); }
+
+let inercia = 0;
 function mover(dt) {
+  if (!mira && Math.abs(inercia) > .04) { yo.g += inercia * dt; inercia *= Math.exp(-dt * 7); }   // la mirada frena suave al soltar
+  if (asiento || guia) aro.visible = false;
   if (asiento) { yo.ojo += (asiento.ojo - yo.ojo) * Math.min(1, dt * 8); return; }
   yo.ojo += (1.62 - yo.ojo) * Math.min(1, dt * 6);
   if (guia) {
@@ -162,13 +195,19 @@ function mover(dt) {
     if (d <= v) { yo.x = p[0]; yo.y = p[1]; if (++guia.j >= t.p.length) { guia.espera = 6; notaDe(cuartos[t.q]); $('#nota').hidden = false; } } else { yo.x += dx / d * v; yo.y += dy / d * v; yo.g += giroCorto(Math.atan2(-dx, dy) - yo.g) * Math.min(1, dt * 2.6); yo.paso += v; }
     const z = suelo(yo.x, yo.y, yo.z); const s = z - yo.z; yo.m += (limite(s * 6, -.25, .12) - yo.m) * dt * 2; yo.z += s * Math.min(1, dt * 12); return;
   }
-  let ad = mando.y + (teclas.w || teclas.arrowup ? 1 : 0) - (teclas.s || teclas.arrowdown ? 1 : 0), la = mando.x + (teclas.d ? 1 : 0) - (teclas.a ? 1 : 0); yo.g += ((teclas.arrowleft ? 1 : 0) - (teclas.arrowright ? 1 : 0)) * dt * 1.7;
-  const l = Math.hypot(ad, la); if (l > 1) { ad /= l; la /= l; } let tx = 0, ty = 0; const vel = teclas.shift ? 3.6 : 2.3;
+  let ad = mando.y + (teclas.w || teclas.arrowup ? 1 : 0) - (teclas.s || teclas.arrowdown ? 1 : 0), la = mando.x * (mira ? 1 : .2) + (teclas.d ? 1 : 0) - (teclas.a ? 1 : 0); const solo = !mira && (mando.x || mando.y);
+  if (solo) { yo.g -= mando.x * Math.abs(mando.x) * dt * 2.1; if (mando.y > .4) yo.m -= yo.m * Math.min(1, dt * .7); }   // con un solo pulgar los lados giran; si el otro dedo está mirando, caminan de costado
+  yo.g += ((teclas.arrowleft ? 1 : 0) - (teclas.arrowright ? 1 : 0)) * dt * 1.7;
+  const l = Math.hypot(ad, la); if (l > 1) { ad /= l; la /= l; } let tx = 0, ty = 0; const vel = teclas.shift || mando.corre ? 3.6 : 2.4;
   if (l > .05) { meta = null; const c = Math.cos(yo.g), s = Math.sin(yo.g); tx = (-s * ad + c * la) * vel; ty = (c * ad + s * la) * vel; }
-  else if (meta) { const dx = meta.x - yo.x, dy = meta.y - yo.y, d = Math.hypot(dx, dy); if (d < .12) meta = null; else { tx = dx / d * Math.min(vel, d * 4); ty = dy / d * Math.min(vel, d * 4); } }
+  else if (meta) {
+    let [f] = meta.p, dx = f.x - yo.x, dy = f.y - yo.y, d = Math.hypot(dx, dy); const ultimo = meta.p.length === 1; if (mira) meta.gira = false;
+    if (d < (ultimo ? .12 : .22)) { meta.p.shift(); if (ultimo) meta = null; } else { const v = ultimo ? Math.min(2.7, d * 4) : 2.7; tx = dx / d * v; ty = dy / d * v; if (meta.gira && d > .5) yo.g += giroCorto(Math.atan2(-dx, dy) - yo.g) * Math.min(1, dt * 2.4); }
+  }
+  aro.visible = !!meta; if (meta && !quieto) aro.scale.setScalar(1 + Math.sin(reloj * 7) * .12);
   const k = Math.min(1, dt * 9); yo.vx += (tx - yo.vx) * k; yo.vy += (ty - yo.vy) * k; const v = Math.hypot(yo.vx, yo.vy); if (v < .01) return;
   const ax = yo.x, ay = yo.y, n = Math.ceil(v * dt / .1); for (let i = 0; i < n; i++) { yo.x += yo.vx * dt / n; yo.y += yo.vy * dt / n; choca(yo); const z = suelo(yo.x, yo.y, yo.z); if (z < -5 || z < yo.z - .8) { yo.x = ax; yo.y = ay; meta = null; break; } yo.z += (z - yo.z) * Math.min(1, dt / n * 14); }
-  const hecho = Math.hypot(yo.x - ax, yo.y - ay); yo.paso += hecho; if (meta && hecho < v * dt * .15 && (meta.t = (meta.t || 0) + dt) > .35) meta = null;
+  const hecho = Math.hypot(yo.x - ax, yo.y - ay); yo.paso += hecho; if (meta && hecho < v * dt * .15 && (meta.t = (meta.t || 0) + dt) > .35) { meta = null; aro.visible = false; }
 }
 function hud() {
   const id = cuartoEn(yo.x, yo.y, yo.z) || aqui; if (id !== aqui) { aqui = id; $('#donde b').textContent = cuartos[id].nombre; if (!guia) notaDe(cuartos[id]); }
@@ -190,23 +229,26 @@ function cuadro(t) {
 /* ---------- dedos, ratón y teclado ---------- */
 const rayo = new T.Raycaster(), palanca = $('#palanca'), perilla = $('#palanca i'); let pal = null, mira = null;
 lienzo.addEventListener('pointerdown', e => {
-  if (!dentro) return; lienzo.setPointerCapture(e.pointerId); const r = palanca.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
-  if (r.width && pal === null && !asiento && !guia && Math.hypot(e.clientX - cx, e.clientY - cy) < 92) { pal = { id: e.pointerId, cx, cy }; mueve(e); } else if (mira === null) mira = { id: e.pointerId, x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t: performance.now() };
+  if (!dentro) return; lienzo.setPointerCapture(e.pointerId); inercia = 0; const r = palanca.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2, W = innerWidth, H = innerHeight, t = performance.now(), sobre = Math.hypot(e.clientX - cx, e.clientY - cy) < r.width / 2 + 14;
+  // la palanca se muda a donde pongas el pulgar, en toda la esquina de abajo a la izquierda
+  if (r.width && pal === null && !asiento && !guia && (sobre || (e.pointerType !== 'mouse' && e.clientX < W * .5 && e.clientY > H * (H > W ? .56 : .3)))) {
+    const x = sobre ? cx : limite(e.clientX, r.width / 2 + 6, W), y = sobre ? cy : limite(e.clientY, 0, H - r.width / 2 - 6); pal = { id: e.pointerId, cx: x, cy: y, sobre, x0: e.clientX, y0: e.clientY, t, R: r.width * .36 }; palanca.style.transform = `translate(${x - cx}px,${y - cy}px)`; if (sobre) mueve(e);
+  } else if (mira === null) mira = { id: e.pointerId, x: e.clientX, y: e.clientY, x0: e.clientX, y0: e.clientY, t: performance.now() };
 });
 function mueve(e) {
-  if (pal && e.pointerId === pal.id) { let x = (e.clientX - pal.cx) / 46, y = (e.clientY - pal.cy) / 46; const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l; } mando.x = x; mando.y = -y; perilla.style.transform = `translate(${x * 34}px,${y * 34}px)`; }
-  else if (mira && e.pointerId === mira.id) { const k = cam.fov * rad / lienzo.clientHeight * 1.15; yo.g += (e.clientX - mira.x) * k; yo.m = limite(yo.m + (e.clientY - mira.y) * k, -1.35, 1.35); mira.x = e.clientX; mira.y = e.clientY; }
+  if (pal && e.pointerId === pal.id) { let x = (e.clientX - pal.cx) / pal.R, y = (e.clientY - pal.cy) / pal.R; const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l; } const k = limite((Math.min(l, 1) - .14) / .7, 0, 1) / Math.max(.001, Math.min(l, 1)); mando.x = x * k; mando.y = -y * k; mando.corre = l > 1.45 && y < -.6; if (k) palanca.classList.remove('nueva'); palanca.classList.toggle('corre', mando.corre); perilla.style.transform = `translate(${x * pal.R * .8}px,${y * pal.R * .8}px)`; }
+  else if (mira && e.pointerId === mira.id) { const k = cam.fov * rad / lienzo.clientHeight * 1.15; const dg = (e.clientX - mira.x) * k * (e.pointerType === 'mouse' ? 1 : 1.55), t = performance.now(); yo.g += dg; if (!quieto) inercia = limite(inercia * .5 + dg / Math.max(8, t - (mira.u || t - 16)) * 500, -4, 4); mira.u = t; yo.m = limite(yo.m + (e.clientY - mira.y) * k, -1.35, 1.35); mira.x = e.clientX; mira.y = e.clientY; }
 }
 function suelta(e) {
-  if (pal && e.pointerId === pal.id) { pal = null; mando.x = mando.y = 0; perilla.style.transform = ''; }
-  else if (mira && e.pointerId === mira.id) { const m = mira; mira = null; if (e.type === 'pointerup' && Math.hypot(e.clientX - m.x0, e.clientY - m.y0) < 9 && performance.now() - m.t < 450) toque(e); }
+  if (pal && e.pointerId === pal.id) { const p = pal; pal = null; mando.x = mando.y = 0; mando.corre = false; palanca.classList.remove('corre'); palanca.style.transform = perilla.style.transform = ''; if (!p.sobre && e.type === 'pointerup' && Math.hypot(e.clientX - p.x0, e.clientY - p.y0) < 9 && performance.now() - p.t < 350) toque(e); }
+  else if (mira && e.pointerId === mira.id) { const m = mira; mira = null; if (performance.now() - (m.u || 0) > 70) inercia = 0; if (e.type === 'pointerup' && Math.hypot(e.clientX - m.x0, e.clientY - m.y0) < 9 && performance.now() - m.t < 450) toque(e); }
 }
 lienzo.addEventListener('pointermove', mueve); lienzo.addEventListener('pointerup', suelta); lienzo.addEventListener('pointercancel', suelta);
 function toque(e) {
   if (asiento || guia) return; const r = lienzo.getBoundingClientRect(), nx = (e.clientX - r.left) / r.width * 2 - 1, ny = 1 - (e.clientY - r.top) / r.height * 2, v = new T.Vector3();
-  for (const a of ASIENTOS) if (a.s.visible) { v.copy(a.s.position).project(cam); if (v.z < 1 && Math.hypot((v.x - nx) * r.width / 2, (v.y - ny) * r.height / 2) < 30) return sentarse(a); }
+  for (const a of ASIENTOS) if (a.s.visible) { v.copy(a.s.position).project(cam); if (v.z < 1 && Math.hypot((v.x - nx) * r.width / 2, (v.y - ny) * r.height / 2) < 38) return sentarse(a); }
   rayo.setFromCamera({ x: nx, y: ny }, cam); const o = rayo.ray.origin, d = rayo.ray.direction;
-  for (let s = .4; s < 16; s += .08) { const x = o.x + d.x * s, y = -(o.z + d.z * s), z = o.y + d.y * s, h = suelo(x, y, Math.max(yo.z, z)); if (h > -5 && z <= h + .02) { if (Math.abs(h - yo.z) < 3) meta = { x, y }; return; } }
+  for (let s = .4; s < 16; s += .08) { const x = o.x + d.x * s, y = -(o.z + d.z * s), z = o.y + d.y * s, h = suelo(x, y, Math.max(yo.z, z)); if (enMuro(x, y, z)) { if (z < yo.z + 2.8) { const l = Math.hypot(d.x, d.z) || 1; caminarA(x - d.x / l * .55, y + d.z / l * .55); } return; } if (h > -5 && z <= h + .02) { if (Math.abs(h - yo.z) < 3) caminarA(x, y); return; } }
 }
 addEventListener('keydown', e => { if (!dentro) return; const k = e.key.toLowerCase(); if (k === 'escape') return $('#hoja').hidden ? salir() : ($('#hoja').hidden = true); if (/^(w|a|s|d|shift|arrow\w+)$/.test(k)) { teclas[k] = 1; if (k.startsWith('arrow')) e.preventDefault(); } });
 addEventListener('keyup', e => { delete teclas[e.key.toLowerCase()]; }); addEventListener('blur', () => { for (const k in teclas) delete teclas[k]; });
@@ -228,5 +270,5 @@ $('#planos').innerHTML = `<svg viewBox="${P.web.plano.join(' ')}">${P.cuartos.fi
 $('#planos').onclick = e => { const g = e.target.closest('g'); if (g) { $('#hoja').hidden = true; irA(g.dataset.q); } }; $('#planos').onkeydown = e => { if (e.key === 'Enter') e.target.closest('g')?.dispatchEvent(new MouseEvent('click', { bubbles: true })); };
 $('#asientos').innerHTML = ASIENTOS.map((a, i) => `<button data-i="${i}">${a.n}</button>`).join(''); $('#asientos').onclick = e => { const i = e.target.dataset.i; if (i !== undefined) { $('#hoja').hidden = true; sentarse(ASIENTOS[i]); } };
 new IntersectionObserver(e => { visible = e[0].isIntersecting; }).observe($('#portada')); new ResizeObserver(medida).observe($('#escena'));
-window.__casa = { onda, armarse, yo, suelo, choca, ASIENTOS, P, R, E, cam, irA, sentarse, entrar, salir, mover, cuartoEn, probar(a) { asiento = a; pararse(); }, get guia() { return guia; }, get asiento() { return asiento; }, get listo() { return listo; }, get calidad() { return calidad; }, MALLAS, fijar(c) { calidad = c; medida(); } };
+window.__casa = { ruta, caminarA, mando, get meta() { return meta; }, onda, armarse, yo, suelo, choca, ASIENTOS, P, R, E, cam, irA, sentarse, entrar, salir, mover, cuartoEn, probar(a) { asiento = a; pararse(); }, get guia() { return guia; }, get asiento() { return asiento; }, get listo() { return listo; }, get calidad() { return calidad; }, MALLAS, fijar(c) { calidad = c; medida(); } };
 armar(k => { $('#barra i').style.width = k * 100 + '%'; }).then(() => { listo = true; medida(); cuerpo.classList.add('lista'); for (const [i, t] of [['#entrar', 'Entrar a la casona'], ['#guiado0', 'Visita guiada']]) { $(i).disabled = false; $(i).textContent = t; } requestAnimationFrame(cuadro); }).catch(e => { console.error(e); $('#entrar').textContent = 'Este navegador no pudo abrir el 3D'; });
