@@ -166,3 +166,6 @@ input[type=range] { accent-color: var(--sol); width: 170px; height: 44px; pointe
   #inicio { background: rgba(27, 16, 48, .55); }
 }
 @media (prefers-reduced-motion: reduce) { *, *::after { animation-duration: .01s !important; transition: none !important; } #mas div, #avisos div, #grande.ver { animation: none !important; } }
+
+/* con botones táctiles el aviso sube para no quedar tapado */
+.tactil #pista { bottom: auto; top: 262px; } .tactil #dice { bottom: auto; top: 300px; }

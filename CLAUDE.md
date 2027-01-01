@@ -17,3 +17,13 @@ Se publica como Artifact de Claude (no GitHub Pages): `node portal/tools/artifac
 - Kartódromo, Combi Rush y Modo Carrera Fútbol tienen resolución dinámica (`adaptResolution`): bajan píxeles si van a menos de ~45 FPS.
 
 Pruebas: `CHROMIUM_PATH=... node portal/tests/portal.mjs --shots` y `node portal/tests/botones.mjs` (todos los botones) (capturas en `portal/tests/capturas/`, ignoradas por git).
+
+## Taxi Mundi (`taxi-mundi/`)
+
+Juego 3D de taxi para computadora, con su propia página (no está en el portal). Un solo mundo abierto: playa art déco, París, Roma, Andes y autódromo. Scripts clásicos con espacio de nombres `TM`.
+
+- `src/mapa.js` (trazos de calles y alturas), `mundo.js` (edificios, casas, choques), `grafica.js` (three.js: niveles de detalle, oclusión, reflejos, luz), `vehiculos.js` (física, tráfico, rutas, piloto), `juego.js` (taxi, carreras, policía, economía, cámara; guardado `taxi_mundi_v1`), `red.js` (amigos con la capacidad `room`, sólo `presence`), `sonido.js` (todo sintetizado), `interfaz.js` y `principal.js` (bucle, teclado, clima).
+- `src/modelos.js` no se edita a mano: sale de Blender con `tools/atlas.py` y `tools/exporta.py` (necesita `bpy`, `pillow` y las alturas reales de Machu Picchu).
+- Yaw 0 mira a −Z; se maneja por la derecha; los materiales van en el alfa del color (`LISO`, `METAL`, `NEON`, `PINTURA`…).
+- Lo que llega de otros jugadores se valida en `red.js` y entra con `textContent`.
+- Pruebas: `for p in manejo taxi carreras garaje; do node taxi-mundi/tests/juego.mjs $p & done; wait` y `node taxi-mundi/tests/en_linea.mjs` (dos jugadores con sala falsa).
