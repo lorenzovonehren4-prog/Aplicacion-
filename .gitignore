@@ -9,3 +9,6 @@ Thumbs.db
 .idea/
 node_modules
 **/tests/capturas/
+
+taxi-mundi/tests/capturas/
+taxi-mundi/tools/__pycache__/

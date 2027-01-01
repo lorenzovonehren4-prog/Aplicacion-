@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Taxi Mundi</title>
+<meta name="claude:search" content="Juego 3D de taxi en línea para computadora. Un solo mundo abierto junta una playa art déco, París, Roma, los Andes y un autódromo. Lleva pasajeros, corre por plata, mejora y decora tus carros y guárdalos en tu casa-parking, solo o con amigos en la misma ciudad.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b1030">
+<link rel="stylesheet" href="src/estilo.css">
+</head>
+<body>
+<canvas id="lienzo" aria-label="Mundo de Taxi Mundi"></canvas>
+<div id="ui"></div>
+<div id="carga" role="status">
+  <div class="logo"><b>Taxi</b><b>Mundi</b><i></i></div>
+  <p id="cargaT">Encendiendo el motor…</p>
+  <div class="barra"><i id="cargaB"></i></div>
+</div>
+<noscript>Este juego necesita JavaScript.</noscript>
+<script>
+// carga los archivos uno por uno y muestra el avance real
+(() => {
+  const L = [['vendor/three.min.js', 490, 'Afinando el motor…'], ['src/modelos.js', 5070, 'Trayendo los modelos…'], ['src/mapa.js', 20], ['src/mundo.js', 40], ['src/grafica.js', 55], ['src/vehiculos.js', 35], ['src/juego.js', 45], ['src/sonido.js', 12], ['src/red.js', 12], ['src/interfaz.js', 40], ['src/principal.js', 10]];
+  const T = document.getElementById('cargaT'), B = document.getElementById('cargaB'), tot = L.reduce((s, l) => s + l[1], 0) * 1.5; let va = 0;
+  window.avance = (f, t) => { B.style.transform = 'scaleX(' + Math.min(1, f) + ')'; if (t) T.textContent = t; };
+  window.fallo = t => { T.textContent = t; document.getElementById('carga').classList.add('mal'); };
+  const sig = i => { if (i >= L.length) { TM.arranca(); return; } const [u, p, t] = L[i]; avance(va / tot, t); const s = document.createElement('script'); s.src = u; s.onload = () => { va += p; avance(va / tot); sig(i + 1); }; s.onerror = () => fallo('No se pudo cargar una parte del juego. Recarga la página.'); document.body.appendChild(s); };
+  sig(0);
+})();
+</script>
+</body>
+</html>
