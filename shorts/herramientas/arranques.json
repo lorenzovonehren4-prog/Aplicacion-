@@ -10,5 +10,9 @@
  "w49-leonov-1": {"obj": [["atascado", 0.5, -0.2, 0, 1, null], ["tierra", 0, -1, -7, 1.6, null]], "gente": []},
  "w40-nansen-2": {"prim": "grupo", "obj": [["kayak", 1.0, 0, -6.5, 1.0, [1.2, 0, -6]]], "gente": [["explorador", -1.1, 0.3, 0.55, "alarma", "brazos"]]},
  "w41-bombardero-1": {"prim": "grupo", "obj": [["fortalezarota", 0.9, 3.4, -4.5, 0.8, null], ["caza", -1.5, 1.1, 0.6, 0.72, null]]},
- "w42-bombardero-2": {"prim": "grupo", "obj": [["fortalezarota", 0.9, 3.6, -4.5, 0.8, null], ["cazasaluda", -0.9, 1.0, 0.6, 0.72, null]]}
+ "w42-bombardero-2": {"prim": "grupo", "obj": [["fortalezarota", 0.9, 3.6, -4.5, 0.8, null], ["cazasaluda", -0.9, 1.0, 0.6, 0.72, null]]},
+ "w45-cuerda-1": {"set": "cielo", "obj": [["colgado", 0.5, 1.2, -1, 1, null]], "gente": []},
+ "w46-cuerda-2": {"set": "cielo", "obj": [["colgado", 0.5, 1.2, -1, 1, null]], "gente": []},
+ "w48-tifon-2": {"prim": "naufragos", "obj": [["naufragos", 0, 0, -7.5, 1.25, null], ["ola", 0, 0, -14, 1, null]], "gente": [["marinero", 0, 0, 0.0, "alarma", "señala"]]},
+ "w58-gato-espia": {"prim": "grupo", "obj": [["gato", 0.2, 0, 0.4, 1.7, null], ["microgato", 0.2, 0, 0.4, 1.7, null], ["mesa", 3.4, 0, -3, 1, null]], "gente": [["hombre", -2.6, -1.6, 0.5, "normal", "piensa"]]}
 }
