@@ -1,0 +1,36 @@
+# Arma src/modelos.js con todos los modelos, el trim sheet y el relieve real de Machu Picchu.
+# Uso: python exporta.py <atlas.png> <carpeta con teselas terrarium z12> <salida.js>
+import sys,time,io,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from autos import *; from hitos import *
+from PIL import Image
+atlas,tes,sal=sys.argv[1:4]; O={}; t0=time.time(); tot=[0,0]
+def pon(n,m,ao=3.,rayos=32,suelo=True,mete=.05,**x):
+    o=cerrar(m,ao,rayos,suelo,mete=mete); O[n]=paquete(n,*o); O[n].update(x); tot[0]+=len(o[0]); tot[1]+=len(o[1])//3
+for k,(E,w) in AUTOS.items():
+    x=dict(L=E['L'],W=E['W'],R=E['R'],yf=E['yf'],yr=E['yr'],ru=w)
+    for q in(1,0): pon(f'{k}_{q}',ensamblar(E,q),.9,48 if q else 16,**x)
+for i in range(3):
+    for q in(1,0): pon(f'rueda{i}_{q}',rueda(.35,.25,i,q),.3,24 if q else 0,False)
+for q in(1,0): pon(f'bus_{q}',bus(q),1.5,24,L=11,W=2.5,R=.48,yf=3.4,yr=-3.4,ru=1)
+pon('letrero',letrero_taxi(),.3,0); pon('sirena',sirena(),.3,0); pon('robot',robot(),.5,32)
+for n,fn,c in(('mi',miami,5),('pa',paris,4),('ro',roma,4),('an',andes,3),('to',torre,3)):
+    for v in range(c):
+        for q in(1,0): m,w,d,h=fn(v,q); pon(f'{n}{v}_{q}',m,5,32 if q else 20,True,.9,w=w,d=d,h=h)
+for q in(1,0):
+    for v in range(3): pon(f'palma{v}_{q}',palma(v,q),2,20)
+    for t,c in(('platano',2),('pino',2),('cipres',2),('abeto',2),('arbusto',2)):
+        for v in range(c): pon(f'{t}{v}_{q}',arbol(t,v,q),3 if t!='arbusto' else 1,20,mete=.3)
+    for t in('miami','paris','roma','via'): pon(f'farol_{t}_{q}',farol(t,q),1,16)
+    for k,f in HITOS.items(): pon(f'{k}_{q}',f(q),8 if k not in('meta','obelisco') else 3,28,True,.8)
+for i in range(2): pon(f'roca{i}',roca(i),1,20)
+for k,m in props().items(): pon(k,m,1.5,24,True,.15)
+for v in range(4): pon(f'persona{v}',persona(v),.5,24)
+a,b,c=rueda_gigante(1); pon('gran_soporte',a,5,20); pon('gran_aro',b,1,0,False); pon('gran_cabina',c,1,16,False)
+im=Image.open(atlas); 
+bf=io.BytesIO(); im.save(bf,'WEBP',quality=86,alpha_quality=90,method=6); O['_atlas']='data:image/webp;base64,'+base64.b64encode(bf.getvalue()).decode()
+# relieve: 3x3 teselas alrededor de la ciudadela, normalizado a 0..255
+T3=np.concatenate([np.concatenate([np.array(Image.open(f'{tes}/{x}_{y}.png').convert('RGB'),float) for x in(0,1,2)],1) for y in(0,1,2)],0)
+H=T3[...,0]*256+T3[...,1]+T3[...,2]/256-32768; H=H[140:620,140:620]; im=Image.fromarray(H.astype('float32')).resize((128,128),Image.BOX); H=np.array(im); print('relieve real',round(H.min()),'a',round(H.max()),'m'); H=(H-H.min())/(H.max()-H.min())
+O['_relieve']=base64.b64encode((H*255).astype('u1').tobytes()).decode()
+s='/* Generado por tools/exporta.py: no editar a mano. */\nwindow.MODELOS='+json.dumps(O,separators=(',',':'))+';\n'; open(sal,'w').write(s)
+print(len(O),'modelos',tot[0],'vértices',tot[1],'triángulos',round(len(s)/1e6,2),'MB',round(time.time()-t0),'s')
