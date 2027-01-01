@@ -1,14 +1,42 @@
 {
-"y30": "marino",
-"y28": "swing",
-"y29": "medieval",
-"y08": "medieval",
-"y01": "swing",
-"y22": "intriga",
+"y30": [
+"acordeon1",
+"misterio1",
+"acordeon1"
+],
+"y28": [
+"gitano1",
+"misterio3",
+"gitano1"
+],
+"y29": [
+"medieval1",
+"tension1",
+"celta1"
+],
+"y08": [
+"medieval1",
+"misterio1",
+"aventura1"
+],
+"y01": [
+"pillo5",
+"tension1",
+"pillo5"
+],
+"y22": [
+"aventura1",
+"tension2",
+"emotivo1"
+],
 "y17": "intriga",
 "y16": "intriga",
 "y20": "andino",
-"y31": "andino",
+"y31": [
+"andino3",
+"andino2",
+"andino1"
+],
 "w56": "marino",
 "w46": "intriga",
 "w44": "intriga",
@@ -39,5 +67,45 @@
 "v16": "epico",
 "w53": "intriga",
 "v36": "emotivo",
-"w60": "comico"
+"w60": "comico",
+"y07": [
+"andino1",
+"andino2",
+"andino1"
+],
+"y25": [
+"misterio3",
+"tension1",
+"misterio3"
+],
+"y24": [
+"japon2",
+"tension2",
+"emotivo1"
+],
+"y03": [
+"misterio1",
+"tension1",
+"pillo1"
+],
+"y06": [
+"arabe1",
+"misterio6",
+"arabe1"
+],
+"y09": [
+"pillo3",
+"misterio2",
+"celta1"
+],
+"y02": [
+"marcha1",
+"misterio3",
+"marcha1"
+],
+"v43": [
+"pillo2",
+"misterio2",
+"pillo2"
+]
 }

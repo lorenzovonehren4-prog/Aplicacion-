@@ -1,0 +1,662 @@
+{
+"pillo1": {
+"id": "pillo1",
+"lugar": "neutro",
+"animo": [
+"comico",
+"curioso"
+],
+"nota": 3,
+"desde": 0.2,
+"dura": 24.9,
+"de": "213_0_6"
+},
+"pillo2": {
+"id": "pillo2",
+"lugar": "neutro",
+"animo": [
+"comico",
+"curioso",
+"festivo"
+],
+"nota": 3,
+"desde": 0.2,
+"dura": 63.8,
+"de": "372_0_5"
+},
+"pillo3": {
+"id": "pillo3",
+"lugar": "neutro",
+"animo": [
+"curioso",
+"comico",
+"tranquilo"
+],
+"nota": 3,
+"desde": 0.5,
+"dura": 82.0,
+"de": "339_0_2"
+},
+"pillo4": {
+"id": "pillo4",
+"lugar": "neutro",
+"animo": [
+"comico",
+"curioso",
+"aventura"
+],
+"nota": 2,
+"desde": 0,
+"dura": 82.0,
+"de": "267_0_13"
+},
+"pillo5": {
+"id": "pillo5",
+"lugar": "jazz",
+"animo": [
+"comico",
+"festivo"
+],
+"nota": 2,
+"desde": 0.7,
+"dura": 82.0,
+"de": "164_0_2"
+},
+"pillo6": {
+"id": "pillo6",
+"lugar": "clasico",
+"animo": [
+"comico",
+"curioso",
+"misterio"
+],
+"nota": 2,
+"desde": 0.1,
+"dura": 25.1,
+"de": "473_0_7"
+},
+"marcha1": {
+"id": "marcha1",
+"lugar": "frances",
+"animo": [
+"comico",
+"festivo",
+"aventura"
+],
+"nota": 2,
+"desde": 1.4,
+"dura": 82.0,
+"de": "27_0_4"
+},
+"silbido": {
+"id": "silbido",
+"lugar": "neutro",
+"animo": [
+"comico",
+"tranquilo",
+"esperanza"
+],
+"nota": 1,
+"desde": 2.4,
+"dura": 53.8,
+"de": "266_0_3"
+},
+"acordeon1": {
+"id": "acordeon1",
+"lugar": "frances",
+"animo": [
+"comico",
+"festivo",
+"curioso"
+],
+"nota": 3,
+"desde": 0.2,
+"dura": 74.8,
+"de": "200_0_9"
+},
+"acordeon2": {
+"id": "acordeon2",
+"lugar": "frances",
+"animo": [
+"festivo",
+"comico"
+],
+"nota": 2,
+"desde": 0.1,
+"dura": 82.0,
+"de": "132_0_6"
+},
+"acordeon3": {
+"id": "acordeon3",
+"lugar": "frances",
+"animo": [
+"comico",
+"festivo"
+],
+"nota": 2,
+"desde": 0,
+"dura": 82.0,
+"de": "171_0_14"
+},
+"acordeon4": {
+"id": "acordeon4",
+"lugar": "frances",
+"animo": [
+"festivo",
+"curioso",
+"aventura"
+],
+"nota": 2,
+"desde": 0.0,
+"dura": 76.6,
+"de": "163_0_12"
+},
+"acordeon5": {
+"id": "acordeon5",
+"lugar": "frances",
+"animo": [
+"festivo",
+"aventura"
+],
+"nota": 2,
+"desde": 5.5,
+"dura": 82.0,
+"de": "237_0_14"
+},
+"gitano1": {
+"id": "gitano1",
+"lugar": "jazz",
+"animo": [
+"festivo",
+"comico",
+"curioso"
+],
+"nota": 3,
+"desde": 0.6,
+"dura": 82.0,
+"de": "17_0_0"
+},
+"gitano2": {
+"id": "gitano2",
+"lugar": "jazz",
+"animo": [
+"festivo",
+"curioso"
+],
+"nota": 2,
+"desde": 0.1,
+"dura": 82.0,
+"de": "290_0_4"
+},
+"balcan": {
+"id": "balcan",
+"lugar": "frances",
+"animo": [
+"festivo",
+"aventura"
+],
+"nota": 1,
+"desde": 5.5,
+"dura": 82.0,
+"de": "79_0_5"
+},
+"polka": {
+"id": "polka",
+"lugar": "frances",
+"animo": [
+"festivo",
+"comico"
+],
+"nota": 1,
+"desde": 0,
+"dura": 82.0,
+"de": "329_0_12"
+},
+"misterio1": {
+"id": "misterio1",
+"lugar": "neutro",
+"animo": [
+"misterio",
+"curioso",
+"comico"
+],
+"nota": 3,
+"desde": 0,
+"dura": 76.0,
+"de": "110_0_15"
+},
+"misterio2": {
+"id": "misterio2",
+"lugar": "neutro",
+"animo": [
+"misterio",
+"curioso"
+],
+"nota": 3,
+"desde": 0.3,
+"dura": 82.0,
+"de": "248_0_10"
+},
+"misterio3": {
+"id": "misterio3",
+"lugar": "jazz",
+"animo": [
+"misterio",
+"curioso"
+],
+"nota": 3,
+"desde": 0.4,
+"dura": 82.0,
+"de": "258_0_2"
+},
+"misterio4": {
+"id": "misterio4",
+"lugar": "neutro",
+"animo": [
+"misterio",
+"tension"
+],
+"nota": 2,
+"desde": 0,
+"dura": 82.0,
+"de": "164_0_10"
+},
+"misterio5": {
+"id": "misterio5",
+"lugar": "neutro",
+"animo": [
+"misterio",
+"tension"
+],
+"nota": 2,
+"desde": 2.8,
+"dura": 55.0,
+"de": "223_0_9"
+},
+"misterio6": {
+"id": "misterio6",
+"lugar": "neutro",
+"animo": [
+"misterio",
+"curioso"
+],
+"nota": 2,
+"desde": 0,
+"dura": 36.3,
+"de": "81_0_4"
+},
+"misterio7": {
+"id": "misterio7",
+"lugar": "clasico",
+"animo": [
+"misterio",
+"triste",
+"tranquilo"
+],
+"nota": 1,
+"desde": 0,
+"dura": 82.0,
+"de": "250_0_2"
+},
+"tension1": {
+"id": "tension1",
+"lugar": "clasico",
+"animo": [
+"tension",
+"curioso",
+"aventura"
+],
+"nota": 2,
+"desde": 0,
+"dura": 82.0,
+"de": "297_0_0"
+},
+"tension2": {
+"id": "tension2",
+"lugar": "neutro",
+"animo": [
+"epico",
+"tension"
+],
+"nota": 2,
+"desde": 0,
+"dura": 82.0,
+"de": "107_0_6"
+},
+"aventura1": {
+"id": "aventura1",
+"lugar": "neutro",
+"animo": [
+"aventura",
+"curioso"
+],
+"nota": 3,
+"desde": 0.2,
+"dura": 82.0,
+"de": "249_0_0"
+},
+"aventura2": {
+"id": "aventura2",
+"lugar": "neutro",
+"animo": [
+"aventura",
+"epico"
+],
+"nota": 2,
+"desde": 0,
+"dura": 82.0,
+"de": "101_0_1"
+},
+"epico1": {
+"id": "epico1",
+"lugar": "neutro",
+"animo": [
+"epico",
+"tension"
+],
+"nota": 2,
+"desde": 0,
+"dura": 53.7,
+"de": "220_0_13"
+},
+"andino1": {
+"id": "andino1",
+"lugar": "andino",
+"animo": [
+"festivo",
+"curioso",
+"aventura"
+],
+"nota": 3,
+"desde": 0,
+"dura": 76.4,
+"de": "9_0_13"
+},
+"andino2": {
+"id": "andino2",
+"lugar": "andino",
+"animo": [
+"aventura",
+"tension",
+"misterio"
+],
+"nota": 2,
+"desde": 0,
+"dura": 71.7,
+"de": "152_0_9"
+},
+"andino3": {
+"id": "andino3",
+"lugar": "andino",
+"animo": [
+"festivo",
+"tranquilo",
+"curioso"
+],
+"nota": 2,
+"desde": 1.4,
+"dura": 82.0,
+"de": "260_0_2"
+},
+"latino1": {
+"id": "latino1",
+"lugar": "latino",
+"animo": [
+"festivo",
+"curioso"
+],
+"nota": 2,
+"desde": 0.1,
+"dura": 82.0,
+"de": "178_0_9"
+},
+"latino2": {
+"id": "latino2",
+"lugar": "latino",
+"animo": [
+"festivo",
+"comico"
+],
+"nota": 2,
+"desde": 0,
+"dura": 82.0,
+"de": "210_0_10"
+},
+"latino3": {
+"id": "latino3",
+"lugar": "latino",
+"animo": [
+"festivo",
+"aventura"
+],
+"nota": 2,
+"desde": 0,
+"dura": 82.0,
+"de": "564_0_10"
+},
+"latino4": {
+"id": "latino4",
+"lugar": "latino",
+"animo": [
+"aventura",
+"curioso"
+],
+"nota": 2,
+"desde": 0.5,
+"dura": 82.0,
+"de": "399_0_0"
+},
+"arabe1": {
+"id": "arabe1",
+"lugar": "arabe",
+"animo": [
+"aventura",
+"festivo",
+"curioso"
+],
+"nota": 3,
+"desde": 1.5,
+"dura": 44.6,
+"de": "242_0_11"
+},
+"arabe2": {
+"id": "arabe2",
+"lugar": "arabe",
+"animo": [
+"aventura",
+"misterio",
+"curioso"
+],
+"nota": 2,
+"desde": 4.2,
+"dura": 82.0,
+"de": "67_0_8"
+},
+"arabe3": {
+"id": "arabe3",
+"lugar": "india",
+"animo": [
+"aventura",
+"festivo"
+],
+"nota": 1,
+"desde": 0.0,
+"dura": 82.0,
+"de": "151_0_11"
+},
+"arabe4": {
+"id": "arabe4",
+"lugar": "arabe",
+"animo": [
+"tension",
+"aventura"
+],
+"nota": 2,
+"desde": 0,
+"dura": 24.2,
+"de": "362_0_2"
+},
+"japon1": {
+"id": "japon1",
+"lugar": "oriental",
+"animo": [
+"tranquilo",
+"curioso",
+"misterio"
+],
+"nota": 3,
+"desde": 0,
+"dura": 48.1,
+"de": "160_0_12"
+},
+"japon2": {
+"id": "japon2",
+"lugar": "oriental",
+"animo": [
+"aventura",
+"triste",
+"curioso"
+],
+"nota": 3,
+"desde": 0.6,
+"dura": 82.0,
+"de": "435_0_1"
+},
+"japon3": {
+"id": "japon3",
+"lugar": "oriental",
+"animo": [
+"tranquilo",
+"triste"
+],
+"nota": 2,
+"desde": 0.3,
+"dura": 38.1,
+"de": "440_0_8"
+},
+"medieval1": {
+"id": "medieval1",
+"lugar": "medieval",
+"animo": [
+"festivo",
+"curioso",
+"aventura"
+],
+"nota": 3,
+"desde": 0,
+"dura": 37.4,
+"de": "63_0_8"
+},
+"medieval2": {
+"id": "medieval2",
+"lugar": "medieval",
+"animo": [
+"esperanza",
+"aventura",
+"tranquilo"
+],
+"nota": 2,
+"desde": 1.1,
+"dura": 82.0,
+"de": "73_0_2"
+},
+"medieval3": {
+"id": "medieval3",
+"lugar": "medieval",
+"animo": [
+"tranquilo",
+"curioso"
+],
+"nota": 2,
+"desde": 0.3,
+"dura": 82.0,
+"de": "23_0_5"
+},
+"celta1": {
+"id": "celta1",
+"lugar": "celta",
+"animo": [
+"festivo",
+"comico"
+],
+"nota": 3,
+"desde": 1.5,
+"dura": 82.0,
+"de": "52_0_2"
+},
+"celta2": {
+"id": "celta2",
+"lugar": "celta",
+"animo": [
+"aventura",
+"curioso",
+"esperanza"
+],
+"nota": 2,
+"desde": 1.6,
+"dura": 82.0,
+"de": "102_0_6"
+},
+"celta3": {
+"id": "celta3",
+"lugar": "celta",
+"animo": [
+"aventura",
+"festivo"
+],
+"nota": 2,
+"desde": 1.2,
+"dura": 66.0,
+"de": "293_0_13"
+},
+"celta4": {
+"id": "celta4",
+"lugar": "celta",
+"animo": [
+"festivo",
+"comico"
+],
+"nota": 1,
+"desde": 1.2,
+"dura": 14.0,
+"de": "221_0_10"
+},
+"emotivo1": {
+"id": "emotivo1",
+"lugar": "neutro",
+"animo": [
+"esperanza",
+"triste",
+"tranquilo"
+],
+"nota": 3,
+"desde": 0.4,
+"dura": 82.0,
+"de": "257_0_10"
+},
+"emotivo2": {
+"id": "emotivo2",
+"lugar": "neutro",
+"animo": [
+"triste",
+"esperanza",
+"tranquilo"
+],
+"nota": 3,
+"desde": 0.5,
+"dura": 23.6,
+"de": "223_0_14"
+},
+"emotivo3": {
+"id": "emotivo3",
+"lugar": "neutro",
+"animo": [
+"esperanza",
+"tranquilo"
+],
+"nota": 2,
+"desde": 0.3,
+"dura": 82.0,
+"de": "103_0_12"
+}
+}

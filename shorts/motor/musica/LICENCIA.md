@@ -1,0 +1,57 @@
+# Música
+
+Todas las piezas son **CC0** (dominio público) según la colección https://huggingface.co/datasets/mrfakename/cc0-music-captioned, que las describe como instrumentales y «creadas por humanos, no por IA» (parte viene de FreePD). La licencia es la que declara la colección; no se ha comprobado autor por autor. El nombre `archivo_grupo_fila` dice de qué parquet sale cada una. Si YouTube pone un aviso de derechos en un vídeo, cambiar esa pieza y quitarla del catálogo.
+
+- `pillo1.ogg`: 213_0_6
+- `pillo2.ogg`: 372_0_5
+- `pillo3.ogg`: 339_0_2
+- `pillo4.ogg`: 267_0_13
+- `pillo5.ogg`: 164_0_2
+- `pillo6.ogg`: 473_0_7
+- `marcha1.ogg`: 27_0_4
+- `silbido.ogg`: 266_0_3
+- `acordeon1.ogg`: 200_0_9
+- `acordeon2.ogg`: 132_0_6
+- `acordeon3.ogg`: 171_0_14
+- `acordeon4.ogg`: 163_0_12
+- `acordeon5.ogg`: 237_0_14
+- `gitano1.ogg`: 17_0_0
+- `gitano2.ogg`: 290_0_4
+- `balcan.ogg`: 79_0_5
+- `polka.ogg`: 329_0_12
+- `misterio1.ogg`: 110_0_15
+- `misterio2.ogg`: 248_0_10
+- `misterio3.ogg`: 258_0_2
+- `misterio4.ogg`: 164_0_10
+- `misterio5.ogg`: 223_0_9
+- `misterio6.ogg`: 81_0_4
+- `misterio7.ogg`: 250_0_2
+- `tension1.ogg`: 297_0_0
+- `tension2.ogg`: 107_0_6
+- `aventura1.ogg`: 249_0_0
+- `aventura2.ogg`: 101_0_1
+- `epico1.ogg`: 220_0_13
+- `andino1.ogg`: 9_0_13
+- `andino2.ogg`: 152_0_9
+- `andino3.ogg`: 260_0_2
+- `latino1.ogg`: 178_0_9
+- `latino2.ogg`: 210_0_10
+- `latino3.ogg`: 564_0_10
+- `latino4.ogg`: 399_0_0
+- `arabe1.ogg`: 242_0_11
+- `arabe2.ogg`: 67_0_8
+- `arabe3.ogg`: 151_0_11
+- `arabe4.ogg`: 362_0_2
+- `japon1.ogg`: 160_0_12
+- `japon2.ogg`: 435_0_1
+- `japon3.ogg`: 440_0_8
+- `medieval1.ogg`: 63_0_8
+- `medieval2.ogg`: 73_0_2
+- `medieval3.ogg`: 23_0_5
+- `celta1.ogg`: 52_0_2
+- `celta2.ogg`: 102_0_6
+- `celta3.ogg`: 293_0_13
+- `celta4.ogg`: 221_0_10
+- `emotivo1.ogg`: 257_0_10
+- `emotivo2.ogg`: 223_0_14
+- `emotivo3.ogg`: 103_0_12

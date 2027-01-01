@@ -227,6 +227,7 @@ if P.get('golpes', True) and len(g) > 3:
     c1 = CORTES[gi - 1]; put(fx, sube(1.7), c1 - 1.74, .5 if ACU else .95); put(fx, golpazo(), c1 - .01, .65 if ACU else 1.1); GOLPES = [round(c1, 3)]
     a_, b_ = int((c1 - .16) * SR), int(c1 * SR); hueco[a_:b_] = .12; hueco = signal.fftconvolve(hueco, np.hanning(int(.05 * SR)) / np.hanning(int(.05 * SR)).sum(), 'same'); hueco[:SR // 10] = 1; hueco[-SR // 10:] = 1
     print('giro en la frase', gi, f'({c1:.1f} s):', g[gi]['t'][:60])
+SECOS = {'martillo', 'disparo', 'metralla', 'boom', 'canon', 'libro', 'golpe', 'portazo', 'toc', 'cristal', 'madera', 'roca', 'hielo', 'trueno', 'resorte', 'rasga', 'pop', 'moneda', 'motor', 'espada', 'reja', 'cadena', 'risas', 'risa', 'grito'}
 PANT_GENTE = [('corre', 'correr'), ('escribe', 'pluma'), ('golpea', 'martillo'), ('tumbado', 'ronquido'), ('salta', 'resorte'), ('cae$', 'golpe'), ('camina|empuja', 'pasos'), ('llor', 'llanto'), ('ríe|risa|carcaj', 'risa'), ('susto|sorpresa|asombro', 'asombro'), ('miedo|tiembla', 'latido')]
 PANT_OBJ = [(r'^(barco|bote|balsa|kayak|canoa|lancha|huascar)', 'remo'), (r'^(ola|iceberg|hielos)', 'mar'), ('^fuego|^pavesas|^antorcha', 'llama'), ('^casa|^castillo|^anden|^tienda$', 'puerta'), ('^(luna|lampara$|carpa)', 'noche'), ('^(carta|mapa|periodico|visado|multa|calendario)', 'papel'), ('^(libro|braille)', 'libro'), ('^bandera', 'tela'), ('^(oro|cofre|moneda|corona|sello)', 'moneda'), ('^(roca|muro|estatua|moai|polvo|pedazos)', 'roca'), ('^(tumba|lapida|templo)', 'campana'), ('^(barril|maleta|acuestas|sacos?)', 'golpe'), ('^caballo', 'galope'), ('^(coche|tanque|transito)', 'motor'), ('^perro', 'perro'), ('^gato', 'gato'), ('^(rata|colas)', 'rata'), ('^(vaca|cabra|cerdo|buey)', 'vaca'), ('^(oso|cachalote|elefante)', 'rugido'), ('^(radio|morse)', 'radio'), ('^(telefono)', 'telefono'), ('^(paracaidas|monte|nube|globo|montgolfier|vela)', 'viento'), ('^(vapor|gas|eter|humo)', 'aire'), ('^copa', 'copa'), ('^(taza|cubo|balde|inodoro)', 'verter'), ('^explosion', 'boom'), ('^canon', 'canon'), ('^rejas', 'reja'), ('^(computadora)', 'teclas'), ('^(relojito|reloj)', 'reloj'), ('^(caza|bimotor|avion)', 'avion'), ('^(jet|cohete|capsula|modulo)', 'cohete'), ('^(tren)', 'tren'), ('^(arbol|palma|pino)', 'pajaros'), ('^(sal$|arena)', 'sal'), ('^(boton|palanca|elev|bobina|maqueta|catapulta)', 'palanca'), ('^(campeon|trofeo)', 'publico'), ('^(manzana|pasteles|dulces)', 'morder'), ('^(submarino|pez|periscopio)', 'burbujas'), ('^(vesubio)', 'trueno'), ('^(mesa|silla)', 'toc'), ('^interrogacion', 'pop'), ('^(vaso_caida)', 'cristal')]
 # sonidos reales (CC0, motor/muestras): suenan en la palabra que los nombra. Como mucho dos por frase y cada uno dos veces por vídeo, nunca pegados.
@@ -248,7 +249,7 @@ if P.get('muestras', True) and os.path.exists(f'{MU}/lista.json'):
             for w_, n_ in s['son']:
                 p_ = t_.lower().find(w_.lower())
                 if p_ < 0 or n_ not in LM: print('SONIDO MAL', s['id'], w_, n_); continue
-                HECHOS.append((max(0, tpal(s, p_) - .03), n_))
+                HECHOS.append((max(0, tpal(s, p_) + (.16 if n_ in SECOS else .04 if ACU else -.03)), n_))  # el golpe suena al acabar la palabra, no encima
             continue
         for n_, m_ in LM.items():
             q = re.search(m_['re'], t_, re.I) if m_['re'] else None
@@ -294,10 +295,16 @@ if habla.any():  # garantía: durante la narración el fondo queda al menos 16 d
     rv = np.sqrt((voice[habla] ** 2).mean()); rb = np.sqrt((cama[habla] ** 2).mean()) + 1e-9; cama *= min(1, rv * 10 ** (-P.get('margen', 16) / 20) / rb)
 if ACU:  # la orquesta va en estéreo, con un hueco donde vive la voz (1,2-4 kHz) y como mínimo «margen» dB por debajo mientras se habla
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import orquesta
-    EST = P.get('musica') or orquesta.elige(d, g); mu = orquesta.toca(TOTAL, CORTES, GOLPES[0] if GOLPES else CORTES[int(len(CORTES) * .7)], EST, sum(map(ord, os.path.basename(os.path.normpath(d)))))
+    import piezas; EST = P.get('musica') or orquesta.elige(d, g); _gi = GOLPES[0] if GOLPES else CORTES[int(len(CORTES) * .7)]; _pz = None
+    if isinstance(EST, list): _pz, EST = EST, 'comico'
+    if piezas.catalogo() and P.get('piezas', True): mu, EST = piezas.monta(d, TOTAL, CORTES, _gi, EST, _pz)  # músicos de verdad (CC0)
+    else: mu = orquesta.toca(TOTAL, CORTES, _gi, EST, sum(map(ord, os.path.basename(os.path.normpath(d)))))
     mu = mu[:N]; mu = np.stack([hp(c - .45 * bp(c, 1200, 4000), 60) for c in mu.T], 1) * (duck * (.25 + .75 * hueco))[:, None]
-    if habla.any(): mu *= np.sqrt((voice[habla] ** 2).mean()) * 10 ** (-P.get('margen_musica', 15.5) / 20) / (np.sqrt((mu[habla].mean(1) ** 2).mean()) + 1e-9)
+    if habla.any(): mu *= np.sqrt((voice[habla] ** 2).mean()) * 10 ** (-P.get('margen_musica', 15) / 20) / (np.sqrt((mu[habla].mean(1) ** 2).mean()) + 1e-9)
     print('música', EST)
+if ACU:  # los efectos dejan libre la zona de las consonantes mientras hay una palabra encima (si no, «blindarlo» con martillazo no se entiende)
+    _e = lambda x: np.sqrt(np.maximum(lp(x ** 2, 14), 1e-10)); _ve = _e(voice); _v = lp((_ve > .04).astype(float), 8).clip(0, 1)
+    fx = fx - .6 * bp(fx, 900, 5000) * _v; _g = np.clip(.3 * _ve / (_e(fx) * .75 + 1e-6), .12, 1); fx = fx * np.clip(1 - _v + _v * lp(_g, 10), .1, 1)  # con voz encima, el efecto queda al menos 10 dB por debajo; en los huecos suena entero
 mix = voice + cama + fx * (.75 if ACU else .6) * (1 - (.6 if ACU else .8) * (1 - duck))
 dl = int(.012 * SR); wide = np.concatenate([np.zeros(dl), (amb * .2 * duck + fx * .12)[:-dl]])
 out = np.stack([mix + wide, mix - wide], 1)

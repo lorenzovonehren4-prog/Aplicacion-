@@ -194,7 +194,7 @@
 ],
 "9": [
 [
-"dieron",
+"agujero",
 "disparo"
 ],
 [
@@ -232,8 +232,8 @@
 ],
 "14": [
 [
-"dejó",
-"libro"
+"millonario",
+"moneda"
 ]
 ]
 },
@@ -1416,6 +1416,122 @@
 [
 "navegarías",
 "bocina"
+]
+]
+},
+"y31": {
+"0": [
+[
+"pisando",
+"chapoteo"
+],
+[
+"hielo",
+"hielo"
+]
+],
+"1": [
+[
+"locura",
+"risa"
+]
+],
+"2": [
+[
+"cavaban",
+"pala"
+],
+[
+"encontraron",
+"asombro"
+]
+],
+"3": [
+[
+"papas",
+"golpe"
+]
+],
+"4": [
+[
+"calor",
+"moscas"
+]
+],
+"5": [
+[
+"Andes",
+"viento"
+]
+],
+"6": [
+[
+"hielo",
+"hielo"
+]
+],
+"7": [
+[
+"agujas",
+"cristal"
+]
+],
+"8": [
+[
+"sol",
+"pajaros"
+],
+[
+"esponja",
+"gota"
+]
+],
+"9": [
+[
+"pisan",
+"chapoteo"
+],
+[
+"escapa",
+"ola"
+]
+],
+"10": [
+[
+"sol",
+"fosforo"
+],
+[
+"corcho",
+"pop"
+]
+],
+"11": [
+[
+"pudrir",
+"moscas"
+]
+],
+"12": [
+[
+"llamas",
+"vaca"
+]
+],
+"13": [
+[
+"cocina",
+"burbujas"
+],
+[
+"mesa",
+"copa"
+]
+],
+"14": [
+[
+"fritas",
+"morder"
 ]
 ]
 }

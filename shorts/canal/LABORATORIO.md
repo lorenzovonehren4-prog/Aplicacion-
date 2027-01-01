@@ -178,3 +178,13 @@ Datos de YouTube Analytics (56 vídeos, hasta el 23-dic). `engagedViews / views`
 
 - El `v` atrae, pero es el que peor aguanta; a igual duración, los otros llegan a 0,51. El `y` es el único bueno en las tres. Son 6 vídeos, con otra voz y otras fechas: indicio, no prueba.
 - **Decisión:** las historias nuevas se hacen en formato `y` (un objeto raro, cómo funciona por dentro). Los `v` y `w` ya hechos se publican intercalados con `y`. Se revisa cuando haya 12 `y` publicados.
+
+## Sonido nuevo: músicos de verdad (1-ene-2027)
+El dueño insistió: «busca mejores sonidos… busca igualar esos sonidos». Escuchadas tres referencias de millones de vistas: instrumentos acústicos (guitarra, acordeón, pizzicato, percusión ligera, unos 120 BPM), la música cambia de ánimo con la historia y hay de 7 a 14 efectos, cada uno pegado a algo que se ve. Lo nuestro era música sintetizada por código y unos 6 efectos.
+- **Música:** 53 piezas CC0 tocadas por músicos en `motor/musica/` (`motor/piezas.py` las monta: tema → misterio en las dos escenas antes del secreto → silencio → tema). Se eligen por historia en `herramientas/musica.json` ([tema, misterio, final]) o solas según el tema. Si no hay catálogo, toca `motor/orquesta.py` (notas sueltas de VSCO-2, CC0, y MuseScore).
+- **Medida:** el modelo local CLAP puntúa «grabación de músicos tocando instrumentos» de 0 a 1. Música vieja 0,00; orquesta programada 0,76-0,89; las piezas grabadas casi todas 0,9-1,0 (la más baja elegida, 0,80). Sólo mide la música suelta.
+- **Lo que no quedó claro:** Gemini, oyendo la mezcla entera, se contradijo (llamó sintetizador a un acordeón real; antes y ahora empatados). El modelo grande se quedó sin cupo. Decide el dueño de oído y luego r12 en YouTube.
+- **Efectos:** 86 grabaciones CC0 de FSD50K elegidas entre unos 9 candidatos por sonido. En `herramientas/sonidos.json` van a mano, palabra por palabra (15-25 por vídeo); en los demás, si una escena queda muda, suena lo que se ve.
+- **Prueba:** comparar r12 de los publicados desde el 2-ene con los de antes.
+- **Ojo:** si YouTube avisa de derechos por una pieza, quitarla del catálogo y pasar `remezcla.sh`.
+
