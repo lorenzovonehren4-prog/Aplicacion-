@@ -83,7 +83,7 @@ def miami(var,q):
     return m,w,d,H
 def paris(var,q):
     w,pisos,bays=[(18,4,6),(14,4,4),(22,5,7),(16,4,5)][var]; d=13; m=M(); r=random.Random(40+var); S='#fff3e0'; hs=[4.6]+[3.35]*pisos; bw=w/bays
-    H=panel(m,w,d,pisos,hs,bays,'#ffffff',PINTURA,celda(3,4) if q else None)
+    H=panel(m,w,d,pisos,hs,bays,'#ffffff',PINTURA,celda(3,4))
     z=4.6; rl=celda(6,5)
     for p in range(pisos):
         for i in range(bays):

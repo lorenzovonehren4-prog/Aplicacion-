@@ -51,6 +51,7 @@
   const CONS = [
     ['taxi', J => J.t > 40 && !J.S.est.viajes && !J.taxi.on && !J.car, 'Abre tu turno y la gente te llamará. Es la forma más rápida de ganar plata.', 'KeyT'],
     ['policia', J => J.estre > 0, 'Te busca la policía. Aléjate hasta que se apaguen las estrellas; si te alcanzan, pagas multa.'],
+    ['dano', J => J.S.op.dano && J.golpes() > .08, 'Tu carro se golpeó. Arréglalo en un taller o en tu casa. En Opciones eliges si el daño es real o no.'],
     ['conf', J => J.taxi.via && J.taxi.via.conf < 62, 'Tu pasajero se está asustando. Sin golpes ni derrapes, la barra rosada se cuida y la propina sube.'],
     ['lluvia', J => J.g.lluviaOn && J.yo.rap > 8, 'Con lluvia la pista resbala: frena antes de la curva.'],
     ['campo', J => J.yo.tipo == 0 && J.yo.rap > 11, 'Fuera de la pista pierdes agarre. Unas mejores llantas ayudan.'],

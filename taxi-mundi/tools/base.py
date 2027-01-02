@@ -7,7 +7,7 @@ from mathutils.bvhtree import BVHTree
 # Códigos de material (canal alfa del color): los lee el sombreador del juego
 LISO,HOJA,METAL,VIDRIO,VENTANA,STOP,NEON,PINTURA=0,40,80,120,160,180,200,240
 BLANCO=(.5/8,1-7.5/8)
-FILAS=13                                            # filas de la hoja de texturas; las coordenadas se escriben como si fueran 8 y se encogen al empaquetar
+FILAS=16                                            # filas de la hoja de texturas; las coordenadas se escriben como si fueran 8 y se encogen al empaquetar
 def hoja(u): return (u[0],1-(1-u[1])*8/FILAS)
 def hx(c):
     c=c.lstrip('#'); return tuple(int(c[i:i+2],16)/255 for i in(0,2,4))

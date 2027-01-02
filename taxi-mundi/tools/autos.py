@@ -12,7 +12,8 @@ def carroceria(L,W,est,lev,faldon,cortes):
         for j in range(ring):
             a=i*ring+j; b=i*ring+(j+1)%ring; F.append((a,b,b+ring,a+ring)); k=j if j<6 else 11-j
             K.append(1 if k in(3,4,5) and faldon else 0)
-    F.append(tuple(range(ring))[::-1]); K.append(0); F.append(tuple((n-1)*ring+j for j in range(ring))); K.append(0)
+    for o,g in((0,-1),((n-1)*ring,1)):                                          # puntas en franjas de lado a lado: si fueran un solo polígono se arrugan al suavizar
+        for j in range(6): q=(o+j,o+j+1,o+11-j,o+12-j) if j<5 else (o+5,o+6,o+7); F.append(q[::g]); K.append(1 if j>2 and faldon else 0)
     return V,F,K
 def pegar(m,bv,cx,cy,w,h,eje,col,code=LISO,nx=8,ny=2,off=.012,curva=0,inc=0,borde=.03,cel=None):
     """Calcomanía con grosor sobre la carrocería. eje: 'y-','y+','x+','x-','z+' (desde dónde se proyecta)."""
@@ -21,10 +22,34 @@ def pegar(m,bv,cx,cy,w,h,eje,col,code=LISO,nx=8,ny=2,off=.012,curva=0,inc=0,bord
         if eje[0]=='y': sg=-1 if eje[1]=='-' else 1; o=Vector((u,sg*far,v)); d=Vector((0,-sg,0))
         elif eje[0]=='x': sg=1 if eje[1]=='+' else -1; o=Vector((sg*far,u,v)); d=Vector((-sg,0,0))
         else: o=Vector((u,v,far)); d=Vector((0,0,-1))
-        r=bv.ray_cast(o,d); return (r[0]+(r[1] if r[1].dot(d)<0 else -r[1])*off*1.3-d*off*.5,r[1]) if r[0] is not None else None
-    for j in range(ny+1):
-        for i in range(nx+1):
-            s=i/nx*2-1; q=j/ny*2-1; u=cx+s*w/2; v=cy+q*h/2+curva*s*s+inc*s; r=R(u,v); G.append(r[0] if r else None)
+        r=bv.ray_cast(o,d)
+        if r[0] is None: return None
+        n=r[1] if r[1].dot(d)<0 else -r[1]; return r[0]+n*off*1.3-d*off*.5,-n.dot(d),r[0].y
+    def cerca(p): a,n,_,_=bv.find_nearest(p); n=n if n.x*a.x+n.y*a.y>=0 else -n; return a+n*off*1.5
+    fila=lambda j:[(cx+s*w/2,cy+(j/ny*2-1)*h/2+curva*s*s+inc*s) for s in(i/nx*2-1 for i in range(nx+1))]
+    if eje[0]!='y': G=[(lambda r:r[0] if r else None)(R(*p)) for j in range(ny+1) for p in fila(j)]
+    else:                                                                     # de la fila que mejor mira y del centro hacia afuera; al llegar a una esquina, la calcomanía dobla con la chapa
+        m0,dy=(.4,.13) if eje[1]=='-' else (.13,.3)                           # las trompas son tendidas: ahí se acepta más inclinación
+        sg=-1 if eje[1]=='-' else 1; P=[fila(j) for j in range(ny+1)]; i0=min(range(nx+1),key=lambda i:abs(P[0][i][0])); mira=lambda j:(lambda r:r[1] if r else 0)(R(*P[j][i0])); j0=max(range(ny+1),key=mira); H=[None]*(ny+1); f=[None]*(nx+1); dob=set()
+        for paso in(range(i0,nx+1),range(i0,-1,-1)):
+            ul=yl=None
+            for i in paso:
+                u,v=P[j0][i]; r=R(u,v)
+                if r and r[1]>m0*.85 and(yl is None or abs(r[2]-yl)<.22): f[i]=r[0]; ul,yl=u,r[2]
+                elif yl is None:
+                    if r: f[i]=r[0]
+                else: f[i]=cerca(Vector((ul,yl-sg*abs(u-ul),v))); dob.add(i)
+        H[j0]=f
+        for paso in(range(j0+1,ny+1),range(j0-1,-1,-1)):
+            a=H[j0]
+            for j in paso:
+                f=[None]*(nx+1)
+                for i in range(nx+1):
+                    u,v=P[j][i]; r=R(u,v); k=a[i]
+                    if r and r[1]>m0 and i not in dob and(k is None or abs(r[0].y-k.y)<dy): f[i]=r[0]
+                    elif k is not None: f[i]=cerca(Vector((k.x,k.y,v)))
+                H[j]=a=f
+        G=[p for f in H for p in f]
     flip=eje in('y+','x-')
     for j in range(ny):
         for i in range(nx):
@@ -71,10 +96,11 @@ def ensamblar(E,q):
     if E.get('hueco') and q:
         x,y0,y1,z0,z1=E['hueco']; V=[Vector((a*x*(.94 if c==z0 else 1),b,c)) for c in(z0,z1) for a,b in((-1,y0),(1,y0),(1,y1),(-1,y1))]; cu=objeto(V,[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)]); bv=cu.modifiers.new('b','BEVEL'); bv.width=.1; bv.segments=3; cortes.append(cu)
     V,F,K=carroceria(L,W,E['est'],lev,E.get('faldon'),cortes); V,F,K=subdividir(V,F,K,lev,cortes)
+    if E.get('dos'): V,F,K=parte(V,F,K,E['dos'][0])
     mats=[]; fal=E.get('faldon') or NEGRO
     for f,k in zip(F,K):
-        c=sum((V[i] for i in f),Vector())/len(f); dr=min(math.hypot(c.y-y,c.z-E['zr']) for y in EJ)
-        if dr<R*1.13: mats.append((hx(NEGRO),LISO))
+        c=sum((V[i] for i in f),Vector())/len(f); dr=min(max(math.hypot(V[i].y-y,V[i].z-E['zr']) for i in f) for y in EJ)
+        if dr<R*1.18: mats.append((hx(NEGRO),LISO))
         elif E.get('hueco') and q and abs(c.x)<E['hueco'][0]-.01 and E['hueco'][1]+.01<c.y<E['hueco'][2]-.01 and c.z<E['hueco'][4] and c.z<max(V[i].z for i in f)+.5 and dentro(c,E['hueco']): mats.append((hx(E.get('interior',CUERO)),LISO))
         elif E.get('dos') and c.z>E['dos'][0]: mats.append((hx(E['dos'][1]),LISO))
         elif k==1: mats.append((hx(fal),LISO) if E.get('faldon')!='pintura' else (hx('#e9dfe6'),PINTURA))
@@ -86,12 +112,49 @@ def ensamblar(E,q):
         Vc,Fc,Kc=cabina(E['cab'],lev if q else 1,E['techo'],E['pil'],E.get('tapa',0)); tc=(hx(E['dos'][1]),LISO) if E.get('dos') else (hx('#ffffff'),PINTURA)
         m.malla(Vc,Fc,[tc if k==2 else (hx('#4a4264'),VIDRIO) for k in Kc],40)
     E['det'](m,bv,q); return m
+def parte(V,F,K,z):
+    """corta las caras por la altura z, para que el cambio de color salga recto"""
+    V=list(V); M2={}; F2=[]; K2=[]
+    def cruce(a,b):
+        k=(min(a,b),max(a,b))
+        if k not in M2: p,q=V[k[0]],V[k[1]]; V.append(p+(q-p)*((z-p.z)/(q.z-p.z))); M2[k]=len(V)-1
+        return M2[k]
+    for f,k in zip(F,K):
+        A=[];B=[]
+        for i,a in enumerate(f):
+            b=f[(i+1)%len(f)]; da,db=V[a].z-z,V[b].z-z; (A if da>=0 else B).append(a)
+            if da*db<0: c=cruce(a,b); A.append(c); B.append(c)
+        for q in(A,B):
+            if len(q)>2: F2.append(tuple(q)); K2.append(k)
+    return V,F2,K2
 def dentro(c,h): x,y0,y1,z0,z1=h; return z0-.02<=c.z<z1-.02 and (abs(c.x)<x-.02)
 def faros(m,bv,z,x,w,h,col='#fff8e6',inc=0,nx=8,curva=0):
+    """faro: cuna oscura, lente y tira de luz de día"""
     for s in(-1,1):
-        pegar(m,bv,s*x,z,w*1.18,h*1.5,'y+',NEGRO,VIDRIO,nx,2,.008,curva,inc*s); pegar(m,bv,s*x,z,w,h,'y+',col,NEON,nx,1,.018,curva,inc*s)
+        pegar(m,bv,s*x,z-h*.06,w*1.16,h*1.42,'y+','#2a2436',VIDRIO,nx,3,.008,curva,inc*s)
+        if h<.07 or nx<5: pegar(m,bv,s*x,z,w,h,'y+',col,NEON,nx,1,.018,curva,inc*s); continue
+        pegar(m,bv,s*x,z+h*.14,w*.98,h*.6,'y+',col,NEON,nx,2,.018,curva,inc*s); pegar(m,bv,s*x,z-h*.48,w*.98,h*.2,'y+','#ffd9a0',NEON,nx,1,.018,curva,inc*s)
+def piloto(m,bv,x,z,w,h,q,inc=0):
+    """luz trasera: cuna oscura, freno arriba, retro e intermitente abajo; si llega a la esquina, dobla con la chapa"""
+    n=8 if q else 2
+    for s in(-1,1):
+        if not q: pegar(m,bv,s*x,z,w,h,'y-','#ff4a5c',STOP,n,1,.014,0,inc*s); continue
+        pegar(m,bv,s*x,z,w+.035,h+.035,'y-','#4d1230',VIDRIO,n+2,3,.008,0,inc*s); pegar(m,bv,s*x,z+h*.18,w*.95,h*.5,'y-','#ff4a5c',STOP,n,2,.02,0,inc*s)
+        pegar(m,bv,s*(x-w*.27),z-h*.3,w*.38,h*.24,'y-','#fff4ee',LISO,4,1,.02,0,inc*s*.4); pegar(m,bv,s*(x+w*.2),z-h*.3,w*.5,h*.24,'y-','#ffb04a',LISO,5,1,.02,0,inc*s*.5)
+RAYA='#3d3046'
+def junta(m,bv,z,w,e='y-',nx=22): pegar(m,bv,0,z,w,.013,e,RAYA,LISO,nx,1,.005)      # línea donde termina una pieza de la chapa
+def tapa(m,bv,x,y0,y1,lin=1):
+    """cofre o maletera vistos desde arriba: dos juntas a lo largo y una que cierra en y1"""
+    for s in(-1,1): pegar(m,bv,s*x,(y0+y1)/2,.014,abs(y1-y0),'z+',RAYA,LISO,1,12,.005)
+    if lin: pegar(m,bv,0,y1,x*2,.014,'z+',RAYA,LISO,12,1,.005)
+def escape(m,x,y,z,r,q): o=M(); o.cyl((0,0,0),r,-.14,10 if q else 6,'#e9dfe8',METAL,axis='y',cap=False); o.cyl((0,-.04,0),r*.86,-.02,10 if q else 6,NEGRO,axis='y'); m.add(o,T(x,y,z))
+def difusor(m,bv,z,w,h,q,tubos=(),r=.05,n=5):
+    """panel bajo con aletas y tubos de escape"""
+    pegar(m,bv,0,z,w,h,'y-',NEGRO,LISO,12 if q else 4,2,.01); H=lambda x,a=z:bv.ray_cast(Vector((x,-12,a)),Vector((0,1,0)))[0]
+    for i in range(n if q else 0): x=(i/(n-1)-.5)*w*.62; p=H(x); p and m.box(x-.011,p.y-.05,z-h*.62,x+.011,p.y+.12,z+h*.36,'#3a3344')
+    for x in tubos: p=H(x); p and escape(m,x,p.y+.04,z-h*.05,r,q)
 def espejos(m,y,z,x):
-    for s in(-1,1): o=M(); o.esfera((0,0,0),.1,8,5,'#ffffff',PINTURA,esc=(1.05,.62,.72)); m.add(o,T(s*(x+.12),y,z)); m.viga((s*(x-.06),y+.01,z-.05),(s*(x+.08),y,z-.02),.05,NEGRO)
+    for s in(-1,1): o=M(); o.esfera((0,0,0),.1,12,7,'#ffffff',PINTURA,esc=(1.1,.6,.74)); o.f([(math.cos(a/8*math.tau)*.082,-.046,math.sin(a/8*math.tau)*.052) for a in range(8)],'#cfe4ff',METAL); m.add(o,T(s*(x+.12),y,z)); m.viga((s*(x-.06),y+.01,z-.05),(s*(x+.08),y,z-.02),.05,NEGRO)
 def puertas(m,bv,ys,z0,z1,x=1):
     for s in('x+','x-'):
         for y in ys: pegar(m,bv,y,(z0+z1)/2,.016,z1-z0,s,'#6d5470',LISO,1,5,.004)
@@ -111,8 +174,8 @@ def asiento(m,x,y,z,col,w=.5):
 def det_brisa(m,bv,q):
     nx=14 if q else 4
     pegar(m,bv,0,.735,1.72,.15,'y-','#7a1f38',VIDRIO,nx,2,.008,-.035); pegar(m,bv,0,.755,1.64,.035,'y-','#ff3d55',STOP,nx,1,.02,-.035); pegar(m,bv,0,.712,1.6,.03,'y-','#ff3d55',STOP,nx,1,.02,-.035)
-    pegar(m,bv,0,.355,1.05,.16,'y-',NEGRO,LISO,nx,2,.01,.02)
-    for s in(-1,1): m.box(s*.33-.022,-2.27,.24,s*.33+.022,-2.1,.47,'#ff7f7a')
+    difusor(m,bv,.345,1.16,.17,q,(-.44,.44),.052)
+    if q: junta(m,bv,.632,2.5); tapa(m,bv,.66,-2.08,-1.05); tapa(m,bv,.62,1.05,2.06,0); junta(m,bv,.47,2.3,'y+')
     pegar(m,bv,0,.56,.42,.1,'y-','#ffffff',LISO,2,1,.015,cel=celda(1,7.75,1,.25))
     faros(m,bv,.63,.66,.46,.05,inc=.06); pegar(m,bv,0,.36,1.1,.18,'y+',NEGRO,LISO,nx,2,.01,.02); puertas(m,bv,(-.55,.78),.36,.8); manijas(m,bv,(-.36,),.72); espejos(m,.62,.93,.84)
     if q:
@@ -127,8 +190,9 @@ BRISA=dict(L=4.5,W=1.94,R=.36,zr=.36,yf=1.38,yr=-1.36,faldon='#ff7f7a',hueco=(.7
  est=[(-1,.36,.44,.7,.78,.72),(-.95,.26,.4,.78,.86,.9),(-.72,.2,.4,.84,.92,.985),(-.45,.18,.38,.82,.9,.97),(-.2,.18,.36,.78,.84,.95),(.15,.18,.36,.77,.83,.95),(.35,.18,.37,.78,.86,.96),(.62,.19,.38,.76,.84,.97),(.86,.22,.38,.66,.72,.92),(.97,.28,.4,.58,.62,.78),(1,.34,.42,.55,.58,.66)])
 def det_sedan(m,bv,q):
     nx=12 if q else 4
-    for s in(-1,1): pegar(m,bv,s*.66,.8,.42,.15,'y-','#ff4a5c',STOP,5 if q else 2,2,.014,0,.03*s)
-    pegar(m,bv,0,.8,.84,.045,'y-','#fff2f0',METAL,nx,1,.014); pegar(m,bv,0,.6,.46,.12,'y-','#ffffff',LISO,2,1,.015,cel=celda(1,7.75,1,.25)); pegar(m,bv,0,.36,1.5,.13,'y-',NEGRO,LISO,nx,1,.01)
+    piloto(m,bv,.68,.8,.44,.16,q,.02)
+    if q: junta(m,bv,.665,2.5); tapa(m,bv,.6,-2.2,-1.78,0); tapa(m,bv,.66,1.25,2.2,0); junta(m,bv,.52,2.3,'y+'); [pegar(m,bv,s*.7,.46,.2,.035,'y-','#ff4a5c',LISO,3,1,.012) for s in(-1,1)]
+    pegar(m,bv,0,.8,.84,.045,'y-','#fff2f0',METAL,nx,1,.014); pegar(m,bv,0,.6,.46,.12,'y-','#ffffff',LISO,2,1,.015,cel=celda(1,7.75,1,.25)); difusor(m,bv,.345,1.3,.13,q,(-.5,.5),.045)
     faros(m,bv,.72,.64,.42,.1,inc=.04); pegar(m,bv,0,.68,.74,.17,'y+',NEGRO,LISO,nx,3,.01); pegar(m,bv,0,.68,.7,.02,'y+','#f5ecf0',METAL,nx,1,.022); pegar(m,bv,0,.36,1.4,.15,'y+',NEGRO,LISO,nx,2,.01)
     puertas(m,bv,(-1.0,-.02,.92),.4,.86); manijas(m,bv,(-.72,.24),.8); espejos(m,.78,1.0,.86)
 SEDAN=dict(L=4.7,W=1.86,R=.35,zr=.35,yf=1.42,yr=-1.4,det=det_sedan,
@@ -136,7 +200,8 @@ SEDAN=dict(L=4.7,W=1.86,R=.35,zr=.35,yf=1.42,yr=-1.4,det=det_sedan,
  cab=[(-1.72,.9,.94,.74,.7),(-1.12,.9,1.38,.84,.63),(-.72,.9,1.47,.86,.66),(-.08,.9,1.5,.87,.67),(.1,.9,1.5,.87,.67),(.42,.9,1.47,.86,.65),(1.22,.88,.92,.78,.72)],techo=[0,1,1,1,1,0],pil=(1,3))
 def det_suv(m,bv,q):
     nx=12 if q else 4
-    for s in(-1,1): pegar(m,bv,s*.74,1.02,.3,.2,'y-','#ff4a5c',STOP,4 if q else 2,2,.014); pegar(m,bv,s*.5,1.06,.4,.04,'y-','#ff4a5c',STOP,3,1,.014)
+    piloto(m,bv,.8,.99,.3,.22,q); pegar(m,bv,0,1.045,1.2,.035,'y-','#ff4a5c',STOP,nx,1,.014)
+    if q: junta(m,bv,.68,2.7); tapa(m,bv,.68,1.15,2.1,0); junta(m,bv,.62,2.6,'y+'); m.viga((0,-2.3,1.17),(.34,-2.15,1.3),.018,NEGRO); [pegar(m,bv,s*.74,.6,.24,.035,'y-','#ff4a5c',LISO,3,1,.012) for s in(-1,1)]; [escape(m,s*.56,-2.16,.38,.05,q) for s in(-1,1)]
     pegar(m,bv,0,.84,.46,.12,'y-','#ffffff',LISO,2,1,.015,cel=celda(1,7.75,1,.25)); pegar(m,bv,0,.46,1.6,.2,'y-',NEGRO,LISO,nx,1,.012)
     faros(m,bv,.95,.68,.4,.09); pegar(m,bv,0,.86,.9,.26,'y+',NEGRO,LISO,nx,3,.01); pegar(m,bv,0,.45,1.6,.18,'y+',NEGRO,LISO,nx,2,.012); puertas(m,bv,(-.98,-.04,.9),.5,1.06); manijas(m,bv,(-.7,.22),.98); espejos(m,.78,1.2,.92)
     for s in(-1,1): m.tubo([(s*.62,-1.5,1.74),(s*.62,-1.3,1.8),(s*.62,.1,1.8),(s*.62,.3,1.74)],.025,NEGRO,n=5)
@@ -145,16 +210,18 @@ SUV=dict(L=4.55,W=1.96,R=.4,zr=.4,yf=1.36,yr=-1.34,faldon=NEGRO,det=det_suv,
  cab=[(-2.06,1.08,1.14,.8,.76),(-1.86,1.08,1.6,.86,.7),(-1.5,1.08,1.72,.89,.72),(-.6,1.08,1.76,.9,.73),(-.46,1.08,1.76,.9,.73),(.3,1.08,1.72,.89,.71),(1.06,1.06,1.1,.82,.78)],techo=[0,1,1,1,1,0],pil=(1,3))
 def det_bambino(m,bv,q):
     for s in(-1,1):
-        for z,c in((.72,'#ff4a5c'),): m.add((lambda o:(o.cyl((0,0,0),.085,.03,10 if q else 6,c,STOP,axis='y'),o)[1])(M()),T(s*.55,-1.69,z))
+        p=bv.ray_cast(Vector((s*.53,-9,.72)),Vector((0,1,0)))[0]; o=M(); o.cyl((0,.03,0),.105,-.05,12 if q else 6,'#fff4ee',METAL,axis='y'); o.cyl((0,-.02,0),.085,-.016,12 if q else 6,'#ff4a5c',STOP,axis='y'); q and o.cyl((0,-.036,0),.036,-.006,8,'#ffb04a',LISO,axis='y'); m.add(o,T(s*.53,p.y-.012,.72))
         o=M(); o.cyl((0,0,0),.135,.05,14 if q else 8,'#fff4ee',METAL,axis='y'); o.cyl((0,.05,0),.11,.012,14 if q else 8,'#fff8de',NEON,axis='y'); r=bv.ray_cast(Vector((s*.5,6,.72)),Vector((0,-1,0))); m.add(o,T(s*.5,r[0].y-.035,.72))
     pegar(m,bv,0,.56,.4,.11,'y-','#ffffff',LISO,2,1,.015,cel=celda(1,7.75,1,.25)); pegar(m,bv,0,.33,1.3,.07,'y-','#fff4ee',METAL,8 if q else 3,1,.05); pegar(m,bv,0,.33,1.3,.07,'y+','#fff4ee',METAL,8 if q else 3,1,.05); pegar(m,bv,0,.58,.5,.03,'y+','#fff4ee',METAL,6,1,.02); pegar(m,bv,0,.66,.12,.12,'y+','#ff6b6b',LISO,3,3,.02)
+    if q: tapa(m,bv,.44,-1.62,-1.3,0); tapa(m,bv,.5,.9,1.55,0); junta(m,bv,.47,1.9); [pegar(m,bv,0,.72+i*.035,.46,.014,'y-',RAYA,LISO,6,1,.006) for i in range(4)]; escape(m,.34,-1.62,.25,.035,q)
     puertas(m,bv,(-.42,.62),.36,.84); manijas(m,bv,(-.24,),.78); espejos(m,.58,.98,.74)
 BAMBINO=dict(L=3.35,W=1.58,R=.3,zr=.3,yf=1.02,yr=-1.02,det=det_bambino,
  est=[(-1,.34,.44,.76,.84,.56),(-.93,.24,.4,.86,.96,.73),(-.66,.19,.38,.9,1.02,.79),(-.3,.18,.37,.88,.98,.79),(.1,.18,.37,.87,.96,.79),(.45,.18,.37,.85,.95,.79),(.72,.2,.38,.8,.9,.77),(.92,.24,.4,.7,.78,.69),(1,.32,.42,.58,.64,.52)],
  cab=[(-1.34,.9,.98,.6,.55),(-.92,.9,1.32,.69,.52),(-.56,.9,1.44,.72,.55),(-.06,.9,1.47,.73,.56),(.1,.9,1.47,.73,.56),(.3,.9,1.42,.72,.54),(.86,.88,.93,.66,.6)],techo=[0,1,1,1,1,0],pil=(1,))
 def det_rayo(m,bv,q):
     nx=16 if q else 4
-    pegar(m,bv,0,.74,1.7,.1,'y-',NEGRO,VIDRIO,nx,2,.008,-.02); pegar(m,bv,0,.75,1.62,.03,'y-','#ff3d55',STOP,nx,1,.02,-.02); pegar(m,bv,0,.4,1.5,.24,'y-',NEGRO,LISO,nx,2,.01)
+    pegar(m,bv,0,.74,1.84,.12,'y-','#2a1828',VIDRIO,nx,2,.008,-.02); pegar(m,bv,0,.752,1.76,.034,'y-','#ff3d55',STOP,nx,1,.02,-.02); difusor(m,bv,.4,1.5,.24,q,(),.05,7); pegar(m,bv,0,.6,.36,.09,'y-','#ffffff',LISO,2,1,.015,cel=celda(1,7.75,1,.25))
+    if q: junta(m,bv,.655,2.6); tapa(m,bv,.62,.98,2.1,0); [pegar(m,bv,0,-1.2-i*.13,.84,.03,'z+','#5a4a66',LISO,4,1,.024) for i in range(4)]
     for s in(-1,1):
         for d in(-.09,.09):
             o=M(); o.cyl((0,0,0),.07,-.12,10 if q else 6,'#e9dfe8',METAL,axis='y'); m.add(o,T(s*.42+d,-2.14,.42))
@@ -162,15 +229,16 @@ def det_rayo(m,bv,q):
         pegar(m,bv,s*.52,.27,.44,.14,'y+',NEGRO,LISO,5,2,.01)
         for e in('x+','x-'): pegar(m,bv,-.78,.62,.5,.2,e,NEGRO,LISO,4,2,.01,inc=.06)
     m.box(-.95,-2.18,1.09,.95,-1.86,1.13,'#ffffff',PINTURA); faros(m,bv,.58,.7,.4,.05,'#eafcff',inc=.05); puertas(m,bv,(-.5,.72),.3,.72); espejos(m,.72,.88,.86); pegar(m,bv,0,-1.35,.9,.6,'z+',NEGRO,VIDRIO,4,4,.01)
-RAYO=dict(L=4.5,W=2.0,R=.35,zr=.35,yf=1.36,yr=-1.32,faldon=NEGRO,det=det_rayo,
+RAYO=dict(L=4.5,W=2.0,R=.35,zr=.35,bajo=1,yf=1.36,yr=-1.32,faldon=NEGRO,det=det_rayo,
  est=[(-1,.34,.46,.76,.82,.8),(-.95,.24,.4,.82,.88,.95),(-.7,.16,.34,.86,.92,1.0),(-.4,.14,.3,.8,.88,.98),(-.1,.14,.28,.72,.8,.95),(.2,.14,.28,.72,.78,.95),(.46,.14,.3,.82,.76,.99),(.7,.14,.3,.8,.72,.99),(.9,.16,.28,.56,.56,.93),(1,.2,.28,.4,.43,.76)],
  cab=[(-1.75,.84,.88,.6,.52),(-.95,.8,1.08,.74,.54),(-.4,.76,1.17,.8,.57),(-.22,.76,1.18,.81,.57),(.1,.74,1.13,.8,.56),(1.0,.7,.75,.72,.62)],techo=[0,1,1,1,0],pil=(1,))
 def det_combi(m,bv,q):
     for s in(-1,1):
-        pegar(m,bv,s*.72,.92,.13,.3,'y-','#ff4a5c',STOP,2,3,.014); o=M(); o.cyl((0,0,0),.15,.05,14 if q else 8,'#fff4ee',METAL,axis='y'); o.cyl((0,.05,0),.12,.012,14 if q else 8,'#fff8de',NEON,axis='y'); r=bv.ray_cast(Vector((s*.56,6,.84)),Vector((0,-1,0))); m.add(o,T(s*.56,r[0].y-.03,.84))
+        pegar(m,bv,s*.72,.86,.16,.33,'y-','#4d1230',VIDRIO,3,4,.008); pegar(m,bv,s*.72,.93,.12,.15,'y-','#ff4a5c',STOP,2,2,.02); pegar(m,bv,s*.72,.77,.12,.1,'y-','#ffb04a',LISO,2,2,.02); o=M(); o.cyl((0,0,0),.15,.05,14 if q else 8,'#fff4ee',METAL,axis='y'); o.cyl((0,.05,0),.12,.012,14 if q else 8,'#fff8de',NEON,axis='y'); r=bv.ray_cast(Vector((s*.56,6,.84)),Vector((0,-1,0))); m.add(o,T(s*.56,r[0].y-.03,.84))
         pegar(m,bv,s*.56,.62,.2,.07,'y+','#ffb04a',NEON,2,1,.016)
     for e in('y+','y-'): pegar(m,bv,0,.42,1.6,.13,e,'#fff4ee',METAL,8 if q else 3,1,.05)
     b2=m.bvh(); pegar(m,b2,0,1.56,1.16,.5,'y-',NEGRO,LISO,8 if q else 3,4 if q else 1,.008); pegar(m,b2,0,1.56,1.06,.42,'y-','#4a4264',VIDRIO,8 if q else 3,4 if q else 1,.016)
+    if q: junta(m,bv,.52,2.3); [pegar(m,bv,s*.6,.76,.013,.44,'y-',RAYA,LISO,1,5,.005) for s in(-1,1)]; escape(m,.5,-2.06,.32,.04,q)
     pegar(m,bv,0,.66,.42,.11,'y-','#ffffff',LISO,2,1,.015,cel=celda(1,7.75,1,.25)); pegar(m,bv,0,1.02,.3,.3,'y+','#fff4ee',METAL,4,4,.014); puertas(m,bv,(-.5,.5,1.25),.45,1.08); manijas(m,bv,(.66,-.36),.98); espejos(m,1.62,1.3,.84)
     m.box(-.62,-1.5,1.98,.62,.7,2.02,NEGRO)
     for i in range(5): y=-1.4+i*.5; m.box(-.64,y,2.02,.64,y+.05,2.06,'#c98a4a')

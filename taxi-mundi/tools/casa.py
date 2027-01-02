@@ -1,6 +1,25 @@
 # La casa de cada jugador (parking abierto con 5 puestos) y los accesorios para decorar el carro.
 from hitos import *
-def casa(q):
+from ciudad2 import *
+def arriba(m,q,v,W):
+    """Otros segundos pisos sobre el mismo garaje: 1 tejas, 2 madera y vidrio, 3 japonesa."""
+    o=M(); r=random.Random(20+v); z=4.5; t=M()
+    if v==1:
+        cuerpo(t,-4,-4.5,W,6.5,z,[3.6],LISA,q,nf=5); agua2(t,-4,-4.5,W,6.5,z+3.6,2.6,'x',TEJA,q,.7,bcol=MADERA); cuerpo(t,-9,-2,-4,6.5,z,[3.6,2.6],LISA,q,nf=1,ns=2); agua4(t,-9.6,-2.6,-3.4,7.1,z+6.2,2.2,TEJA,q)
+        for i in range(5): vano(o,-2.3+i*3.4,z+.7,1.5,2.0,VR(r),HUESO,q); q and persianas(o,-2.3+i*3.4,z+.65,1.5,2.1,celda(2,15),q)
+        t.add(o,T(0,-4.5,0)); p=M(); arco(p,-6.5,2.4,z+.1,z+2.3,q,HUESO,celda(5,0)); arco(p,-6.5,1.4,z+4,z+5,q,HUESO,celda(5,0)); t.add(p,T(0,-2,0)); q and [maceta(t,x,-7.2,z,q,c) for x,c in((-11,'#ff6f91'),(-9,'#ffd23f'),(10,'#ff6f91'))]
+    elif v==2:
+        cuerpo(t,-10,-6.4,1,6.8,z,[3.5],TABLA,q,'#c98f62',LISO,nf=3); azotea(t,-10,-6.4,1,6.8,z+3.5,q,pret=.5,bcol=NEGRO,cosas=0); cuerpo(t,1,-3,W-.6,6.8,z,[3.0],LISA,q,nf=3); azotea(t,1,-3,W-.6,6.8,z+3,q,pret=.3,bcol=NEGRO,cosas=2,r=r)
+        for i in range(3): x=-8.1+i*3.6; t.quad((x-1.5,-6.46,z+.4),(x+1.5,-6.46,z+.4),(x+1.5,-6.46,z+3.1),(x-1.5,-6.46,z+3.1),'#ffffff',VENTANA,VN[i%2],ao=.3)
+        t.quad((1.8,-3.06,z+.2),(W-1.4,-3.06,z+.2),(W-1.4,-3.06,z+2.7),(1.8,-3.06,z+2.7),'#ffffff',VENTANA,VN[0],ao=.3); t.box(3,-6.6,z,8.4,-4,z+.3,'#fff6ee'); t.box(3.2,-6.4,z+.3,8.2,-4.2,z+.34,'#8fdff0',VIDRIO)
+    else:
+        cuerpo(t,-11,-4.4,11,6.6,z,[3.3],LISA,q,nf=6); agua2(t,-11,-4.4,11,6.6,z+3.3,3.4,'x',KAWARA,q,1.3,bcol='#4a3430')
+        for i in range(6):
+            x=-9.15+i*3.66; t.quad((x-1.4,-4.45,z+.3),(x+1.4,-4.45,z+.3),(x+1.4,-4.45,z+2.7),(x-1.4,-4.45,z+2.7),'#ffe2b0',VENTANA,celda(7,11),ao=.4); [t.box(x-1.4+k*.47-.04,-4.52,z+.3,x-1.4+k*.47+.04,-4.44,z+2.7,'#4a3430',LISO,skip='+y -z +z') for k in range(7 if q else 0)]; t.box(x-1.5,-4.56,z+1.5,x+1.5,-4.44,z+1.62,'#4a3430',LISO,skip='+y')
+        q and [t.cyl((x,-5.3,z+2.1),.34,.8,8,'#ff5a4a',NEON) for x in(-7.3,0,7.3)]
+    if q and v!=3: baranda(t,-W,W,-7.9,z,celda(7,5),3.25,.95)
+    m.add(t)
+def casa(q,v=0):
     """Frente hacia -Y. Planta baja abierta: los carros entran de frente. 26 x 15 m."""
     m=M(); W=13; C='#fff1ec'; 
     m.box(-W,-7.5,0,W,7.5,.12,'#d9cfe2',top='#cfc4dc')
@@ -8,6 +27,7 @@ def casa(q):
     for i in range(6): x=-W+.2+i*(2*W-.4)/5; m.cyl((x,-7.1,.12),.24,3.9,10,'#ffffff')
     for i in range(5): x=-W+2.76+i*5.12; m.quad((x-2.1,-6.2,.135),(x-2.0,-6.2,.135),(x-2.0,4.6,.135),(x-2.1,4.6,.135),'#ffffff'); m.quad((x+2.0,-6.2,.135),(x+2.1,-6.2,.135),(x+2.1,4.6,.135),(x+2.0,4.6,.135),'#ffffff'); m.box(x-1.9,6.9,2.2,x+1.9,7,3.3,'#ffe2b0',NEON)
     m.box(-W-.6,-8.2,4,W+.6,7.8,4.5,'#ffffff',top='#e9dcea'); m.box(-W-.7,-8.35,4.14,W+.7,-8.2,4.34,'#ffffff',PINTURA)
+    if v: arriba(m,q,v,W); return m
     # segundo piso: caja con ventanales y terraza
     m.box(-W+5,-5,4.5,W,7.2,8.2,'#ffffff',PINTURA,skip='-z'); m.box(-W+4.4,-6,8.2,W+.6,7.6,8.6,'#ffffff',top='#e9dcea')
     for i in range(4): x=-W+7.3+i*4.7; m.quad((x-1.9,-5.03,4.9),(x+1.9,-5.03,4.9),(x+1.9,-5.03,7.7),(x-1.9,-5.03,7.7),'#ffffff',VENTANA,celda(0 if i%2 else 1,0)); m.box(x-2,-5.12,4.75,x+2,-4.98,4.9,C)

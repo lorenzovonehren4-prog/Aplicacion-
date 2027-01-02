@@ -1,10 +1,10 @@
 # Trim sheet: una sola imagen viste todos los edificios, toldos, letreros y hojas.
-# Uso: python atlas.py <salida.png>   (celdas de 256 px en una hoja de 2048 x 3328; las filas 8 a 11 son de Tokio y la 12 trae sakura y postales)
+# Uso: python atlas.py <salida.png>   (celdas de 256 px en una hoja de 2048 x 4096; las filas 8 a 11 son de Tokio, la 12 trae sakura y postales y las 13 a 15 están en atlas2.py)
 import sys, math, random
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import numpy as np
 random.seed(6); np.random.seed(6)
-U=256; A=Image.new('RGBA',(2048,3328),(255,255,255,255))
+U=256; A=Image.new('RGBA',(2048,4096),(255,255,255,255))
 def hx(c): c=c.lstrip('#'); return tuple(int(c[i:i+2],16) for i in(0,2,4))
 def mix(a,b,t): return tuple(int(a[i]*(1-t)+b[i]*t) for i in range(3))
 def grad(w,h,a,b,horiz=False):
@@ -294,4 +294,5 @@ def p_tokio(g,d,w,h):
     d.ellipse([w*.5-62,26,w*.5+62,150],fill=hx('#ff4f5f')+(255,)); c=hx('#8a1f2c')+(255,); d.rectangle([40,78,w-40,90],fill=c); d.polygon([(22,58),(w-22,58),(w-30,74),(30,74)],fill=c); d.rectangle([58,74,72,h*.86],fill=c); d.rectangle([w-72,74,w-58,h*.86],fill=c)
     for k in range(40): x,y=random.random()*w,random.random()*h*.8; d.ellipse([x,y,x+7,y+5],fill=(255,216,232,255))
 postal(2,'#ff8fb1','#ffd0a0','PLAYA',p_playa); postal(3,'#b9a0f0','#ffd0d8','PARÍS',p_paris); postal(4,'#ffb06b','#ff8f8a','ROMA',p_roma); postal(5,'#8fd0f5','#fbe6c0','ANDES',p_andes); postal(6,'#6fc0f0','#c8f0d0','PISTA',p_pista); postal(7,'#ffd9c0','#ff9fc0','TOKIO',p_tokio)
+from atlas2 import pinta; pinta(globals())
 A.save(sys.argv[1]); print('ok',A.size)
