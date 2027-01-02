@@ -26,14 +26,14 @@
   const suelta = TP.suelta; TP.suelta = function (c, g) { suelta.call(this, c, g); if (g > 6.5 && TM.DANO) c.roto = Math.min(13, 4 + g * .45); else if (g > 2.5 && this.r() < .4) c.pita = 1; };
 
   // ---------- manejo con el carro golpeado: nunca deja de andar ----------
-  const MEC = (D, k) => { const f = (D[0] + D[1]) / 2 * k, l = Math.max(D[4], D[5]) * k, t = (D[2] + D[3]) / 2 * k; return { mo: 1 - .38 * f, vm: 1 - .24 * f - .05 * t, gr: 1 - .14 * l - .05 * t, ti: (D[0] - D[1]) * .02 * k }; }; // en carrera pesa la mitad: los rivales no pierden fuerza
+  const MEC = (D, k) => { const f = (D[0] + D[1]) / 2 * k, l = Math.max(D[4], D[5]) * k, t = (D[2] + D[3]) / 2 * k; return { mo: 1 - .38 * f, vm: 1 - .24 * f - .05 * t, gr: 1 - .14 * l - .05 * t, ti: (D[0] - D[1]) * .02 * k }; }; // en carrera pesa un tercio: los rivales no pierden fuerza
   JP.golpes = function () { const D = this.yo.dn; if (!D) return 0; let s = 0; for (let i = 0; i < 8; i++) s += D[i] * (i < 6 ? 1 : .6); return Math.min(1, s / 5); };
   JP.anotaDano = function () { const f = this.S.autos[this.S.act], D = this.yo.dn; if (!f) return; if (D && Math.max(...D) > .01) f.da = Array.from(D, v => Math.round(v * 100)); else delete f.da; this.danoS = 0; this.guarda(); this.red && this.red.cambio(); };
   JP.precioDano = function () { const g = this.golpes(); return this.S.op.dano == 2 && g > .01 ? Math.max(20, Math.round(g * 320 / 5) * 5) : 0; };
   JP.repara = function (gratis) { const y = this.yo; if (!y.dn) return; const $ = gratis ? 0 : Math.min(this.S.plata, this.precioDano()); if ($) this.paga(-$, 'Reparación'); y.dn = y.mk = null; y.pzS = 0; this.anotaDano(); };
   JP.ponDano = function (v) { this.S.op.dano = TM.DANO = v; if (!v) { for (const k in this.S.autos) delete this.S.autos[k].da; for (const a of [this.yo, ...this.traf.a, ...this.estc.a]) { a.dn = a.mk = null; a.roto = 0; } this.pzs.length = 0; this.red && this.red.cambio(); } this.guarda(); };
 
-  const paso = JP.paso; JP.paso = function (dt) { const y = this.yo; TM.DANO = this.S.op.dano; y.sinDano = this.modo != 'mundo' || this.lec || this.viajo ? 1 : 0; y.mk = TM.DANO == 2 && y.dn && !y.sinDano ? MEC(y.dn, this.car ? .5 : 1) : null; paso.call(this, dt); this.pasoChoques(dt); };
+  const paso = JP.paso; JP.paso = function (dt) { const y = this.yo; TM.DANO = this.S.op.dano; y.sinDano = this.modo != 'mundo' || this.lec || this.viajo ? 1 : 0; y.mk = TM.DANO == 2 && y.dn && !y.sinDano ? MEC(y.dn, this.car ? .35 : 1) : null; paso.call(this, dt); this.pasoChoques(dt); };
 
   // ---------- chispas, vidrios, humo y piezas ----------
   const M = () => new THREE.Matrix4(), V = THREE.Vector3, rn = v => (Math.random() - .5) * v;
@@ -62,6 +62,6 @@
     const gr = ve && D[7] > .3 && J.dentro && J.dentro(); if (this.gri.hidden == !!gr) this.gri.hidden = !gr; if (gr) this.gri.style.opacity = Math.min(.8, D[7]).toFixed(2); };
 
   // ---------- reparar: en casa y en los talleres; F pone el GPS al taller cuando el carro está mal ----------
-  const pG = UP.pG; UP.pG = function () { pG.call(this); const J = this.J, g = J.golpes(); if (g < .01 || this.pru || this.mira) return; const $ = J.precioDano(), tit = this.cap.querySelector('.tabs'); if (!tit) return; const pago = Math.min($, J.S.plata); tit.before(h('div', { class: 'arreglo' }, h('div', { class: 'cre' }, h('h3', {}, 'Tu carro está golpeado'), h('p', { class: 'sub' }, $ ? 'Daño: ' + Math.round(g * 100) + ' %. Así corre menos y se jala a un lado.' : 'Daño: ' + Math.round(g * 100) + ' %. Arreglarlo no cuesta nada.')), h('button', { class: 'pri', onclick: () => { J.repara(); J.son.llave(); J.aviso('Carro como nuevo.'); this.pG(); } }, !$ ? 'Arreglar gratis' : pago < $ ? 'Arreglar con lo que tienes · ' + $$(pago) : 'Arreglar · ' + $$($)))); };
+  const pG = UP.pG; UP.pG = function () { pG.call(this); const J = this.J, g = J.golpes(); if (g < .01 || this.pru || this.mira) return; const $ = J.precioDano(), tit = this.cap.querySelector('.tabs'); if (!tit) return; const pago = Math.min($, J.S.plata); tit.before(h('div', { class: 'arreglo' }, h('div', { class: 'cre' }, h('h3', {}, 'Tu carro está golpeado'), h('p', { class: 'sub' }, $ ? 'Daño: ' + Math.round(g * 100) + ' %. Así corre menos y se jala a un lado.' : 'Daño: ' + Math.round(g * 100) + ' %. Arreglarlo no cuesta nada.')), h('button', { class: 'pri', onclick: () => { J.repara(); J.son.llave(); J.aviso('Carro como nuevo.'); this.pG(); } }, !$ ? 'Arreglar gratis' : pago < $ ? (pago ? 'Arreglar con lo que tienes · ' + $$(pago) : 'Arreglar gratis: invita Lola') : 'Arreglar · ' + $$($)))); };
   const accion = UP.accion; UP.accion = function () { const a = accion.call(this); if (a) return a; const J = this.J; if (J.S.op.dano != 2 || J.car || J.viajo || J.lec || J.gps && J.gps.sv || J.golpes() < .3) return null; return { t: 'Ir al taller más cercano', f: () => J.irA(TM.destServ(J.servCerca('taller'))) }; };
 })();
