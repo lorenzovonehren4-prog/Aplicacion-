@@ -204,6 +204,7 @@ Sale de un reel de @soymati_ia que mandó el dueño («¿tus personajes se ven p
 - `motor/cortes.js`: en los planos de una persona desaparece el animal (o la otra persona) que la taparía o saldría cortado; el plano general se abre hasta que cabe el ancho real del animal; el plano de un animal va sin gente encima.
 - `herramientas/validar3d.py` avisa si hay una persona pegada a un animal, animales encimados o ratas gigantes.
 - Los vídeos v y w viejos ya cargan `paisaje.js` y `atmosfera.js`: al volver a grabarlos ganan colinas, árboles y cielo nuevos.
+- 2-ene: camello nuevo (dos jorobas, carga); fuera el narrador o el testigo delante del gigante en las portadas vivas de v11 y v15 (se tapaban).
 - **Norma:** antes de grabar se miran los fotogramas a tamaño grande y los revisa un segundo agente como director de animación exigente, dos rondas, con nota por área y comparando con las referencias del dueño. En las ratas: animales de 2 a 8, composición de 4 a 6 antes del último arreglo.
 - Por medir: retención de w51 frente a los demás w cuando se publique.
 
