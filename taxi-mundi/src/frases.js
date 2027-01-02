@@ -24,7 +24,7 @@
       va: ['Esta canción nació en un taxi.', 'Buen ritmo el de tu motor.', 'Sube un poco la radio.', 'Shh, estoy componiendo.'],
       fin: ['Te voy a dedicar un tema. Gracias.', 'Un poco desafinado el viaje, pero bien.'], ay: ['¡Mi guitarra, no!', '¡Ay! ¡Cuidado!'] } ];
   // lo que cualquiera comenta al pasar por cada ciudad
-  TM.LUGAR_DICE = { miami: 'Me encanta la playa a esta hora.', paris: '¡Mira, la Torre Eiffel! Qué hermosa.', roma: 'El Coliseo es todavía más grande de lo que pensaba.', andes: 'Machu Picchu. No tengo palabras.' };
+  TM.LUGAR_DICE = { miami: 'Me encanta la playa a esta hora.', paris: '¡Mira, la Torre Eiffel! Qué hermosa.', roma: 'El Coliseo es todavía más grande de lo que pensaba.', andes: 'Machu Picchu. No tengo palabras.', tokio: 'Tokio brilla como si fuera de día. ¡Qué maravilla!' };
   // Lola, la central de taxis: una frase por paso de la lección y por consejo
   TM.LOLA = {
     hola: 'Hola, soy Lola, de la central de taxis. Vamos a dar una vuelta y te enseño todo.',
@@ -37,7 +37,8 @@
     c_taxi: 'Abre tu turno y la gente te llamará.', c_policia: 'Cuidado, te busca la policía. Aléjate hasta que se apaguen las estrellas.', c_conf: 'Tu pasajero se está asustando. Maneja con más cuidado.',
     c_lluvia: 'Con lluvia la pista resbala. Frena antes de la curva.', c_campo: 'Fuera de la pista pierdes agarre.', c_nitro: 'Te quedaste sin nitro. Derrapa para llenarlo otra vez.',
     c_carrera: 'Ese círculo rosado es una carrera. Párate encima, apuesta y corre.', c_mejora: 'Ya te alcanza para mejorar tu carro. Pasa por tu garaje.', c_nivel: 'Subiste de nivel. Hay carreras nuevas con premios más grandes.',
-    c_amigos: 'Hay alguien más en la ciudad. Salúdalo.', c_radio: 'Cada ciudad tiene su propia emisora. Prueba a cambiarla.', c_lejos: 'Por aquí nadie pide taxi. Sigue las flechas hasta la ciudad.', c_atorado: '¿Atorado? Vuelve a la calle.',
+    c_amigos: 'Hay alguien más en la ciudad. Salúdalo.', c_radio: 'Cada ciudad tiene su propia emisora. Prueba a cambiarla.', c_lejos: 'Por aquí nadie pide taxi. Sigue las flechas hasta la ciudad.', c_postal: 'Por aquí hay una postal escondida. Búscala: paga bien.', c_derrape: 'Ese círculo morado es un desafío de derrape. Tienes un minuto para lucirte.', c_tokio: 'Llegaste a Tokio. De noche es todavía más linda.',
+    c_atorado: '¿Atorado? Vuelve a la calle.',
     c_gas: 'Te queda poca gasolina. Te llevo a la gasolinera más cercana.', c_seco: 'Te quedaste sin gasolina. Llama a la grúa, o sigue despacito.', c_taller: 'En los talleres también puedes pintar y mejorar tu carro.', c_camara: 'Prueba la cámara de adentro. Cambia de vista con la tecla.',
     // GPS
     g_der: 'Dobla a la derecha.', g_izq: 'Dobla a la izquierda.', g_der2: 'En doscientos metros, dobla a la derecha.', g_izq2: 'En doscientos metros, dobla a la izquierda.', g_lder: 'Mantente a la derecha.', g_lizq: 'Mantente a la izquierda.', g_recto: 'Sigue derecho.', g_vuelta: 'Da la vuelta cuando puedas.',

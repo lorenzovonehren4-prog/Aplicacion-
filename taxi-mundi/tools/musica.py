@@ -189,6 +189,27 @@ def casa():
         r = np.random.default_rng(4); z = filtro(r.standard_normal((len(x), 1)).astype(np.float32), 900, 5000) * .0035; c = np.zeros((len(x), 1), np.float32); c[r.integers(0, len(x), 260)] = r.uniform(-.25, .25, (260, 1)); return np.tanh(filtro(x, 35, 9000) * 1.3) + z + filtro(c, 1500, 7000)
     return C.mezcla(fin)
 
+def tokio():
+    """city pop: piano eléctrico, bajo con slap, guitarra funk, cuerdas y saxo"""
+    A = ['FM9', 'E7', 'Am9', 'C7']; B = ['FM7', 'G7', 'Em7', 'Am7', 'Dm7', 'G7', 'CM7', 'E7']; P = A * 4 + B; C = Cancion(112, 96, 21); E8 = 60 / 112 * .75
+    C.pista(0, bat([(BO, 'X.....x.X.x.....', 108), (CA, '....X.......X...', 108), (PA, '....x.......x...', 74), (HC, 'x.oxx.oxx.oxx.ox', 74)], range(24)) + bat([(HA, '..............x.', 78)], range(1, 24, 2)) + bat([(CR, 'x...............', 92)], [0, 8, 16]) + bat([(CA, '..........x.xXXX', 92), (47, '........x.x.....', 92)], [7, 15, 23]), bat=True, vol=.95, rev=.25, hum=.006)
+    C.pista(0, bat([(PL, '..x...x...x...x.', 62), (70, 'xoxoxoxoxoxoxoxo', 44)], range(4, 24)), bat=True, vol=.55, rev=.3, pan=.3, hum=.008)
+    b = []
+    for i, q in enumerate(P):
+        r = ac(q, 1)[0]; r += 12 if r < 28 else 0
+        for t, d, k, v in ((0, .7, 0, 112), (.75, .2, 12, 96), (1.5, .4, 0, 98), (2, .2, 12, 106), (2.25, .2, 0, 82), (2.75, .2, 10 if q.endswith('7') and 'M' not in q else 7, 92), (3, .4, 12, 104), (3.5, .4, 7, 92)): b.append((i * 4 + t, d, r + k, v))
+    C.pista(36, b, vol=1.05, rev=.04, hum=.006, f=satura(1.3))
+    C.pista(4, coros(P, 4, 3, 72, ((0, .9), (1.5, .45), (2.75, 1.1)), inv=55), vol=.8, rev=.35, cho=.7, pan=-.12, hum=.01)
+    g = [(i * 4 + j * .25, .12 if j % 4 != 2 else .2, x + 12, 64 + 22 * (j % 4 == 2)) for i, q in enumerate(P) for j in (0, 2, 3, 6, 7, 10, 11, 14) for x in ac(q, 3)[1:4]]; C.pista(27, g, vol=.42, rev=.2, cho=.4, pan=.5, hum=.008, f=lambda x: filtro(x, 260, 6000))
+    C.pista(48, mueve(coros(P[4:], 4, 4, 58, ((0, 3.9),), inv=62), 16), vol=.5, rev=.6, pan=.15)
+    C.pista(61, [(w * 32 + t, d, x, v) for w in (0, 1, 2) for t, d, v in ((28, .25, 96), (28.75, .25, 92), (29.5, .6, 104)) for x in ac('C7' if w < 2 else 'E7', 4)[:3]], vol=.5, rev=.45, pan=-.35)
+    M1 = mel('a4:1 c5:1 e5:3 d5:1 c5:2 | b4:3 g#4:1 b4:4 | c5:1 e5:1 g5:3 e5:1 c5:2 | bb4:2 c5:1 g4:5 | a4:1 c5:1 e5:2 g5:1 e5:1 d5:2 | e5:3 d5:1 b4:4 | c5:2 b4:1 a4:3 c5:2 | e5:2 d5:1 c5:5', .5, 92)
+    M2 = mel('a5:3 g5:1 e5:2 c5:2 | b4:2 d5:2 g5:4 | g5:3 e5:1 d5:2 b4:2 | c5:6 a4:2 | f5:3 e5:1 d5:2 a4:2 | b4:2 d5:2 f5:2 g5:2 | e5:6 c5:2 | g#4:2 b4:2 e5:4', .5, 98)
+    C.pista(65, mueve(M1, 32) + mueve(M2, 64), vol=.62, rev=.5, lega=.98, hum=.014, f=junta(lambda x: filtro(x, 180, 6500), eco(E8, .3)))
+    C.pista(11, mueve([(t, d, k + 12, v - 18) for t, d, k, v in M1], 0) + mueve([(t, d, k, v - 26) for t, d, k, v in M2], 64), vol=.5, rev=.6, pan=.25, hum=.012, f=eco(E8, .34, 3))
+    C.pista(88, arp(P, [0, 2, 4, 2, 3, 2, 5, 3], v=54, o=5), vol=.2, rev=.5, pan=-.45, f=eco(E8, .35))
+    return C.mezcla(lambda x: np.tanh(x * 1.35))
+
 def jingles():
     """avisos cortos: ganar, podio, subir de nivel, paso cumplido"""
     def corta(C, s): x = C.mezcla(); x = x[:int(s * SR)]; x[-int(.25 * SR):] *= np.linspace(1, 0, int(.25 * SR))[:, None]; return x
@@ -199,7 +220,7 @@ def jingles():
     C = Cancion(120, 10, 1); C.pista(11, mel('g5 c6 e6:4', .18, 92), vol=1.1, rev=.5).pista(9, mel('g6 c7 e7:4', .18, 62), vol=.5, rev=.5); o['bien'] = corta(C, 1.3)
     C = Cancion(120, 10, 1); C.pista(11, [(0, 2, 72, 100)], vol=1, rev=.35, hum=0); o['vibra'] = corta(C, 1.3)
     return o
-TODAS = dict(miami=miami, paris=paris, roma=roma, andes=andes, pista=pista, casa=casa)
+TODAS = dict(miami=miami, paris=paris, roma=roma, andes=andes, pista=pista, tokio=tokio, casa=casa)
 if __name__ == '__main__':
     D = sys.argv[1]; os.makedirs(D, exist_ok=True); L = sys.argv[2].split(',') if len(sys.argv) > 2 else [*TODAS, 'jingles']
     for k in L:

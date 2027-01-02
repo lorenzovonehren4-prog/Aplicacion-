@@ -9,9 +9,9 @@
   JP.servCerca = function (t, n = 1) { const y = this.yo, L = this.W.serv.filter(c => c.t == t).map(c => ({ c, d: H(c.px - y.x, c.pz - y.z) })).sort((a, b) => a.d - b.d); return n == 1 ? L[0] && L[0].c : L.slice(0, n).map(q => q.c); };
   // destino del GPS. sv: parada de servicio, sirve hasta en medio de un viaje
   TM.destServ = c => ({ e: c.e, s: c.s, x: c.px, y: c.py, z: c.pz, n: c.n, sv: 1 });
-  JP.irA = function (d) { if (!d || this.car || this.viajo) return false; if (!d.sv) { if (this.taxi.via) return false; if (this.taxi.on) this.turnoOff(); } this.gps = d; this.ruT = 0; this.son.clic(); this.aviso('GPS a ' + d.n + '.'); return true; };
+  JP.irA = function (d) { if (!d || this.car || this.viajo) return false; if (!d.sv) { if (this.taxi.via) return false; if (this.taxi.on) this.turnoOff(); } if (!d.e) { const c = this.W.cercaPista(d.x, d.z) || TM.cercano(this.W, d.x, d.z); d.e = c.e; d.s = c.s; } this.gps = d; this.ruT = 0; this.son.clic(); this.aviso('GPS a ' + d.n + '.'); return true; };
 
-  JP.pasoServicios = function (dt) { const y = this.yo, libre = this.modo == 'mundo' && !this.car && !this.viajo, k = libre ? this.W.servEn(y.x, y.z) : null, c = k && k.c; this.enBomba = c && c.t == 'gasolinera' && Math.abs(k.u) < 9 && k.v > -4 && k.v < 8.4 ? c : null; this.enTaller = c && c.t == 'taller' && k.v > -1 ? c : null;
+  JP.pasoServicios = function (dt) { const y = this.yo, libre = this.modo == 'mundo' && !this.car && !this.viajo && !this.dz, k = libre ? this.W.servEn(y.x, y.z) : null, c = k && k.c; this.enBomba = c && c.t == 'gasolinera' && Math.abs(k.u) < 9 && k.v > -4 && k.v < 8.4 ? c : null; this.enTaller = c && c.t == 'taller' && k.v > -1 ? c : null;
     if (!libre || this.lec) { this.seco = 0; if (this.llena) this.finLlenado(); return; } // en carreras y en la lección no se gasta
     let g = this.tanque(); const L = this.llena;
     if (L) { L.t += dt; const max = Math.min(1, L.g0 + this.S.plata / (LITROS * PRECIO)); g = Math.min(max, g + dt * .14); this.ponTanque(g); L.l = (g - L.g0) * LITROS; L.$ = Math.round(L.l * PRECIO); if (g >= max || !this.enBomba) this.finLlenado(); this.seco = 0; return; }

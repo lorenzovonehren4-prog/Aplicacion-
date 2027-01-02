@@ -254,3 +254,19 @@ input[type=range] { accent-color: var(--sol); width: 170px; height: 44px; pointe
 @media (max-width: 1080px) { #gps { left: auto; right: 18px; top: 122px; transform: none; width: 250px; } #gps .fl { width: 44px; height: 44px; } #gps .gi b { font-size: 25px; } #gps .lue, #gps .des { display: none; } .congps #mas { top: 270px; } .congps #estre { top: 14px; } .congps #derr { top: 64px; } .congps #grande { top: 23%; } }
 @media (max-width: 760px) { .vistas { bottom: auto; top: 14px; left: 14px; right: 14px; max-width: none; } #mapa .dest { display: none; } #lim { display: none; } }
 @media (prefers-reduced-motion: reduce) { #vel .gas.seco { animation: none; } }
+
+/* postales y desafíos de derrape */
+.postal { display: flex; align-items: center; gap: 12px; padding: 9px 13px; background: #140a26; border-radius: 12px; }
+.postal .cre { flex: 1; min-width: 0; } .postal .cre .sub { display: block; } .postal .num { color: var(--menta); font-weight: 700; } .postal.ya .cre { color: var(--suave); } .postal button { flex: none; min-height: 38px; }
+.medallas { display: flex; gap: 12px; } .medallas.chica { gap: 5px; }
+.medalla { width: 46px; height: 46px; border-radius: 50%; background: #2c1d4c; box-shadow: inset 0 0 0 4px #43306b; } .medallas.chica .medalla { width: 20px; height: 20px; box-shadow: inset 0 0 0 2px #43306b; }
+.medalla.m1 { background: #d08a4f; box-shadow: inset 0 0 0 4px #f0b27c; } .medalla.m2 { background: #b9c0d6; box-shadow: inset 0 0 0 4px #eef1fb; } .medalla.m3 { background: #ffc928; box-shadow: inset 0 0 0 4px #fff0a8; }
+#sumad { left: 50%; top: 104px; transform: translateX(-50%); font: 400 30px/1 var(--tit); color: var(--sol); font-variant-numeric: tabular-nums; white-space: nowrap; }
+#sumad.mal { color: var(--mal); font-size: 22px; } #sumad.ver { animation: sumad 1.3s both; }
+@keyframes sumad { 0% { opacity: 0; transform: translate(-50%, 14px) scale(.8); } 15% { opacity: 1; transform: translate(-50%, 0) scale(1.06); } 70% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -16px); } }
+@media (max-width: 560px) { .postal { flex-wrap: wrap; } .postal .cre { flex-basis: 100%; } }
+@media (prefers-reduced-motion: reduce) { #sumad.ver { animation: none; } }
+#postales .lista, #derrapes .lista { grid-template-columns: 1fr; gap: 8px; } .lista .postal button { padding: 8px 15px; display: block; }
+.medallas .medalla { flex: none; }
+#derr { padding: 5px 15px 7px; border-radius: 99px; background: rgba(20, 10, 38, .72); }
+#sumad { text-shadow: 0 2px 0 #1b1030, 0 0 14px rgba(27, 16, 48, .9); }

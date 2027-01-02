@@ -7,6 +7,8 @@ from mathutils.bvhtree import BVHTree
 # Códigos de material (canal alfa del color): los lee el sombreador del juego
 LISO,HOJA,METAL,VIDRIO,VENTANA,STOP,NEON,PINTURA=0,40,80,120,160,180,200,240
 BLANCO=(.5/8,1-7.5/8)
+FILAS=13                                            # filas de la hoja de texturas; las coordenadas se escriben como si fueran 8 y se encogen al empaquetar
+def hoja(u): return (u[0],1-(1-u[1])*8/FILAS)
 def hx(c):
     c=c.lstrip('#'); return tuple(int(c[i:i+2],16)/255 for i in(0,2,4))
 def celda(c,r,w=1,h=1,m=.004): return (c/8+m,1-(r+h)/8+m,(c+w)/8-m,1-r/8-m)      # u0,v0,u1,v1
@@ -136,7 +138,7 @@ def cerrar(m,ao_d=3.,rayos=40,suelo=True,fuerza=.75,tinte=(.42,.27,.5),mete=.05)
     return out,idx
 def paquete(nombre,out,idx):
     """Cuantización: posición en 16 bits, normal en 8, uv en 16, color en 8."""
-    P=np.array([(v.x,v.z,-v.y) for v,*_ in out],float); N=np.array([(n.x,n.z,-n.y) for _,n,*_ in out],float); UV=np.array([u for _,_,u,_,_ in out]); C=np.array([list(c)+[k/255] for *_,c,k in out])
+    P=np.array([(v.x,v.z,-v.y) for v,*_ in out],float); N=np.array([(n.x,n.z,-n.y) for _,n,*_ in out],float); UV=np.array([hoja(u) for _,_,u,_,_ in out]); C=np.array([list(c)+[k/255] for *_,c,k in out])
     lo,hi=P.min(0),P.max(0); e=np.maximum(hi-lo,1e-5)
     pq=np.zeros((len(P),4),'<u2'); pq[:,:3]=np.round((P-lo)/e*65535); nq=np.zeros((len(P),4),'i1'); nq[:,:3]=np.round(N*127)
     buf=pq.tobytes()+nq.tobytes()+np.round(np.clip(UV,0,1)*65535).astype('<u2').tobytes()+np.round(np.clip(C,0,1)*255).astype('u1').tobytes()
@@ -155,7 +157,7 @@ def foto(mallas,ruta,cam,mira,lente=45,res=(900,560),atlas=None,sol=(40,0,35),mu
     for (out,idx),mat in mallas:
         me=bpy.data.meshes.new('m'); me.from_pydata([tuple(v) for v,*_ in out],[],[idx[i:i+3] for i in range(0,len(idx),3)]); me.materials.append(mt)
         uvl=me.uv_layers.new(); cl=me.color_attributes.new('c','FLOAT_COLOR','CORNER')
-        li=[l.vertex_index for l in me.loops]; me.uv_layers[0].data.foreach_set('uv',[a for i in li for a in out[i][2]]); me.color_attributes['c'].data.foreach_set('color',[a for i in li for a in [lin(x) for x in out[i][3]]+[1]])
+        li=[l.vertex_index for l in me.loops]; me.uv_layers[0].data.foreach_set('uv',[a for i in li for a in hoja(out[i][2])]); me.color_attributes['c'].data.foreach_set('color',[a for i in li for a in [lin(x) for x in out[i][3]]+[1]])
         me.update(); me.attributes.new('custom_normal','FLOAT_VECTOR','POINT').data.foreach_set('vector',[a for _,n,*_ in out for a in n]); ob=bpy.data.objects.new('m',me); ob.matrix_world=mat; sc.collection.objects.link(ob)
     me=bpy.data.meshes.new('g'); me.from_pydata([(-400,-400,-.02),(400,-400,-.02),(400,400,-.02),(-400,400,-.02)],[],[(0,1,2,3)]); gm=bpy.data.materials.new('g'); gm.use_nodes=True; gm.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=(.18,.13,.2,1); gm.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=.3; me.materials.append(gm); sc.collection.objects.link(bpy.data.objects.new('g',me))
     w=bpy.data.worlds.new('w'); w.use_nodes=True; w.node_tree.nodes['Background'].inputs[0].default_value=(*[lin(x) for x in hx(mundo)],1); w.node_tree.nodes['Background'].inputs[1].default_value=.9; sc.world=w

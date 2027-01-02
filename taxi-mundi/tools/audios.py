@@ -77,7 +77,7 @@ if __name__ == '__main__':
         y = np.concatenate([np.resize(x[-P:], P), x, np.resize(x, P)]) if l else x; return k, [round(len(x) / SR, 6) if l else 0, b64(mp3(y, SR, 72 if k.startswith('m_') else 64))]
     R = dict(ThreadPoolExecutor(4).map(una, E.items()))
     open(SA + '/efectos.js', 'w').write('// Generado por tools/audios.py: no editar a mano\n(globalThis.TM = globalThis.TM || {}).AUD = ' + json.dumps({'sr': SR, 'rpm': RPM, 's': R}, separators=(',', ':')) + ';\n'); print('efectos', len(R), round(os.path.getsize(SA + '/efectos.js') / 1e6, 2), 'MB')
-    for k in 'miami paris roma andes pista casa'.split() if MUS else []:
+    for k in 'miami paris roma andes pista tokio casa'.split() if MUS else []:
         x = np.fromfile(f'{MUS}/{k}.raw', np.float32).reshape(-1, 2); p = int(.2 * 44100); y = np.concatenate([x[-p:], x, x[:p]]); open(f'{SA}/r_{k}.js', 'w').write(f'// Generado por tools/audios.py\n(TM.MUS = TM.MUS || {{}}).{k} = [{len(x) / 44100:.6f},"{b64(mp3(y, 44100, 96, 2))}"];\n')
     if VOZ and os.path.exists(VOZ + '/indice.json'):
         I = json.load(open(VOZ + '/indice.json')); D = {k: b64(open(f'{VOZ}/{v}.mp3', 'rb').read()) for k, v in I.items()}; lo = {k: v for k, v in D.items() if k.startswith('Lola|')}

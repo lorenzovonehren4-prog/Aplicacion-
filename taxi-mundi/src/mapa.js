@@ -55,6 +55,14 @@ var TM = globalThis.TM = globalThis.TM || {};
   TM.CIRCUITO = [[470, 330], [565, 420], [520, 560], [360, 600], [230, 530], [90, 610], [-90, 610], [-180, 500], [-110, 385], [60, 400], [180, 400], [300, 320]];
   via('Autódromo Mundi', 'pista', TM.CIRCUITO, { cerrada: 1 }); via('Acceso Norte', 'calle', [[50, 60], [70, 210], [60, 400]]); via('Acceso Sur', 'calle', [[0, 790], [20, 700], [0, 612]]);
 
+  // ---- Tokio ----
+  const Mx = z => ox(z) - 236;
+  via('Avenida Shibuya', 'avenida', [[803, 114], [802, 205], [800, 335], [800, 465], [800, 590], [800, 692]]); via('Calle Sakura', 'calle', [[690, 205], [688, 335], [690, 465], [694, 590], [704, 688]]); via('Calle Akiba', 'calle', [[914, 205], [916, 335], [914, 465], [910, 590], [900, 684]]);
+  via('Calle Ginza', 'calle', [[690, 205], [802, 205], [914, 205]]); via('Avenida Shinjuku', 'avenida', [[688, 335], [800, 335], [916, 335], [1000, 318], [Mx(280), 280]]); via('Calle Asakusa', 'calle', [[690, 465], [800, 465], [914, 465]]);
+  via('Avenida Odaiba', 'avenida', [[694, 590], [800, 590], [910, 590], [1000, 582], [Mx(560), 560]]); via('Paseo de la Bahía', 'calle', [[704, 688], [800, 692], [900, 684]]);
+  via('Rampa de Tokio', 'calle', [[704, 688], [622, 764], [532, 848], [440, 920]]); via('Camino del Circuito', 'calle', [[690, 205], [560, 190], [330, 196], [68, 206]]);
+  TM.TORRE_T = [743, 527]; TM.TEMPLO = [860, 527]; TM.TORII = [800, 527]; TM.SHIBUYA = [800, 335];
+
   // ---- gasolineras y talleres: tipo, nombre, calle, punto de la calle (x, z) y lado ----
   TM.SERVICIOS = [
     ['gasolinera', 'Gasolina Playa Norte', 'Avenida Coral', 1160, -350, 1], ['gasolinera', 'Gasolina Neón', 'Avenida Neón', 1082, 212, -1],
@@ -63,6 +71,7 @@ var TM = globalThis.TM = globalThis.TM || {};
     ['gasolinera', 'Gasolina del Inca', 'Paso de los Andes', 318, -627, -1], ['gasolinera', 'Gasolina Autódromo', 'Acceso Norte', 62, 138, 1],
     ['taller', 'Taller Coral', 'Avenida Coral', 1197, 348, -1], ['taller', 'Taller Saint-Germain', 'Saint-Germain', -655, -182, 1], ['taller', 'Taller Condotti', 'Via Condotti', -1268, 661, 1],
     ['taller', 'Taller del Lago', 'Camino del Lago', -180, -104, -1], ['taller', 'Taller Autódromo', 'Acceso Norte', 70, 262, 1],
+    ['gasolinera', 'Gasolina Akiba', 'Calle Akiba', 915, 400, -1], ['taller', 'Taller Ginza', 'Calle Ginza', 745, 205, -1],
   ];
   // ---- regiones y terreno natural ----
   const caja = (x, z, x0, z0, x1, z1, b) => ss(x0 - b, x0, x) * (1 - ss(x1, x1 + b, x)) * ss(z0 - b, z0, z) * (1 - ss(z1, z1 + b, z));
@@ -71,18 +80,18 @@ var TM = globalThis.TM = globalThis.TM || {};
   const dRio = (x, z) => { if (x > 0 || z < -480 || z > -130) return 999; let m = 999; for (let i = 0; i < rio.length - 1; i++) { const a = rio[i], b = rio[i + 1], dx = b[0] - a[0], dz = b[1] - a[1], t = cl(((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz), 0, 1); m = Math.min(m, H(x - a[0] - dx * t, z - a[1] - dz * t)); } return m; };
   let REL = null; TM.ponRelieve = b => { const s = atob(b); REL = Uint8Array.from(s, c => c.charCodeAt(0)); };
   const relieve = (u, v) => { u = cl(u, 0, .9999) * 127; v = cl(v, 0, .9999) * 127; const i = u | 0, j = v | 0, a = u - i, b = v - j, g = (i, j) => REL[Math.min(j, 127) * 128 + Math.min(i, 127)] / 255; return mix(mix(g(i, j), g(i + 1, j), a), mix(g(i, j + 1), g(i + 1, j + 1), a), b); };
-  const PL = { miami: 3.2, paris: 7, roma: 11, pista: 9 };
+  const PL = { miami: 3.2, paris: 7, roma: 11, pista: 9, tokio: 5.5 };
   TM.region = (x, z) => {
-    const m = caja(x, z, 1000, -500, 1420, 790, 70), p = caja(x, z, -1480, -900, -360, 60, 60), r = caja(x, z, -1430, 190, -490, 1030, 60), c = caja(x, z, -240, 250, 620, 690, 70);
-    const a = ss(1, .55, H((x - 330) / 620, (z + 600) / 440)); return { m, p, r, c, a };
+    const m = caja(x, z, 1000, -500, 1420, 790, 70), p = caja(x, z, -1480, -900, -360, 60, 60), r = caja(x, z, -1430, 190, -490, 1030, 60), c = caja(x, z, -240, 250, 620, 690, 70), t = caja(x, z, 655, 165, 955, 730, 42);
+    const a = ss(1, .55, H((x - 330) / 620, (z + 600) / 440)); return { m, p, r, c, a, t };
   };
-  TM.regionDe = (x, z) => { const q = TM.region(x, z); let n = 'campo', v = .45; for (const [k, w] of [['miami', q.m], ['paris', q.p], ['roma', q.r], ['pista', q.c], ['andes', q.a * 1.2]]) if (w > v) { v = w; n = k; } return n; };
+  TM.regionDe = (x, z) => { const q = TM.region(x, z); let n = 'campo', v = .45; for (const [k, w] of [['miami', q.m], ['paris', q.p], ['roma', q.r], ['pista', q.c * .96], ['andes', q.a * 1.2], ['tokio', q.t]]) if (w > v) { v = w; n = k; } return n; };
   const natural = TM.natural = (x, z) => {
     const q = TM.region(x, z), n = ruido(x / 210, z / 210) * .65 + ruido(x / 70 + 9, z / 70) * .35;
     // costa: isla redondeada con playa larga al este y bahía al sureste
     const ang = Math.atan2(z, x), borde = 1 + .035 * Math.sin(ang * 5 + 1) + .025 * Math.sin(ang * 11), e = Math.pow(Math.pow(Math.abs(x + 40) / 1560, 3.2) + Math.pow(Math.abs(z + 20) / 1260, 3.2), 1 / 3.2) / borde;
     let costa = (1 - e) * 900; costa = Math.min(costa, (1430 + (ox(z) - 1322) * .9 - x) * 1.0 + (z < -460 || z > 760 ? 30 : 0)); costa = Math.min(costa, (H((x - 860) / 300, (z - 960) / 190) - 1) * 190);
-    let h = 5 + n * 13 * ss(20, 240, costa); h = mix(h, PL.miami, q.m); h = mix(h, PL.paris, q.p); h = mix(h, PL.roma, q.r); h = mix(h, PL.pista, q.c);
+    let h = 5 + n * 13 * ss(20, 240, costa); h = mix(h, PL.miami, q.m); h = mix(h, PL.paris, q.p); h = mix(h, PL.roma, q.r); h = mix(h, PL.pista, q.c); h = mix(h, PL.tokio, q.t);
     if (q.a > 0 && REL) { const R = relieve((x + 330) / 1300, (z + 1060) / 920); h += q.a * (20 + Math.pow(R, 1.15) * 330); const pl = ss(125, 70, H((x - 400) / 1.15, z + 690)); h = mix(h, 118, pl * .96); }
     h = mix(-9, h, ss(-26, 46, costa)); if (costa < 60) h = Math.min(h, mix(-9, 3.4, ss(-30, 44, costa)));
     const d = dRio(x, z); if (d < 60) h = mix(-4.5, h, ss(21, 31, d)); const l = H((x - LAGO[0]) / LAGO[2], (z - LAGO[1]) / LAGO[3]); if (l < 1.5) h = mix(-5, h, ss(.92, 1.25, l)); return h;

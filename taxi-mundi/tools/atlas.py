@@ -1,10 +1,10 @@
 # Trim sheet: una sola imagen viste todos los edificios, toldos, letreros y hojas.
-# Uso: python atlas.py <salida.png>   (celdas de 256 px en una hoja de 2048)
+# Uso: python atlas.py <salida.png>   (celdas de 256 px en una hoja de 2048 x 3328; las filas 8 a 11 son de Tokio y la 12 trae sakura y postales)
 import sys, math, random
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import numpy as np
 random.seed(6); np.random.seed(6)
-U=256; A=Image.new('RGBA',(2048,2048),(255,255,255,255))
+U=256; A=Image.new('RGBA',(2048,3328),(255,255,255,255))
 def hx(c): c=c.lstrip('#'); return tuple(int(c[i:i+2],16) for i in(0,2,4))
 def mix(a,b,t): return tuple(int(a[i]*(1-t)+b[i]*t) for i in range(3))
 def grad(w,h,a,b,horiz=False):
@@ -143,14 +143,14 @@ for k in range(64):
         a=s*(1.25-.55*t); x2=x+math.cos(a)*L*.75; y2=y+math.sin(a)*L; c=mix(hx('#4f8f6b'),hx('#8fc98a'),random.random()*.7+.15*(s<0))
         d.polygon([(x-5,y),(x+6,y),(x2,y2)],fill=c+(255,))
 d.line([(4,128),(250,133),(500,136)],fill=hx('#a88a5a')+(255,),width=7); put(im,0,5)
-def cluster(c,cols,n,lo,hi,needle=False):
+def cluster(c,cols,n,lo,hi,needle=False,fila=5):
     im=leafsheet(U,U); d=ImageDraw.Draw(im)
     for k in range(n):
         a=random.random()*6.283; r=(random.random()**.5)*100; x=128+math.cos(a)*r; y=128+math.sin(a)*r; cc=mix(hx(cols[0]),hx(cols[1]),max(0,min(1,.5-(y-128)/220+random.uniform(-.25,.25))))
         if needle: b=random.random()*6.283; d.line([x,y,x+math.cos(b)*hi,y+math.sin(b)*hi],fill=cc+(255,),width=4)
         else:
             s=random.uniform(lo,hi); b=random.random()*6.283; d.polygon([(x+math.cos(b)*s,y+math.sin(b)*s),(x+math.cos(b+1.3)*s*.6,y+math.sin(b+1.3)*s*.6),(x-math.cos(b)*s,y-math.sin(b)*s),(x+math.cos(b-1.3)*s*.6,y+math.sin(b-1.3)*s*.6)],fill=cc+(255,))
-    put(im,c,5)
+    put(im,c,fila)
 cluster(2,('#3f7d54','#9bcf7f'),420,10,20); cluster(3,('#5e8a4c','#d8d37c'),420,11,22); cluster(4,('#2f5f50','#6fa57d'),900,0,22,True); cluster(5,('#d2487e','#ffb3cf'),420,8,16)
 def rail(c,kind):
     im=Image.new('RGBA',(U,U),(40,36,52,0)); d=ImageDraw.Draw(im); k=(44,38,56,255)
@@ -181,4 +181,117 @@ def ad(c,a,b,t1,t2,col):
     im=grad(512,256,a,b); glow(im,390,90,120,'#fff0c8',255); d=ImageDraw.Draw(im)
     d.text((34,70),t1,font=font(62),fill=hx(col)+(255,)); d.text((36,150),t2,font=font(20),fill=hx(col)+(255,)); d.polygon([(300,256),(400,120),(512,256)],fill=mix(hx(b),(40,20,70),.35)+(255,)); put(im,c,7)
 ad(2,'#ff8fb1','#8e6fe0','Vuela','a los Andes en taxi','#fff8ee'); ad(4,'#58c6c8','#f9d58b','Fresco','gaseosa de maracuyá','#23345a'); ad(6,'#ffb06b','#e2587f','RADIO 6','suena en todo el mundo','#fff6ea')
+
+# ---------- Tokio: pantallas, letreros, tiendas y ventanas ----------
+def fj(sz):
+    for f in['/usr/share/fonts/opentype/ipafont-gothic/ipagp.ttf','/usr/share/fonts/truetype/fonts-japanese-gothic.ttf','/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc']:
+        try: return ImageFont.truetype(f,sz)
+        except Exception: pass
+    return font(sz)
+def jp(d,x,y,t,sz,col,g=None,anchor='mm',halo=None):
+    g=max(1,sz//22) if g is None else g; c=hx(col)+(255,)
+    if halo: d.text((x,y),t,font=fj(sz),fill=hx(halo)+(255,),anchor=anchor,stroke_width=g+max(2,sz//14),stroke_fill=hx(halo)+(255,))
+    d.text((x,y),t,font=fj(sz),fill=c,anchor=anchor,stroke_width=g,stroke_fill=c)
+# fila 8: pantallas gigantes (2 x 1)
+im=grad(512,256,'#ff6f9f','#ffc27a'); glow(im,356,104,120,'#fff6cf',255); d=ImageDraw.Draw(im); d.ellipse([300,48,412,160],fill=(255,92,110,255)); d.polygon([(190,256),(352,112),(380,112),(512,230),(512,256)],fill=hx('#5b4aa8')+(255,)); d.polygon([(304,154),(352,112),(380,112),(424,150),(402,146),(386,162),(366,146),(346,164),(328,148)],fill=(255,250,252,255))
+for k in range(46): x,y=random.random()*512,random.random()*256; d.ellipse([x,y,x+7,y+5],fill=(255,214,230,255))
+jp(d,116,84,'東京',92,'#fff8f0',4,halo='#c23a7a'); d.text((34,150),'TOKIO',font=font(50),fill=(255,250,240,255)); put(im,0,8)
+im=grad(512,256,'#1b1450','#5a1f8a'); d=ImageDraw.Draw(im)
+for y in range(0,256,8): d.line([0,y,512,y],fill=(30,20,80,255))
+inv=['.##.....##.','.###...###.','.#########.','###########','##.##.##.##','####.#.####','.####.####.','..#######..']     # gato de píxeles
+for k,(x0,y0,z,c) in enumerate(((26,36,13,'#5ff0e0'),(196,26,7,'#ff5fa8'),(196,96,7,'#ffd23f'),(196,166,7,'#8ff06b'))):
+    for j,row in enumerate(inv):
+        for i,ch in enumerate(row):
+            if ch=='#': d.rectangle([x0+i*z,y0+j*z,x0+i*z+z-2,y0+j*z+z-2],fill=hx(c)+(255,))
+jp(d,392,92,'ゲーム',66,'#fff6ff',3,halo='#ff3f9a'); d.text((392,176),'1000 JUEGOS',font=font(26),fill=hx('#5ff0e0')+(255,),anchor='mm'); d.text((96,196),'PON FICHA',font=font(20),fill=hx('#ffd23f')+(255,),anchor='mm'); put(im,2,8)
+im=grad(512,256,'#22c3c9','#b8f5d8'); glow(im,120,128,130,'#ffffff',230); d=ImageDraw.Draw(im); d.rounded_rectangle([78,40,162,226],18,fill=hx('#ff4f7d')+(255,)); d.rounded_rectangle([90,24,150,46],8,fill=hx('#e9eef4')+(255,)); d.rectangle([78,92,162,160],fill=(255,250,250,255)); jp(d,120,126,'桜',56,'#ff4f7d',3)
+for k in range(22): x,y=random.random()*200+20,random.random()*230; d.ellipse([x,y,x+9,y+9],fill=(255,255,255,120))
+jp(d,344,92,'さくらソーダ',52,'#ffffff',3,halo='#0d7f93'); d.text((344,164),'¡bien helada!',font=font(32),fill=hx('#0d5f78')+(255,),anchor='mm'); put(im,4,8)
+im=grad(512,256,'#2a1260','#ff4f8f'); d=ImageDraw.Draw(im)
+for k in range(30): h=30+abs(math.sin(k*.7)*90+math.sin(k*1.9)*50); d.rectangle([14+k*16.5,250-h,24+k*16.5,250],fill=mix(hx('#5ff0e0'),hx('#ffe06b'),k/30)+(255,))
+jp(d,256,62,'ラジオ東京',66,'#fff6ff',3,halo='#8a1f6a'); d.text((256,122),'City pop toda la noche',font=font(28),fill=hx('#ffe9f4')+(255,),anchor='mm'); put(im,6,8)
+# fila 9: letreros apaisados (2 x medio)
+LJ=[('ラーメン','#d8313a','#fff3d6','#ffd23f'),('カラオケ','#5a2bd0','#8ffcf0','#ff6fd0'),('寿司','#1f3f8a','#ffffff','#ff5a5a'),('ゲームセンター','#15123a','#ff6fc0','#5ff0e0'),('コンビニ 24','#ffffff','#17925a','#ff8a2a'),('くすり','#ffd400','#d8202c','#ffffff'),('喫茶 さくら','#ff9dbd','#6a1f48','#ffffff'),('居酒屋','#2a1a1c','#ffcf6b','#d8313a')]
+for i,(t,b,f,o) in enumerate(LJ):
+    im=Image.new('RGBA',(512,128),hx(b)+(255,)); d=ImageDraw.Draw(im); d.rounded_rectangle([7,7,504,120],16,outline=hx(o)+(255,),width=7); sz=84
+    while d.textlength(t,font=fj(sz))>420: sz-=4
+    jp(d,256,66,t,sz,f,3); A.paste(im,((i%4)*512,9*U+(i//4)*128))
+# fila 10: tiendas (2 x 1)
+def tj(c,kind):
+    w,h=512,256; r_=random.Random(c+50); pal={'izakaya':('#ffcf86','#e08a3c','#3a2420'),'konbini':('#fbfff8','#dff3ea','#ffffff'),'arcade':('#6a2fd8','#ff5fb0','#1c1640'),'ramen':('#ffdb94','#f0a04c','#a3262c')}[kind]
+    im=grad(w,h,pal[0],pal[1]); d=ImageDraw.Draw(im); wd=hx(pal[2])+(255,)
+    if kind=='konbini':
+        for s in range(3):
+            y=74+s*48; d.rectangle([0,y+30,w,y+35],fill=(170,190,190,255)); x=8
+            while x<w-10: bw=r_.randint(9,18); bh=r_.randint(16,28); d.rectangle([x,y+30-bh,x+bw,y+30],fill=hx(r_.choice(['#ff6b6b','#ffd23f','#3fb8a0','#4f8fe0','#ff9f5a','#a46be0','#f6f6ff']))+(255,)); x+=bw+2
+        for x in range(0,w,128): d.rectangle([x+18,8,x+110,18],fill=(255,255,255,255))
+        d.rectangle([0,0,w,10],fill=hx('#17925a')+(255,)); d.rectangle([0,10,w,20],fill=hx('#ff8a2a')+(255,))
+        for b in(0,.25,.39,.61,.75,1): d.rectangle([b*w-4,20,b*w+4,h],fill=(214,224,226,255))
+        d.rectangle([w*.5-2,30,w*.5+2,h],fill=(190,205,208,255)); d.rectangle([0,h-26,w,h],fill=(222,230,232,255))
+    elif kind=='arcade':
+        for i in range(6):
+            x=20+i*82; c0=hx(['#5ff0e0','#ffd23f','#ff6fd0','#8ff06b','#ff8a5a','#7fb0ff'][i])+(255,); d.rounded_rectangle([x,70,x+62,228],10,fill=hx('#241a5a')+(255,),outline=c0,width=5); d.rectangle([x+8,84,x+54,140],fill=c0); d.ellipse([x+20,98,x+42,120],fill=(255,255,255,255)); d.rectangle([x+8,152,x+54,164],fill=(255,255,255,220))
+        for x in range(0,w,32): d.ellipse([x+8,22,x+24,38],fill=hx(['#fff2a8','#ff9fe0'][(x//32)%2])+(255,))
+        for b in(0,.34,.66,1): d.rectangle([b*w-6,0,b*w+6,h],fill=wd)
+        d.rectangle([0,0,w,12],fill=wd); d.rectangle([0,h-20,w,h],fill=wd)
+    else:
+        for i in range(9): x=30+i*56; d.rectangle([x,96,x+30,100],fill=hx('#7a4428')+(255,)); [d.rounded_rectangle([x+k*9,78,x+7+k*9,96],2,fill=hx(r_.choice(['#f5f0e2','#4a7a5a','#8a3a3a','#33506a']))+(255,)) for k in range(3)]
+        for i in range(5): x=60+i*98; d.ellipse([x,132,x+34,166],fill=hx('#6b3a2a')+(255,)); d.rectangle([x-4,160,x+38,222],fill=hx(['#3f5f8a','#a8404a','#4f7a5a','#6a4f8a','#c77f3a'][i])+(255,))
+        d.rectangle([0,200,w,214],fill=hx('#8a5230')+(255,))
+        for b in(0,.2,.4,.6,.8,1): d.rectangle([b*w-5,0,b*w+5,h],fill=wd)
+        for b in(.1,.3,.7,.9): d.rectangle([b*w-2,100,b*w+2,h],fill=wd)
+        d.rectangle([0,h-34,w,h],fill=wd); nc=hx('#1f3f7a' if kind=='izakaya' else '#c9262f')+(255,)
+        for i in range(5): x=w*.3+i*w*.08; d.rectangle([x+2,12,x+w*.08-2,92],fill=nc)
+        for i,t in enumerate('居酒屋' if kind=='izakaya' else '拉麺屋'): jp(d,w*.42+i*w*.08,52,t,32,'#fff8ec',1)
+        d.rectangle([0,0,w,14],fill=wd)
+    put(im,c,10)
+tj(0,'izakaya'); tj(2,'konbini'); tj(4,'arcade'); tj(6,'ramen')
+# fila 11: dieciséis letreros verticales de 64 x 256, ventanas, tejas y balcón
+VJ=[('カラオケ','#ff3f9a','#fff6ff'),('ラーメン','#e0303a','#ffe9a8'),('居酒屋','#14141f','#ffcf5a'),('ホテル','#3a2bd0','#9ffcf2'),('麻雀荘','#0f7a5a','#fff6c8'),('薬局','#ffffff','#1f9a4a'),('寿司','#1f3f9a','#ffffff'),('喫茶','#ffb0cf','#7a1f50'),('書店','#ffd23f','#3a2a5a'),('電器','#ff7a1f','#ffffff'),('漫画','#22c3c9','#ffffff'),('焼肉','#7a1018','#ffd98a'),('写真館','#f4f0ff','#5a2bd0'),('時計','#2a1260','#ff9fe0'),('花屋','#8fdc8a','#1f4a2f'),('酒','#fff4ea','#d8202c')]
+for i,(t,b,f) in enumerate(VJ):
+    im=Image.new('RGBA',(64,256),hx(b)+(255,)); d=ImageDraw.Draw(im); d.rounded_rectangle([3,3,60,252],9,outline=hx(f)+(255,),width=3); n=len(t); sz=min(46,int(224/n)-4)
+    for k,ch in enumerate(t):
+        y=128+(k-(n-1)/2)*(sz+7)
+        if ch=='ー': d.rounded_rectangle([29,y-sz*.36,35,y+sz*.36],3,fill=hx(f)+(255,))
+        else: jp(d,32,y,ch,sz,f,1 if ch in '麻雀荘書電器焼写館時漫' else 2)
+    A.paste(im,(i*64,11*U))
+def vt(c,lit):                                                     # ventana de aluminio, luz fría o cortina
+    im=grad(U,U,'#f4fbff','#c9e6f5') if lit==1 else grad(U,U,'#ffe0a0','#f7ad5e') if lit==2 else grad(U,U,'#5f6fae','#a99fd0'); d=ImageDraw.Draw(im); r_=random.Random(c)
+    if lit: d.rectangle([0,0,U,10],fill=(255,255,255,255)); [d.rectangle([20+k*56,U-30-r_.randint(30,80),56+k*56,U],fill=mix(hx('#7f93b8'),hx('#4f5f8a'),r_.random())+(255,)) for k in range(4)]
+    if lit==2: [d.rectangle([x,0,x+14,U],fill=(255,240,214,255)) for x in range(0,70,18)]
+    if not lit: d.polygon([(0,180),(150,0),(210,0),(0,250)],fill=(190,190,228,255))
+    put(frame(im,'#dfe6ee',[.5],[],13),c,11)
+vt(4,1); vt(5,0)
+im=Image.new('RGBA',(U,U),hx('#3f4a66')+(255,)); d=ImageDraw.Draw(im)   # teja kawara
+for j in range(8):
+    for i in range(8): x=i*32; c=mix(hx('#566488'),hx('#3d4866'),random.random()); d.rectangle([x,j*32,x+31,j*32+31],fill=c+(255,)); d.ellipse([x+6,j*32+2,x+26,j*32+34],fill=mix(c,(190,205,235),.22)+(255,)); d.line([x,j*32+31,x+31,j*32+31],fill=hx('#2a3148')+(255,),width=4)
+put(im,6,11); vt(7,2)
+# fila 12: flor de cerezo, ginkgo y las postales coleccionables
+cluster(0,('#f08fb6','#fff0f6'),460,8,15,fila=12); cluster(1,('#d99a2a','#ffe585'),420,9,17,fila=12)
+def postal(c,a,b,txt,dib):
+    w=h=U; im=Image.new('RGBA',(w,h),(255,252,246,255)); g=grad(w-28,h-28,a,b); d=ImageDraw.Draw(g); dib(g,d,w-28,h-28); d=ImageDraw.Draw(g); sz=52; f=font(sz)
+    while d.textlength(txt,font=f)>w-56: sz-=3; f=font(sz)
+    d.text(((w-28)/2,h-28-34),txt,font=f,fill=(255,250,242,255),anchor='mm',stroke_width=4,stroke_fill=(58,32,84,255)); im.paste(g,(14,14)); put(im,c,12)
+def p_playa(g,d,w,h):
+    glow(g,w*.68,h*.3,80,'#fff3c0',255); d=ImageDraw.Draw(g); d.ellipse([w*.68-26,h*.3-26,w*.68+26,h*.3+26],fill=(255,246,214,255)); d.rectangle([0,h*.56,w,h*.72],fill=hx('#3fb8c9')+(255,)); d.rectangle([0,h*.7,w,h],fill=hx('#ffe0b0')+(255,)); d.line([70,h*.8,88,62],fill=hx('#7a4a50')+(255,),width=10)
+    for k in range(7): t=k*.9+.3; d.line([88,62,88+math.cos(t)*58,62+math.sin(t)*34-8],fill=hx('#3f8a6a')+(255,),width=11)
+def p_paris(g,d,w,h):
+    x=w/2; c=hx('#5a3a5c')+(255,); d.polygon([(x-5,20),(x+5,20),(x+12,104),(x+46,h*.86),(x+26,h*.86),(x,128),(x-26,h*.86),(x-46,h*.86),(x-12,104)],fill=c); d.rectangle([x-18,98,x+18,108],fill=c); d.rectangle([x-30,142,x+30,152],fill=c); d.rectangle([0,h*.84,w,h],fill=hx('#6f8f6a')+(255,))
+def p_roma(g,d,w,h):
+    c=hx('#e9b98a')+(255,); d.pieslice([10,52,w-10,300],180,360,fill=c); d.rectangle([10,150,w-10,h],fill=c)
+    for j in range(3):
+        for i in range(7): x=26+i*28; y=98+j*36; d.rounded_rectangle([x,y,x+16,y+28],8,fill=hx('#7a4650')+(255,))
+    d.polygon([(w*.62,0),(w,0),(w,130),(w*.74,92)],fill=mix(hx('#ffc48a'),hx('#ff9a8a'),.3)+(255,))
+def p_andes(g,d,w,h):
+    d.polygon([(0,h*.7),(62,70),(112,h*.6),(150,24),(w,h*.66),(w,h),(0,h)],fill=hx('#3f7a62')+(255,)); d.polygon([(150,24),(132,62),(150,54),(168,66),(178,58)],fill=(250,252,255,255))
+    for j in range(4): d.rectangle([10+j*8,h*.68+j*14,w-10-j*8,h*.68+j*14+8],fill=hx('#b9b2a4')+(255,))
+def p_pista(g,d,w,h):
+    d.polygon([(w*.42,h*.42),(w*.58,h*.42),(w,h),(0,h)],fill=hx('#4a4560')+(255,))
+    for j in range(5):
+        for i in range(8): d.rectangle([22+i*23,28+j*12,22+i*23+22,28+j*12+11],fill=((250,250,255,255) if (i+j)%2 else (34,28,48,255)))
+    d.rectangle([20,26,24,h*.7],fill=(250,250,255,255)); d.rectangle([w-24,26,w-20,h*.7],fill=(250,250,255,255))
+def p_tokio(g,d,w,h):
+    d.ellipse([w*.5-62,26,w*.5+62,150],fill=hx('#ff4f5f')+(255,)); c=hx('#8a1f2c')+(255,); d.rectangle([40,78,w-40,90],fill=c); d.polygon([(22,58),(w-22,58),(w-30,74),(30,74)],fill=c); d.rectangle([58,74,72,h*.86],fill=c); d.rectangle([w-72,74,w-58,h*.86],fill=c)
+    for k in range(40): x,y=random.random()*w,random.random()*h*.8; d.ellipse([x,y,x+7,y+5],fill=(255,216,232,255))
+postal(2,'#ff8fb1','#ffd0a0','PLAYA',p_playa); postal(3,'#b9a0f0','#ffd0d8','PARÍS',p_paris); postal(4,'#ffb06b','#ff8f8a','ROMA',p_roma); postal(5,'#8fd0f5','#fbe6c0','ANDES',p_andes); postal(6,'#6fc0f0','#c8f0d0','PISTA',p_pista); postal(7,'#ffd9c0','#ff9fc0','TOKIO',p_tokio)
 A.save(sys.argv[1]); print('ok',A.size)

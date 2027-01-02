@@ -37,7 +37,7 @@
   const PRESTA = { diva: ['brisa', .84], limo: ['sedan', .84] }, BOCINA = { moto: ['bambino', 1.16], camioneta: ['suv', .9], diva: ['brisa', .88], chispa: ['sedan', 1.12], vittoria: ['bambino', .9], limo: ['combi', .88], cometa: ['rayo', 1.06], camion: ['bus', 1.1] };
   const bancos = {}, banco = m => { const [c, x] = PRESTA[m] || [RUGE[m] ? m : 'sedan', 1], R = TM.AUD.rpm[c]; return bancos[m] = bancos[m] || { fz: RUGE[c], R, k: 'm_' + c, lo: R[0] * .82 * x, hi: R[R.length - 1] * 1.05 * x }; };
   const eco = (SR, s, cae, br0, pre) => { const br = 1 - Math.pow(1 - br0, 24000 / SR), n = Math.round(s * SR), b = new AudioBuffer({ length: n, sampleRate: SR, numberOfChannels: 2 }); for (let c = 0; c < 2; c++) { const az = TM.azar(61 + c), d = new Float32Array(n); let y = 0; for (let i = 0; i < n; i++) { const t = i / SR; y += (br + (1 - br) * Math.exp(-t * 5)) * ((az() * 2 - 1) - y); d[i] = t < pre ? 0 : y * Math.exp(-(t - pre) * cae); } for (let k = 1; k < 6; k++) { const i = Math.round((pre * .5 + k * .013 + az() * .008) * SR); if (i < n) d[i] += (.7 - k * .1) * (k % 2 ? 1 : -1); } b.copyToChannel(d, c); } return b; };
-  const RADIO = { casa: ['Garaje Lo-Fi', 1], miami: ['Playa 101.5', .95], paris: ['Radio Montmartre', 1], roma: ['Onda Trastevere', 1], andes: ['Radio Cóndor', 1], pista: ['Turbo FM', .85] };
+  const RADIO = { casa: ['Garaje Lo-Fi', 1], miami: ['Playa 101.5', .95], paris: ['Radio Montmartre', 1], roma: ['Onda Trastevere', 1], andes: ['Radio Cóndor', 1], pista: ['Turbo FM', .85], tokio: ['Radio Tokio', .95] };
   TM.RADIOS = Object.keys(RADIO).filter(k => k != 'casa').map(k => [k, RADIO[k][0]]);
   const TRAF = { bus: ['t_bus', 1, 1.1], moto: ['m_moto5', .7, .6], sedan: ['m_sedan3', .75, .7], rayo: ['m_rayo4', .7, .8] };
 
