@@ -27,6 +27,7 @@ def estado(vid,publicar=None):   # publicar='2026-12-26T15:00:00Z' programa; Non
 ## Por qué no se publicó del 29-dic-2026 al 1-ene-2027 (y cómo evitarlo)
 
 - A las 3:01 la sesión chocó con el **límite de uso de Claude**: el semanal el 29, 30 y 31, y el de 5 horas el 1 de enero. No fue YouTube. El 1-ene a las 10:17 el cupo compartido de subidas ya estaba agotado.
+- **2-ene-2027, otra vez:** a las 3:01 y 3:36 el límite de 5 horas de Claude estaba agotado por trabajar en el motor hasta las 2:45 de Lima. A las 10:16 el cupo de YouTube ya no quedaba. **Desde las 22:00 de Lima no hacer nada pesado, aunque llegue un «continúa»:** explicárselo al dueño y dejar sólo las grabaciones en marcha.
 - Se añadió un **segundo intento a las 3:36** de Lima (tarea programada aparte).
 - **No trabajar fuerte entre las 22:00 y las 3:01 de Lima**, y guardar uso semanal para las subidas: van antes que investigar o mejorar.
 - Subir **4 al día** aunque se publiquen 3: así se junta un colchón de días ya programados.

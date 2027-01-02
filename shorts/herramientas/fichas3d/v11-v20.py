@@ -50,7 +50,7 @@ EP('v16-everest','1953','LA CIMA DEL MUNDO','Los primeros en pisar el Everest �
 ("Y nadie había demostrado que se podía subir al Everest.",'antartida:tormenta','grua,lejos','cumbre 0 -14 1.8; carpa -3 -3','explorador 0 1 180 duda señala','1953'),
 ("Hicieron equipo Edmund Hillary, de Nueva Zelanda, y Tenzing Norgay, un sherpa.",'antartida:dia','cara,cerca','carpa 2.8 -4 1','explorador -1.1 0 20 alivio saluda; explorador 1.1 0 -20 alivio','HILLARY Y TENZING'),
 ("El problema es que allá arriba hay muy poco oxígeno, y hace un frío extremo.",'antartida:tormenta','lado,cara','oxigeno -2.8 -1 .85; iceberg -8 -10; roca 5 -4 2','explorador -1 1 90 alarma camina; explorador 1.4 .4 90 duda camina','SIN OXÍGENO'),
-("Y encima, tuvieron que trepar una pared de roca casi vertical.",'antartida:dia','baja,subir','roca 0 -3 3.6; roca 2 -4 4.6','explorador 0 0 180 alarma brazos','LA PARED','shake'),
+("Y encima, tuvieron que trepar una pared de roca casi vertical.",'antartida:dia','baja,subir','paredon 0 -5 1','explorador -.9 -2.7 180 alarma brazos @2.5; explorador .95 -2.7 180 alarma brazos @.5','LA PARED','shake'),
 ("Hasta que a las once y media del veintinueve de mayo, llegaron a la cima.",'antartida:dia','orbita,baja','roca 0 -4 2.4; bandera 2 -1; bandera_verde -2.4 -1.4','explorador -.8 0 10 alivio brazos; explorador .8 0 -10 alivio brazos','29 DE MAYO'),
 ("Tenzing dejó unos dulces como ofrenda, y Hillary le tomó la famosa foto.",'antartida:dia','cerca,cara','dulces -.2 1.5 .7; bandera 2.4 -1.4','explorador .8 0 -20 alivio; explorador -1.2 .4 40 normal','LA FOTO'),
 ("Desde entonces lo han intentado miles de personas. ¿Y tú, subirías?",'antartida:tarde','heroe,lejos','cumbre 1 -13 1.7; interrogacion 2.6 -1','explorador -1.4 0 20 normal saluda','¿SUBIRÍAS?'),

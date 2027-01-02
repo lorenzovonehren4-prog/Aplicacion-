@@ -4,7 +4,7 @@
 const hay=(e,...n)=>e.obj.some(o=>n.includes(o[0])), va=(e,...n)=>e.gente.some(p=>n.includes(p[0]));
 const CUARTOS={ tema(f,e,era,i){ f=(f||'').toLowerCase(); const mod=era==='xx';
  if(hay(e,'inodoro')||mod&&/submarin|baterías/.test(f)) return 'submarino';
- if(/c[áa]rcel|\bpresos?\b|prisi[óo]n|\bceldas?\b|calabozo|encarcel|encerrad/.test(f)) return 'celda';
+ if(/c[áa]rcel|\bpresos?\b|prisi[óo]n|\bceldas?\b|calabozo|encarcel/.test(f)) return 'celda';
  if(/granero|establo/.test(f)||hay(e,'vaca','caballo','cerdo')) return 'granero';
  if(/cirujan|operaci|paciente|quiróf|vacun|viruela|enferm|médic|huesos|hospital/.test(f)) return 'hospital';
  if(/juzg|juicio|legal|condenad|patente|multa|tribunal/.test(f)) return 'tribunal';

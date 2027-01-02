@@ -9,14 +9,14 @@ EP('v41-hammurabi','1754 a.C.','LAS PRIMERAS LEYES','Si tu casa se caía, el con
 ("¿Y cuál de nuestras leyes crees que les va a parecer una locura dentro de cuatro mil años?",'desierto:noche','heroe,amplio','templo 0 -14; luna 5 -22; interrogacion 2.6 -1','','¿Y LAS TUYAS?'),
 ])
 EP('v42-mascara-hierro','1698','LA MÁSCARA DE HIERRO','Un preso al que nadie podía ver la cara 🎭',['Britannica: the Man in the Iron Mask','Château de la Bastille: registros'],[
-("En Francia hubo un preso al que nadie, nadie, podía verle la cara.",'interior:noche','amplio,cara','rejas 0 -2.4 1; fuego 3 -2 .5','monje 0 0 0 duda','¿QUIÉN ERA?'),
-("Pasó más de treinta años encerrado, y lo iban cambiando de prisión.",'interior:sala','cerca,orbita','rejas 0 -3 1; cama -3 -2','monje 0 .4 0 duda piensa','+30 AÑOS'),
-("Hasta que en mil seiscientos noventa y ocho lo llevaron a la Bastilla.",'ciudad:noche','grua,baja','castillo 0 -14 1.5; luna 6 -24','soldado -2 1 90 alarma camina; monje 0 1 90 normal camina; soldado 2 1 90 duda camina','1698'),
-("Y casi todos se equivocan en algo: parece que la máscara no era de hierro, sino de terciopelo negro.",'interior:sala','cara,baja','mesa 0 -1.8; mascara 0 -1.8 .7 @1.5','noble -1.4 0 30 duda señala; monje 1.4 0 -30 normal','TERCIOPELO'),
+("En Francia hubo un preso al que nadie, nadie, podía verle la cara.",'interior:noche','amplio,cara','fuego 3 -2 .5','enmascarado 0 0 0 normal','¿QUIÉN ERA?'),
+("Pasó más de treinta años encerrado, y lo iban cambiando de prisión.",'interior:sala','cerca,orbita','cama -3 -2','enmascarado 0 .4 0 normal piensa','+30 AÑOS'),
+("Hasta que en mil seiscientos noventa y ocho lo llevaron a la Bastilla.",'ciudad:noche','grua,baja','castillo 0 -14 1.5; luna 6 -24','soldado -2 1 90 alarma camina; enmascarado 0 1 90 normal camina; soldado 2 1 90 duda camina','1698'),
+("Y casi todos se equivocan en algo: parece que la máscara no era de hierro, sino de terciopelo negro.",'interior:sala','cara,baja','mesa 0 -1.8; mascara 0 -1.8 .7 @1.5','noble -1.4 0 30 duda señala; enmascarado 1.4 0 -30 normal','TERCIOPELO'),
 ("¿Y quién quería guardar tanto el secreto? El mismo rey, Luis catorce.",'interior:sala','amplio,cara','corona 0 -1.6 .8 @3.4; oro -3.4 -2 1.2','rey 0 0 0 duda','EL REY'),
-("Se ha dicho que era un hermano del rey, pero de eso no hay pruebas. ¿Entonces quién era?",'interior:noche','lado,cara','corona -3 -2 .6 @1.5; mesa -3 -2','rey -1.3 0 30 alarma; monje 1.3 0 -30 duda','¿SU HERMANO?','shake'),
+("Se ha dicho que era un hermano del rey, pero de eso no hay pruebas. ¿Entonces quién era?",'interior:noche','lado,cara','corona -3 -2 .6 @1.5; mesa -3 -2','rey -1.3 0 30 alarma; enmascarado 1.3 0 -30 normal','¿SU HERMANO?','shake'),
 ("Muchos historiadores creen que era un criado, llamado Eustache Dauger.",'interior:sala','cerca,cara','mesa 0 -1.6; libro 0 -1.6 .8 @1.9','sabio -1.5 0 40 duda escribe','EUSTACHE DAUGER'),
-("Pero seguro, seguro, no lo sabe nadie. Ni siquiera hoy le hemos visto la cara.",'interior:tarde','heroe,amplio','mascara 1.6 .4 .8; rejas 0 -3 1','monje -1.4 0 20 duda','SIN CARA'),
+("Pero seguro, seguro, no lo sabe nadie. Ni siquiera hoy le hemos visto la cara.",'interior:tarde','heroe,amplio','mascara 1.6 .4 .8','enmascarado -1.4 0 20 normal','SIN CARA'),
 ])
 EP('v43-chicago','1871','EL GRAN INCENDIO DE CHICAGO','Culparon a una vaca que no tuvo la culpa 🐄',['Britannica: Chicago fire of 1871','Chicago History Museum'],[
 ("Durante más de cien años le echaron la culpa a esta vaca de quemar una ciudad entera.",'ciudad:noche','amplio,cara','vaca 0 -2 1; fuego -5 -7 2; fuego 5 -8 2','mujer -2 1 25 alarma','¿UNA VACA?','shake'),

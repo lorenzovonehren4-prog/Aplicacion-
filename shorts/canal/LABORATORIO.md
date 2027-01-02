@@ -232,3 +232,11 @@ Comparando en grande con las capturas del dueño (calle y despacho de tonos apag
 Además, cantos redondeados en las cajas (`MAT.caja`).
 `EP.mate=false` en una ficha vuelve a los colores anteriores de los objetos. Los `y` ya grabados no se tocan.
 - Al revisar los cuatro primeros: fuera todo lo borroso delante del lente; andén con losas y sin hierba; caminos de tierra; cuarto nuevo `celda` (piedra, ventanita con barrotes, cadenas y paja) cuando la frase habla de cárcel, así que ya no hace falta poner `rejas` en la ficha.
+
+## Barrido de cámara en vez de cortes (2-ene-2027)
+
+- El dueño volvió a mandar el reel de @soymati_ia («casi sin cortes, la cámara se mueve el 99 %»). Medido esta vez: los `y` cortan cada 9-13 s (y30, y27) y los `v`/`w` cada 2-2,5 s (v15, v43, w59); la cámara ya se mueve el 99-100 % en todos. Los `v` son los que peor aguantan hasta el segundo 12 (0,43 frente a 0,55). Indicio, no prueba: también cambian tema, voz y duración.
+- **Prueba:** `E.barrido=1` (en `motor/cortes.js`): dentro de una escena la cámara viaja de un encuadre al siguiente en 0,62 s en vez de cortar. Entre escenas sigue igual.
+- **Sin barrido (control):** v43 v15 v11 v22 v45 v13 v34 w59 w51. **Con barrido:** todos los demás `v` (desde v11) y `w`. Publicarlos alternados, uno con y uno sin. Se compara r12 y segundos vistos con 8 de cada uno.
+- Nuevas piezas: `paredon` (pared de roca con nieve y cuerda), personaje `enmascarado` y antifaz de terciopelo, colcha apagada, celda de cárcel.
+
