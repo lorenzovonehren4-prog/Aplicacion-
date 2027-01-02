@@ -209,7 +209,8 @@ Sale de un reel de @soymati_ia que mandó el dueño («¿tus personajes se ven p
   - Personas (`motor/tinta.js`): barba que sale de la cara, con mechones y bigote, y la boca por encima (antes era una máscara pintada); melena en dos caídas que deja ver el cuello; solapas, bolsillos, botones, cenefas, remiendos, cadena de reloj, correaje y charreteras según el traje; arrugas en los mayores, tizne en los obreros, pecas; costuras y remaches en sombreros; una sola línea limpia en la cabeza.
   - Fondos (`motor/paisaje.js`): nieve blanca con sombras azules, montículos y huellas (parecía cemento); arena con ondas y dunas; cumbre con crestas (era una pirámide). Jeringa redibujada (parecía una espada).
   - Los vídeos ya grabados llevan el dibujo anterior: **no usar `--inicio` en ellos**, porque el arranque no casaría con el resto; se regraban enteros.
-  - Falta: reflejos en suelo mojado de noche, playa de cerca, y el avión de v18.
+  - Segunda vuelta (mismo día): playa con orilla de espuma que va y viene, arena mojada y conchas (el mar enseñaba manchas de arena); avión bimotor, lápida y bacterias dibujados a tinta (`motor/paisaje.js`); charcos con reflejo en las calles de noche, menos en la Antigüedad; losas de noche más oscuras y menos neblina (el suelo salía quemado en blanco).
+  - Las láminas pintadas (`THREE.Sprite`) deben llevar `userData.caja=1`: sin eso la cámara no las mide y las corta.
 - **Norma:** antes de grabar se miran los fotogramas a tamaño grande y los revisa un segundo agente como director de animación exigente, dos rondas, con nota por área y comparando con las referencias del dueño. En las ratas: animales de 2 a 8, composición de 4 a 6 antes del último arreglo.
 - Por medir: retención de w51 frente a los demás w cuando se publique.
 
