@@ -170,11 +170,11 @@ def torii(q):
     return m
 def cerezo(var,q):
     m=M(); H=3.1+var*.7; m.viga((0,0,0),(.18,.05,H*.6),.5,'#6e4a48',LISO,7 if q else 4,w2=.36); m.viga((.18,.05,H*.6),(-.05,0,H),.36,'#6e4a48',LISO,6 if q else 4,w2=.24); A=[(.3,1.7,.5),(2.3,1.8,.7),(4.3,1.7,.4)] if var==0 else [(0,1.9,.6),(1.7,1.6,1.1),(3.2,1.9,.5),(4.9,1.7,.9)]
-    for a,rr,z in A: m.viga((0,0,H-.5),(math.cos(a)*rr,math.sin(a)*rr,H+z),.22,'#7a5450',LISO,4,w2=.09); copa(m,(math.cos(a)*rr,math.sin(a)*rr,H+z+.35),1.75,1.25,celda(0,12),13,q,'#e58fb4','#ffd9e8',int(a*9)+var)
-    copa(m,(0,0,H+2),1.8,1.3,celda(0,12),13,q,'#f0a0c0','#ffe4ef',77+var)
+    for a,rr,z in A: m.viga((0,0,H-.5),(math.cos(a)*rr,math.sin(a)*rr,H+z),.22,'#7a5450',LISO,4,w2=.09); copa(m,(math.cos(a)*rr,math.sin(a)*rr,H+z+.35),1.75,1.25,celda(0,12),13,q,'#c9a3ad','#ffffff',int(a*9)+var)
+    copa(m,(0,0,H+2),1.8,1.3,celda(0,12),13,q,'#d4b0ba','#ffffff',77+var)
     for i,(p,k,cod,uv,sm,ao) in enumerate(m.F):                           # las flores casi no se oscurecen entre ellas
         if cod==HOJA: m.F[i]=(p,tuple(min(1,.45+.6*a) for a in k),cod,uv,sm,.45)
-    return m
+    return corteza(m)
 def farol_tokio(q):
     m=M(); n=8 if q else 4; o='#2b2536'; m.cyl((0,0,0),.22,.5,n,o,r2=.12); m.viga((0,0,.4),(0,0,4.8),.15,o,LISO,n); m.viga((0,.2,4.6),(0,-1.15,4.6),.09,o); m.viga((0,0,3.9),(0,-.75,4.6),.06,o)
     m.esfera((0,-.95,3.95),.36,9 if q else 6,6 if q else 4,'#ffd9b0',NEON,esc=(1,1,1.3)); m.cyl((0,-.95,4.38),.19,.1,7,'#d8313a'); m.cyl((0,-.95,3.42),.19,.1,7,'#d8313a'); return m

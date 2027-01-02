@@ -211,7 +211,7 @@ def palma(var,q):
                 for e in(-1,1):
                     q4=[pr[0],p,p+s*e*w+z,pr[0]+s*e*w+pr[2]]; u0=c[0]+(c[2]-c[0])*pr[1]; u1=c[0]+(c[2]-c[0])*t; vm=(c[1]+c[3])/2; ve=c[3] if e>0 else c[1]; m.f(q4 if e>0 else q4[::-1],'#ffffff',HOJA,[(u0,vm),(u1,vm),(u1,ve),(u0,ve)] if e>0 else [(u0,ve),(u1,ve),(u1,vm),(u0,vm)],top+Vector((0,0,-3)),0)
             pr=(p,t,z)
-    return m
+    return corteza(m)
 def copa(m,cen,rx,rz,cel,n,q,col1,col2,seed,g0=.6):
     r=random.Random(seed); cen=Vector(cen); o=M(); o.esfera(cen,rx*(.74 if q else .84),9 if q else 6,6 if q else 4,'#ffffff',HOJA,esc=(1,1,rz/rx))
     for p,_,k,uv,sm,ao in o.F: z=sum(v.z for v in p)/len(p); t=max(0,min(1,(z-cen.z)/rz*.5+.5)); a,b=hx(col1),hx(col2); m.F.append((p,tuple(a[i]+(b[i]-a[i])*t for i in range(3)),k,uv,80,.5))
@@ -221,17 +221,22 @@ def arbol(tipo,var,q):
     m=M(); n=7 if q else 4
     if tipo=='platano':                                                    # calles de París
         H=5.2+var; m.viga((0,0,0),(.1,0,H),.5,'#b5a394',LISO,n,w2=.34); [m.viga((.1,0,H-1.2),(math.cos(a)*1.5,math.sin(a)*1.5,H+1),.22,'#a89384',LISO,4,w2=.1) for a in(0,2.1,4.2)]
-        for a,rr,z,s in((0,1.5,H+1.2,2.0),(2.1,1.5,H+1.5,2.0),(4.2,1.4,H+1.1,2.0),(1,.1,H+2.9,2.1)): copa(m,(math.cos(a)*rr,math.sin(a)*rr,z),s,s*.85,celda(3 if var else 2,5),12,q,'#4f7f52' if not var else '#8a8a45','#a5cf80' if not var else '#e6d07a',int(a*9)+var)
+        for a,rr,z,s in((0,1.5,H+1.2,2.0),(2.1,1.5,H+1.5,2.0),(4.2,1.4,H+1.1,2.0),(1,.1,H+2.9,2.1)): copa(m,(math.cos(a)*rr,math.sin(a)*rr,z),s,s*.85,celda(3 if var else 2,5),12,q,'#7c8a66','#f2f5e8',int(a*9)+var)
     elif tipo=='pino':                                                     # pino piñonero de Roma
         H=9+var*2; m.viga((0,0,0),(.35,.1,H*.55),.5,'#8f6250',LISO,n,w2=.36); m.viga((.35,.1,H*.55),(.1,0,H),.36,'#9a6a55',LISO,n,w2=.24); [m.viga((.25,0,H*.72),(math.cos(a)*2.3,math.sin(a)*2.3,H+.2),.18,'#9a6a55',LISO,4,w2=.08) for a in(0.5,2.6,4.6)]
-        for a,rr,z,s in((.5,2,H+.5,2.5),(2.6,2,H+.6,2.5),(4.6,2,H+.4,2.5),(0,0,H+1.2,2.9)): copa(m,(math.cos(a)*rr,math.sin(a)*rr,z),s,s*.42,celda(4,5),11,q,'#2d5a4a','#7fb07a',int(a*9)+var)
+        for a,rr,z,s in((.5,2,H+.5,2.5),(2.6,2,H+.6,2.5),(4.6,2,H+.4,2.5),(0,0,H+1.2,2.9)): copa(m,(math.cos(a)*rr,math.sin(a)*rr,z),s,s*.42,celda(4,5),11,q,'#6f8068','#eef4e6',int(a*9)+var)
     elif tipo=='cipres':
-        H=8+var*2.5; m.viga((0,0,0),(0,0,1.2),.3,'#7d5648',LISO,4); copa(m,(0,0,1+H*.42),1.15,H*.46,celda(4,5),30,q,'#28503f','#5f9468',var,.8)
+        H=8+var*2.5; m.viga((0,0,0),(0,0,1.2),.3,'#7d5648',LISO,4); copa(m,(0,0,1+H*.42),1.15,H*.46,celda(4,5),30,q,'#59695a','#c3ccb8',var,.8)
     elif tipo=='abeto':
         H=7+var*2; m.viga((0,0,0),(0,0,H*.3),.34,'#7a5547',LISO,5)
-        for i in range(4): z=H*(.18+.19*i); rr=H*(.27-.055*i); m.cyl((0,0,z),rr,H*.34,8 if q else 5,['#2f6350','#3a7159','#478063','#5a9470'][i],HOJA,r2=0,sm=60)
-    elif tipo=='arbusto': [copa(m,(x,y,.42),.62,.5,celda(5 if (i+var)%2 else 2,5),7,q,'#4a7a52','#9ac67f' if (i+var)%2==0 else '#f59ab8',i) for i,(x,y) in enumerate(((-.5,0),(.45,.1)))]
-    return m
+        r=random.Random(var+5); cel=celda(4,5); K=8 if q else 5
+        for i in range(K):                                                 # pisos de ramas que caen hacia afuera
+            t=i/(K-1); z=H*(.16+.80*t); rr=H*(.27*(1-t)**.85+.035); n=max(4,int((7 if q else 4)*(1-t*.45)))
+            for j in range(n):
+                a=j/n*math.tau+i*1.1+r.uniform(-.2,.2); d=Vector((math.cos(a),math.sin(a),0)); s=Vector((-d.y,d.x,0)); p=Vector((0,0,z))+d*rr*.52; u=(d+Vector((0,0,-.42+.25*t)))*rr*.62; g=.55+.45*t+r.uniform(-.08,.08); hoja_carta(m,p,s*rr*.62,u,cel,Vector((0,0,z-rr*1.2)),(g,g,g))
+        m.cyl((0,0,H*.1),H*.17,H*.86,7 if q else 5,'#2c3a2b',HOJA,r2=0,sm=60)
+    elif tipo=='arbusto': [copa(m,(x,y,.42),.62,.5,celda(5 if (i+var)%2 else 2,5),7,q,'#6f7c62','#f0f3e6',i) for i,(x,y) in enumerate(((-.5,0),(.45,.1)))]
+    return corteza(m)
 def roca(var):
     limpiar(); r=random.Random(var); bm=bmesh.new(); bmesh.ops.create_icosphere(bm,subdivisions=2,radius=1)
     for v in bm.verts: k=1+r.uniform(-.28,.22); v.co=Vector((v.co.x*k*1.3,v.co.y*k,max(-.35,v.co.z*k*.8)))

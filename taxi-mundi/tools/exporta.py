@@ -6,14 +6,10 @@ from PIL import Image
 atlas,tes,sal=sys.argv[1:4]; O={}; t0=time.time(); tot=[0,0]
 def pon(n,m,ao=3.,rayos=32,suelo=True,mete=.05,**x):
     o=cerrar(m,ao,rayos,suelo,mete=mete); O[n]=paquete(n,*o); O[n].update(x); tot[0]+=len(o[0]); tot[1]+=len(o[1])//3
-for k,(E,w) in AUTOS.items():
-    x=dict(L=E['L'],W=E['W'],R=E['R'],yf=E['yf'],yr=E['yr'],ru=w,**({'tri':1} if E.get('tri') else {}))
-    for q in(1,0): pon(f'{k}_{q}',ensamblar(E,q),.9,48 if q else 16,**x)
+# los carros salen de reales.py (src/carros.js); aquí sólo van sus aros de lujo y accesorios
 for i in range(4):
     for q in(1,0): pon(f'rueda{i}_{q}',rueda(.35,.25,i,q),.3,24 if q else 0,False)
-for q in(1,0): pon(f'bus_{q}',bus(q),1.5,24,L=11,W=2.5,R=.48,yf=3.4,yr=-3.4,ru=1)
-for q in(1,0): pon(f'camion_{q}',camion(q),1.2,40 if q else 16,L=7.5,W=2.24,R=.48,yf=2.75,yr=-2.35,ru=1)
-pon('letrero',letrero_taxi(),.3,0); pon('sirena',sirena(),.3,0); pon('robot',robot(),.5,32)
+pon('letrero',letrero_taxi(),.3,0); pon('sirena',sirena(),.3,0); 
 for i,f in enumerate(PIEZAS): pon(f'pieza{i}',f(),.3,0,False)
 for n,fn,c in(('mi',miami,5),('pa',paris,4),('ro',roma,4),('an',andes,3),('to',torre,3)):
     for v in range(c):
@@ -40,7 +36,6 @@ for i in range(6):
     o=M(); c=celda(2+i,12,m=.0015); o.box(-.62,-.03,-.62,.62,.03,.62,'#fff8ee',LISO,skip='-y +y'); o.quad((-.62,-.03,-.62),(.62,-.03,-.62),(.62,-.03,.62),(-.62,-.03,.62),'#ffffff',VENTANA,c,ao=0); o.quad((.62,.03,-.62),(-.62,.03,-.62),(-.62,.03,.62),(.62,.03,.62),'#ffffff',VENTANA,c,ao=0); pon(f'postal{i}',o,.3,0,False)
 for i in range(2): pon(f'roca{i}',roca(i),1,20)
 for k,m in props().items(): pon(k,m,1.5,24,True,.15)
-for v in range(4): pon(f'persona{v}',persona(v),.5,24)
 for v in range(4):
     for q in(1,0): pon(f"casa{v+1 if v else ''}_{q}",casa(q,v),4,40 if q else 20,True,.8,w=27.4,d=16,h=8.6)
 for q in(1,0): pon(f'gasolinera_{q}',gasolinera(q),4,40 if q else 20,True,.8,w=24,d=16,h=7); pon(f'taller_{q}',taller(q),4,40 if q else 20,True,.8,w=18,d=16,h=8)

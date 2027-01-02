@@ -11,12 +11,25 @@ FILAS=16                                            # filas de la hoja de textur
 def hoja(u): return (u[0],1-(1-u[1])*8/FILAS)
 def hx(c):
     c=c.lstrip('#'); return tuple(int(c[i:i+2],16)/255 for i in(0,2,4))
+def serio(c):
+    """Baja los tonos pastel y morados del primer diseño a colores de calle; rojos, amarillos y verdes oscuros se respetan."""
+    import colorsys
+    h,s,v=colorsys.rgb_to_hsv(*c)
+    if .66<h<.97 and s<.75: s*=.10 if v>.5 else .08; h=.08                # morados y rosas: gris cálido
+    elif .40<h<=.66: s*=.45 if v>.45 else .7                              # celestes y turquesas
+    elif .17<h<=.40: s*=.75
+    elif s<.5: s*=.55                                                     # cremas
+    else: s*=.84
+    if v>.8 and s<.35: v*=.86
+    return colorsys.hsv_to_rgb(h,s,v)
 def celda(c,r,w=1,h=1,m=.004): return (c/8+m,1-(r+h)/8+m,(c+w)/8-m,1-r/8-m)      # u0,v0,u1,v1
 class M:
     """Malla en construcción: caras con color, código y uv por esquina."""
     def __init__(s): s.F=[]                       # (puntos, color, código, uvs, ángulo suave o 0, ao)
     def f(s,p,col,code=LISO,uv=None,sm=0,ao=1):
-        s.F.append(([Vector(q) for q in p],col if isinstance(col,tuple) else hx(col),code,uv or [BLANCO]*len(p),sm,ao))
+        c=col if isinstance(col,tuple) else hx(col)
+        if code not in(NEON,STOP) and (uv is None or min(c)<.97): c=serio(c)
+        s.F.append(([Vector(q) for q in p],c,code,uv or [BLANCO]*len(p),sm,ao))
     def quad(s,a,b,c,d,col='#ffffff',code=LISO,cel=None,sm=0,ao=1,rep=None):       # a,b abajo; c,d arriba (antihorario visto de frente)
         uv=None
         if cel: u0,v0,u1,v1=cel; uv=[(u0,v0),(u1,v0),(u1,v1),(u0,v1)]
@@ -68,6 +81,9 @@ class M:
         for p,*_ in s.F: P.append(list(range(len(V),len(V)+len(p)))); V+=p
         return BVHTree.FromPolygons(V,P)
 
+CORTEZA=(.25/8,1-7.5/8)                             # punto de la hoja que el sombreador cambia por corteza de foto
+def corteza(m):
+    m.F=[(p,c,k,[CORTEZA]*len(p) if k==LISO and uv[0]==BLANCO else uv,sm,ao) for p,c,k,uv,sm,ao in m.F]; return m
 def T(x=0,y=0,z=0,rz=0,sc=1): return Matrix.Translation((x,y,z))@Matrix.Rotation(rz,4,'Z')@Matrix.Scale(sc,4)
 def evaluar(ob):
     dg=bpy.context.evaluated_depsgraph_get(); e=ob.evaluated_get(dg); me=e.to_mesh()
@@ -95,7 +111,7 @@ def _hemis(n):
     for i in range(n):
         u=(i+.5)/n; a=i*2.399963; s=math.sqrt(u); out.append((s*math.cos(a),s*math.sin(a),math.sqrt(1-u)))
     return out
-def cerrar(m,ao_d=3.,rayos=40,suelo=True,fuerza=.75,tinte=(.42,.27,.5),mete=.05):
+def cerrar(m,ao_d=3.,rayos=40,suelo=True,fuerza=.75,tinte=(.30,.32,.36),mete=.05):
     tri=[]                                         # (p0,p1,p2),(uv),col,code,sm,ao,nf
     for p,c,k,uv,sm,ao in m.F:
         n=Vector((0,0,0))
