@@ -223,3 +223,11 @@ Sale de un reel de @soymati_ia que mandó el dueño («¿tus personajes se ven p
 - **Segundo intento, como las skills de «virality predictor»** (leída `mergedmediateam/virality-analyzer`, MIT: usa Higgsfield de pago, 16 s como máximo): `herramientas/juez.py` enseña los 4 primeros segundos a Gemini (gratis, `MODELO_J=gemini-3.1-flash-lite`) y pide cuántos se quedarían.
 - Comparado con la gente real (66 vídeos): en total 0,03; antiguos −0,08; estilo nuevo 0,47 con 17 vídeos (la nota de «imagen», 0,55). Puede ser casualidad: se miraron 15 números y son pocos vídeos.
 - **Prueba limpia:** predicciones guardadas ANTES de publicar en `canal/juez_prediccion.json` (13 vídeos). Cuando tengan 4 días y 300 vistas, comparar con «se quedan». Hasta entonces no decide nada. Aviso: las da muy juntas (28 a 35) y casi siempre critica lo mismo («animación barata, tono infantil»).
+
+## Materiales de verdad (2-ene-2027) — «se ven raros los 3D»
+Comparando en grande con las capturas del dueño (calle y despacho de tonos apagados, tren de acero, «Same prompt + 15 keywords», tutorial de la tele) salían tres causas, todas del acabado y no de un objeto suelto:
+1. **Línea negra en todo.** En las referencias sólo la lleva el personaje. Ahora el mundo no lleva contorno (ni por objeto ni por profundidad); personajes, animales y láminas sí.
+2. **Superficies inventadas** (rayas y manchas al azar). Ahora `motor/materiales.js` trae 17 materiales reales CC0 de Poly Haven (detalle neutro + relieve) y `motor/mate.js` los tiñe con el color de la ficha: marrón = veta de madera, dorado y gris azulado = metal con brillo, suelos de pasto, arena, nieve, adoquín, losa, tabla; paredes de ladrillo, piedra, tablón y yeso. Suelos grandes con dos escalas mezcladas para que no se note la repetición.
+3. **Color chillón y trastos delante del lente.** Saturación final 0,84 (0,72 de noche), mundo apagado un 30 % para que destaque el personaje, sin cortinas/postes borrosos ni hojas y motas flotando, cinco veces menos piedritas.
+Además, cantos redondeados en las cajas (`MAT.caja`).
+`EP.mate=false` en una ficha vuelve a los colores anteriores de los objetos. Los `y` ya grabados no se tocan.

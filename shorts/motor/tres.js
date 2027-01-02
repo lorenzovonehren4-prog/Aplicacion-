@@ -91,7 +91,7 @@ run(cfg){
     if(cc){ cp.style.display='block'; const ws=cc.txt.split(' '), tot=ws.reduce((a,w)=>a+w.length+1,0); let acc=0,on=0; for(let k=0;k<ws.length;k++){ if(t>=cc.t0+(cc.t1-cc.t0)*acc/tot) on=k; acc+=ws[k].length+1; }
       const key=cc.txt+'|'+on; if(cp.dataset.c!==key){ cp.dataset.c=key; cp.innerHTML=hl(cc.txt,on); } pop(cp,t,cc.t0,1.25,.08); } else cp.style.display='none';
   };
-  window.ready=Promise.all([cfg.tinta?document.fonts.load('80px Lilita'):0,document.fonts.load('80px Anton'),document.fonts.load('600 60px Montserrat'),document.fonts.load('800 60px Montserrat'),document.fonts.load('800 40px Montserrat')]).then(()=>{ tomas=cfg.setup(ctx); });
+  window.ready=Promise.all([window.MAT?MAT.listo:0,cfg.tinta?document.fonts.load('80px Lilita'):0,document.fonts.load('80px Anton'),document.fonts.load('600 60px Montserrat'),document.fonts.load('800 60px Montserrat'),document.fonts.load('800 40px Montserrat')]).then(()=>{ tomas=cfg.setup(ctx); });
 }};
 window.TRES=TRES;
 })();
