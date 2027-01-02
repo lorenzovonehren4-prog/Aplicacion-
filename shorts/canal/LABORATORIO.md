@@ -231,3 +231,4 @@ Comparando en grande con las capturas del dueño (calle y despacho de tonos apag
 3. **Color chillón y trastos delante del lente.** Saturación final 0,84 (0,72 de noche), mundo apagado un 30 % para que destaque el personaje, sin cortinas/postes borrosos ni hojas y motas flotando, cinco veces menos piedritas.
 Además, cantos redondeados en las cajas (`MAT.caja`).
 `EP.mate=false` en una ficha vuelve a los colores anteriores de los objetos. Los `y` ya grabados no se tocan.
+- Al revisar los cuatro primeros: fuera todo lo borroso delante del lente; andén con losas y sin hierba; caminos de tierra; cuarto nuevo `celda` (piedra, ventanita con barrotes, cadenas y paja) cuando la frase habla de cárcel, así que ya no hace falta poner `rejas` en la ficha.
